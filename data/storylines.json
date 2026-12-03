@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-20",
+ "updated": "2026-12-01",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -486,6 +486,41 @@
    "members": [
     "fiona-hippopotamus",
     "harambe"
+   ]
+  },
+  {
+   "id": "michael-caine-death",
+   "title": "Death of Michael Caine",
+   "summary": "Michael Caine's death, announced on 1st Dec 2026, his family and his final starring film.",
+   "members": [
+    "michael-caine",
+    "michael-caine-filmography",
+    "shakira-caine",
+    "shakira-baksh",
+    "patricia-haines",
+    "stanley-caine",
+    "the-great-escaper"
+   ]
+  },
+  {
+   "id": "ramayana-2026",
+   "title": "Ramayana (2026 film)",
+   "summary": "Nitesh Tiwari's epic film under its former and current page titles, and its climb up the highest-grossing Indian films list.",
+   "members": [
+    "ramayana-part-1",
+    "ramayana-2026-film",
+    "list-of-highest-grossing-indian-films"
+   ]
+  },
+  {
+   "id": "india-delimitation-2026",
+   "title": "India delimitation bills 2026",
+   "summary": "The delimitation package and Lok Sabha enlargement passed by the Lok Sabha on 1st Dec 2026, under both page titles of the bill.",
+   "members": [
+    "second-delimitation-bill-2026",
+    "the-delimitation-second-bill-2026",
+    "lok-sabha",
+    "supriya-sule"
    ]
   }
  ],
@@ -1442,6 +1477,59 @@
      "views": 290392,
      "confidence": "hi",
      "anchor": "a5"
+    }
+   ]
+  },
+  {
+   "id": "2026-spanish-general-election",
+   "title": "2026 Spanish general election",
+   "canonical": "2026_Spanish_general_election",
+   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+   "type": "Election",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "The 29th Nov election and its aftermath: a People's Party and Vox majority, Sánchez's resignation and the start of government talks",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "The 29th Nov election and its aftermath: a People's Party and Vox majority, Sánchez's resignation and the start of government talks",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TIME",
+     "url": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/"
+    },
+    {
+     "title": "PBS NewsHour / AP",
+     "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party"
+    },
+    {
+     "title": "Yahoo / dpa",
+     "url": "https://www.yahoo.com/news/world/articles/talks-spains-government-set-drag-183355954.html"
+    },
+    {
+     "title": "Antigua.news",
+     "url": "https://antigua.news/on-live/spain-general-election-2026-live-results"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Snap general election held on 29th Nov. The People's Party and Vox won a majority, and Pedro Sánchez resigned as Socialist leader on 30th Nov."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 18,
+     "views": 96436,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -2807,6 +2895,63 @@
    ]
   },
   {
+   "id": "abhijit-gangopadhyay",
+   "title": "Abhijit Gangopadhyay",
+   "canonical": "Abhijit_Gangopadhyay",
+   "url": "https://en.wikipedia.org/wiki/Abhijit_Gangopadhyay",
+   "type": "Deceased politician",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "His death early on 1st Dec after falling ill at Parliament on 30th Nov",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "His death early on 1st Dec after falling ill at Parliament on 30th Nov",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/india/bjp-mp-and-former-calcutta-hc-judge-abhijit-gangopadhyay-dies-after-falling-ill-in-parliament/"
+    },
+    {
+     "title": "LiveLaw",
+     "url": "https://www.livelaw.in/amp/top-stories/bjp-mp-former-calcutta-hc-judge-abhijit-gangopadhyay-passes-away-560689"
+    },
+    {
+     "title": "India TV News",
+     "url": "https://www.indiatvnews.com/news/india/bjp-mp-abhijit-gangopadhyay-passes-away-at-rml-hospital-in-delhi-after-suffering-chest-pain-in-during-lok-sabha-session-latest-updates-2026-12-01-1060799"
+    },
+    {
+     "title": "Business Standard (PTI)",
+     "url": "https://www.business-standard.com/india-news/abhijit-gangopadhyay-judge-turned-mp-who-exposed-bengal-s-school-jobs-scam-126120100178_1.html"
+    },
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/west-bengal/from-court-to-parliament-abhijit-gangopadhyay-brought-bengals-school-job-scandal-in-national-focus-4237339"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Former Calcutta High Court judge and BJP MP. He fell ill at Parliament on 30th Nov and died early on 1st Dec, aged 64."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 38,
+     "views": 56231,
+     "confidence": "hi",
+     "anchor": "a34"
+    }
+   ]
+  },
+  {
    "id": "ade-adepitan",
    "title": "Ade Adepitan",
    "canonical": "Ade_Adepitan",
@@ -3746,6 +3891,51 @@
    ]
   },
   {
+   "id": "anna-s-archive",
+   "title": "Anna's Archive",
+   "canonical": "Anna's_Archive",
+   "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+   "type": "Website",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Unknown. No event was found that explains the modest rise",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Unknown. No event was found that explains the modest rise",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Digital Music News",
+     "url": "https://www.digitalmusicnews.com/2026/10/15/riaa-notorious-markets-ustr-2026/"
+    },
+    {
+     "title": "Boing Boing",
+     "url": "https://boingboing.net/2026/05/20/annas-archive-hit-with-19-5m-judgment-and-global-domain-order.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Shadow library and search engine for pirated books and other material. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 46,
+     "views": 47102,
+     "confidence": "lo",
+     "anchor": "a42"
+    }
+   ]
+  },
+  {
    "id": "anne-hathaway",
    "title": "Anne Hathaway",
    "canonical": "Anne_Hathaway",
@@ -4045,6 +4235,10 @@
     {
      "date": "2026-11-20",
      "text": "85,168 views, at baseline; still no trigger found"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "69,377 views, below the window median; no trigger found"
     }
    ],
    "charted": [
@@ -4194,6 +4388,13 @@
      "views": 85168,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 27,
+     "views": 69377,
+     "confidence": "lo",
+     "anchor": "a24"
     }
    ]
   },
@@ -4612,7 +4813,7 @@
    "type": "Film",
    "first_charted": "2026-11-18",
    "cause": {
-    "text": "Runtime reports of 17th Nov (Omelete-sourced) and continuing coverage ahead of the December release; views were already elevated and flat, so the report may only sustain them",
+    "text": "Revised: the 23rd Nov final trailer, rather than the stored runtime reports, explains the later rise; views on 1st Dec are its tail",
     "confidence": "md"
    },
    "cause_history": [
@@ -4621,6 +4822,12 @@
      "text": "Runtime reports of 17th Nov (Omelete-sourced) and continuing coverage ahead of the December release; views were already elevated and flat, so the report may only sustain them",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Revised: the 23rd Nov final trailer, rather than the stored runtime reports, explains the later rise; views on 1st Dec are its tail",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -4639,12 +4846,28 @@
     {
      "title": "Omelete",
      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-duracao"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-final-trailer/"
+    },
+    {
+     "title": "ABC7",
+     "url": "https://abc7.com/story/avengers-doomsday-final-trailer-released/20070074/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/culture/story/avengers-doomsday-domestic-presale-numbers-set-shatter-box/?id=138454842"
     }
    ],
    "timeline": [
     {
      "date": "2026-11-18",
      "text": "Marvel superhero film due on 18th Dec. Outlets reported its runtime on 17th Nov at about 2 hours 29 minutes, citing Brazilian site Omelete."
+    },
+    {
+     "date": "2026-12-01",
+     "text": "56,799 views, easing after the 23rd Nov final trailer; no new event found"
     }
    ],
    "charted": [
@@ -4654,6 +4877,13 @@
      "views": 50378,
      "confidence": "md",
      "anchor": "a40"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 35,
+     "views": 56799,
+     "confidence": "md",
+     "anchor": "a32"
     }
    ]
   },
@@ -5940,18 +6170,6 @@
    ],
    "sources": [
     {
-     "title": "Releasebot",
-     "url": "https://releasebot.io/updates/openai"
-    },
-    {
-     "title": "explainx.ai",
-     "url": "https://explainx.ai/blog/chatgpt-images-2-6-animated-gifs-frame-editing-4-billion-images-week-flare-sunburst-claimed-vs-verified-2026"
-    },
-    {
-     "title": "Pakera",
-     "url": "https://pakera.pk/chatgpt-errors-paid-plans-5-november-2026-openai-fix/"
-    },
-    {
      "title": "DEV Community",
      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-6-2026-openai-ships-gpt-6-cyber-meta-buys-conductor-anthropic-locks-1jij"
     },
@@ -5986,6 +6204,18 @@
     {
      "title": "KuCoin (CryptoBriefing)",
      "url": "https://www.kucoin.com/news/flash/openai-launches-gpt-6-2-astra-and-sol-for-chatgpt-and-api"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://www.tomsguide.com/news/live/chatgpt-down-outage-updates-dec-1-26"
+    },
+    {
+     "title": "Android Authority",
+     "url": "https://www.androidauthority.com/openai-chatgpt-outage-3741913/"
+    },
+    {
+     "title": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openai-rolls-gpt-62-sol-into-chatgpt-chat-sets-dec-23-sunset"
     }
    ],
    "timeline": [
@@ -6048,6 +6278,10 @@
     {
      "date": "2026-11-18",
      "text": "Flat day at about 50,000 views; GPT-6.2 launched on 17th Nov without a visible effect"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "47,620 views, level with the median despite two outages"
     }
    ],
    "charted": [
@@ -6169,6 +6403,13 @@
      "views": 49796,
      "confidence": "lo",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 45,
+     "views": 47620,
+     "confidence": "lo",
+     "anchor": "a41"
     }
    ]
   },
@@ -6691,6 +6932,112 @@
      "views": 89970,
      "confidence": "hi",
      "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "chuba-hubbard",
+   "title": "Chuba Hubbard",
+   "canonical": "Chuba_Hubbard",
+   "url": "https://en.wikipedia.org/wiki/Chuba_Hubbard",
+   "type": "NFL player",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "A career-best performance on Monday Night Football: 198 yards and three touchdowns",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "A career-best performance on Monday Night Football: 198 yards and three touchdowns",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12"
+    },
+    {
+     "title": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/buccaneers-vs-panthers-live-updates-score-highlights/live/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/chuba-hubbard-runs-198-yards-3-touchdowns-leading-138554419"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Carolina Panthers running back. He ran for a career-high 198 yards and three touchdowns in a 38-20 win at Tampa Bay on 30th Nov (US time)."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 36,
+     "views": 56711,
+     "confidence": "hi",
+     "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "chuck-schumer",
+   "title": "Chuck Schumer",
+   "canonical": "Chuck_Schumer",
+   "url": "https://en.wikipedia.org/wiki/Chuck_Schumer",
+   "type": "Politician",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "The contested Senate Democratic leadership vote on 1st Dec, which he won over Chris Van Hollen",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "The contested Senate Democratic leadership vote on 1st Dec, which he won over Chris Van Hollen",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/01/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/politics/aoc-acknowledges-voters-want-generational-change-schumer-beats-back-leadership-challenge"
+    },
+    {
+     "title": "The Daily Record",
+     "url": "https://thedailyrecord.com/2026/12/02/van-hollen-loses-senate-leader-race-gains-progressive-support/"
+    },
+    {
+     "title": "Anchorage Daily News",
+     "url": "https://www.adn.com/nation-world/2026/11/12/sen-chris-van-hollen-challenges-schumer-for-senate-democratic-leader-saying-voters-called-for-change/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Senate Democratic leader from New York. Democrats re-elected him on 1st Dec, 38 to 12, over a challenge from Senator Chris Van Hollen."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 26,
+     "views": 69635,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -8456,8 +8803,8 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Evergreen interest in the annual deaths list, with no event found for 15th Nov; the stored cause is kept.",
-    "confidence": "lo"
+    "text": "Revised for this date: interest raised by the 1st Dec news of Michael Caine's death, on top of the page's steady readership; Warren Buffett's death came too late in the day to add much",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -8501,25 +8848,15 @@
      "text": "Evergreen interest in the annual deaths list, with no event found for 15th Nov; the stored cause is kept.",
      "confidence": "lo",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Revised for this date: interest raised by the 1st Dec news of Michael Caine's death, on top of the page's steady readership; Warren Buffett's death came too late in the day to add much",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Dead People Server",
-     "url": "https://www.dead-people.com/last-30-days"
-    },
-    {
-     "title": "Fox 2 Detroit",
-     "url": "https://www.fox2detroit.com/news/celebrity-deaths-2026-list"
-    },
-    {
-     "title": "ABC News (AP)",
-     "url": "https://abcnews.com/Entertainment/wireStory/stacy-keach-star-stage-mike-hammer-series-dies-138030955"
-    },
-    {
-     "title": "Irish Times (Guardian)",
-     "url": "https://www.irishtimes.com/sport/soccer/2026/11/11/danny-kelly-football-broadcaster-and-renowned-editor-dies-aged-69/"
-    },
     {
      "title": "FOX 32 Chicago, celebrity deaths of 2026",
      "url": "https://www.fox32chicago.com/news/celebrity-deaths-2026-list"
@@ -8551,6 +8888,22 @@
     {
      "title": "Legacy.com",
      "url": "https://www.legacy.com/tag/died-november-19"
+    },
+    {
+     "title": "LiveNOW from FOX",
+     "url": "https://www.livenowfox.com/news/michael-caine-legendary-english-actor-dies-93-report"
+    },
+    {
+     "title": "LiveNOW from FOX",
+     "url": "https://www.livenowfox.com/news/warren-buffett-billionaire-investor-dies-96"
+    },
+    {
+     "title": "The Independent via Yahoo",
+     "url": "https://nz.news.yahoo.com/mike-love-cause-death-revealed-184818994.html"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/01/mike-love-spent-time-in-malibu-before-death/"
     }
    ],
    "timeline": [
@@ -8661,6 +9014,10 @@
     {
      "date": "2026-11-20",
      "text": "132,581 views, at the baseline; no single death found to explain the day"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "171,135 views, the highest of the 28 days, on the day Michael Caine's death was announced"
     }
    ],
    "charted": [
@@ -8866,6 +9223,13 @@
      "views": 132581,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 12,
+     "views": 171135,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -9842,10 +10206,6 @@
    ],
    "sources": [
     {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/news/billy-evans-on-you-can-see-everything-elizabeth-holmes/"
-    },
-    {
      "title": "The Daily Beast",
      "url": "https://www.thedailybeast.com/obsessed/elizabeth-holmes-partner-billy-evans-breaks-silence-on-explosive-documentary"
     },
@@ -9888,6 +10248,10 @@
     {
      "title": "Pocket-lint",
      "url": "https://www.pocket-lint.com/you-can-see-everything-digital-release/"
+    },
+    {
+     "title": "JoBlo",
+     "url": "https://www.joblo.com/?p=958331"
     }
    ],
    "timeline": [
@@ -9990,6 +10354,10 @@
     {
      "date": "2026-11-20",
      "text": "Views at 61,003, flat against the previous days"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "82,317 views, with the documentary newly on digital and no new Holmes event found"
     }
    ],
    "charted": [
@@ -10181,6 +10549,13 @@
      "views": 61003,
      "confidence": "md",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 22,
+     "views": 82317,
+     "confidence": "md",
+     "anchor": "a19"
     }
    ]
   },
@@ -11422,8 +11797,8 @@
    "type": "Video game",
    "first_charted": "2026-11-10",
    "cause": {
-    "text": "Review embargo lift and the first regional unlock at about 11:00 UTC on 18th Nov (New Zealand, midnight local on 19th Nov), with a Metacritic 99 tied for the highest-rated game ever; launch is on 19th Nov",
-    "confidence": "hi"
+    "text": "Launch interest from the 18th Nov review embargo and 19th Nov release, now fading; no new event lifted views on 1st Dec",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -11449,25 +11824,15 @@
      "text": "Review embargo lift and the first regional unlock at about 11:00 UTC on 18th Nov (New Zealand, midnight local on 19th Nov), with a Metacritic 99 tied for the highest-rated game ever; launch is on 19th Nov",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Launch interest from the 18th Nov review embargo and 19th Nov release, now fading; no new event lifted views on 1st Dec",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Gameluster",
-     "url": "https://gameluster.com/gta-6-launch-twitch-record-new-zealand-trick/"
-    },
-    {
-     "title": "Fox29",
-     "url": "https://fox29.com/news/grand-theft-auto-6-already-1-billion-sales-week-before-launch"
-    },
-    {
-     "title": "Dexerto",
-     "url": "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
-    },
-    {
-     "title": "TechPowerUp",
-     "url": "https://www.techpowerup.com/354998/gta-6-review-roundup-99-on-metacritic-and-118-perfect-scores"
-    },
     {
      "title": "The Hype Magazine",
      "url": "https://www.thehypemagazine.com/2026/11/19/gta-6-breaks-livestream-record-launch-traffic/"
@@ -11499,6 +11864,22 @@
     {
      "title": "Latin Times",
      "url": "https://www.latintimes.com/gta-6-metacritic-record-launch-bugs-psn-outage-601565"
+    },
+    {
+     "title": "GamesRadar+",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362"
+    },
+    {
+     "title": "Game Informer",
+     "url": "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-weather-story-progression"
+    },
+    {
+     "title": "TechPowerUp",
+     "url": "https://www.techpowerup.com/355144/gta-vi-launch-weekend-sees-nearly-45-million-copies-sold"
     }
    ],
    "timeline": [
@@ -11541,6 +11922,10 @@
     {
      "date": "2026-11-20",
      "text": "Take-Two announced $3.79 billion in day-one sales; views fell 28 percent from the launch-day peak"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "79,450 views, a continued fall after launch, with no new event found"
     }
    ],
    "charted": [
@@ -11613,6 +11998,13 @@
      "views": 540793,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 25,
+     "views": 79450,
+     "confidence": "md",
+     "anchor": "a22"
     }
    ]
   },
@@ -12268,6 +12660,67 @@
    ]
   },
   {
+   "id": "haloti-ngata",
+   "title": "Haloti Ngata",
+   "canonical": "Haloti_Ngata",
+   "url": "https://en.wikipedia.org/wiki/Haloti_Ngata",
+   "type": "Deceased athlete",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Announcement of his sudden death at 42, followed on 1st Dec by details of the medical emergency",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Announcement of his sudden death at 42, followed on 1st Dec by details of the medical emergency",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42"
+    },
+    {
+     "title": "OPB",
+     "url": "https://www.opb.org/article/2026/12/01/haloti-ngata-all-pro-defensive-tackle-and-super-bowl-champion-for-the-ravens-dies-at-42/"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/nfl/news/13618638/haloti-ngata-former-baltimore-ravens-all-pro-defensive-tackle-and-super-bowl-champion-dies-at-age-42"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death"
+    },
+    {
+     "title": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/ex-ravens-player-haloti-ngata-suffered-medical-emergency-before-he-died-sheriffs-office-says"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/article/haloti-ngata-died-of-apparent-heart-attack-at-his-utah-home-according-to-audio-dispatch-205256132.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Five-time Pro Bowl defensive tackle and Super Bowl winner. His death at 42, after a medical emergency at home on 30th Nov, was announced that evening US time."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 6,
+     "views": 454711,
+     "confidence": "hi",
+     "anchor": "a3"
+    }
+   ]
+  },
+  {
    "id": "hannah-fry",
    "title": "Hannah Fry",
    "canonical": "Hannah_Fry",
@@ -12753,8 +13206,8 @@
    "type": "Actress",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Bond girl speculation after the 16th Nov casting of Pattinson, with her premiere comments reported on 18th Nov; revised from the stored interview cause",
-    "confidence": "md"
+    "text": "Revised from the stored Bond speculation: 30th Nov coverage of her podcast remarks about surgery, on top of interest from the 25th Nov release of Blade Runner 2099",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -12767,6 +13220,12 @@
      "date": "2026-11-18",
      "text": "Bond girl speculation after the 16th Nov casting of Pattinson, with her premiere comments reported on 18th Nov; revised from the stored interview cause",
      "confidence": "md",
+     "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Revised from the stored Bond speculation: 30th Nov coverage of her podcast remarks about surgery, on top of interest from the 25th Nov release of Blade Runner 2099",
+     "confidence": "hi",
      "note": "Confidence changed"
     }
    ],
@@ -12790,6 +13249,22 @@
     {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/?p=204172"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/11/30/hunter-schafer-talks-gender-affirming-surgery-process/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/11/30/hunter-schafer-bottom-surgery-recovery-2026/"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/blade-runner-2099-first-reviews/"
+    },
+    {
+     "title": "ComicBasics",
+     "url": "https://www.comicbasics.com/?p=204492"
     }
    ],
    "timeline": [
@@ -12804,6 +13279,10 @@
     {
      "date": "2026-11-19",
      "text": "56,290 views, down 44 percent from 18th Nov"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "82,143 views after her podcast remarks about surgery were reported on 30th Nov"
     }
    ],
    "charted": [
@@ -12827,6 +13306,70 @@
      "views": 56290,
      "confidence": "md",
      "anchor": "a38"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 23,
+     "views": 82143,
+     "confidence": "hi",
+     "anchor": "a20"
+    }
+   ]
+  },
+  {
+   "id": "huw-edwards",
+   "title": "Huw Edwards",
+   "canonical": "Huw_Edwards",
+   "url": "https://en.wikipedia.org/wiki/Huw_Edwards",
+   "type": "Former broadcaster",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "The row over Channel 4's documentary about him, peaking when it was pulled shortly before broadcast on 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "The row over Channel 4's documentary about him, peaking when it was pulled shortly before broadcast on 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-11-26/huw-edwards-says-he-lost-the-plot-in-new-channel-4-documentary"
+    },
+    {
+     "title": "Channel 4",
+     "url": "https://www.channel4.com/press/news/channel-4-today-announces-huw-edwards-guilty-stark-exploration-disgraced-public-figure"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-11-27/huw-edwards-documentary-could-be-incredibly-traumatic-for-victims-mp"
+    },
+    {
+     "title": "Irish Times",
+     "url": "https://www.irishtimes.com/culture/tv-radio/2026/12/01/huw-edwards-guilty-on-channel-4-a-pity-party-that-leaves-the-viewer-flabbergasted-and-furious/"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-01/channel-4-pulls-huw-edwards-documentary-two-hours-before-air-time"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Former BBC newsreader convicted in 2024 over indecent images of children. Channel 4 pulled a documentary featuring him on 1st Dec, about two hours before broadcast."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 19,
+     "views": 93825,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -13810,6 +14353,63 @@
    ]
   },
   {
+   "id": "jamar-cain",
+   "title": "Jamar Cain",
+   "canonical": "Jamar_Cain",
+   "url": "https://en.wikipedia.org/wiki/Jamar_Cain",
+   "type": "Deceased coach",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "His sudden death on 30th Nov and the follow-up reporting",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "His sudden death on 30th Nov and the follow-up reporting",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fox Sports",
+     "url": "https://www.foxsports.com/articles/nfl/broncos-jamar-cain-was-found-unresponsive-by-another-denver-assistant-coach-report-says"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/broncos-coach-jamar-cain-found-020613074.html"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/broncos-coach-jamar-cain-wife-163754804.html"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/broncos-coach-jamar-cain-sudden-023118691.html"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/grieving-broncos-return-practice-vow-002533208.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Denver Broncos defensive line coach. He was found unresponsive at home on 30th Nov and pronounced dead, aged 46."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 40,
+     "views": 53816,
+     "confidence": "hi",
+     "anchor": "a36"
+    }
+   ]
+  },
+  {
    "id": "james-blunt",
    "title": "James Blunt",
    "canonical": "James_Blunt",
@@ -14249,6 +14849,59 @@
    ]
   },
   {
+   "id": "jason-wilcox",
+   "title": "Jason Wilcox",
+   "canonical": "Jason_Wilcox",
+   "url": "https://en.wikipedia.org/wiki/Jason_Wilcox",
+   "type": "Football executive",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Manchester United's announcement on 1st Dec that he had left as director of football",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Manchester United's announcement on 1st Dec that he had left as director of football",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/1/manchester-uniteds-jason-wilcox-leaves-role-as-technical-director"
+    },
+    {
+     "title": "Irish Times",
+     "url": "https://www.irishtimes.com/sport/soccer/2026/12/01/jason-wilcox-leaves-role-as-manchester-uniteds-director-of-football/"
+    },
+    {
+     "title": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/news/jason-wilcox-out-at-manchester-united-who-should-be-the-next-director-of-football"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Former England winger who was Manchester United's director of football. The club announced on 1st Dec that he had left the role."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 21,
+     "views": 83218,
+     "confidence": "hi",
+     "anchor": "a18"
+    }
+   ]
+  },
+  {
    "id": "jay-rockefeller",
    "title": "Jay Rockefeller",
    "canonical": "Jay_Rockefeller",
@@ -14313,8 +14966,8 @@
    "type": "Businessman",
    "first_charted": "2026-11-03",
    "cause": {
-    "text": "Remarks at a Semafor event reported on 17th and 18th Nov: his role in picking Pattinson as Bond, and comments on Trump and Congress; the share of each cannot be separated",
-    "confidence": "md"
+    "text": "Remarks at a Semafor event reported on 17th and 18th Nov remain the stored cause; no new event for 1st Dec, so this looks like background interest with that story still circulating",
+    "confidence": "lo"
    },
    "cause_history": [
     {
@@ -14328,21 +14981,15 @@
      "text": "Remarks at a Semafor event reported on 17th and 18th Nov: his role in picking Pattinson as Bond, and comments on Trump and Congress; the share of each cannot be separated",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Remarks at a Semafor event reported on 17th and 18th Nov remain the stored cause; no new event for 1st Dec, so this looks like background interest with that story still circulating",
+     "confidence": "lo",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "ABC7 San Francisco",
-     "url": "https://abc7news.com/story/jeff-bezos-says-new-james-bond-wasnt-picked-friday/20051271/"
-    },
-    {
-     "title": "Daily Kos",
-     "url": "https://www.dailykos.com/stories/2026/11/18/800130532/business-and-economy/jeff-bezos-wants-you-to-forget-he-sucked-up-to-trump/"
-    },
-    {
-     "title": "Fortune",
-     "url": "https://fortune.com/2026/11/18/robert-pattinson-james-bond-amazon-casting-risk/"
-    },
     {
      "title": "ABC7",
      "url": "https://abc7news.com/post/jeff-bezos-semafor-event-trump-bond-casting/"
@@ -14378,6 +15025,18 @@
     {
      "title": "IBTimes UK",
      "url": "https://www.ibtimes.co.uk/jeff-bezos-defends-trump-ties-democratic-oversight-1833466"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/11/22/jeff-bezos-amazon-stock-donations-200-million-school-earth-fund/"
+    },
+    {
+     "title": "GeekWire",
+     "url": "https://www.geekwire.com/2026/amazon-blue-origin-what-jeff-bezos-said-when-asked-about-following-musks-merger-playbook/"
+    },
+    {
+     "title": "The Frontier",
+     "url": "https://wearethefrontier.org/world/us/2026/11/30/bezos-chatbots-fall-short-engineering-prometheus"
     }
    ],
    "timeline": [
@@ -14416,6 +15075,10 @@
     {
      "date": "2026-11-20",
      "text": "No event dated 20th Nov found; views at 63,190"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "57,226 views, 1.2 times the median; no event dated 1st Dec found"
     }
    ],
    "charted": [
@@ -14481,6 +15144,13 @@
      "views": 63190,
      "confidence": "md",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 34,
+     "views": 57226,
+     "confidence": "lo",
+     "anchor": "a31"
     }
    ]
   },
@@ -18256,7 +18926,7 @@
    "title": "List of highest-grossing Indian films",
    "canonical": "List_of_highest-grossing_Indian_films",
    "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-   "type": "List",
+   "type": "Film list",
    "first_charted": "2026-11-09",
    "cause": {
     "text": "Readers checking where Ramayana: Part 1 ranks after its 5th Nov release; no source links the page to the film, so this is inference",
@@ -18271,18 +18941,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/ramayana-becomes-11th-indian-film-to-cross-1000-crore-worldwide-achieves-feat-in-8-days"
-    },
-    {
-     "title": "India TV",
-     "url": "https://www.indiatvnews.com/entertainment/news/ramayana-box-office-day-12-ranbir-kapoor-yash-s-film-nears-rs-1000-crore-in-india-2026-11-16-1059608"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/11/16/ramayana-fifth-highest-grossing-indian-film-on-day-11.amp.html"
-    },
     {
      "title": "Hollywood Reporter India",
      "url": "https://www.hollywoodreporterindia.com/amp/story/features/insight/ramayana-box-office-ranbir-kapoor-yashs-epic-grosses-over-1384-crore-globally-in-11-days-enters-all-time-indian-top-5"
@@ -18318,6 +18976,18 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_16"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-crosses-rs1000-crore-in-india-overtakes-dhurandhar-2-and-baahubali-2-570116-2026-11-29"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-day-23-box-office-just-1106-crore-away-from-ending-baahubali-2s-nine-year-run-in-indian-cinemas-top-3-globally"
     }
    ],
    "timeline": [
@@ -18364,6 +19034,10 @@
     {
      "date": "2026-11-20",
      "text": "The film was still fifth at Rs 1,574 crore worldwide"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "126,025 views, about the usual level, with Ramayana reported second behind Dangal and Talk page requests to update it"
     }
    ],
    "charted": [
@@ -18443,6 +19117,13 @@
      "views": 100239,
      "confidence": "md",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 14,
+     "views": 126025,
+     "confidence": "md",
+     "anchor": "a11"
     }
    ]
   },
@@ -18713,6 +19394,59 @@
      "views": 57081,
      "confidence": "lo",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "lok-sabha",
+   "title": "Lok Sabha",
+   "canonical": "Lok_Sabha",
+   "url": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "type": "Legislature",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "The 1st Dec passage of the amendment to enlarge the Lok Sabha, after a build-up from 27th Nov",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "The 1st Dec passage of the amendment to enlarge the Lok Sabha, after a build-up from 27th Nov",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+    },
+    {
+     "title": "Udaipur Times",
+     "url": "https://udaipurtimes.com/news/lok-sabha-passes-delimitation-bill/cid19608324.htm"
+    },
+    {
+     "title": "SCC Online",
+     "url": "https://www.scconline.com/blog/post/2026/12/02/lok-sabha-passes-delimitation-second-bill-2026/"
+    },
+    {
+     "title": "The Wire",
+     "url": "https://m.thewire.in/article/politics/schrodingers-mps-in-trinamool-when-it-suits-them-ncpi-when-it-doesnt"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Lower house of India's Parliament. On 1st Dec it passed an amendment, 363 to 166, raising its maximum size from 550 to 850 seats."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 42,
+     "views": 52184,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -19651,6 +20385,116 @@
    ]
   },
   {
+   "id": "michael-caine",
+   "title": "Michael Caine",
+   "canonical": "Michael_Caine",
+   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "His death, announced by his family on 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "His death, announced by his family on 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "title": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/01/michael-caine-death-2026/"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-01/sir-michael-caine-dies-aged-93"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/02/tributes-pour-in-from-christopher-nolan-morgan-freeman-royal-family-for-british-cinema-icon-michael-caine.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Two-time Oscar-winning British actor. His family announced on 1st Dec that he had died that morning at home in London, aged 93."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 2,
+     "views": 2148566,
+     "confidence": "hi",
+     "anchor": "a1"
+    }
+   ]
+  },
+  {
+   "id": "michael-caine-filmography",
+   "title": "Michael Caine filmography",
+   "canonical": "Michael_Caine_filmography",
+   "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
+   "type": "Filmography",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Readers looking up his films after his death was announced on 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Readers looking up his films after his death was announced on 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "title": "BFI",
+     "url": "https://www.bfi.org.uk/lists/michael-caine-10-essential-films"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/01/michael-caine-death-2026/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "List of Michael Caine's screen roles. Obituaries and tributes revisited his films after his death was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 5,
+     "views": 501481,
+     "confidence": "hi",
+     "anchor": "a2"
+    }
+   ]
+  },
+  {
    "id": "michael-locke-stuntman",
    "title": "Michael Locke (stuntman)",
    "canonical": "Michael_Locke_(stuntman)",
@@ -19753,6 +20597,63 @@
      "views": 70590,
      "confidence": "hi",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "mike-love",
+   "title": "Mike Love",
+   "canonical": "Mike_Love",
+   "url": "https://en.wikipedia.org/wiki/Mike_Love",
+   "type": "Deceased musician",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Continued interest after his death on 28th Nov",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Continued interest after his death on 28th Nov",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gold Radio",
+     "url": "https://www.goldradio.com/artists/beach-boys/mike-love-death-tributes/"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/01/mike-love-spent-time-in-malibu-before-death/"
+    },
+    {
+     "title": "Newsweek",
+     "url": "https://www.newsweek.com/entertainment/mike-love-dies-at-85-beach-boys-fans-pay-tribute-12776465"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/893395/beach-boys-after-mike-love-death/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/beach-boys-cancel-final-2026-show-after-sad-health-update"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Beach Boys co-founder and frontman. He died on 28th Nov, aged 85, and tributes continued."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 31,
+     "views": 59962,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -20135,6 +21036,47 @@
      "views": 98444,
      "confidence": "hi",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "nayirah-testimony",
+   "title": "Nayirah testimony",
+   "canonical": "Nayirah_testimony",
+   "url": "https://en.wikipedia.org/wiki/Nayirah_testimony",
+   "type": "Historical event",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Unknown. No news, anniversary or release tied to the 1st Dec spike was found; a viral social post is possible but unevidenced",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Unknown. No news, anniversary or release tied to the 1st Dec spike was found; a viral social post is possible but unevidenced",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ron Paul Institute",
+     "url": "https://ronpaulinstitute.org/incubator-babies-are-back-with-iran-in-crosshairs/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "1990 testimony to US Congress members, later exposed as part of a public relations campaign for Kuwait. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 15,
+     "views": 124392,
+     "confidence": "lo",
+     "anchor": "a12"
     }
    ]
   },
@@ -21066,6 +22008,59 @@
      "views": 196456,
      "confidence": "hi",
      "anchor": "a10"
+    }
+   ]
+  },
+  {
+   "id": "patricia-haines",
+   "title": "Patricia Haines",
+   "canonical": "Patricia_Haines",
+   "url": "https://en.wikipedia.org/wiki/Patricia_Haines",
+   "type": "Actress",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Readers looking up Michael Caine's first wife after his death",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Readers looking up Michael Caine's first wife after his death",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RTE",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/938394/sir-michael-caine-dead-at-93-family-statement/"
+    },
+    {
+     "title": "HELLO! via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/inside-michael-caine-forgotten-first-122109936.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "English television actress (1932 to 1977) and Michael Caine's first wife. Obituaries recalled the marriage after his death was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 10,
+     "views": 217496,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -22006,6 +23001,59 @@
    ]
   },
   {
+   "id": "ramayana-2026-film",
+   "title": "Ramayana (2026 film)",
+   "canonical": "Ramayana_(2026_film)",
+   "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+   "type": "Film",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Continuing theatrical run of the Indian epic film; the 30th Nov page move shifted readers to this title",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Continuing theatrical run of the Indian epic film; the 30th Nov page move shifted readers to this title",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-crosses-rs1000-crore-in-india-overtakes-dhurandhar-2-and-baahubali-2-570116-2026-11-29"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal/"
+    },
+    {
+     "title": "The Open Press",
+     "url": "https://theopenpress.in/article/ramayana-box-office-collection-day-27-worldwide-1900-crore"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-eyes-early-2027-release-in-china-russia-japan-and-south-korea-as-censor-process-begins"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "58,365 views under the new title after the 30th Nov page move, as the theatrical run continued"
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 33,
+     "views": 58365,
+     "confidence": "hi",
+     "anchor": "a30"
+    }
+   ]
+  },
+  {
    "id": "ramayana-part-1",
    "title": "Ramayana: Part 1",
    "canonical": "Ramayana:_Part_1",
@@ -22056,14 +23104,6 @@
    ],
    "sources": [
     {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_13"
-    },
-    {
-     "title": "Hollywood Reporter India",
-     "url": "https://www.hollywoodreporterindia.com/amp/story/features/insight/ramayana-box-office-ranbir-kapoor-yashs-epic-grosses-over-1384-crore-globally-in-11-days-enters-all-time-indian-top-5"
-    },
-    {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/trending/entertainment/photo/ramayana-is-indias-no-5-film-worldwide-what-it-needs-to-pass-pushpa-2-baahubali-2-and-dangal-567714-2026-11-16"
     },
@@ -22102,6 +23142,14 @@
     {
      "title": "Khaleej Times",
      "url": "https://www.khaleejtimes.com/ramayana-oscars-gondhal-slumdog-millionaire-rrr"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-crosses-rs1000-crore-in-india-overtakes-dhurandhar-2-and-baahubali-2-570116-2026-11-29"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal/"
     }
    ],
    "timeline": [
@@ -22168,6 +23216,10 @@
     {
      "date": "2026-11-20",
      "text": "Day 16; India net Rs 16.30 crore, down 15.8 percent, with views still falling from the peak"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "144,070 views under the old title after the 30th Nov page move; the film was second among Indian films worldwide on trade figures"
     }
    ],
    "charted": [
@@ -22282,6 +23334,13 @@
      "views": 329248,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 13,
+     "views": 144070,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -22518,6 +23577,63 @@
      "views": 61374,
      "confidence": "md",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "richard-drummie",
+   "title": "Richard Drummie",
+   "canonical": "Richard_Drummie",
+   "url": "https://en.wikipedia.org/wiki/Richard_Drummie",
+   "type": "Deceased musician",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "News of his death on 29th Nov, announced on 30th Nov",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "News of his death on 29th Nov, announced on 30th Nov",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar Player",
+     "url": "https://www.guitarplayer.com/guitarists/go-west-guitarist-richard-drummie-dies-at-67-we-were-golden-for-a-moment-there"
+    },
+    {
+     "title": "Rolling Stone via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/richard-drummie-co-founder-eighties-232637041.html"
+    },
+    {
+     "title": "GMA News",
+     "url": "https://www.gmanetwork.com/news/showbiz/showbizabroad/1011287/richard-drummie-of-go-west-dies-at-67/story/"
+    },
+    {
+     "title": "MusicRadar",
+     "url": "https://www.musicradar.com/artists/bands/im-grateful-for-your-intuitive-approach-to-songwriting-and-your-love-of-cluster-chords-even-though-we-often-argued-so-passionately-about-them-go-west-co-founder-richard-drummie-has-died-aged-67"
+    },
+    {
+     "title": "Contactmusic",
+     "url": "https://www.contactmusic.com/permalink/3654247"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Guitarist and co-founder of the British pop duo Go West. He died on 29th Nov, aged 67, and the news came out on 30th Nov."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 43,
+     "views": 51017,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -24484,6 +25600,161 @@
    ]
   },
   {
+   "id": "second-delimitation-bill-2026",
+   "title": "Second Delimitation Bill, 2026",
+   "canonical": "Second_Delimitation_Bill,_2026",
+   "url": "https://en.wikipedia.org/wiki/Second_Delimitation_Bill,_2026",
+   "type": "Legislation",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Introduction on 30th Nov and Lok Sabha passage on 1st Dec of the delimitation package",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Introduction on 30th Nov and Lok Sabha passage on 1st Dec of the delimitation package",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+    },
+    {
+     "title": "SCC Online",
+     "url": "https://www.scconline.com/blog/post/2026/12/02/lok-sabha-passes-delimitation-second-bill-2026/"
+    },
+    {
+     "title": "Republic World",
+     "url": "https://www.republicworld.com/india/president-murmu-recommends-delimitation-second-bill-2026-ahead-of-parliament-s-november-30-sitting-2026-11-28-142066"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Former title of the page on India's delimitation legislation. The Lok Sabha passed the Delimitation (Second) Bill on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 41,
+     "views": 53231,
+     "confidence": "hi",
+     "anchor": "a37"
+    }
+   ]
+  },
+  {
+   "id": "shakira-baksh",
+   "title": "Shakira Baksh",
+   "canonical": "Shakira_Baksh",
+   "url": "https://en.wikipedia.org/wiki/Shakira_Baksh",
+   "type": "Model",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Death of her husband Michael Caine on 1st Dec, with coverage naming her under both Caine and Baksh",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Death of her husband Michael Caine on 1st Dec, with coverage naming her under both Caine and Baksh",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RTE",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/01/michael-caine-death-2026/"
+    },
+    {
+     "title": "Just Jared via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/michael-caine-wife-meet-shakira-174631627.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Birth name of Shakira Caine, redirecting to her article. Her husband Michael Caine's death was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 8,
+     "views": 338026,
+     "confidence": "hi",
+     "anchor": "a5"
+    }
+   ]
+  },
+  {
+   "id": "shakira-caine",
+   "title": "Shakira Caine",
+   "canonical": "Shakira_Caine",
+   "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
+   "type": "Model",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Death of her husband Michael Caine on 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Death of her husband Michael Caine on 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/938394/sir-michael-caine-dead-at-93-family-statement/"
+    },
+    {
+     "title": "RTE",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/01/michael-caine-death-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Guyanese-born former model, married to Michael Caine since 1973. His death, which the family statement announced naming her, came on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 9,
+     "views": 225760,
+     "confidence": "hi",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "sharad-kapoor",
    "title": "Sharad Kapoor",
    "canonical": "Sharad_Kapoor",
@@ -24791,6 +26062,108 @@
      "views": 142036,
      "confidence": "hi",
      "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "stanley-caine",
+   "title": "Stanley Caine",
+   "canonical": "Stanley_Caine",
+   "url": "https://en.wikipedia.org/wiki/Stanley_Caine",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Readers looking up Michael Caine's brother after the death was announced on 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Readers looking up Michael Caine's brother after the death was announced on 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/938394/sir-michael-caine-dead-at-93-family-statement/"
+    },
+    {
+     "title": "Parade",
+     "url": "https://parade.com/entertainment/michael-caines-older-brother-spent-decades-in-a-psychiatric-hospital-and-caine-only-learned-he-existed-after-their-mothers-death"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/celebrities/896034/michael-caine-famous-brother-stanley-italian-job-co-star/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "English actor (1935 to 2013) and Michael Caine's younger brother. Coverage of Michael Caine's death, announced on 1st Dec, mentioned him."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 17,
+     "views": 97684,
+     "confidence": "hi",
+     "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "star-wars-starfighter",
+   "title": "Star Wars: Starfighter",
+   "canonical": "Star_Wars:_Starfighter",
+   "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter",
+   "type": "Film",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "First official teaser trailer and Vanity Fair first look on 30th Nov, with interest carrying into 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "First official teaser trailer and Vanity Fair first look on 30th Nov, with interest carrying into 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Deseret News",
+     "url": "https://www.deseret.com/entertainment/2026/11/30/starfighter-teaser-trailer-ryan-gosling-star-wars/"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/movies/star-wars-starfighter-teaser-trailer-poster-and-6-images-released/"
+    },
+    {
+     "title": "Dark Horizons",
+     "url": "https://www.darkhorizons.com/teaser-trailer-star-wars-starfighter/"
+    },
+    {
+     "title": "LRM Online",
+     "url": "https://lrmonline.com/news/shawn-levy-and-ryan-gosling-open-up-about-star-wars-starfighter/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Standalone Star Wars film starring Ryan Gosling, due on 28th May 2027. Its first teaser trailer was released on 30th Nov."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 16,
+     "views": 119915,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -25481,6 +26854,63 @@
    ]
   },
   {
+   "id": "supriya-sule",
+   "title": "Supriya Sule",
+   "canonical": "Supriya_Sule",
+   "url": "https://en.wikipedia.org/wiki/Supriya_Sule",
+   "type": "Politician",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Her party's break with opposition allies to back the delimitation legislation, and her clash with Rahul Gandhi in the Lok Sabha on 1st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Her party's break with opposition allies to back the delimitation legislation, and her clash with Rahul Gandhi in the Lok Sabha on 1st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Quint",
+     "url": "https://www.thequint.com/news/breaking-news/rahul-gandhi-sule-threat-claim-denial-parliament-debate"
+    },
+    {
+     "title": "India TV News",
+     "url": "https://www.indiatvnews.com/news/india/rahul-gandhi-alleges-supriya-sule-was-threatened-to-back-delimitation-bill-she-calls-remark-very-unfair-2026-12-01-1060845"
+    },
+    {
+     "title": "Public TV English",
+     "url": "https://english.publictv.in/lok-sabha-passes-delimitation-second-bill-2026-with-363-votes-in-favour-after-heated-debate/"
+    },
+    {
+     "title": "News On AIR",
+     "url": "https://newsonair.gov.in/ncp-sp-supriya-sule-defends-partys-support-for-delimitation-bill-in-parliament/"
+    },
+    {
+     "title": "The Quint",
+     "url": "https://www.thequint.com/news/breaking-news/supriya-sule-reaffirms-india-bloc-amid-delimitation-row"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Indian MP in the opposition NCP (Sharadchandra Pawar). Her party backed the delimitation bills on 1st Dec, and she denied in the House that she had been threatened."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 32,
+     "views": 58640,
+     "confidence": "hi",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "survivor-series-wargames-2026",
    "title": "Survivor Series: WarGames (2026)",
    "canonical": "Survivor_Series:_WarGames_(2026)",
@@ -26117,18 +27547,6 @@
    ],
    "sources": [
     {
-     "title": "Leisurebyte",
-     "url": "https://leisurebyte.com/the-body-ending-explained-netflix-2026/"
-    },
-    {
-     "title": "Micropsia",
-     "url": "https://www.micropsiacine.com/2026/11/the-body-netflix-review-teenage-hormones-religious-hysteria-and-a-little-help-from-the-devil/"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/reviews/the-body-review-netflix-quinn-shephard/"
-    },
-    {
      "title": "Screen Rant",
      "url": "https://screenrant.com/netflix-the-body-rotten-tomatoes-audience-score/"
     },
@@ -26163,6 +27581,18 @@
     {
      "title": "Fiction Horizon",
      "url": "https://fictionhorizon.com/?p=400810"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/the-body-netflix-tv-ratings-second-week/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-guarding-stars-saves-netflixs-christmas-but-the-altruists-and-gentle-monster-miss/"
+    },
+    {
+     "title": "TheWrap via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-season-2-kicks-201104684.html"
     }
    ],
    "timeline": [
@@ -26197,6 +27627,10 @@
     {
      "date": "2026-11-20",
      "text": "No event dated 19th or 20th Nov found; views at 106,047"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "54,616 views, easing; third-week figures put the series at 5.7 million views and No. 2"
     }
    ],
    "charted": [
@@ -26255,6 +27689,13 @@
      "views": 106047,
      "confidence": "md",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 39,
+     "views": 54616,
+     "confidence": "md",
+     "anchor": "a35"
     }
    ]
   },
@@ -26311,6 +27752,55 @@
      "views": 54413,
      "confidence": "hi",
      "anchor": "a37"
+    }
+   ]
+  },
+  {
+   "id": "the-delimitation-second-bill-2026",
+   "title": "The Delimitation (Second) Bill, 2026",
+   "canonical": "The_Delimitation_(Second)_Bill,_2026",
+   "url": "https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026",
+   "type": "Legislation",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "The 1st Dec Lok Sabha debate and passage, following the 30th Nov page move to this title",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "The 1st Dec Lok Sabha debate and passage, following the 30th Nov page move to this title",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Public TV English",
+     "url": "https://english.publictv.in/lok-sabha-passes-delimitation-second-bill-2026-with-363-votes-in-favour-after-heated-debate/"
+    },
+    {
+     "title": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+    },
+    {
+     "title": "SCC Online",
+     "url": "https://www.scconline.com/blog/post/2026/12/02/lok-sabha-passes-delimitation-second-bill-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Second title of the same delimitation page. The bill, which sets up a commission to redraw constituencies, passed the Lok Sabha on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 44,
+     "views": 50164,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -26421,6 +27911,63 @@
    ]
   },
   {
+   "id": "the-great-escaper",
+   "title": "The Great Escaper",
+   "canonical": "The_Great_Escaper",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Escaper",
+   "type": "Film",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Michael Caine's death on 1st Dec, with coverage naming this as his final starring film",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Michael Caine's death on 1st Dec, with coverage naming this as his final starring film",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Entertainment / Parade",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/michael-caines-last-role-great-175652707.html"
+    },
+    {
+     "title": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "title": "Yahoo Movies UK / Digital Spy",
+     "url": "https://uk.movies.yahoo.com/incredible-film-michael-caines-emotional-103100398.html"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2234899-michael-caine-final-movie-the-great-escaper-how-to-watch"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "2023 drama with Michael Caine as a veteran who left his care home for D-Day events. Obituaries on 1st Dec called it his last starring role."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 20,
+     "views": 84948,
+     "confidence": "hi",
+     "anchor": "a17"
+    }
+   ]
+  },
+  {
    "id": "the-hunger-games-sunrise-on-the-reaping",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "canonical": "The_Hunger_Games:_Sunrise_on_the_Reaping",
@@ -26446,18 +27993,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "ComicBasics",
-     "url": "https://www.comicbasics.com/?p=203821"
-    },
-    {
-     "title": "Average Socialite",
-     "url": "https://www.averagesocialite.com/nyc-events/2026/11/16/the-hunger-games-sunrise-on-the-reaping-premiere-nyc"
-    },
-    {
-     "title": "GamesRadar",
-     "url": "https://www.gamesradar.com/entertainment/action-movies/the-hunger-games-sunrise-on-the-reaping-first-reactions/"
-    },
     {
      "title": "World of Reel",
      "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump"
@@ -26493,6 +28028,18 @@
     {
      "title": "SlashFilm",
      "url": "https://www.slashfilm.com/2312000/the-hunger-games-sunrise-on-the-reaping-katniss-peeta-scene-explained/"
+    },
+    {
+     "title": "Forbes via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/hunger-games-sunrise-reaping-dominates-215727440.html"
+    },
+    {
+     "title": "The Main Street Mouse",
+     "url": "https://themainstreetmouse.com/2026/11/30/thanksgiving-box-office-2026-sunrise-on-the-reaping-hexed/"
+    },
+    {
+     "title": "Variety via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/thanksgiving-box-office-hunger-games-163526026.html"
     }
    ],
    "timeline": [
@@ -26511,6 +28058,10 @@
     {
      "date": "2026-11-20",
      "text": "US wide release; views reached 174,063, the highest of the window"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "67,016 views as the film led the Thanksgiving box office and interest eased"
     }
    ],
    "charted": [
@@ -26541,6 +28092,66 @@
      "views": 174063,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 29,
+     "views": 67016,
+     "confidence": "hi",
+     "anchor": "a26"
+    }
+   ]
+  },
+  {
+   "id": "the-hunting-wives",
+   "title": "The Hunting Wives",
+   "canonical": "The_Hunting_Wives",
+   "url": "https://en.wikipedia.org/wiki/The_Hunting_Wives",
+   "type": "TV series",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Season 2's release on Netflix on 26th Nov and viewing over the Thanksgiving period",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Season 2's release on Netflix on 26th Nov and viewing over the Thanksgiving period",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-cast-release-date-news"
+    },
+    {
+     "title": "Yahoo / TheWrap",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-season-2-kicks-201104684.html"
+    },
+    {
+     "title": "MovieWeb",
+     "url": "https://movieweb.com/hunting-wives-season-2-streaming-charts/"
+    },
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-3"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Netflix thriller set in Texas. All of season 2 arrived on 26th Nov, with 4.2 million views in its first four days reported on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 30,
+     "views": 62628,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -28088,6 +29699,55 @@
    ]
   },
   {
+   "id": "voltron-film",
+   "title": "Voltron (film)",
+   "canonical": "Voltron_(film)",
+   "url": "https://en.wikipedia.org/wiki/Voltron_(film)",
+   "type": "Film",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "First teaser trailer and premiere date on 1st Dec, after first-look images on 30th Nov",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "First teaser trailer and premiere date on 1st Dec, after first-look images on 30th Nov",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IGN via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/voltron-first-look-live-action-180000614.html"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/movies/voltron-first-official-teaser-trailer-and-poster-have-been-released/"
+    },
+    {
+     "title": "mxdwn Movies",
+     "url": "https://movies.mxdwn.com/news/prime-video-debuts-first-trailer-for-rawson-marshall-thurbers-live-action-voltron-movie-starring-henry-cavill-and-daniel-quinn-toye/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Live-action Prime Video film of the 1980s cartoon, with Henry Cavill. Its first teaser trailer came out on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 28,
+     "views": 68583,
+     "confidence": "hi",
+     "anchor": "a25"
+    }
+   ]
+  },
+  {
    "id": "walter-koenig",
    "title": "Walter Koenig",
    "canonical": "Walter_Koenig",
@@ -28160,6 +29820,59 @@
      "views": 182339,
      "confidence": "hi",
      "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "warren-buffett",
+   "title": "Warren Buffett",
+   "canonical": "Warren_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "type": "Deceased investor",
+   "first_charted": "2026-12-01",
+   "cause": {
+    "text": "Berkshire Hathaway's announcement on 1st Dec that he had died",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-01",
+     "text": "Berkshire Hathaway's announcement on 1st Dec that he had died",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+    },
+    {
+     "title": "Fox Business",
+     "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+    },
+    {
+     "title": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969"
+    },
+    {
+     "title": "CTV News",
+     "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Investor who built Berkshire Hathaway. The company announced on 1st Dec that he had died that day, aged 96."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-01",
+     "rank": 7,
+     "views": 339423,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -28793,10 +30506,6 @@
    ],
    "sources": [
     {
-     "title": "Realtime Register",
-     "url": "https://realtimeregister.com/blogs/xxx-tld-no-longer-sponsored-key-policy-updates"
-    },
-    {
      "title": "Robbie's Blog",
      "url": "https://www.robbiesblog.com/daily-domain-picks-2026-11-09/"
     },
@@ -28839,6 +30548,10 @@
     {
      "title": "Domain Name Wire, .xxx tag page",
      "url": "https://domainnamewire.com/tag/xxx/"
+    },
+    {
+     "title": "ABTdomain",
+     "url": "https://abtdomain.com/tlds-reports/2026-11/statistics-2026-11-24/"
     }
    ],
    "timeline": [
@@ -28941,6 +30654,10 @@
     {
      "date": "2026-11-20",
      "text": "Views at 122,207, below baseline; still no trigger found"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "199,770 views, down from a run near 250,000 from 27th Nov; still no trigger found"
     }
    ],
    "charted": [
@@ -29118,6 +30835,13 @@
      "views": 122207,
      "confidence": "lo",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 11,
+     "views": 199770,
+     "confidence": "lo",
+     "anchor": "a8"
     }
    ]
   },
@@ -29691,8 +31415,8 @@
    "type": "Documentary",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Continued interest after the cinema run, with home release coverage on 18th to 20th Nov",
-    "confidence": "lo"
+    "text": "Continued interest after the cinema run, with the 24th Nov digital release now confirmed",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -29718,21 +31442,15 @@
      "text": "Continued interest after the cinema run, with home release coverage on 18th to 20th Nov",
      "confidence": "lo",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Continued interest after the cinema run, with the 24th Nov digital release now confirmed",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "TheWrap",
-     "url": "https://thewrap.com/creative-content/movies/godzilla-minus-zero-saturday-box-office"
-    },
-    {
-     "title": "Roger's Movie Nation",
-     "url": "https://rogersmovienation.com/2026/11/07/box-office-godzilla-minus-zero-devours-all-including-the-latest-cat-in-the-hat/"
-    },
-    {
-     "title": "TechRadar",
-     "url": "https://www.techradar.com/entertainment/how-to-watch/where-to-watch-you-can-see-everything"
-    },
     {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/industry-news/awards/critics-choice-documentary-awards-winners-2026/"
@@ -29768,6 +31486,18 @@
     {
      "title": "MovieWeb",
      "url": "https://movieweb.com/you-can-see-everything-digital-release/"
+    },
+    {
+     "title": "JoBlo",
+     "url": "https://www.joblo.com/?p=958331"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/when-will-you-can-see-everything-doc-streaming-5562522/"
+    },
+    {
+     "title": "World of Reel",
+     "url": "https://www.worldofreel.com/blog/2026/11/19/you-can-see-everything-hits-digital-november-24"
     }
    ],
    "timeline": [
@@ -29830,6 +31560,10 @@
     {
      "date": "2026-11-20",
      "text": "Views at 60,035, up 31 percent on the previous day"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "80,169 views, still falling after the lift that followed the 24th Nov digital release"
     }
    ],
    "charted": [
@@ -29958,6 +31692,13 @@
      "views": 60035,
      "confidence": "lo",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 24,
+     "views": 80169,
+     "confidence": "md",
+     "anchor": "a21"
     }
    ]
   }
