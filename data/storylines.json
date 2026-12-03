@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -399,7 +399,8 @@
    "summary": "Contestants in the I'm a Celebrity series that launched on 16th Nov.",
    "members": [
     "mariella-frostrup",
-    "ade-adepitan"
+    "ade-adepitan",
+    "jack-skipper"
    ]
   },
   {
@@ -499,7 +500,8 @@
     "shakira-baksh",
     "patricia-haines",
     "stanley-caine",
-    "the-great-escaper"
+    "the-great-escaper",
+    "bernard-kay"
    ]
   },
   {
@@ -521,6 +523,22 @@
     "the-delimitation-second-bill-2026",
     "lok-sabha",
     "supriya-sule"
+   ]
+  },
+  {
+   "id": "warren-buffett-death",
+   "title": "Death of Warren Buffett",
+   "summary": "Warren Buffett's death, announced on 1st Dec 2026, his family, his business partner and Berkshire Hathaway.",
+   "members": [
+    "warren-buffett",
+    "berkshire-hathaway",
+    "charlie-munger",
+    "susan-buffett",
+    "susan-alice-buffett",
+    "howard-graham-buffett",
+    "peter-buffett",
+    "howard-warren-buffett",
+    "howard-buffett"
    ]
   }
  ],
@@ -3510,6 +3528,59 @@
    ]
   },
   {
+   "id": "amanda-seyfried",
+   "title": "Amanda Seyfried",
+   "canonical": "Amanda_Seyfried",
+   "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
+   "type": "Actress",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "News that she filed on 30th Nov to divorce Thomas Sadoski, with follow-up coverage on 2nd Dec; Saturday Night Live promotion probably added to it (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "News that she filed on 30th Nov to divorce Thomas Sadoski, with follow-up coverage on 2nd Dec; Saturday Night Live promotion probably added to it (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "InTouch Weekly via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-seyfried-likes-her-own-180044926.html"
+    },
+    {
+     "title": "InStyle via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-seyfried-seen-without-her-181442451.html"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/tv/snl-host-amanda-seyfried-andrew-dismukes-have-some-things-in-common/"
+    },
+    {
+     "title": "TVLine",
+     "url": "https://tvline.com/2317069/saturday-night-live-amanda-seyfried-host-snl-december-5-2026"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "American performer set to host Saturday Night Live on 5th Dec. Her 30th Nov filing to divorce Thomas Sadoski was widely reported by 2nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 41,
+     "views": 53924,
+     "confidence": "hi",
+     "anchor": "a37"
+    }
+   ]
+  },
+  {
    "id": "amon-ra-st-brown",
    "title": "Amon-Ra St. Brown",
    "canonical": "Amon-Ra_St._Brown",
@@ -4108,10 +4179,6 @@
    "sources": [
     {
      "title": "Swann Galleries",
-     "url": "https://www.swanngalleries.com/news/photographs-and-photobooks/2026/10/ansel-adams-photographing-the-american-west/"
-    },
-    {
-     "title": "Swann Galleries",
      "url": "https://www.swanngalleries.com/auction/fine-photographs-october-15-2026/"
     },
     {
@@ -4149,6 +4216,14 @@
     {
      "title": "(Roughly) Daily",
      "url": "https://roughlydaily.com/tag/ansel-adams/"
+    },
+    {
+     "title": "e-flux",
+     "url": "https://www.e-flux.com/notes/6783580/moonrise-cancelled"
+    },
+    {
+     "title": "YouTube - Skyleryaps",
+     "url": "https://www.youtube.com/watch?v=o4AEXc-RKp0"
     }
    ],
    "timeline": [
@@ -4239,6 +4314,10 @@
     {
      "date": "2026-12-01",
      "text": "69,377 views, below the window median; no trigger found"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "68,943 views, close to the 1st Dec level; no trigger found."
     }
    ],
    "charted": [
@@ -4395,6 +4474,13 @@
      "views": 69377,
      "confidence": "lo",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 32,
+     "views": 68943,
+     "confidence": "lo",
+     "anchor": "a29"
     }
    ]
   },
@@ -4858,6 +4944,22 @@
     {
      "title": "ABC News",
      "url": "https://abcnews.com/culture/story/avengers-doomsday-domestic-presale-numbers-set-shatter-box/?id=138454842"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286"
+    },
+    {
+     "title": "GamesRadar",
+     "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-spider-man-brand-new-day-re-release-post-credits-scene-has-seemingly-leaked-and-it-reveals-doctor-doom-kidnapped-another-avenger-off-screen/"
+    },
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/the-parade-of-doomsday-additions-continues-with-owen-wilsons-mobius-2000848255"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-re-release-confirmed-to-feature-new-avengers-doomsday-scene-a231218?rc=fp"
     }
    ],
    "timeline": [
@@ -4868,6 +4970,10 @@
     {
      "date": "2026-12-01",
      "text": "56,799 views, easing after the 23rd Nov final trailer; no new event found"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "A post-credits scene tied to the film, bringing back Doctor Strange, leaked from the Spider-Man re-release, and Owen Wilson's return as Mobius was reported."
     }
    ],
    "charted": [
@@ -4884,6 +4990,13 @@
      "views": 56799,
      "confidence": "md",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 34,
+     "views": 61164,
+     "confidence": "md",
+     "anchor": "a31"
     }
    ]
   },
@@ -5199,6 +5312,112 @@
      "views": 124772,
      "confidence": "md",
      "anchor": "a17"
+    }
+   ]
+  },
+  {
+   "id": "berkshire-hathaway",
+   "title": "Berkshire Hathaway",
+   "canonical": "Berkshire_Hathaway",
+   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+   "type": "Conglomerate",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Spillover from Warren Buffett's death, announced by the company on 1st Dec, and coverage on 2nd Dec of its shares and future without him (inference from timing and coverage)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Spillover from Warren Buffett's death, announced by the company on 1st Dec, and coverage on 2nd Dec of its shares and future without him (inference from timing and coverage)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/"
+    },
+    {
+     "title": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/global-markets/berkshire-hathaway-share-price-recovers-from-early-losses-in-first-trading-session-after-warren-buffetts-death/"
+    },
+    {
+     "title": "Fox Business",
+     "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+    },
+    {
+     "title": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-owned-156-billion-of-berkshire-hathaway-stock-heres-exactly-where-it-goes-now/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Omaha holding company that Warren Buffett built over six decades. After his death was announced on 1st Dec, its shares dipped and then closed up 0.39% on 2nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 12,
+     "views": 184857,
+     "confidence": "hi",
+     "anchor": "a9"
+    }
+   ]
+  },
+  {
+   "id": "bernard-kay",
+   "title": "Bernard Kay",
+   "canonical": "Bernard_Kay",
+   "url": "https://en.wikipedia.org/wiki/Bernard_Kay",
+   "type": "Actor",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Readers following the Patricia Haines link after Michael Caine's death, as Kay was her second husband (inference; no separate news about Kay was found)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Readers following the Patricia Haines link after Michael Caine's death, as Kay was her second husband (inference; no separate news about Kay was found)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Entertainment - Hello!",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/inside-michael-caine-forgotten-first-122109936.html"
+    },
+    {
+     "title": "The Scotsman",
+     "url": "https://www.scotsman.com:443/news/obituaries/obituary-bernard-kay-actor-1516497"
+    },
+    {
+     "title": "The Guardian - via inkl",
+     "url": "https://www.inkl.com/news/bernard-kay-obituary"
+    },
+    {
+     "title": "Toby Hadoke",
+     "url": "https://tobyhadoke.com/bernard-kay-1928-2014/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Seen in Doctor Zhivago and Doctor Who, he married Michael Caine's first wife, Patricia Haines, in 1963. Caine's death was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 44,
+     "views": 52768,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -6138,6 +6357,55 @@
    ]
   },
   {
+   "id": "charlie-munger",
+   "title": "Charlie Munger",
+   "canonical": "Charlie_Munger",
+   "url": "https://en.wikipedia.org/wiki/Charlie_Munger",
+   "type": "Deceased investor",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Spillover from Warren Buffett's death: obituaries recalled Munger as his partner, and a video of Buffett calling for him resurfaced (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Spillover from Warren Buffett's death: obituaries recalled Munger as his partner, and a video of Buffett calling for him resurfaced (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Parade",
+     "url": "https://parade.com/news/warren-buffett-habit-of-calling-for-friend-charlie-munger-in-resurfaced-video-has-viewers-emotional"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+    },
+    {
+     "title": "Fox Business",
+     "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Buffett's longtime partner and Berkshire vice chairman, who died in 2023. Buffett's death, announced on 1st Dec, brought their partnership back into coverage."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 20,
+     "views": 91378,
+     "confidence": "hi",
+     "anchor": "a17"
+    }
+   ]
+  },
+  {
    "id": "chatgpt",
    "title": "ChatGPT",
    "canonical": "ChatGPT",
@@ -6145,7 +6413,7 @@
    "type": "AI chatbot",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Revised from \"no confirmed trigger\" to a probable but unproven news cluster on 26th to 27th Oct (GPT-6.1 Terra, the Exponential Time Hypothesis claim, the Sweden block) on top of interest elevated since 19th Oct",
+    "text": "Stored cause kept for the late October rise (a probable but unproven news cluster), revised for this date: the 2nd Dec expansion of the dots assistant and the Salesforce announcement may have lifted views",
     "confidence": "lo"
    },
    "cause_history": [
@@ -6166,25 +6434,15 @@
      "text": "Revised from \"no confirmed trigger\" to a probable but unproven news cluster on 26th to 27th Oct (GPT-6.1 Terra, the Exponential Time Hypothesis claim, the Sweden block) on top of interest elevated since 19th Oct",
      "confidence": "lo",
      "note": "Cause revised"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Stored cause kept for the late October rise (a probable but unproven news cluster), revised for this date: the 2nd Dec expansion of the dots assistant and the Salesforce announcement may have lifted views",
+     "confidence": "lo",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "DEV Community",
-     "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-6-2026-openai-ships-gpt-6-cyber-meta-buys-conductor-anthropic-locks-1jij"
-    },
-    {
-     "title": "The Star",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/11/07/openai-secures-11-billion-funding-at-125-trillion-valuation-bloomberg-news-reports"
-    },
-    {
-     "title": "Gulf News",
-     "url": "https://gulfnews.com/technology/openai-secures-11-billion-funding-at-1-25-trillion-valuation-1.500739301"
-    },
-    {
-     "title": "DEV Community",
-     "url": "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-november-9-2026-p6a"
-    },
     {
      "title": "Releasebot",
      "url": "https://releasebot.io/updates/openai/chatgpt"
@@ -6216,6 +6474,22 @@
     {
      "title": "AI Weekly",
      "url": "https://aiweekly.co/alerts/openai-rolls-gpt-62-sol-into-chatgpt-chat-sets-dec-23-sunset"
+    },
+    {
+     "title": "OpenAI",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+     "title": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+    },
+    {
+     "title": "TechRadar",
+     "url": "https://techradar.com/ai-platforms-assistants/chatgpt/chatgpts-new-dots-feature-launches-in-the-uk-and-eu-today-giving-you-an-ai-personal-assistant-that-works-for-you-24-7-and-mine-has-already-spotted-something-id-completely-missed"
+    },
+    {
+     "title": "Salesforce",
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
     }
    ],
    "timeline": [
@@ -6282,6 +6556,10 @@
     {
      "date": "2026-12-01",
      "text": "47,620 views, level with the median despite two outages"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "78,031 views, up from 47,620 on 1st Dec, as OpenAI widened access to dots and announced an expanded Salesforce partnership"
     }
    ],
    "charted": [
@@ -6410,6 +6688,13 @@
      "views": 47620,
      "confidence": "lo",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 27,
+     "views": 78031,
+     "confidence": "lo",
+     "anchor": "a24"
     }
    ]
   },
@@ -6475,6 +6760,59 @@
      "views": 124496,
      "confidence": "hi",
      "anchor": "a9"
+    }
+   ]
+  },
+  {
+   "id": "chi-mcbride",
+   "title": "Chi McBride",
+   "canonical": "Chi_McBride",
+   "url": "https://en.wikipedia.org/wiki/Chi_McBride",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "News of his death at 65, which broke late on 2nd Dec and was confirmed by family to several outlets",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "News of his death at 65, which broke late on 2nd Dec and was confirmed by family to several outlets",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/"
+    },
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/chi-mcbride-versatile-character-actor-dies-at-65-2000848395"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/chi-mcbride-actor-dies-aged-65-1836372"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/chi-mcbride-actor-dead"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "He was known for Boston Public, Pushing Daisies and Hawaii Five-0. His death at 65 was reported on 2nd Dec; no cause was given."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 18,
+     "views": 100372,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -8803,7 +9141,7 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Revised for this date: interest raised by the 1st Dec news of Michael Caine's death, on top of the page's steady readership; Warren Buffett's death came too late in the day to add much",
+    "text": "Revised for this date (inference): a run of prominent deaths, chiefly Warren Buffett, Michael Caine and Maceo Parker, with Chi McBride late on 2nd Dec, added to the list's steady readership",
     "confidence": "md"
    },
    "cause_history": [
@@ -8854,21 +9192,15 @@
      "text": "Revised for this date: interest raised by the 1st Dec news of Michael Caine's death, on top of the page's steady readership; Warren Buffett's death came too late in the day to add much",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Revised for this date (inference): a run of prominent deaths, chiefly Warren Buffett, Michael Caine and Maceo Parker, with Chi McBride late on 2nd Dec, added to the list's steady readership",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "FOX 32 Chicago, celebrity deaths of 2026",
-     "url": "https://www.fox32chicago.com/news/celebrity-deaths-2026-list"
-    },
-    {
-     "title": "HELLO! celebrity deaths tag page",
-     "url": "https://www.hellomagazine.com/tags/celebrity-deaths/1/"
-    },
-    {
-     "title": "Fox 5 Atlanta",
-     "url": "https://www.fox5atlanta.com/news/celebrity-deaths-2026-list"
-    },
     {
      "title": "ESPN",
      "url": "https://www.espn.com/espn/story/_/id/50462145/long-sports-broadcaster-dan-hicks-dies-age-64"
@@ -8904,6 +9236,18 @@
     {
      "title": "TMZ",
      "url": "https://www.tmz.com/2026/12/01/mike-love-spent-time-in-malibu-before-death/"
+    },
+    {
+     "title": "LiveNOW from FOX",
+     "url": "https://www.livenowfox.com/news/maceo-parker-dead"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/"
+    },
+    {
+     "title": "FOX 6 Milwaukee",
+     "url": "https://www.fox6now.com/news/celebrity-deaths-2026-list"
     }
    ],
    "timeline": [
@@ -9018,6 +9362,10 @@
     {
      "date": "2026-12-01",
      "text": "171,135 views, the highest of the 28 days, on the day Michael Caine's death was announced"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "170,921 views, almost level with 1st Dec, as news of the deaths of Warren Buffett, Michael Caine, Maceo Parker and Chi McBride circulated"
     }
    ],
    "charted": [
@@ -9230,6 +9578,13 @@
      "views": 171135,
      "confidence": "md",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 13,
+     "views": 170921,
+     "confidence": "md",
+     "anchor": "a10"
     }
    ]
   },
@@ -10206,14 +10561,6 @@
    ],
    "sources": [
     {
-     "title": "The Daily Beast",
-     "url": "https://www.thedailybeast.com/obsessed/elizabeth-holmes-partner-billy-evans-breaks-silence-on-explosive-documentary"
-    },
-    {
-     "title": "HollywoodLife",
-     "url": "https://hollywoodlife.com/feature/when-will-you-can-see-everything-doc-streaming-5562522/"
-    },
-    {
      "title": "ABC News",
      "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221"
     },
@@ -10252,6 +10599,14 @@
     {
      "title": "JoBlo",
      "url": "https://www.joblo.com/?p=958331"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/new-york-film-critics-circle-winners-2026/"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/11/24/you-can-see-everything-passes-100-million-mark-as-doc-goes-digital-this-week/"
     }
    ],
    "timeline": [
@@ -10358,6 +10713,10 @@
     {
      "date": "2026-12-01",
      "text": "82,317 views, with the documentary newly on digital and no new Holmes event found"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "No new event about Holmes herself was found; the documentary about her had been named best film by New York critics on 1st Dec."
     }
    ],
    "charted": [
@@ -10556,6 +10915,13 @@
      "views": 82317,
      "confidence": "md",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 28,
+     "views": 76647,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -11834,18 +12200,6 @@
    ],
    "sources": [
     {
-     "title": "The Hype Magazine",
-     "url": "https://www.thehypemagazine.com/2026/11/19/gta-6-breaks-livestream-record-launch-traffic/"
-    },
-    {
-     "title": "Notebookcheck",
-     "url": "https://www.notebookcheck.net/GTA-6-passes-2-36-billion-in-estimated-launch-day-sales.1455216.0.html"
-    },
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/psn-sign-problems-before-gta-6-release-1833247"
-    },
-    {
      "title": "Take-Two Interactive",
      "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
     },
@@ -11880,6 +12234,18 @@
     {
      "title": "TechPowerUp",
      "url": "https://www.techpowerup.com/355144/gta-vi-launch-weekend-sees-nearly-45-million-copies-sold"
+    },
+    {
+     "title": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/01/satirical-holiday-ads-suddenly-appearing-in-grand-theft-auto-vi"
+    },
+    {
+     "title": "Game Informer",
+     "url": "https://gameinformer.com/2026/11/30/grand-theft-auto-vi-new-update-fixes-visual-bugs-framerate-issues-dynamic-weather"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/washington-man-claims-gta-6-character-after-alleged-burglary-1836334"
     }
    ],
    "timeline": [
@@ -11926,6 +12292,10 @@
     {
      "date": "2026-12-01",
      "text": "79,450 views, a continued fall after launch, with no new event found"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "67,849 views, a further decline, while Take-Two's takedowns of unofficial PC ports were reported."
     }
    ],
    "charted": [
@@ -12005,6 +12375,13 @@
      "views": 79450,
      "confidence": "md",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 33,
+     "views": 67849,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },
@@ -12702,12 +13079,28 @@
     {
      "title": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/article/haloti-ngata-died-of-apparent-heart-attack-at-his-utah-home-according-to-audio-dispatch-205256132.html"
+    },
+    {
+     "title": "Yahoo Sports - FTW Outdoors",
+     "url": "https://sports.yahoo.com/college-football/articles/haloti-ngata-son-chose-oregon-195056301.html"
+    },
+    {
+     "title": "Tournaments.com",
+     "url": "https://www.tournaments.com/news/ravens-haloti-ngata-death-tributes-career-2026-12-02"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/joe-flacco-shares-powerful-tribute-032938070.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Five-time Pro Bowl defensive tackle and Super Bowl winner. His death at 42, after a medical emergency at home on 30th Nov, was announced that evening US time."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Tributes continued and his son Sam announced a commitment to Oregon; no cause of death had been released."
     }
    ],
    "charted": [
@@ -12717,6 +13110,13 @@
      "views": 454711,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 24,
+     "views": 83190,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -13199,6 +13599,161 @@
    ]
   },
   {
+   "id": "howard-buffett",
+   "title": "Howard Buffett",
+   "canonical": "Howard_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Howard_Buffett",
+   "type": "Congressman",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Warren Buffett's death on 1st Dec: obituaries named his father Howard, and some readers likely sought his son Howard, Berkshire's chairman (inference)",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's death on 1st Dec: obituaries named his father Howard, and some readers likely sought his son Howard, Berkshire's chairman (inference)",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+    },
+    {
+     "title": "BBC via Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/obama-clinton-lead-tributes-billionaire-094021169.html"
+    },
+    {
+     "title": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/warren-buffett-remembered-one-kind-weve-lost-legend"
+    },
+    {
+     "title": "US House History",
+     "url": "https://history.house.gov/People/Detail/10115"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Omaha stockbroker and Republican congressman who died in 1964. The death of his son, Warren Buffett, was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 22,
+     "views": 86400,
+     "confidence": "md",
+     "anchor": "a19"
+    }
+   ]
+  },
+  {
+   "id": "howard-graham-buffett",
+   "title": "Howard Graham Buffett",
+   "canonical": "Howard_Graham_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett",
+   "type": "Businessman",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "The death of his father Warren Buffett, announced on 1st Dec, and coverage of Howard as Berkshire chairman and a steward of the family fortune",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "The death of his father Warren Buffett, announced on 1st Dec, and coverage of Howard as Berkshire chairman and a steward of the family fortune",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Berkshire Hathaway via TMZ",
+     "url": "https://dam.tmz.com/document/8d/o/2026/12/01/8d18bb968a8e45ef87b7d722425dcdec.pdf"
+    },
+    {
+     "title": "KCRA",
+     "url": "https://www.kcra.com/article/warren-buffett-bi-dies-at-96/74581698"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "title": "Medical Daily",
+     "url": "https://www.medicaldaily.com/warren-buffett-death-156-billion-charitable-trust-481926"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's elder son, a farmer, philanthropist and Berkshire chairman. His father's death was announced on 1st Dec, with a statement from him."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 11,
+     "views": 198497,
+     "confidence": "hi",
+     "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "howard-warren-buffett",
+   "title": "Howard Warren Buffett",
+   "canonical": "Howard_Warren_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Howard_Warren_Buffett",
+   "type": "Academic",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Spillover from the death of his grandfather Warren Buffett, announced on 1st Dec, as readers looked up the family (inference)",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Spillover from the death of his grandfather Warren Buffett, announced on 1st Dec, as readers looked up the family (inference)",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "InStyle via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/meet-warren-buffett-3-kids-225151725.html"
+    },
+    {
+     "title": "KCRA",
+     "url": "https://www.kcra.com/article/warren-buffett-bi-dies-at-96/74581698"
+    },
+    {
+     "title": "Inc.",
+     "url": "https://www.inc.com/victoria-salves/warren-buffett-named-son-chairman-now-grandson-in-spotlight/91407717"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's grandson and Howard G. Buffett's son, who teaches at Columbia. His grandfather's death was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 19,
+     "views": 93476,
+     "confidence": "md",
+     "anchor": "a16"
+    }
+   ]
+  },
+  {
    "id": "hunter-schafer",
    "title": "Hunter Schafer",
    "canonical": "Hunter_Schafer",
@@ -13206,8 +13761,8 @@
    "type": "Actress",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Revised from the stored Bond speculation: 30th Nov coverage of her podcast remarks about surgery, on top of interest from the 25th Nov release of Blade Runner 2099",
-    "confidence": "hi"
+    "text": "Decay of interest from the 30th Nov coverage of her podcast remarks about surgery, on top of interest from the 25th Nov release of Blade Runner 2099",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -13226,6 +13781,12 @@
      "date": "2026-12-01",
      "text": "Revised from the stored Bond speculation: 30th Nov coverage of her podcast remarks about surgery, on top of interest from the 25th Nov release of Blade Runner 2099",
      "confidence": "hi",
+     "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Decay of interest from the 30th Nov coverage of her podcast remarks about surgery, on top of interest from the 25th Nov release of Blade Runner 2099",
+     "confidence": "md",
      "note": "Confidence changed"
     }
    ],
@@ -13265,6 +13826,10 @@
     {
      "title": "ComicBasics",
      "url": "https://www.comicbasics.com/?p=204492"
+    },
+    {
+     "title": "South China Morning Post",
+     "url": "https://www.scmp.com/magazines/style/people/celebrities/article/3375872/who-blade-runner-2099-star-hunter-schafers-sister-tory-schafer-who-joined-her-red-carpet"
     }
    ],
    "timeline": [
@@ -13283,6 +13848,10 @@
     {
      "date": "2026-12-01",
      "text": "82,143 views after her podcast remarks about surgery were reported on 30th Nov"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "No new development was found for 2nd Dec; views fell from 82,143 on 1st Dec to 57,990."
     }
    ],
    "charted": [
@@ -13313,6 +13882,13 @@
      "views": 82143,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 38,
+     "views": 57990,
+     "confidence": "md",
+     "anchor": "a35"
     }
    ]
   },
@@ -13355,12 +13931,24 @@
     {
      "title": "ITV News",
      "url": "https://www.itv.com/news/2026-12-01/channel-4-pulls-huw-edwards-documentary-two-hours-before-air-time"
+    },
+    {
+     "title": "The Guardian via AOL",
+     "url": "https://www.aol.co.uk/articles/channel-4-fights-claim-paused-175114000.html"
+    },
+    {
+     "title": "Channel 4 News",
+     "url": "https://www.channel4.com/news/will-channel-4s-huw-edwards-doc-ever-make-it-to-air-after-pause"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Former BBC newsreader convicted in 2024 over indecent images of children. Channel 4 pulled a documentary featuring him on 1st Dec, about two hours before broadcast."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Channel 4 denied that political pressure led it to pause the documentary, as political and industry reaction continued."
     }
    ],
    "charted": [
@@ -13370,6 +13958,13 @@
      "views": 93825,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 25,
+     "views": 79222,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -13852,6 +14447,59 @@
      "views": 128845,
      "confidence": "hi",
      "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "jack-skipper",
+   "title": "Jack Skipper",
+   "canonical": "Jack_Skipper",
+   "url": "https://en.wikipedia.org/wiki/Jack_Skipper",
+   "type": "Comedian",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "His elimination from I'm a Celebrity in the ITV1 episode of 2nd Dec, with exit coverage of a clash with Mariella Frostrup",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "His elimination from I'm a Celebrity in the ITV1 episode of 2nd Dec, with exit coverage of a clash with Mariella Frostrup",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Irish News - PA",
+     "url": "https://www.irishnews.com/entertainment/third-contestant-leaves-im-a-celebrity-get-me-out-of-here-3TF733U2KRK3NBC3UQYNSVL4YA/"
+    },
+    {
+     "title": "The Express Gazette",
+     "url": "https://www.express-gazette.com/culture-entertainment/jack-skipper-eliminated-from-i-m-a-celebrity-hints-at-unseen-camp-drama-258762"
+    },
+    {
+     "title": "El-Balad",
+     "url": "https://www.el-balad.com/17071873"
+    },
+    {
+     "title": "Chortle",
+     "url": "https://www.chortle.co.uk/news/2026/11/10/62021/who_is_jack_skipper%3F"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "British stand-up and former carpet fitter competing on I'm a Celebrity. He was voted out of the jungle camp in the episode shown on 2nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 43,
+     "views": 53336,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -14991,14 +15639,6 @@
    ],
    "sources": [
     {
-     "title": "ABC7",
-     "url": "https://abc7news.com/post/jeff-bezos-semafor-event-trump-bond-casting/"
-    },
-    {
-     "title": "SF Standard",
-     "url": "https://sfstandard.com/2026/11/18/jeff-bezos-semafor-remarks/"
-    },
-    {
      "title": "ITV",
      "url": "https://www.itv.com/news/2026-11-18/jeff-bezos-pattinson-bond"
     },
@@ -15037,6 +15677,14 @@
     {
      "title": "The Frontier",
      "url": "https://wearethefrontier.org/world/us/2026/11/30/bezos-chatbots-fall-short-engineering-prometheus"
+    },
+    {
+     "title": "HotNews.ro",
+     "url": "https://hotnews.ro/jeff-bezos-explica-de-ce-ai-ul-actual-nu-poate-construi-obiecte-fizice-exemplul-celor-1-000-de-carti-2419887"
+    },
+    {
+     "title": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs"
     }
    ],
    "timeline": [
@@ -15079,6 +15727,10 @@
     {
      "date": "2026-12-01",
      "text": "57,226 views, 1.2 times the median; no event dated 1st Dec found"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Remarks on chatbot limits from the 17th Nov Semafor event were repeated and Bezos promoted Amazon's Ergo model; no major new event was found."
     }
    ],
    "charted": [
@@ -15151,6 +15803,13 @@
      "views": 57226,
      "confidence": "lo",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 26,
+     "views": 78204,
+     "confidence": "lo",
+     "anchor": "a23"
     }
    ]
   },
@@ -16370,6 +17029,59 @@
    ]
   },
   {
+   "id": "john-wayne",
+   "title": "John Wayne",
+   "canonical": "John_Wayne",
+   "url": "https://en.wikipedia.org/wiki/John_Wayne",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Orange County's 3-2 vote on 1st Dec to remove Wayne's name from its airport, amplified on 2nd Dec by President Trump's objection and renewed attention to Wayne's 1971 Playboy remarks",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Orange County's 3-2 vote on 1st Dec to remove Wayne's name from its airport, amplified on 2nd Dec by President Trump's objection and renewed attention to Wayne's 1971 Playboy remarks",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/02/john-wayne-airport-rename-orange-county-2026/"
+    },
+    {
+     "title": "Townhall",
+     "url": "https://townhall.com/news/cameron-arcand/2026/12/02/john-waynes-son-tells-townhall-his-response-to-trumps-criticism-of-airport-name-change-n2687380"
+    },
+    {
+     "title": "WorldNetDaily",
+     "url": "https://www.wnd.com/2026/12/100-against-this-move-trump-vows-federal-action/"
+    },
+    {
+     "title": "EEW Magazine",
+     "url": "https://www.eewmagazineonline.com/latest-news/2026/11/29/john-wayne-airport-name-change-orange-county"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Hollywood star of Westerns who died in 1979. On 1st Dec Orange County voted to drop his name from its airport, and Trump objected on 2nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 23,
+     "views": 83731,
+     "confidence": "hi",
+     "anchor": "a20"
+    }
+   ]
+  },
+  {
    "id": "joint-list",
    "title": "Joint List",
    "canonical": "Joint_List",
@@ -16722,6 +17434,63 @@
      "views": 68303,
      "confidence": "hi",
      "anchor": "a32"
+    }
+   ]
+  },
+  {
+   "id": "jose-chameleone",
+   "title": "Jose Chameleone",
+   "canonical": "Jose_Chameleone",
+   "url": "https://en.wikipedia.org/wiki/Jose_Chameleone",
+   "type": "Deceased musician",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "His death at 47 in Kampala late on 1st Dec (about 20:35 UTC), with 2nd Dec the first full day of coverage and accounts of his final hours",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "His death at 47 in Kampala late on 1st Dec (about 20:35 UTC), with 2nd Dec the first full day of coverage and accounts of his final hours",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nile Post",
+     "url": "https://nilepost.co.ug/headlines/392338/chameleones-manager-recounts-musicians-final-hours"
+    },
+    {
+     "title": "Arab News",
+     "url": "https://www.arabnews.com/world/ugandan-music-icon-jose-chameleone-dies-days-before-farewell-concert-3014964"
+    },
+    {
+     "title": "Pulse Kenya",
+     "url": "https://pulse.co.ke/story/jose-chameleone-mother-reveals-collapse-pain-injection-death-2026120205324581823"
+    },
+    {
+     "title": "The Observer - Uganda",
+     "url": "https://observer.ug/news/jose-chameleone-dies-at-47/"
+    },
+    {
+     "title": "K24 Digital",
+     "url": "https://k24.digital/entertainment/celebrity/jose-chameleones-burial-date-revealed"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Ugandan singer, born Joseph Mayanja. He died in Kampala on 1st Dec at 47, days before a planned farewell concert; a post-mortem was pending."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 31,
+     "views": 70132,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -18926,7 +19695,7 @@
    "title": "List of highest-grossing Indian films",
    "canonical": "List_of_highest-grossing_Indian_films",
    "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-   "type": "Film list",
+   "type": "List",
    "first_charted": "2026-11-09",
    "cause": {
     "text": "Readers checking where Ramayana: Part 1 ranks after its 5th Nov release; no source links the page to the film, so this is inference",
@@ -18941,18 +19710,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Hollywood Reporter India",
-     "url": "https://www.hollywoodreporterindia.com/amp/story/features/insight/ramayana-box-office-ranbir-kapoor-yashs-epic-grosses-over-1384-crore-globally-in-11-days-enters-all-time-indian-top-5"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_13"
-    },
-    {
-     "title": "Sacnilk, top five report",
-     "url": "https://www.sacnilk.com/news/ramayana-enters-top-5-highest-grossing-indian-films-in-12-days-eyes-pushpa-2-with-estimated-305-cr-gap"
-    },
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/11/16/indian-box-office-2026-highest-grossing-year.html"
@@ -18988,6 +19745,18 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayana-day-23-box-office-just-1106-crore-away-from-ending-baahubali-2s-nine-year-run-in-indian-cinemas-top-3-globally"
+    },
+    {
+     "title": "Business Standard",
+     "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
+    },
+    {
+     "title": "ScreenStat",
+     "url": "https://screenstat.in/ramayana-day-27-worldwide-1865-crore/"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
     }
    ],
    "timeline": [
@@ -19038,6 +19807,10 @@
     {
      "date": "2026-12-01",
      "text": "126,025 views, about the usual level, with Ramayana reported second behind Dangal and Talk page requests to update it"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Views eased towards the usual level while Ramayana remained short of Dangal's worldwide total"
     }
    ],
    "charted": [
@@ -19124,6 +19897,13 @@
      "views": 126025,
      "confidence": "md",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 17,
+     "views": 112481,
+     "confidence": "md",
+     "anchor": "a14"
     }
    ]
   },
@@ -20423,12 +21203,28 @@
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/02/tributes-pour-in-from-christopher-nolan-morgan-freeman-royal-family-for-british-cinema-icon-michael-caine.html"
+    },
+    {
+     "title": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550"
+    },
+    {
+     "title": "Latin Times",
+     "url": "https://www.latintimes.com/michael-caine-dies-93-602090"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/michael-caine-death-tribute-christopher-nolan/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Two-time Oscar-winning British actor. His family announced on 1st Dec that he had died that morning at home in London, aged 93."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Tributes and obituary coverage of Caine continued, including reporting on Christopher Nolan's statement and accounts of his final months."
     }
    ],
    "charted": [
@@ -20438,6 +21234,13 @@
      "views": 2148566,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 3,
+     "views": 1542466,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -20476,12 +21279,28 @@
     {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "title": "Consequence",
+     "url": "https://consequence.net/2026/12/michael-caines-best-movies-where-to-stream/"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://www.tomsguide.com/entertainment/sports/how-to-watch-michael-caine-movies-for-free"
+    },
+    {
+     "title": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "List of Michael Caine's screen roles. Obituaries and tributes revisited his films after his death was announced on 1st Dec."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Career retrospectives and obituaries listing Michael Caine's films continued to appear."
     }
    ],
    "charted": [
@@ -20491,6 +21310,13 @@
      "views": 501481,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 7,
+     "views": 301516,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -22046,12 +22872,20 @@
     {
      "title": "HELLO! via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/articles/inside-michael-caine-forgotten-first-122109936.html"
+    },
+    {
+     "title": "Yahoo Entertainment - InStyle",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/michael-caine-family-including-wife-220232698.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "English television actress (1932 to 1977) and Michael Caine's first wife. Obituaries recalled the marriage after his death was announced on 1st Dec."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "A Hello! profile of Haines and her marriage to Caine ran on 2nd Dec as coverage of his death continued."
     }
    ],
    "charted": [
@@ -22059,6 +22893,13 @@
      "date": "2026-12-01",
      "rank": 10,
      "views": 217496,
+     "confidence": "hi",
+     "anchor": "a7"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 10,
+     "views": 228938,
      "confidence": "hi",
      "anchor": "a7"
     }
@@ -22514,6 +23355,59 @@
      "views": 107688,
      "confidence": "md",
      "anchor": "a22"
+    }
+   ]
+  },
+  {
+   "id": "peter-buffett",
+   "title": "Peter Buffett",
+   "canonical": "Peter_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Peter_Buffett",
+   "type": "Musician",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "The death of his father Warren Buffett, announced on 1st Dec, and profiles of the three children who control the family fortune (inferred from timing and coverage)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "The death of his father Warren Buffett, announced on 1st Dec, and profiles of the three children who control the family fortune (inferred from timing and coverage)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "title": "InStyle via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/meet-warren-buffett-3-kids-225151725.html"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/01/17/warren-buffett-son-didnt-know-family-was-rich-until-saw-billionaire-list/"
+    },
+    {
+     "title": "Medical Daily",
+     "url": "https://www.medicaldaily.com/warren-buffett-death-156-billion-charitable-trust-481926"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's younger son, an Emmy-winning composer who co-chairs the NoVo Foundation. His father's death was announced on 1st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 15,
+     "views": 141885,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -23035,12 +23929,32 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayana-eyes-early-2027-release-in-china-russia-japan-and-south-korea-as-censor-process-begins"
+    },
+    {
+     "title": "Business Standard",
+     "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-27-ranbir-kapoor-yash-starrer-nears-rs1900-crore-worldwide-570656-2026-12-02"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/bollywood/ramayana-enters-oscars-2027-best-visual-effects-top-20-alongside-dune-3-avengers-doomsday-1.500760462"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "58,365 views under the new title after the 30th Nov page move, as the theatrical run continued"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Day 28 of release added Rs 5.05 crore India net, taking the reported worldwide gross to Rs 1,874.20 crore"
     }
    ],
    "charted": [
@@ -23050,6 +23964,13 @@
      "views": 58365,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 37,
+     "views": 58018,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -23104,14 +24025,6 @@
    ],
    "sources": [
     {
-     "title": "Business Today",
-     "url": "https://www.businesstoday.in/trending/entertainment/photo/ramayana-is-indias-no-5-film-worldwide-what-it-needs-to-pass-pushpa-2-baahubali-2-and-dangal-567714-2026-11-16"
-    },
-    {
-     "title": "Newslaundry",
-     "url": "https://www.newslaundry.com/2026/11/15/ramayana-part-1-having-courted-propaganda-bollywood-finds-itself-held-hostage-by-it"
-    },
-    {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/11/16/indian-box-office-2026-highest-grossing-year.html"
     },
@@ -23150,6 +24063,14 @@
     {
      "title": "Koimoi",
      "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal/"
+    },
+    {
+     "title": "Business Standard",
+     "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
     }
    ],
    "timeline": [
@@ -23220,6 +24141,10 @@
     {
      "date": "2026-12-01",
      "text": "144,070 views under the old title after the 30th Nov page move; the film was second among Indian films worldwide on trade figures"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Views on the old title fell further as the film passed a reported Rs 1,874 crore worldwide on its 28th day"
     }
    ],
    "charted": [
@@ -23341,6 +24266,13 @@
      "views": 144070,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 16,
+     "views": 124868,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -25736,12 +26668,32 @@
     {
      "title": "PinkNews",
      "url": "https://www.thepinknews.com/2026/12/01/michael-caine-death-2026/"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/celebrities/938424/inside-michael-caine-family-life-famous-wife-before-death-in-his-own-words/"
+    },
+    {
+     "title": "Yahoo Entertainment - Page Six",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/unexpected-way-michael-caine-met-185053707.html"
+    },
+    {
+     "title": "Closer Weekly",
+     "url": "https://closerweekly.com/michael-caine-was-a-shadow-of-himself-but-at-peace-in-days-leading-up-to-his-death-at-93/"
+    },
+    {
+     "title": "Latin Times",
+     "url": "https://www.latintimes.com/michael-caine-dies-93-602090"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Guyanese-born former model, married to Michael Caine since 1973. His death, which the family statement announced naming her, came on 1st Dec."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Coverage of Michael Caine's death continued to describe their marriage and her care for him in his final months."
     }
    ],
    "charted": [
@@ -25751,6 +26703,13 @@
      "views": 225760,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 6,
+     "views": 565097,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -26102,6 +27061,10 @@
     {
      "date": "2026-12-01",
      "text": "English actor (1935 to 2013) and Michael Caine's younger brother. Coverage of Michael Caine's death, announced on 1st Dec, mentioned him."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "No new development about Stanley Caine was found for 2nd Dec; interest carried over from his brother's death."
     }
    ],
    "charted": [
@@ -26111,6 +27074,13 @@
      "views": 97684,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 21,
+     "views": 88285,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -26968,6 +27938,112 @@
    ]
   },
   {
+   "id": "susan-alice-buffett",
+   "title": "Susan Alice Buffett",
+   "canonical": "Susan_Alice_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett",
+   "type": "Philanthropist",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Warren Buffett's death, announced on 1st Dec, and coverage naming daughter Susie as a trustee of his remaining fortune",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's death, announced on 1st Dec, and coverage naming daughter Susie as a trustee of his remaining fortune",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "People via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/warren-buffett-3-children-susie-001557325.html"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "title": "InStyle via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/meet-warren-buffett-3-kids-225151725.html"
+    },
+    {
+     "title": "Medical Daily",
+     "url": "https://www.medicaldaily.com/warren-buffett-death-156-billion-charitable-trust-481926"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Omaha-based eldest child of Warren Buffett. After his death on 1st Dec 2026, she was named as one of three children charged with giving away his fortune."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 14,
+     "views": 162308,
+     "confidence": "hi",
+     "anchor": "a11"
+    }
+   ]
+  },
+  {
+   "id": "susan-buffett",
+   "title": "Susan Buffett",
+   "canonical": "Susan_Buffett",
+   "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
+   "type": "Philanthropist",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Warren Buffett's death, announced on 1st Dec, sent readers to his late first wife (inference from obituary and family coverage)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's death, announced on 1st Dec, sent readers to his late first wife (inference from obituary and family coverage)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+    },
+    {
+     "title": "Medical Daily",
+     "url": "https://www.medicaldaily.com/warren-buffett-death-156-billion-charitable-trust-481926"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "title": "Benzinga via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/billionaire-warren-buffett-had-unconventional-133059151.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Warren Buffett's first wife, an Omaha activist who died in 2004. His death on 1st Dec 2026 drew readers to the story of their marriage."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 9,
+     "views": 244405,
+     "confidence": "hi",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "susan-collins",
    "title": "Susan Collins",
    "canonical": "Susan_Collins",
@@ -27547,14 +28623,6 @@
    ],
    "sources": [
     {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/netflix-the-body-rotten-tomatoes-audience-score/"
-    },
-    {
-     "title": "Comic Basics",
-     "url": "https://www.comicbasics.com/?p=202907"
-    },
-    {
      "title": "What's on Netflix",
      "url": "https://www.whats-on-netflix.com/news/the-body-netflix-top-10-cancellation-petition/"
     },
@@ -27593,6 +28661,14 @@
     {
      "title": "TheWrap via Yahoo",
      "url": "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-season-2-kicks-201104684.html"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/top-10-title-search/?title=The+Body"
+    },
+    {
+     "title": "EntertainmentNow",
+     "url": "https://entertainmentnow.com/netflix-tv-shows-movies/netflix-viewership-update-the-body-season-2/"
     }
    ],
    "timeline": [
@@ -27631,6 +28707,10 @@
     {
      "date": "2026-12-01",
      "text": "54,616 views, easing; third-week figures put the series at 5.7 million views and No. 2"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "No new event was found; views eased to 51,372 from 54,616 as the series stayed in its post-release run."
     }
    ],
    "charted": [
@@ -27696,6 +28776,13 @@
      "views": 54616,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 46,
+     "views": 51372,
+     "confidence": "md",
+     "anchor": "a42"
     }
    ]
   },
@@ -27955,6 +29042,10 @@
     {
      "date": "2026-12-01",
      "text": "2023 drama with Michael Caine as a veteran who left his care home for D-Day events. Obituaries on 1st Dec called it his last starring role."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "72,264 views as coverage of Michael Caine's death continued to point to the film, which was reported to be on BBC iPlayer."
     }
    ],
    "charted": [
@@ -27964,6 +29055,13 @@
      "views": 84948,
      "confidence": "hi",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 30,
+     "views": 72264,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -27993,18 +29091,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "World of Reel",
-     "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump"
-    },
-    {
-     "title": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/hunger-games-sunrise-reaping-lets-153324698.html"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/timlammers/2026/11/17/hunger-games-sunrise-on-the-reaping-rotten-tomatoes-reviews-slightly-favor-prequel/"
-    },
     {
      "title": "DraftKings Network",
      "url": "https://dknetwork.draftkings.com/2026/11/18/when-does-the-hunger-games-sunrise-on-the-reaping-come-out/"
@@ -28040,6 +29126,18 @@
     {
      "title": "Variety via Yahoo",
      "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/thanksgiving-box-office-hunger-games-163526026.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/hunger-games-the-sunrise-on-the-reaping-(2026)"
+    },
+    {
+     "title": "ABC News 4",
+     "url": "https://abcnews4.com/news/entertainment/a-resurgent-hunger-games-goes-big-at-the-box-office-despite-competition-of-gta-vi"
+    },
+    {
+     "title": "Flickering Myth",
+     "url": "https://www.flickeringmyth.com/?p=2005485"
     }
    ],
    "timeline": [
@@ -28062,6 +29160,10 @@
     {
      "date": "2026-12-01",
      "text": "67,016 views as the film led the Thanksgiving box office and interest eased"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "58,471 views, down from 67,016 on 1st Dec, as the theatrical run continued; no new event found"
     }
    ],
    "charted": [
@@ -28099,6 +29201,13 @@
      "views": 67016,
      "confidence": "hi",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 36,
+     "views": 58471,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -28137,12 +29246,32 @@
     {
      "title": "Netflix Tudum",
      "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-3"
+    },
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/top-10-november-23-2026"
+    },
+    {
+     "title": "TVShowsFinder",
+     "url": "https://tvshowsfinder.com/netflix-news/steps-surges-to-no-1-over-thanksgiving-as-the-hunting-wives-season-2-opens-softly/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/the-hunting-wives-season-3-netflix-renewal-status-explained/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1304520/the-hunting-wives-season-2-ending-explained-margo-sophie-good-luck-babe/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Netflix thriller set in Texas. All of season 2 arrived on 26th Nov, with 4.2 million views in its first four days reported on 1st Dec."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Season 2 viewing continued; Season 3 filming had been scheduled to start on 2nd Dec, with no confirmation found"
     }
    ],
    "charted": [
@@ -28152,6 +29281,13 @@
      "views": 62628,
      "confidence": "hi",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 35,
+     "views": 59787,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -28351,6 +29487,55 @@
      "views": 63853,
      "confidence": "hi",
      "anchor": "a26"
+    }
+   ]
+  },
+  {
+   "id": "thinking-in-systems-a-primer",
+   "title": "Thinking In Systems: A Primer",
+   "canonical": "Thinking_In_Systems:_A_Primer",
+   "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer",
+   "type": "Book",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Unknown. No recommendation, death, news item or edit explaining the jump was found; automated traffic or an unindexed social post were possible but unverified explanations",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Unknown. No recommendation, death, news item or edit explaining the jump was found; automated traffic or an unindexed social post were possible but unverified explanations",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Training Journal",
+     "url": "https://www.trainingjournal.com/2026/content-type/book/thinking-in-systems-book-review/"
+    },
+    {
+     "title": "Cool Tools",
+     "url": "https://kk.org/cooltools/book-freak-199-thinking-in-systems/"
+    },
+    {
+     "title": "CEOWORLD",
+     "url": "https://ceoworld.biz/2026/11/27/books-ceos-billionaires-are-reading-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Donella Meadows' introduction to systems thinking, published in 2008 after her death. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 40,
+     "views": 54374,
+     "confidence": "lo",
+     "anchor": "a36"
     }
    ]
   },
@@ -28678,6 +29863,59 @@
      "views": 73111,
      "confidence": "hi",
      "anchor": "a30"
+    }
+   ]
+  },
+  {
+   "id": "trinity-2026-tv-series",
+   "title": "Trinity (2026 TV series)",
+   "canonical": "Trinity_(2026_TV_series)",
+   "url": "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)",
+   "type": "TV series",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Netflix release of the whole series on 1st Dec, with 2nd Dec the first full UTC day of availability (the link to views is inferred)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Netflix release of the whole series on 1st Dec, with 2nd Dec the first full UTC day of availability (the link to views is inferred)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/trinity-release-date-cast-news"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/trinity-season-1-review/"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/tv/trinity_2026/s01"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/trinity-netflix-release-date-richard-madden/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Jed Mercurio's Netflix political thriller with Richard Madden and Gugu Mbatha-Raw. All episodes were released on 1st Dec, to largely poor reviews."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 45,
+     "views": 51853,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -29858,12 +31096,28 @@
     {
      "title": "CTV News",
      "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+    },
+    {
+     "title": "News4Jax",
+     "url": "https://www.news4jax.com/news/world/2026/12/02/world-remembers-warren-buffett-after-his-death-at-96/"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/"
+    },
+    {
+     "title": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-owned-156-billion-of-berkshire-hathaway-stock-heres-exactly-where-it-goes-now/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Investor who built Berkshire Hathaway. The company announced on 1st Dec that he had died that day, aged 96."
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Tributes poured in and coverage examined Berkshire's share reaction and the future of his remaining stake."
     }
    ],
    "charted": [
@@ -29873,6 +31127,13 @@
      "views": 339423,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 2,
+     "views": 1903088,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -30257,6 +31518,51 @@
      "views": 228487,
      "confidence": "hi",
      "anchor": "a5"
+    }
+   ]
+  },
+  {
+   "id": "woman-of-peiting",
+   "title": "Woman of Peiting",
+   "canonical": "Woman_of_Peiting",
+   "url": "https://en.wikipedia.org/wiki/Woman_of_Peiting",
+   "type": "Bog body",
+   "first_charted": "2026-12-02",
+   "cause": {
+    "text": "Appearance in the Main Page's Did you know section on 2nd Dec, recorded on the article's Talk page",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-02",
+     "text": "Appearance in the Main Page's Did you know section on 2nd Dec, recorded on the article's Talk page",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BUND Naturschutz Weilheim-Schongau",
+     "url": "https://weilheim-schongau.bund-naturschutz.de/fileadmin/kreisgruppen/weilheim/bilder/schwarzlaichmoor/rundweg_02_rosalinde.pdf"
+    },
+    {
+     "title": "DOAJ - Chronika",
+     "url": "https://doaj.org/article/29e185497bcc41a5b26ad1620d5f55cf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "Late-medieval woman found in a Bavarian peat bog in 1957. She featured in the Main Page's Did you know section on 2nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-02",
+     "rank": 42,
+     "views": 53663,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -30658,6 +31964,10 @@
     {
      "date": "2026-12-01",
      "text": "199,770 views, down from a run near 250,000 from 27th Nov; still no trigger found"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "254,564 views, up from 199,770 on 1st Dec and within the page's volatile range; still no trigger found"
     }
    ],
    "charted": [
@@ -30842,6 +32152,13 @@
      "views": 199770,
      "confidence": "lo",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 8,
+     "views": 254564,
+     "confidence": "lo",
+     "anchor": "a5"
     }
    ]
   },
@@ -31452,22 +32769,6 @@
    ],
    "sources": [
     {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/industry-news/awards/critics-choice-documentary-awards-winners-2026/"
-    },
-    {
-     "title": "World of Reel",
-     "url": "https://www.worldofreel.com/blog/2026/11/8/box-office-godzilla-minus-zero-scores-32m-opening-you-can-see-everything-dips-just-23-wild-horse-nine-impresses-with-6m"
-    },
-    {
-     "title": "The Numbers",
-     "url": "https://www.the-numbers.com/movie/You-Can-See-Everything-(2026)"
-    },
-    {
-     "title": "Flicks",
-     "url": "https://www.flicks.com.au/news/how-to-watch-you-can-see-everything-in-australia/"
-    },
-    {
      "title": "The Nightly",
      "url": "https://thenightly.com.au/culture/film/you-can-see-everything-australian-release-date-what-you-need-to-do-before-the-elizabeth-holmes-doco-arrives-c-23057246"
     },
@@ -31498,6 +32799,22 @@
     {
      "title": "World of Reel",
      "url": "https://www.worldofreel.com/blog/2026/11/19/you-can-see-everything-hits-digital-november-24"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/new-york-film-critics-circle-winners-2026/"
+    },
+    {
+     "title": "World of Reel",
+     "url": "https://www.worldofreel.com/blog/2026/12/1/new-york-film-critics-circle-2026-winners-updating-live-james-gray-wins-best-director-for-paper-tiger"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/awards/gotham-awards-2026-complete-list-of-winners/"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/11/24/you-can-see-everything-passes-100-million-mark-as-doc-goes-digital-this-week/"
     }
    ],
    "timeline": [
@@ -31564,6 +32881,10 @@
     {
      "date": "2026-12-01",
      "text": "80,169 views, still falling after the lift that followed the 24th Nov digital release"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "No separate new event was found; coverage followed the New York critics' Best Film award announced on 1st Dec."
     }
    ],
    "charted": [
@@ -31699,6 +33020,13 @@
      "views": 80169,
      "confidence": "md",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-02",
+     "rank": 29,
+     "views": 73087,
+     "confidence": "md",
+     "anchor": "a26"
     }
    ]
   }
