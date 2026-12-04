@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -217,7 +217,8 @@
     "alice-huang-executive",
     "jensen-huang-spying-scandal",
     "chris-malachowsky",
-    "curtis-priem"
+    "curtis-priem",
+    "john-kennedy-louisiana-politician"
    ]
   },
   {
@@ -400,7 +401,9 @@
    "members": [
     "mariella-frostrup",
     "ade-adepitan",
-    "jack-skipper"
+    "jack-skipper",
+    "claire-sweeney",
+    "ricky-hatton"
    ]
   },
   {
@@ -539,6 +542,33 @@
     "peter-buffett",
     "howard-warren-buffett",
     "howard-buffett"
+   ]
+  },
+  {
+   "id": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "summary": "Denis Villeneuve's third Dune film, due in December 2026, and cast member Lisa Bonet, who charted together on 3rd Dec.",
+   "members": [
+    "dune-part-three",
+    "lisa-bonet"
+   ]
+  },
+  {
+   "id": "pride-and-prejudice-2026",
+   "title": "Pride and Prejudice (2026 TV series)",
+   "summary": "Netflix's Jane Austen adaptation by Dolly Alderton and its star Emma Corrin, who charted together on its release.",
+   "members": [
+    "pride-and-prejudice-2026-tv-series",
+    "emma-corrin"
+   ]
+  },
+  {
+   "id": "marvel-december-2026",
+   "title": "Avengers: Doomsday and Spider-Man: Brand New Day",
+   "summary": "Marvel films whose running time and extended-cut scenes were reported together in early December 2026.",
+   "members": [
+    "avengers-doomsday",
+    "spider-man-brand-new-day"
    ]
   }
  ],
@@ -3346,8 +3376,8 @@
    "type": "Business executive",
    "first_charted": "2026-11-12",
    "cause": {
-    "text": "Her alleged role in the Huang scandal, peaking on the day he resigned",
-    "confidence": "md"
+    "text": "A new rise from the 3rd Dec Senate hearing, where questioning about her relationship with Jensen Huang drew renewed attention; the stored cause is added to",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -3355,21 +3385,15 @@
      "text": "Her alleged role in the Huang scandal, peaking on the day he resigned",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "A new rise from the 3rd Dec Senate hearing, where questioning about her relationship with Jensen Huang drew renewed attention; the stored cause is added to",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/alice-huang-jensen-huang-nvidia-intelligence-allegations-1830954"
-    },
-    {
-     "title": "Khaleej Times (AFP)",
-     "url": "https://www.khaleejtimes.com/world/americas/who-alice-huang-chinese-spying-nvidia-ceo"
-    },
-    {
-     "title": "Nvidia 8-K, SEC",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-    },
     {
      "title": "Yahoo Finance live blog",
      "url": "https://finance.yahoo.com/technology/live/nvidia-live-updates-following-jensen-huangs-resignation-as-ceo-allegations-of-a-third-affair-emerge-195535310.html"
@@ -3393,6 +3417,30 @@
     {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-resignation-scandal-timeline/"
+    },
+    {
+     "title": "Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+    },
+    {
+     "title": "Yahoo News (Reuters)",
+     "url": "https://www.yahoo.com/news/politics/articles/lawmakers-set-grill-nvidia-general-110321159.html"
+    },
+    {
+     "title": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers"
+    },
+    {
+     "title": "Decrypt",
+     "url": "https://decrypt.co/384001/what-happened-alice-huang-nvidia-spy-scandal"
     }
    ],
    "timeline": [
@@ -3407,6 +3455,10 @@
     {
      "date": "2026-11-15",
      "text": "Peak was 13th Nov; on 15th Nov, the Megaspeed statement and continued coverage."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Senators questioned Jensen Huang about Alice Huang, and he said he did not believe she was a spy."
     }
    ],
    "charted": [
@@ -3430,6 +3482,13 @@
      "views": 71596,
      "confidence": "md",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 30,
+     "views": 57320,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -4178,14 +4237,6 @@
    ],
    "sources": [
     {
-     "title": "Swann Galleries",
-     "url": "https://www.swanngalleries.com/auction/fine-photographs-october-15-2026/"
-    },
-    {
-     "title": "Fstoppers",
-     "url": "https://fstoppers.com/originals/even-ansel-adams-isnt-sacred-anymore-902660"
-    },
-    {
      "title": "Westmoreland Museum of American Art",
      "url": "https://thewestmoreland.org/exhibitions/ansel-adams-majestic-lands/"
     },
@@ -4224,6 +4275,14 @@
     {
      "title": "YouTube - Skyleryaps",
      "url": "https://www.youtube.com/watch?v=o4AEXc-RKp0"
+    },
+    {
+     "title": "Pro Photo Daily",
+     "url": "https://www.ai-ap.com/publications/article/37153/see-it-now-226-ansel-adams-photographs-of-great-a.html"
+    },
+    {
+     "title": "The Westmoreland Museum of American Art",
+     "url": "https://thewestmoreland.org/?p=45391"
     }
    ],
    "timeline": [
@@ -4318,6 +4377,10 @@
     {
      "date": "2026-12-02",
      "text": "68,943 views, close to the 1st Dec level; no trigger found."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Views held level with the previous two days; no trigger was found."
     }
    ],
    "charted": [
@@ -4481,6 +4544,13 @@
      "views": 68943,
      "confidence": "lo",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 20,
+     "views": 69343,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -4918,26 +4988,6 @@
    ],
    "sources": [
     {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-final-runtime-reportedly-revealed-heres-how-you-can-see-an-extended-cut-of-the-film-a231048"
-    },
-    {
-     "title": "Ready Steady Cut",
-     "url": "https://readysteadycut.com/2026/11/17/avengers-doomsday-runtime/"
-    },
-    {
-     "title": "ComingSoon",
-     "url": "https://www.comingsoon.net/movies/news/2225301-avengers-doomsday-runtime-revealed-shorter-than-endgame"
-    },
-    {
-     "title": "Omelete",
-     "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-duracao"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-final-trailer/"
-    },
-    {
      "title": "ABC7",
      "url": "https://abc7.com/story/avengers-doomsday-final-trailer-released/20070074/"
     },
@@ -4960,6 +5010,30 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-re-release-confirmed-to-feature-new-avengers-doomsday-scene-a231218?rc=fp"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-bbfc-rating-and-runtime-revealed-as-first-footage-preview-details-surface-a231306"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/news/avengers-doomsdays-final-runtime-confirmed-and-its-not-as-long-as-we-expected/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/"
+    },
+    {
+     "title": "Cosmic Book News",
+     "url": "https://cosmicbook.news/doomsday-ccxp-footage"
+    },
+    {
+     "title": "The Disney Scoop",
+     "url": "https://thedisneyscoop.com/robert-downey-jr-surprise-appearance-ccxp-avengers-doomsday-panel-video"
+    },
+    {
+     "title": "MickeyBlog",
+     "url": "https://mickeyblog.com/2026/12/03/marvel-drops-new-avengers-doomsday-footage-at-ccxp-in-brazil"
     }
    ],
    "timeline": [
@@ -4974,6 +5048,10 @@
     {
      "date": "2026-12-02",
      "text": "A post-credits scene tied to the film, bringing back Doctor Strange, leaked from the Spider-Man re-release, and Owen Wilson's return as Mobius was reported."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "The 151-minute running time was reported from the BBFC listing, and new footage was shown at CCXP in São Paulo with Robert Downey Jr. on stage."
     }
    ],
    "charted": [
@@ -4997,6 +5075,13 @@
      "views": 61164,
      "confidence": "md",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 22,
+     "views": 66955,
+     "confidence": "md",
+     "anchor": "a19"
     }
    ]
   },
@@ -5350,12 +5435,32 @@
     {
      "title": "24/7 Wall St.",
      "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-owned-156-billion-of-berkshire-hathaway-stock-heres-exactly-where-it-goes-now/"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/"
+    },
+    {
+     "title": "Trefis",
+     "url": "https://www.trefis.com/stock/brk-b/articles/630525/will-buffett-s-157-billion-gift-weigh-on-berkshire-stock/2026-12-03"
+    },
+    {
+     "title": "FinanceFeeds",
+     "url": "https://financefeeds.com/berkshire-hathaway-brk-b-stock-570-wednesday-first-session-after-buffett-death-bull-593-bear-542/"
+    },
+    {
+     "title": "SEC filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526465884/primary_doc.xml"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-02",
      "text": "Omaha holding company that Warren Buffett built over six decades. After his death was announced on 1st Dec, its shares dipped and then closed up 0.39% on 2nd Dec."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Analysis weighed whether Buffett's roughly $157 billion share bequest to charity would weigh on the stock."
     }
    ],
    "charted": [
@@ -5365,6 +5470,13 @@
      "views": 184857,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 38,
+     "views": 52257,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -6560,6 +6672,10 @@
     {
      "date": "2026-12-02",
      "text": "78,031 views, up from 47,620 on 1st Dec, as OpenAI widened access to dots and announced an expanded Salesforce partnership"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Views fell back after the 2nd Dec dots and Salesforce announcements; no new event was found."
     }
    ],
    "charted": [
@@ -6695,6 +6811,13 @@
      "views": 78031,
      "confidence": "lo",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 34,
+     "views": 52825,
+     "confidence": "lo",
+     "anchor": "a30"
     }
    ]
   },
@@ -6798,12 +6921,36 @@
     {
      "title": "Complex",
      "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/chi-mcbride-actor-dead"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/chi-mcbride-star-of-hawaii-five-o-boston-public-and-pushing-daisies-dies-at-65-103208956.html"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/following-chi-mcbride-death-hawaii-010833753.html"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/chi-mcbride-remembered-kristin-chenoweth-david-e-kelley/"
+    },
+    {
+     "title": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/chi-mcbride-star-of-boston-public-and-hawaii-five-0-dies-aged-65"
+    },
+    {
+     "title": "FOX 10 Phoenix",
+     "url": "https://www.fox10phoenix.com/news/celebrity-deaths-2026-list"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-02",
      "text": "He was known for Boston Public, Pushing Daisies and Hawaii Five-0. His death at 65 was reported on 2nd Dec; no cause was given."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Co-stars, series creators and SAG-AFTRA paid tribute to McBride; no cause of death had been disclosed."
     }
    ],
    "charted": [
@@ -6813,6 +6960,13 @@
      "views": 100372,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 7,
+     "views": 351483,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -7556,6 +7710,63 @@
      "views": 90061,
      "confidence": "hi",
      "anchor": "a24"
+    }
+   ]
+  },
+  {
+   "id": "claire-sweeney",
+   "title": "Claire Sweeney",
+   "canonical": "Claire_Sweeney",
+   "url": "https://en.wikipedia.org/wiki/Claire_Sweeney",
+   "type": "Actor",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Her eviction from I'm a Celebrity and the broadcast of her account of her last messages with Ricky Hatton, both on the evening of 3rd Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Her eviction from I'm a Celebrity and the broadcast of her account of her last messages with Ricky Hatton, both on the evening of 3rd Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/celebrity/i-m-a-celebs-claire-sweeney-opens-up-death-ricky-hatton-921969-20261203"
+    },
+    {
+     "title": "Occasional Digest",
+     "url": "https://occasionaldigest.com/mariella-frostrup-skirts-around-feud-in-im-a-celebrity-exit-interview-as-claire-sweeney-also-leaves/"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.co.uk/articles/claire-sweeneys-tragic-last-chat-215300000.html"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/im-celebs-claire-sweeney-opens-223000114.html"
+    },
+    {
+     "title": "Heart",
+     "url": "https://www.heart.co.uk/showbiz/tv-movies/im-a-celebrity/fans-obsessed-unlikely-friendship-wayne-rooney-claire-sweeney/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Actress who competed on I'm a Celebrity 2026. On 3rd Dec she was voted out, in an episode that showed her recalling ex-partner Ricky Hatton."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 17,
+     "views": 78023,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -8872,6 +9083,67 @@
    ]
   },
   {
+   "id": "david-jason",
+   "title": "David Jason",
+   "canonical": "David_Jason",
+   "url": "https://en.wikipedia.org/wiki/David_Jason",
+   "type": "Actor",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Jason's public denial of online abuse rumours on 3rd Dec; the earlier rise from 30th Nov fits the casting news and circulating rumours (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Jason's public denial of online abuse rumours on 3rd Dec; the earlier rise from 30th Nov fits the casting news and circulating rumours (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-03/david-jason-confronts-nasty-and-false-sexual-abuse-rumours"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/sir-david-jason-hits-back-200000348.html"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/sir-david-jason-denies-online-misconduct-allegations-1836568"
+    },
+    {
+     "title": "Yahoo News UK (profile)",
+     "url": "https://uk.news.yahoo.com/sir-david-jason-actor-played-231139696.html"
+    },
+    {
+     "title": "LBC",
+     "url": "https://www.lbc.co.uk/article/sir-david-jason-dropped-from-captain-tom-drama-5HjdnkQ_2/"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/film/938031/only-fools-and-horses-david-jason-no-longer-playing-tom-moore-channel-5-drama/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "British actor best known for Only Fools and Horses. On 3rd Dec he publicly denied online sexual abuse rumours, calling them false."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 15,
+     "views": 82683,
+     "confidence": "hi",
+     "anchor": "a12"
+    }
+   ]
+  },
+  {
    "id": "david-walliams",
    "title": "David Walliams",
    "canonical": "David_Walliams",
@@ -9202,30 +9474,6 @@
    ],
    "sources": [
     {
-     "title": "ESPN",
-     "url": "https://www.espn.com/espn/story/_/id/50462145/long-sports-broadcaster-dan-hicks-dies-age-64"
-    },
-    {
-     "title": "Fox News",
-     "url": "https://www.foxnews.com/entertainment/yes-dear-star-anthony-clark-dead-62"
-    },
-    {
-     "title": "WCAX",
-     "url": "https://www.wcax.com/2026/11/11/irma-p-hall-soul-food-ladykillers-actor-who-found-fame-60-dies-91/?outputType=amp"
-    },
-    {
-     "title": "BlackAmericaWeb",
-     "url": "https://blackamericaweb.com/2026/11/16/who-died-in-2026/"
-    },
-    {
-     "title": "Legacy.com",
-     "url": "https://www.legacy.com/tag/died-november-19"
-    },
-    {
-     "title": "LiveNOW from FOX",
-     "url": "https://www.livenowfox.com/news/michael-caine-legendary-english-actor-dies-93-report"
-    },
-    {
      "title": "LiveNOW from FOX",
      "url": "https://www.livenowfox.com/news/warren-buffett-billionaire-investor-dies-96"
     },
@@ -9248,6 +9496,30 @@
     {
      "title": "FOX 6 Milwaukee",
      "url": "https://www.fox6now.com/news/celebrity-deaths-2026-list"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Entertainment/wireStory/year-review-influential-people-died-2026-138656265"
+    },
+    {
+     "title": "FOX 10 Phoenix",
+     "url": "https://www.fox10phoenix.com/news/celebrity-deaths-2026-list"
+    },
+    {
+     "title": "OPB",
+     "url": "https://www.opb.org/article/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/938394/sir-michael-caine-dead-at-93-family-statement/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://thepinknews.com/2026/12/01/michael-caine-death-2026"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/chi-mcbride-remembered-kristin-chenoweth-david-e-kelley/"
     }
    ],
    "timeline": [
@@ -9366,6 +9638,10 @@
     {
      "date": "2026-12-02",
      "text": "170,921 views, almost level with 1st Dec, as news of the deaths of Warren Buffett, Michael Caine, Maceo Parker and Chi McBride circulated"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Views eased as tributes to Chi McBride and coverage of the deaths of Michael Caine and Warren Buffett continued."
     }
    ],
    "charted": [
@@ -9585,6 +9861,13 @@
      "views": 170921,
      "confidence": "md",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 11,
+     "views": 151730,
+     "confidence": "md",
+     "anchor": "a8"
     }
    ]
   },
@@ -10322,6 +10605,63 @@
    ]
   },
   {
+   "id": "dune-part-three",
+   "title": "Dune: Part Three",
+   "canonical": "Dune:_Part_Three",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "type": "Film",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "The Los Angeles world premiere and the first reactions to it",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "The Los Angeles world premiere and the first reactions to it",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Hollywood Reporter via Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/dune-part-three-first-reactions-053131279.html"
+    },
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/the-first-reactions-to-dune-part-three-are-here-2000848195"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/dune-3-first-reactions-compare-093848580.html"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/dune-part-three-delays-premiere-storm/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/afi-top-10-disclosure-day-200000647.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Denis Villeneuve's third Dune film, due in December 2026. Mostly glowing first reactions to its 2nd Dec Los Angeles premiere appeared on 3rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 45,
+     "views": 47642,
+     "confidence": "hi",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "dylan-sprouse",
    "title": "Dylan Sprouse",
    "canonical": "Dylan_Sprouse",
@@ -10561,14 +10901,6 @@
    ],
    "sources": [
     {
-     "title": "ABC News",
-     "url": "https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221"
-    },
-    {
-     "title": "NBC Bay Area",
-     "url": "https://www.nbcbayarea.com/news/local/elizabeth-holmes-doc-you-can-see-everything/4151510/"
-    },
-    {
      "title": "Forbes Australia",
      "url": "https://www.forbes.com.au/news/world-news/what-we-know-about-elizabeth-holmes-a24-movie/"
     },
@@ -10607,6 +10939,14 @@
     {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/timlammers/2026/11/24/you-can-see-everything-passes-100-million-mark-as-doc-goes-digital-this-week/"
+    },
+    {
+     "title": "ComingSoon.net",
+     "url": "https://www.comingsoon.net/movies/news/2229061-you-can-see-everything-elizabeth-holmes-box-office-100-million"
+    },
+    {
+     "title": "ABC7",
+     "url": "https://abc7.com/post/theranos-founder-elizabeth-holmes-requests-president-donald-trump-commute-prison-sentence-us-department-justice/18444913/"
     }
    ],
    "timeline": [
@@ -10717,6 +11057,10 @@
     {
      "date": "2026-12-02",
      "text": "No new event about Holmes herself was found; the documentary about her had been named best film by New York critics on 1st Dec."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "No new event about Holmes was found as interest tied to the documentary continued to ease."
     }
    ],
    "charted": [
@@ -10922,6 +11266,13 @@
      "views": 76647,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 23,
+     "views": 66819,
+     "confidence": "md",
+     "anchor": "a20"
     }
    ]
   },
@@ -11000,6 +11351,67 @@
      "date": "2026-11-20",
      "rank": 42,
      "views": 56528,
+     "confidence": "hi",
+     "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "emma-corrin",
+   "title": "Emma Corrin",
+   "canonical": "Emma_Corrin",
+   "url": "https://en.wikipedia.org/wiki/Emma_Corrin",
+   "type": "Actor",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Viewers of the newly released Pride and Prejudice looking up its lead (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Viewers of the newly released Pride and Prejudice looking up its lead (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Who What Wear",
+     "url": "https://www.whowhatwear.com/fashion/cover-features/emma-corrin-pride-and-prejudice-2026"
+    },
+    {
+     "title": "ABC News Radio via KOLT",
+     "url": "https://ruralradio.com/kolt/abc_news/emma-corrin-jack-lowden-and-more-talk-about-new-pride-and-prejudice-series-abcid67462187/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/pride-prejudice-star-emma-corrin-shocks-in-sheer-dress-at-premiere"
+    },
+    {
+     "title": "Nylon",
+     "url": "https://www.nylon.com/fashion/emma-corrin-pride-and-prejudice-press-tour-style"
+    },
+    {
+     "title": "LaineyGossip",
+     "url": "https://www.laineygossip.com/tv-review-dolly-aldertons-contemporary-take-on-pride-and-prejudice-is-a-mixed-bag/"
+    },
+    {
+     "title": "Irish News",
+     "url": "https://www.irishnews.com/entertainment/emma-corrin-says-pride-and-prejudice-is-a-once-in-a-generation-role-R2BPRGZ7ZJNY3FOOYJ7YCCJDSQ/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Actor known for playing Princess Diana in The Crown. Netflix released Pride and Prejudice, with Corrin as Elizabeth Bennet, on 3rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 43,
+     "views": 47980,
      "confidence": "hi",
      "anchor": "a39"
     }
@@ -12163,8 +12575,8 @@
    "type": "Video game",
    "first_charted": "2026-11-10",
    "cause": {
-    "text": "Launch interest from the 18th Nov review embargo and 19th Nov release, now fading; no new event lifted views on 1st Dec",
-    "confidence": "md"
+    "text": "Fading launch interest after the 19th Nov release; no new event raised views on 3rd Dec",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -12196,29 +12608,15 @@
      "text": "Launch interest from the 18th Nov review embargo and 19th Nov release, now fading; no new event lifted views on 1st Dec",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Fading launch interest after the 19th Nov release; no new event raised views on 3rd Dec",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Take-Two Interactive",
-     "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
-    },
-    {
-     "title": "Seeking Alpha",
-     "url": "https://seekingalpha.com/news/4675294-take-two-says-gta-vi-posts-record-379b-in-day-one-sales"
-    },
-    {
-     "title": "Fox 5 NY",
-     "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait"
-    },
-    {
-     "title": "Latin Times",
-     "url": "https://www.latintimes.com/gta-6-metacritic-record-launch-bugs-psn-outage-601565"
-    },
     {
      "title": "GamesRadar+",
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
@@ -12246,6 +12644,26 @@
     {
      "title": "IBTimes UK",
      "url": "https://www.ibtimes.co.uk/washington-man-claims-gta-6-character-after-alleged-burglary-1836334"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/gta-6-new-merch-collection-december-2026/"
+    },
+    {
+     "title": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+    },
+    {
+     "title": "TweakTown",
+     "url": "https://www.tweaktown.com/news/114877/gta-6-pc-port-takedown-confirmed-take-two-cites-rockstars-ban-on-reverse-engineering/index.html"
+    },
+    {
+     "title": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/"
+    },
+    {
+     "title": "GV Wire (Reuters)",
+     "url": "https://gvwire.com/2026/11/20/take-two-shatters-sales-record-as-gta-vi-launches-to-massive-fanfare/"
     }
    ],
    "timeline": [
@@ -12296,6 +12714,10 @@
     {
      "date": "2026-12-02",
      "text": "67,849 views, a further decline, while Take-Two's takedowns of unofficial PC ports were reported."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Views kept falling as Rockstar added 31 Grand Theft Auto VI items to its merchandise store."
     }
    ],
    "charted": [
@@ -12382,6 +12804,13 @@
      "views": 67849,
      "confidence": "md",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 27,
+     "views": 61793,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -12495,6 +12924,55 @@
      "views": 74279,
      "confidence": "hi",
      "anchor": "a41"
+    }
+   ]
+  },
+  {
+   "id": "gus-wenner",
+   "title": "Gus Wenner",
+   "canonical": "Gus_Wenner",
+   "url": "https://en.wikipedia.org/wiki/Gus_Wenner",
+   "type": "Media executive",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Elle Fanning's announcement of her engagement to Wenner, which drew readers to look him up (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Elle Fanning's announcement of her engagement to Wenner, which drew readers to look him up (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/elle-fanning-announces-engagement-gus-223030470.html"
+    },
+    {
+     "title": "KIRO 7",
+     "url": "https://www.kiro7.com/news/trending/actress-elle-fanning-announces-engagement-boyfriend-gus-wenner/MVWV3MQ7IZAMZMC7LWS6HKSHXM/"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.com/articles/elle-fannings-boyfriend-rolling-stone-163421462.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Rolling Stone executive chairman and son of co-founder Jann Wenner. Actress Elle Fanning announced their engagement on 2nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 44,
+     "views": 47919,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -13686,12 +14164,28 @@
     {
      "title": "Medical Daily",
      "url": "https://www.medicaldaily.com/warren-buffett-death-156-billion-charitable-trust-481926"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96"
+    },
+    {
+     "title": "Men's Journal via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/warren-buffetts-son-county-sheriff-014528337.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-controls-warren-buffett-berkshire-voting-shares-now-children-30-percent-vote"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-02",
      "text": "Warren Buffett's elder son, a farmer, philanthropist and Berkshire chairman. His father's death was announced on 1st Dec, with a statement from him."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Interest in Howard Buffett continued after his father's death; no separate new event was found."
     }
    ],
    "charted": [
@@ -13701,6 +14195,13 @@
      "views": 198497,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 37,
+     "views": 52273,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -15639,22 +16140,6 @@
    ],
    "sources": [
     {
-     "title": "ITV",
-     "url": "https://www.itv.com/news/2026-11-18/jeff-bezos-pattinson-bond"
-    },
-    {
-     "title": "SlashFilm",
-     "url": "https://www.slashfilm.com/jeff-bezos-bond-casting-robert-pattinson/"
-    },
-    {
-     "title": "SF Standard",
-     "url": "https://sfstandard.com/2026/11/17/jeff-bezos-blue-wave-tech-villain/"
-    },
-    {
-     "title": "AP via WSLS",
-     "url": "https://www.wsls.com/business/2026/11/18/what-tech-ceos-are-saying-about-the-saga-around-jensen-huangs-exit-from-nvidia/"
-    },
-    {
      "title": "The Next Web",
      "url": "https://thenextweb.com/news/jeff-bezos-james-bond-pattinson-nvidia-prometheus-semafor"
     },
@@ -15685,6 +16170,22 @@
     {
      "title": "CoinDesk",
      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs"
+    },
+    {
+     "title": "Yahoo Finance (Moby)",
+     "url": "https://finance.yahoo.com/technology/articles/jeff-bezos-brokering-deals-between-135823823.html"
+    },
+    {
+     "title": "WOSU",
+     "url": "https://www.wosu.org/2026-12-03/amazon-founder-jeff-bezos-gives-5-million-to-community-shelter-board-is-agencys-largest-ever-gift"
+    },
+    {
+     "title": "Maui Now",
+     "url": "https://mauinow.com/2026/12/03/jeff-bezos-and-lauren-sanchez-bezos-gift-2-5m-to-support-families-experiencing-homelessness-on-maui-and-kaua%CA%BBi/"
+    },
+    {
+     "title": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-103529118.html"
     }
    ],
    "timeline": [
@@ -15731,6 +16232,10 @@
     {
      "date": "2026-12-02",
      "text": "Remarks on chatbot limits from the 17th Nov Semafor event were repeated and Bezos promoted Amazon's Ergo model; no major new event was found."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Amazon's order of 120 more Blue Origin launches and the Bezos Day 1 homelessness grants were reported."
     }
    ],
    "charted": [
@@ -15810,6 +16315,13 @@
      "views": 78204,
      "confidence": "lo",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 16,
+     "views": 82476,
+     "confidence": "lo",
+     "anchor": "a13"
     }
    ]
   },
@@ -16044,8 +16556,8 @@
    "type": "Tech CEO",
    "first_charted": "2026-11-09",
    "cause": {
-    "text": "Decay of the Nvidia leadership story, refreshed by the 17th Nov earnings call, the board's no-reinstatement statement, his first comments and the testimony agreement; the stored cause is added to, not contradicted",
-    "confidence": "md"
+    "text": "A new rise from Huang's public Senate testimony on 3rd Dec, following a 1st Dec House interview; this adds to the stored Nvidia leadership story and replaces the earlier decay reading for this date",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -16065,37 +16577,15 @@
      "text": "Decay of the Nvidia leadership story, refreshed by the 17th Nov earnings call, the board's no-reinstatement statement, his first comments and the testimony agreement; the stored cause is added to, not contradicted",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "A new rise from Huang's public Senate testimony on 3rd Dec, following a 1st Dec House interview; this adds to the stored Nvidia leadership story and replaces the earlier decay reading for this date",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "The Next Web",
-     "url": "https://thenextweb.com/news/jensen-huang-nvidia-investigation-senate-lutnick-testify"
-    },
-    {
-     "title": "StockTwits roundup",
-     "url": "https://stocktwits.com/news-articles/markets/equity/ai-roundup-nvidia-ceo-s-exit-dominates-headlines-core-weave-cisco-results-boost-ai-sentiment/cNbbU35R9Oz"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
-    },
-    {
-     "title": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/business/jensen-huang-seeks-return-as-nvidia-ceo-four-days-after-resignation/12973983"
-    },
-    {
-     "title": "Fortune",
-     "url": "https://fortune.com/2026/11/16/new-commerce-rule-nvidia-chip-singapore-malaysia-china/"
-    },
-    {
-     "title": "Kiplinger",
-     "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026"
-    },
-    {
-     "title": "The National, earnings report",
-     "url": "https://www.thenationalnews.com/business/markets/2026/11/17/nvidia-earnings-q3-jensen-huang/"
-    },
     {
      "title": "NPR via WAMC",
      "url": "https://www.wamc.org/2026-11-17/huang-says-hed-be-honored-to-return-to-nvidia-as-he-agrees-to-testify-to-congress"
@@ -16115,6 +16605,34 @@
     {
      "title": "StockAnalysis",
      "url": "https://stockanalysis.com/news/huang-agrees-to-testify-senate-banking/"
+    },
+    {
+     "title": "Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
+    },
+    {
+     "title": "GV Wire (New York Times copy)",
+     "url": "https://gvwire.com/?p=280255"
+    },
+    {
+     "title": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/trump-backs-jensen-huang-amid-capitol-hill-scrutiny-says-the-nvidia-chief-is-the-babe-ruth-of-that-world/cNP6ZK0R9Y3"
     }
    ],
    "timeline": [
@@ -16157,6 +16675,10 @@
     {
      "date": "2026-11-19",
      "text": "59,651 views, 94 percent below the peak"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Huang testified before the Senate Banking Committee and faced questions from both parties on chip smuggling to China and his affair with Alice Huang."
     }
    ],
    "charted": [
@@ -16229,6 +16751,13 @@
      "views": 59651,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 9,
+     "views": 170058,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -16835,6 +17364,63 @@
      "date": "2026-11-17",
      "rank": 29,
      "views": 69141,
+     "confidence": "hi",
+     "anchor": "a26"
+    }
+   ]
+  },
+  {
+   "id": "john-kennedy-louisiana-politician",
+   "title": "John Kennedy (Louisiana politician)",
+   "canonical": "John_Kennedy_(Louisiana_politician)",
+   "url": "https://en.wikipedia.org/wiki/John_Kennedy_%28Louisiana_politician%29",
+   "type": "US senator",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Attention to his pointed, quotable questioning of Jensen Huang at the 3rd Dec Senate Banking Committee hearing",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Attention to his pointed, quotable questioning of Jensen Huang at the 3rd Dec Senate Banking Committee hearing",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The National Desk",
+     "url": "https://thenationaldesk.com/news/americas-news-now/what-was-the-first-clue-sherlock-sen-kennedy-grills-huang-on-affair-with-alleged-spy-nvidia-metoo-chinese-spy-senate-rrt"
+    },
+    {
+     "title": "RedState",
+     "url": "https://redstate.com/rusty-weiss/2026/12/03/watch-john-kennedy-hits-huang-with-rabbit-on-spring-break-line-then-asks-a-brutal-question-n2210085"
+    },
+    {
+     "title": "Free Press Journal",
+     "url": "https://freepressjournal.in/tech/what-was-the-first-clue-sherlock-senator-kennedy-presses-nvidia-ceo-jensen-huang-on-red-flags-in-alice-huang-affair"
+    },
+    {
+     "title": "RealClearPolitics",
+     "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"
+    },
+    {
+     "title": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/senator-kennedy-nvidia-scandal-freak-show/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Republican US senator from Louisiana. On 3rd Dec he sharply questioned Nvidia chief Jensen Huang about an affair at a Senate hearing."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 29,
+     "views": 60075,
      "confidence": "hi",
      "anchor": "a26"
     }
@@ -19445,6 +20031,55 @@
    ]
   },
   {
+   "id": "lisa-bonet",
+   "title": "Lisa Bonet",
+   "canonical": "Lisa_Bonet",
+   "url": "https://en.wikipedia.org/wiki/Lisa_Bonet",
+   "type": "Actor",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Her rare red carpet appearance at the Dune: Part Three premiere on the evening of 2nd Dec in Los Angeles (largely 3rd Dec UTC, an inference) and the coverage that followed",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Her rare red carpet appearance at the Dune: Part Three premiere on the evening of 2nd Dec in Los Angeles (largely 3rd Dec UTC, an inference) and the coverage that followed",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/03/lisa-bonet-attends-dune-3-premeire/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/lisa-bonet-shows-off-silver-hair-during-ultra-rare-red-carpet-appearance"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/article/he-did-it-all-on-his-own-jason-momoa-and-lisa-bonet-reunite-for-sons-dune-3-debut-182820835.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "American actress known for The Cosby Show. On 2nd Dec she made a rare red carpet appearance at the Dune: Part Three premiere with her family."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 26,
+     "views": 62118,
+     "confidence": "hi",
+     "anchor": "a23"
+    }
+   ]
+  },
+  {
    "id": "lisa-su",
    "title": "Lisa Su",
    "canonical": "Lisa_Su",
@@ -19711,14 +20346,6 @@
    ],
    "sources": [
     {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/11/16/indian-box-office-2026-highest-grossing-year.html"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_15"
-    },
-    {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/ramayana-part-1-nears-rs-15-billion-worldwide-is-now-the-fifth-highest-grossing-indian-film-ever-1.500751477"
     },
@@ -19757,6 +20384,14 @@
     {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_28"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/entertainment/ramayana-part-1-box-office-history"
     }
    ],
    "timeline": [
@@ -19811,6 +20446,10 @@
     {
      "date": "2026-12-02",
      "text": "Views eased towards the usual level while Ramayana remained short of Dangal's worldwide total"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Ramayana: Part 1 was reported at about Rs 1,874 crore worldwide, still short of Dangal's total."
     }
    ],
    "charted": [
@@ -19904,6 +20543,13 @@
      "views": 112481,
      "confidence": "md",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 13,
+     "views": 103731,
+     "confidence": "md",
+     "anchor": "a10"
     }
    ]
   },
@@ -20640,8 +21286,8 @@
    "type": "Broadcaster",
    "first_charted": "2026-11-17",
    "cause": {
-    "text": "Contestant on I'm a Celebrity (launched 16th Nov); 18th Nov is a decay after the 17th Nov peak and no stand-out event for her was found",
-    "confidence": "md"
+    "text": "Her eviction from I'm a Celebrity on 3rd Dec after a run of on-show controversy; a new rise that supports the stored cause of her place on the show",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -20654,6 +21300,12 @@
      "date": "2026-11-18",
      "text": "Contestant on I'm a Celebrity (launched 16th Nov); 18th Nov is a decay after the 17th Nov peak and no stand-out event for her was found",
      "confidence": "md",
+     "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Her eviction from I'm a Celebrity on 3rd Dec after a run of on-show controversy; a new rise that supports the stored cause of her place on the show",
+     "confidence": "hi",
      "note": "Confidence changed"
     }
    ],
@@ -20685,6 +21337,26 @@
     {
      "title": "Irish News (PA)",
      "url": "https://www.irishnews.com/entertainment/im-a-celebrity-contestants-served-blended-fish-eye-cocktails-in-first-episode-YBPAMLF4YVL2TF3OWQUECF7VB4"
+    },
+    {
+     "title": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/celebrity/i-m-a-celebs-claire-sweeney-opens-up-death-ricky-hatton-921969-20261203"
+    },
+    {
+     "title": "Occasional Digest",
+     "url": "https://occasionaldigest.com/mariella-frostrup-skirts-around-feud-in-im-a-celebrity-exit-interview-as-claire-sweeney-also-leaves/"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.co.uk/articles/mariella-frostrup-riling-im-celeb-150100000.html"
+    },
+    {
+     "title": "Tyla",
+     "url": "https://www.tyla.com/entertainment/celebrity/im-a-celebrity-mariella-frostrup-ade-adepitan-deputy-camp-leader-773803-20261203"
+    },
+    {
+     "title": "Irish News",
+     "url": "https://www.irishnews.com/entertainment/mariella-frostrup-at-my-wits-end-after-trials-on-im-a-celebrity-NVMCKXSSM5O55IVSX5YYLYLLO4/"
     }
    ],
    "timeline": [
@@ -20695,6 +21367,10 @@
     {
      "date": "2026-11-18",
      "text": "Decay after the 17th Nov peak; the 18th Nov episode aired"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Viewers voted Frostrup out of I'm a Celebrity in a double eviction with Claire Sweeney."
     }
    ],
    "charted": [
@@ -20711,6 +21387,13 @@
      "views": 59061,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 33,
+     "views": 54386,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -21185,10 +21868,6 @@
    ],
    "sources": [
     {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
-    },
-    {
      "title": "RTÉ",
      "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
     },
@@ -21215,6 +21894,26 @@
     {
      "title": "Screen Rant",
      "url": "https://screenrant.com/michael-caine-death-tribute-christopher-nolan/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://ibtimes.co.uk/sir-michael-caine-dies-aged-93-family-says-1836072"
+    },
+    {
+     "title": "AOL UK",
+     "url": "https://www.aol.co.uk/articles/blew-doors-off-life-royal-085940000.html"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/steve-martin-pays-tribute-dirty-223150048.html"
+    },
+    {
+     "title": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/bwwtv/article/TCM-to-Honor-Michael-Caine-with-Six-Film-Tribute-Including-THE-IPCRESS-FILE-and-THE-ITALIAN-JOB-20261203"
+    },
+    {
+     "title": "Aleteia",
+     "url": "https://aleteia.org/2026/12/03/michael-caine-a-resonating-voice/"
     }
    ],
    "timeline": [
@@ -21225,6 +21924,10 @@
     {
      "date": "2026-12-02",
      "text": "Tributes and obituary coverage of Caine continued, including reporting on Christopher Nolan's statement and accounts of his final months."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "TCM announced a tribute to Caine for 2027 and Steve Martin's remembrance of him was reported."
     }
    ],
    "charted": [
@@ -21239,6 +21942,13 @@
      "date": "2026-12-02",
      "rank": 3,
      "views": 1542466,
+     "confidence": "hi",
+     "anchor": "a2"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 5,
+     "views": 392694,
      "confidence": "hi",
      "anchor": "a2"
     }
@@ -21291,6 +22001,22 @@
     {
      "title": "ABC News Australia",
      "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550"
+    },
+    {
+     "title": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/bwwtv/article/TCM-to-Honor-Michael-Caine-with-Six-Film-Tribute-Including-THE-IPCRESS-FILE-and-THE-ITALIAN-JOB-20261203"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/steve-martin-pays-tribute-dirty-223150048.html"
+    },
+    {
+     "title": "Parade",
+     "url": "https://parade.com/news/where-to-stream-michael-caines-biggest-movies-from-the-dark-knight-to-the-muppet-christmas-carol-following-his-death-at-93"
+    },
+    {
+     "title": "BuzzFeed",
+     "url": "https://www.buzzfeed.com/ravenishak/michael-caine-movies-streaming-december-2026"
     }
    ],
    "timeline": [
@@ -21301,6 +22027,10 @@
     {
      "date": "2026-12-02",
      "text": "Career retrospectives and obituaries listing Michael Caine's films continued to appear."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "TCM announced it would screen eight Michael Caine films across two dates in 2027."
     }
    ],
    "charted": [
@@ -21317,6 +22047,13 @@
      "views": 301516,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 18,
+     "views": 77780,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -22055,6 +22792,71 @@
      "views": 145546,
      "confidence": "md",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "nidal-hasan",
+   "title": "Nidal Hasan",
+   "canonical": "Nidal_Hasan",
+   "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+   "type": "Mass murderer",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Heavy coverage of the revived firing squad execution and the pending Supreme Court appeal, on the date the execution had first been scheduled",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Heavy coverage of the revived firing squad execution and the pending Supreme Court appeal, on the date the execution had first been scheduled",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution"
+    },
+    {
+     "title": "Yahoo News (wire report)",
+     "url": "https://www.yahoo.com/news/us/articles/supreme-court-weighs-fort-hood-152202034.html"
+    },
+    {
+     "title": "Yahoo News (second report)",
+     "url": "https://www.yahoo.com/news/us/articles/families-survivors-left-limbo-fort-231554505.html"
+    },
+    {
+     "title": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/"
+    },
+    {
+     "title": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/fort-hood-shooter-asks-us-supreme-court-halt-execution"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Former US Army major who killed 13 people at Fort Hood in 2009. His bid to halt a firing squad execution was before the Supreme Court on 3rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 14,
+     "views": 94171,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -22876,6 +23678,22 @@
     {
      "title": "Yahoo Entertainment - InStyle",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/michael-caine-family-including-wife-220232698.html"
+    },
+    {
+     "title": "Parade via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/michael-caine-oscar-winning-actor-180249774.html"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/celebrities/938424/inside-michael-caine-family-life-famous-wife-before-death-in-his-own-words/"
+    },
+    {
+     "title": "The Star (Sheffield)",
+     "url": "https://www.thestar.co.uk/news/people/screen-legend-michael-caine-who-treaded-the-boards-and-struggled-to-pay-the-rent-in-sheffield-dies-9386455"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-was-michael-caine-first-wife-patricia-haines-dominique-mother"
     }
    ],
    "timeline": [
@@ -22886,6 +23704,10 @@
     {
      "date": "2026-12-02",
      "text": "A Hello! profile of Haines and her marriage to Caine ran on 2nd Dec as coverage of his death continued."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "No new event about Haines was found as interest following Caine's death subsided."
     }
    ],
    "charted": [
@@ -22902,6 +23724,13 @@
      "views": 228938,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 28,
+     "views": 60536,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -23112,6 +23941,55 @@
      "views": 119754,
      "confidence": "md",
      "anchor": "a15"
+    }
+   ]
+  },
+  {
+   "id": "paul-mcgrath-footballer",
+   "title": "Paul McGrath (footballer)",
+   "canonical": "Paul_McGrath_(footballer)",
+   "url": "https://en.wikipedia.org/wiki/Paul_McGrath_%28footballer%29",
+   "type": "Footballer",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Release of his Stick to Football episode, especially the free YouTube release set for 3rd Dec (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Release of his Stick to Football episode, especially the free YouTube release set for 3rd Dec (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Irish Examiner",
+     "url": "https://www.irishexaminer.com/sport/soccer/arid-41944368.html"
+    },
+    {
+     "title": "The Overlap (Substack)",
+     "url": "https://wearetheoverlap.substack.com/p/mcgrath-roys-ireland-arrival-fergusons-463b25c5"
+    },
+    {
+     "title": "Balls.ie",
+     "url": "https://www.balls.ie/football/gary-neville-paul-mcgrath-ireland-fans-dublin-668610"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Former Republic of Ireland, Manchester United and Aston Villa defender. His Stick to Football podcast episode was set to reach YouTube on 3rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 42,
+     "views": 47990,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -23810,6 +24688,112 @@
    ]
   },
   {
+   "id": "prairie-madness",
+   "title": "Prairie madness",
+   "canonical": "Prairie_madness",
+   "url": "https://en.wikipedia.org/wiki/Prairie_madness",
+   "type": "Historical phenomenon",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Unknown; searches for news, a release, a viral essay or post and a Reddit item found nothing dated to explain it. A sudden one-day jump may point to an outside referral, which is speculation",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Unknown; searches for news, a release, a viral essay or post and a Reddit item found nothing dated to explain it. A sudden one-day jump may point to an outside referral, which is speculation",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ScienceInsights",
+     "url": "https://scienceinsights.org/what-is-prairie-madness-symptoms-and-causes/"
+    },
+    {
+     "title": "Encyclopedia of the Great Plains",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.041.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "A term for mental distress reported among 19th-century settlers on the Great Plains. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 6,
+     "views": 352365,
+     "confidence": "lo",
+     "anchor": "a3"
+    }
+   ]
+  },
+  {
+   "id": "pride-and-prejudice-2026-tv-series",
+   "title": "Pride and Prejudice (2026 TV series)",
+   "canonical": "Pride_and_Prejudice_(2026_TV_series)",
+   "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_%282026_TV_series%29",
+   "type": "TV series",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "Netflix's release of the whole series on 3rd Dec, with the reviews and publicity around it (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "Netflix's release of the whole series on 3rd Dec, with the reviews and publicity around it (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/pride-and-prejudice-photos-release-date-teaser-art"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/pride-and-prejudice-netflix-release-date-images/"
+    },
+    {
+     "title": "ABC News Radio via KOLT",
+     "url": "https://ruralradio.com/kolt/abc_news/emma-corrin-jack-lowden-and-more-talk-about-new-pride-and-prejudice-series-abcid67462187/"
+    },
+    {
+     "title": "TheWrap via Yahoo News Singapore",
+     "url": "https://sg.news.yahoo.com/pride-prejudice-review-emma-corrin-080100900.html"
+    },
+    {
+     "title": "LaineyGossip",
+     "url": "https://www.laineygossip.com/tv-review-dolly-aldertons-contemporary-take-on-pride-and-prejudice-is-a-mixed-bag/"
+    },
+    {
+     "title": "TLDR Daily News",
+     "url": "https://tldrdailynews.com/news/entertainment/entertainment/netflixs-pride-and-prejudice-premieres-to-divided-critical-reception-zdsnzuainu"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Netflix's six-part Jane Austen adaptation by Dolly Alderton, starring Emma Corrin. All episodes were released on 3rd Dec to divided reviews."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 39,
+     "views": 51111,
+     "confidence": "hi",
+     "anchor": "a35"
+    }
+   ]
+  },
+  {
    "id": "privacy-policy",
    "title": "privacy_policy",
    "canonical": "privacy_policy",
@@ -23945,6 +24929,18 @@
     {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/bollywood/ramayana-enters-oscars-2027-best-visual-effects-top-20-alongside-dune-3-avengers-doomsday-1.500760462"
+    },
+    {
+     "title": "India.com",
+     "url": "https://www.india.com/entertainment/bollywood/ramayana-box-office-collection-day-29-film-sees-slowdown-as-salman-khan-shraddha-kapoors-films-arrive-in-theatres-8550286/"
+    },
+    {
+     "title": "The Open Press",
+     "url": "https://theopenpress.in/article/ramayana-box-office-collection-day-29-worldwide-1881-crore"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/ranbir-kapoors-ramayana-wont-release-on-ott-anytime-soon-confirms-producer-namit-malhotra-1.500765669"
     }
    ],
    "timeline": [
@@ -23955,6 +24951,10 @@
     {
      "date": "2026-12-02",
      "text": "Day 28 of release added Rs 5.05 crore India net, taking the reported worldwide gross to Rs 1,874.20 crore"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Day 29 earned an estimated Rs 4.50 crore India net, taking the reported worldwide gross to Rs 1,881.45 crore."
     }
    ],
    "charted": [
@@ -23971,6 +24971,13 @@
      "views": 58018,
      "confidence": "hi",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 31,
+     "views": 55317,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -24025,14 +25032,6 @@
    ],
    "sources": [
     {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/11/16/indian-box-office-2026-highest-grossing-year.html"
-    },
-    {
-     "title": "Sacnilk, top five report",
-     "url": "https://www.sacnilk.com/news/ramayana-enters-top-5-highest-grossing-indian-films-in-12-days-eyes-pushpa-2-with-estimated-305-cr-gap"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_15"
     },
@@ -24071,6 +25070,14 @@
     {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_28"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/ranbir-kapoors-ramayana-wont-release-on-ott-anytime-soon-confirms-producer-namit-malhotra-1.500765669"
     }
    ],
    "timeline": [
@@ -24145,6 +25152,10 @@
     {
      "date": "2026-12-02",
      "text": "Views on the old title fell further as the film passed a reported Rs 1,874 crore worldwide on its 28th day"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "The film was reported at about Rs 1,874 crore worldwide after 28 days; views continued to fall."
     }
    ],
    "charted": [
@@ -24273,6 +25284,13 @@
      "views": 124868,
      "confidence": "hi",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 12,
+     "views": 116215,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -24652,6 +25670,59 @@
      "views": 96199,
      "confidence": "hi",
      "anchor": "a22"
+    }
+   ]
+  },
+  {
+   "id": "ricky-hatton",
+   "title": "Ricky Hatton",
+   "canonical": "Ricky_Hatton",
+   "url": "https://en.wikipedia.org/wiki/Ricky_Hatton",
+   "type": "Deceased boxer",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "The 3rd Dec I'm a Celebrity broadcast in which Claire Sweeney and Wayne Rooney talked about Hatton",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "The 3rd Dec I'm a Celebrity broadcast in which Claire Sweeney and Wayne Rooney talked about Hatton",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/celebrity/i-m-a-celebs-claire-sweeney-opens-up-death-ricky-hatton-921969-20261203"
+    },
+    {
+     "title": "The Express Gazette",
+     "url": "https://www.express-gazette.com/culture-entertainment/claire-sweeney-recounts-final-conversation-with-ex-boyfriend-ricky-hatton-before-his-death-260744"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.co.uk/articles/claire-sweeneys-tragic-last-chat-215300000.html"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/claire-sweeneys-heartbreaking-ricky-hatton-admission.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "British former world champion boxer who died in 2025. On 3rd Dec I'm a Celebrity showed ex-partner Claire Sweeney recalling their final messages."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 21,
+     "views": 68842,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -25581,6 +26652,59 @@
      "views": 191577,
      "confidence": "hi",
      "anchor": "a9"
+    }
+   ]
+  },
+  {
+   "id": "sam-lloyd",
+   "title": "Sam Lloyd",
+   "canonical": "Sam_Lloyd",
+   "url": "https://en.wikipedia.org/wiki/Sam_Lloyd",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "The Scrubs revival's 200th episode, a tribute to Lloyd and his character, aired at the start of 3rd Dec UTC and was widely covered (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "The Scrubs revival's 200th episode, a tribute to Lloyd and his character, aired at the start of 3rd Dec UTC and was widely covered (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AOL (People)",
+     "url": "https://www.aol.com/articles/scrubs-honors-star-sam-lloyd-013100000.html"
+    },
+    {
+     "title": "TVLine",
+     "url": "https://www.tvline.com/2328875/scrubs-200th-episode-preview-sam-lloyd-ted-tribute-zach-braff-photos/"
+    },
+    {
+     "title": "Yahoo Entertainment (Decider)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/scrubs-honored-ted-buckland-actor-171842741.html"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/tv/scrubs-200-sam-lloyds-family-to-share-6-tracks-of-actors-music/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Actor who played lawyer Ted Buckland on Scrubs and died in 2020. The revival's 200th episode, aired on 2nd Dec, paid tribute to him."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 25,
+     "views": 62601,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -26654,10 +27778,6 @@
    ],
    "sources": [
     {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
-    },
-    {
      "title": "HELLO!",
      "url": "https://www.hellomagazine.com/us/938394/sir-michael-caine-dead-at-93-family-statement/"
     },
@@ -26684,6 +27804,26 @@
     {
      "title": "Latin Times",
      "url": "https://www.latintimes.com/michael-caine-dies-93-602090"
+    },
+    {
+     "title": "New Idea",
+     "url": "https://www.newidea.com.au/celebrity/michael-caine-wife-shakira/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/inside-frail-michael-caine-final-171214203.html"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/894689/michael-caine-friend-shadow-final-days/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/steve-martin-pays-tribute-dirty-223150048.html"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/michael-caine-career-fortune-family-inheritance-1836079"
     }
    ],
    "timeline": [
@@ -26694,6 +27834,10 @@
     {
      "date": "2026-12-02",
      "text": "Coverage of Michael Caine's death continued to describe their marriage and her care for him in his final months."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Coverage of Michael Caine's death continued to retell his marriage to Shakira Caine."
     }
    ],
    "charted": [
@@ -26710,6 +27854,13 @@
      "views": 565097,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 8,
+     "views": 170634,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -26786,6 +27937,67 @@
      "views": 61729,
      "confidence": "hi",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "spider-man-brand-new-day",
+   "title": "Spider-Man: Brand New Day",
+   "canonical": "Spider-Man:_Brand_New_Day",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "type": "Film",
+   "first_charted": "2026-12-03",
+   "cause": {
+    "text": "The extended re-release and the spread of its new credits scenes, which lifted views from 2nd Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-03",
+     "text": "The extended re-release and the spread of its new credits scenes, which lifted views from 2nd Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kotaku",
+     "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2236004-spider-man-brand-new-day-post-credits-doctor-strange-avengers-doomsday-return"
+    },
+    {
+     "title": "MovieWeb",
+     "url": "https://movieweb.com/spider-man-brand-new-day-post-credits-x-men/"
+    },
+    {
+     "title": "Murphy's Multiverse",
+     "url": "https://www.murphysmultiverse.com/spider-man-brand-new-day-rerelease-box-office-projection-doctor-strange-doomsday/"
+    },
+    {
+     "title": "MickeyBlog",
+     "url": "https://mickeyblog.com/2026/12/03/spider-man-brand-new-day-will-top-the-box-office-again-this-weekend"
+    },
+    {
+     "title": "LaughingPlace",
+     "url": "https://www.laughingplace.com/disney-entertainment/spider-man-brand-new-day-rerelease-december-4/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Marvel and Sony film starring Tom Holland. Details of new scenes in its extended re-release, due on 4th Dec, spread on 2nd and 3rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-03",
+     "rank": 46,
+     "views": 47007,
+     "confidence": "hi",
+     "anchor": "a42"
     }
    ]
   },
@@ -28025,12 +29237,32 @@
     {
      "title": "Benzinga via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/articles/billionaire-warren-buffett-had-unconventional-133059151.html"
+    },
+    {
+     "title": "WION",
+     "url": "https://www.wionews.com/trending/susie-put-me-together-astrid-keeps-me-together-the-2-women-who-held-warren-buffett-s-life-together-1796209599391"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96"
+    },
+    {
+     "title": "Particle",
+     "url": "https://particle.news/story/warren-buffetts-death-prompts-focus-on-his-unconventional-domestic-arrangement"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/01/warren-buffett-children-inheritance-160-billion-foundations-susie-howard-peter/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-02",
      "text": "Warren Buffett's first wife, an Omaha activist who died in 2004. His death on 1st Dec 2026 drew readers to the story of their marriage."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Estate coverage named the Susan Thompson Buffett Foundation among the four due to receive Warren Buffett's shares."
     }
    ],
    "charted": [
@@ -28040,6 +29272,13 @@
      "views": 244405,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 19,
+     "views": 74425,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -28604,7 +29843,7 @@
    "type": "TV series",
    "first_charted": "2026-11-12",
    "cause": {
-    "text": "Continuing viewership and controversy after the 11th Nov Netflix release; no event dated 18th Nov was found",
+    "text": "Continuing viewership after the 11th Nov release, with interest in the season 2 renewal announced on 2nd Dec; the 2nd Dec report's statement that no new event was found is corrected",
     "confidence": "md"
    },
    "cause_history": [
@@ -28619,21 +29858,15 @@
      "text": "Continuing viewership and controversy after the 11th Nov Netflix release; no event dated 18th Nov was found",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Continuing viewership after the 11th Nov release, with interest in the season 2 renewal announced on 2nd Dec; the 2nd Dec report's statement that no new event was found is corrected",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "What's on Netflix",
-     "url": "https://www.whats-on-netflix.com/news/the-body-netflix-top-10-cancellation-petition/"
-    },
-    {
-     "title": "Netflix Tudum",
-     "url": "https://www.netflix.com/tudum/articles/the-body-ending-explained"
-    },
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/netflix-body-tops-global-charts-cancellation-petition-1832466"
-    },
     {
      "title": "What's on Netflix, first official numbers",
      "url": "https://www.whats-on-netflix.com/news/the-body-just-got-its-first-official-netflix-numbers-heres-what-they-mean-for-season-2/"
@@ -28669,6 +29902,18 @@
     {
      "title": "EntertainmentNow",
      "url": "https://entertainmentnow.com/netflix-tv-shows-movies/netflix-viewership-update-the-body-season-2/"
+    },
+    {
+     "title": "TVLine",
+     "url": "https://www.tvline.com/2333169/the-body-renewed-season-2-netflix/"
+    },
+    {
+     "title": "Yahoo (Variety)",
+     "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/body-renewed-season-2-netflix-163000334.html"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/title/the-body/"
     }
    ],
    "timeline": [
@@ -28711,6 +29956,10 @@
     {
      "date": "2026-12-02",
      "text": "No new event was found; views eased to 51,372 from 54,616 as the series stayed in its post-release run."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Views held steady the day after Netflix renewed The Body for a second season, a renewal the 2nd Dec entry had missed."
     }
    ],
    "charted": [
@@ -28783,6 +30032,13 @@
      "views": 51372,
      "confidence": "md",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 35,
+     "views": 52603,
+     "confidence": "md",
+     "anchor": "a31"
     }
    ]
   },
@@ -29092,14 +30348,6 @@
    ],
    "sources": [
     {
-     "title": "DraftKings Network",
-     "url": "https://dknetwork.draftkings.com/2026/11/18/when-does-the-hunger-games-sunrise-on-the-reaping-come-out/"
-    },
-    {
-     "title": "Box Office Pro",
-     "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-sunrise-on-the-reaping-looking-at-100m-debut/"
-    },
-    {
      "title": "Rotten Tomatoes",
      "url": "https://editorial.rottentomatoes.com/article/the-hunger-games-sunrise-on-the-reaping-first-reviews/"
     },
@@ -29138,6 +30386,14 @@
     {
      "title": "Flickering Myth",
      "url": "https://www.flickeringmyth.com/?p=2005485"
+    },
+    {
+     "title": "HNGN",
+     "url": "https://www.hngn.com/articles/274007/20261201/hunger-games-prequel-rules-thanksgiving-disneys-hexed-stumbles.htm"
+    },
+    {
+     "title": "Screen Daily",
+     "url": "https://www.screendaily.com/news/sunrise-on-the-reaping-fires-up-hunger-games-franchise-on-120m-at-us-box-office/5222667.article"
     }
    ],
    "timeline": [
@@ -29164,6 +30420,10 @@
     {
      "date": "2026-12-02",
      "text": "58,471 views, down from 67,016 on 1st Dec, as the theatrical run continued; no new event found"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "The reported worldwide total stood at about $430.7 million; no new event was found."
     }
    ],
    "charted": [
@@ -29208,6 +30468,13 @@
      "views": 58471,
      "confidence": "hi",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 41,
+     "views": 50719,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -29232,14 +30499,6 @@
    ],
    "sources": [
     {
-     "title": "Netflix Tudum",
-     "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-cast-release-date-news"
-    },
-    {
-     "title": "Yahoo / TheWrap",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-season-2-kicks-201104684.html"
-    },
-    {
      "title": "MovieWeb",
      "url": "https://movieweb.com/hunting-wives-season-2-streaming-charts/"
     },
@@ -29262,6 +30521,30 @@
     {
      "title": "TV Insider",
      "url": "https://www.tvinsider.com/1304520/the-hunting-wives-season-2-ending-explained-margo-sophie-good-luck-babe/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/tv/netflix-top-10-hunting-wives-season-2-steps-ratings/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-steps-surges-to-no-1-over-thanksgiving-as-the-hunting-wives-season-2-opens-softly/"
+    },
+    {
+     "title": "CBR",
+     "url": "https://www.cbr.com/the-hunting-wives-netflix-success-december-2026/"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/03/the-hunting-wives-season-2s-rotten-tomatoes-critics-score-tops-season-1/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/the-hunting-wives-season-3-netflix-filming-start-date/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1305970/the-hunting-wives-brittany-snow-malin-akerman-turning-point-exclusive/"
     }
    ],
    "timeline": [
@@ -29272,6 +30555,10 @@
     {
      "date": "2026-12-02",
      "text": "Season 2 viewing continued; Season 3 filming had been scheduled to start on 2nd Dec, with no confirmation found"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Forbes reported that Season 2's Rotten Tomatoes critics' score was higher than Season 1's."
     }
    ],
    "charted": [
@@ -29288,6 +30575,13 @@
      "views": 59787,
      "confidence": "hi",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 40,
+     "views": 50747,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -29901,12 +31195,36 @@
     {
      "title": "What's on Netflix",
      "url": "https://www.whats-on-netflix.com/news/trinity-netflix-release-date-richard-madden/"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/netflix-richard-madden-trinity-streaming-success-december-2026/"
+    },
+    {
+     "title": "Forbes via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/netflix-big-top-10-show-160705816.html"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/tv/trinity_2026"
+    },
+    {
+     "title": "LeisureByte",
+     "url": "https://leisurebyte.com/trinity-reviews-on-x-viewers-largely-disappointed/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/obsessed/trinity-this-gasp-inducing-thriller-is-netflixs-most-bingeable-new-show"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-02",
      "text": "Jed Mercurio's Netflix political thriller with Richard Madden and Gugu Mbatha-Raw. All episodes were released on 1st Dec, to largely poor reviews."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Trinity was reported high in Netflix's charts while its low review scores drew coverage."
     }
    ],
    "charted": [
@@ -29916,6 +31234,13 @@
      "views": 51853,
      "confidence": "hi",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 36,
+     "views": 52452,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -31108,6 +32433,26 @@
     {
      "title": "24/7 Wall St.",
      "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-owned-156-billion-of-berkshire-hathaway-stock-heres-exactly-where-it-goes-now/"
+    },
+    {
+     "title": "OPB",
+     "url": "https://www.opb.org/article/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
+    },
+    {
+     "title": "InvestmentNews",
+     "url": "https://www.investmentnews.com/retirement-planning/buffetts-157-billion-estate-what-happens-to-it-now/269302"
+    },
+    {
+     "title": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/03/warren-buffett-said-berkshire-stock-would-rise-after-his-death-heres-what-happened/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/warren-buffett-funeral-memorial-berkshire-annual-meeting-how-to-share-memories"
     }
    ],
    "timeline": [
@@ -31118,6 +32463,10 @@
     {
      "date": "2026-12-02",
      "text": "Tributes poured in and coverage examined Berkshire's share reaction and the future of his remaining stake."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Coverage of Buffett's death turned to how his roughly $157 billion in Berkshire shares will be given away."
     }
    ],
    "charted": [
@@ -31132,6 +32481,13 @@
      "date": "2026-12-02",
      "rank": 2,
      "views": 1903088,
+     "confidence": "hi",
+     "anchor": "a1"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 4,
+     "views": 468121,
      "confidence": "hi",
      "anchor": "a1"
     }
@@ -31968,6 +33324,10 @@
     {
      "date": "2026-12-02",
      "text": "254,564 views, up from 199,770 on 1st Dec and within the page's volatile range; still no trigger found"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Views fell from the 2nd Dec level; no trigger was found."
     }
    ],
    "charted": [
@@ -32159,6 +33519,13 @@
      "views": 254564,
      "confidence": "lo",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 10,
+     "views": 165671,
+     "confidence": "lo",
+     "anchor": "a7"
     }
    ]
   },
@@ -32769,18 +34136,6 @@
    ],
    "sources": [
     {
-     "title": "The Nightly",
-     "url": "https://thenightly.com.au/culture/film/you-can-see-everything-australian-release-date-what-you-need-to-do-before-the-elizabeth-holmes-doco-arrives-c-23057246"
-    },
-    {
-     "title": "ABC30",
-     "url": "https://abc30.com/story/elizabeth-holmes-movie-can-see-everything-becomes-biggest-documentary-releases-decades/19955218/"
-    },
-    {
-     "title": "NY1 (AP)",
-     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/01/box-office-you-can-see-everything-clayface-lead-sleepy-halloween-weekend"
-    },
-    {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/11/13"
     },
@@ -32815,6 +34170,18 @@
     {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/timlammers/2026/11/24/you-can-see-everything-passes-100-million-mark-as-doc-goes-digital-this-week/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/afi-top-10-disclosure-day-200000647.html"
+    },
+    {
+     "title": "Particle News",
+     "url": "https://particle.news/story/afi-reveals-its-top-10-films-and-tv-programs-of-2026"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/awards/you-can-see-everything-leads-cinema-eye-honors-nominations/"
     }
    ],
    "timeline": [
@@ -32885,6 +34252,10 @@
     {
      "date": "2026-12-02",
      "text": "No separate new event was found; coverage followed the New York critics' Best Film award announced on 1st Dec."
+    },
+    {
+     "date": "2026-12-03",
+     "text": "The American Film Institute gave the documentary one of its two AFI Special Awards."
     }
    ],
    "charted": [
@@ -33027,6 +34398,13 @@
      "views": 73087,
      "confidence": "md",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-03",
+     "rank": 24,
+     "views": 62906,
+     "confidence": "md",
+     "anchor": "a21"
     }
    ]
   }
