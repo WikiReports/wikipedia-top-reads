@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -582,12 +582,85 @@
    "summary": "Two Indian films that opened on the same day, 4th Dec 2026.",
    "members": [
     "eetha",
-    "maatrubhumi-may-war-rest-in-peace"
+    "maatrubhumi-may-war-rest-in-peace",
+    "vithabai-bhau-mang-narayangaonkar"
+   ]
+  },
+  {
+   "id": "nidal-hasan-execution",
+   "title": "Nidal Hasan execution",
+   "summary": "The US Army's firing-squad execution of Nidal Hasan, the 2009 Fort Hood gunman.",
+   "members": [
+    "nidal-hasan",
+    "2009-fort-hood-shooting",
+    "execution-by-firing-squad"
+   ]
+  },
+  {
+   "id": "ufc-adesanya-kopylov",
+   "title": "UFC Fight Night: Adesanya vs. Kopylov",
+   "summary": "The UFC event headlined by Israel Adesanya and the fighter himself.",
+   "members": [
+    "ufc-fight-night-adesanya-vs-kopylov",
+    "israel-adesanya"
    ]
   }
  ],
  "aliases": {},
  "storylines": [
+  {
+   "id": "2009-fort-hood-shooting",
+   "title": "2009 Fort Hood shooting",
+   "canonical": "2009_Fort_Hood_shooting",
+   "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
+   "type": "Mass shooting",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The execution of the attacker, Nidal Hasan, on 5th Dec; readers looked up the 2009 attack",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The execution of the attacker, Nidal Hasan, on 5th Dec; readers looked up the 2009 attack",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Military Times",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/05/what-to-know-about-fort-hood-shooter-nidal-hasans-execution/"
+    },
+    {
+     "title": "Texas Public Radio",
+     "url": "https://www.tpr.org/military-veterans-issues/2026-12-05/fort-hood-shooter-executed-by-firing-squad"
+    },
+    {
+     "title": "Euronews",
+     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Attack at a Texas Army base that killed 13 people. The Army executed the gunman, Nidal Hasan, on 5th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 11,
+     "views": 122878,
+     "confidence": "hi",
+     "anchor": "a8"
+    }
+   ]
+  },
   {
    "id": "2022-israeli-legislative-election",
    "title": "2022 Israeli legislative election",
@@ -3300,12 +3373,24 @@
     {
      "title": "Yahoo (Hello!)",
      "url": "https://www.yahoo.com/entertainment/celebrity/articles/alan-ritchsons-shocking-reaction-ex-174004475.html"
+    },
+    {
+     "title": "MovieWeb",
+     "url": "https://movieweb.com/man-with-the-bag-alan-ritchson-action-stream-december-2026/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1307251/alan-ritchson-reacts-american-idol-auditon-live-with-kelly-and-mark/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-04",
      "text": "American actor known for Reacher. His Christmas film with Arnold Schwarzenegger, The Man with the Bag, reached Prime Video on 2nd Dec and topped charts."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views held at about the 4th Dec level as the streaming run continued"
     }
    ],
    "charted": [
@@ -3315,6 +3400,13 @@
      "views": 56369,
      "confidence": "hi",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 37,
+     "views": 59008,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -4463,6 +4555,10 @@
     {
      "date": "2026-12-04",
      "text": "Views were at about the usual level; no trigger was found."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Saturday rise to 1.4 times baseline; still no trigger found"
     }
    ],
    "charted": [
@@ -4640,6 +4736,13 @@
      "views": 77724,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 14,
+     "views": 111017,
+     "confidence": "lo",
+     "anchor": "a11"
     }
    ]
   },
@@ -5084,18 +5187,6 @@
    "sources": [
     {
      "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286"
-    },
-    {
-     "title": "GamesRadar",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-spider-man-brand-new-day-re-release-post-credits-scene-has-seemingly-leaked-and-it-reveals-doctor-doom-kidnapped-another-avenger-off-screen/"
-    },
-    {
-     "title": "Gizmodo",
-     "url": "https://gizmodo.com/the-parade-of-doomsday-additions-continues-with-owen-wilsons-mobius-2000848255"
-    },
-    {
-     "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-re-release-confirmed-to-feature-new-avengers-doomsday-scene-a231218?rc=fp"
     },
     {
@@ -5129,6 +5220,18 @@
     {
      "title": "Yahoo (SuperHeroHype)",
      "url": "https://www.yahoo.com/entertainment/movies/articles/jason-momoa-isn-t-worried-143400214.html"
+    },
+    {
+     "title": "Epicstream",
+     "url": "https://epicstream.com/article/spider-man-brand-new-day-re-release-will-feature-new-avengers-doomsday-footage"
+    },
+    {
+     "title": "Comic Basics",
+     "url": "https://www.comicbasics.com/?p=205112"
+    },
+    {
+     "title": "Comic Book Movie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-promo-stars-chris-evans-chris-hemsworth-and-chris-pratt-is-star-lord-returning-a231319"
     }
    ],
    "timeline": [
@@ -5151,6 +5254,10 @@
     {
      "date": "2026-12-04",
      "text": "Promotion continued; a report had a new scene joining a Spider-Man re-release on this date."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views eased from the 4th Dec level; no new event was found"
     }
    ],
    "charted": [
@@ -5188,6 +5295,13 @@
      "views": 79604,
      "confidence": "md",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 28,
+     "views": 74533,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -5640,6 +5754,100 @@
    ]
   },
   {
+   "id": "bigg-boss-hindi-tv-series-season-20",
+   "title": "Bigg Boss (Hindi TV series) season 20",
+   "canonical": "Bigg_Boss_(Hindi_TV_series)_season_20",
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+   "type": "TV series",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The Weekend Ka Vaar episode of 5th Dec with the eviction of Mahhi Vij, shortly before the finale; heavy editing and the new protection fit a surge of attention",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The Weekend Ka Vaar episode of 5th Dec with the eviction of Mahhi Vij, shortly before the finale; heavy editing and the new protection fit a surge of attention",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/art-entertainment/bigg-boss-20-weekend-ka-vaar-mahhi-vij-evicted-against-odds-qazi-touqeer-slams-uditi-singhs-false-allegations"
+    },
+    {
+     "title": "India.com",
+     "url": "https://www.india.com/entertainment/tv/bigg-boss-20-mahhi-vij-evicted-days-before-finale-week-after-emotional-reunion-with-children-and-jay-bhanushali-8550833/"
+    },
+    {
+     "title": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/amp/entertainment/television/bigg-boss-20-week-13-voting-trends-amrapali-dubey-and-mahhi-vij-in-danger-zone-2009978"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Hindi reality show season. Mahhi Vij was evicted in the 5th Dec Weekend Ka Vaar episode, guest-hosted by Karan Johar."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 29,
+     "views": 72139,
+     "confidence": "md",
+     "anchor": "a26"
+    }
+   ]
+  },
+  {
+   "id": "bigg-boss-tamil-tv-series-season-10",
+   "title": "Bigg Boss (Tamil TV series) season 10",
+   "canonical": "Bigg_Boss_(Tamil_TV_series)_season_10",
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
+   "type": "TV series",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Unknown; finale-week coverage of the Tamil season is a possible driver, but no event dated 5th Dec was found, and the same-day Hindi season (29th) also charted",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Unknown; finale-week coverage of the Tamil season is a possible driver, but no event dated 5th Dec was found, and the same-day Hindi season (29th) also charted",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FilmiBeat",
+     "url": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-ticket-to-finale-winner-jason-or-dhanya-who-will-win-ttf-become-1st-finalist-540031.html"
+    },
+    {
+     "title": "FilmiBeat",
+     "url": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-voting-trends-week-13-jason-lakshmipriya-or-ttf-vasan-who-gets-with-max-votes-540035.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Tamil reality show season hosted by Vijay Sethupathi. No news, edit or Talk page trigger was found for 5th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 35,
+     "views": 59814,
+     "confidence": "lo",
+     "anchor": "a32"
+    }
+   ]
+  },
+  {
    "id": "bill-madden-soldier",
    "title": "Bill Madden (soldier)",
    "canonical": "Bill_Madden_(soldier)",
@@ -5677,6 +5885,55 @@
      "views": 60926,
      "confidence": "hi",
      "anchor": "a36"
+    }
+   ]
+  },
+  {
+   "id": "billie-holiday",
+   "title": "Billie Holiday",
+   "canonical": "Billie_Holiday",
+   "url": "https://en.wikipedia.org/wiki/Billie_Holiday",
+   "type": "Singer",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The posthumous pardon announced by Trump on 4th Dec, with coverage and discussion carrying into 5th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The posthumous pardon announced by Trump on 4th Dec, with coverage and discussion carrying into 5th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "WOWT (AP)",
+     "url": "https://www.wowt.com/2026/12/04/trump-awards-posthumous-pardon-celebrated-singer-billie-holiday/"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/music/a/bernadette-giacomazzo/billie-holiday-posthumous-pardon"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "American jazz singer. A posthumous presidential pardon for her 1947 narcotics conviction was reported on 4th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 31,
+     "views": 63502,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -5894,6 +6151,55 @@
      "views": 60311,
      "confidence": "hi",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "blaise-metreweli",
+   "title": "Blaise Metreweli",
+   "canonical": "Blaise_Metreweli",
+   "url": "https://en.wikipedia.org/wiki/Blaise_Metreweli",
+   "type": "Intelligence chief",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Her speech at the Doha Forum on 5th Dec and the international coverage it drew",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Her speech at the Doha Forum on 5th Dec and the international coverage it drew",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GOV.UK",
+     "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+    },
+    {
+     "title": "Arab News",
+     "url": "https://www.arabnews.com/world/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead-3015395"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Chief of the UK's MI6. She gave a Doha Forum speech on 5th Dec warning of AI and cyber risks."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 16,
+     "views": 101764,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -9819,6 +10125,10 @@
     {
      "date": "2026-12-04",
      "text": "Views were about usual; deaths dated 4th Dec included Madan Mitra and Ralph Siegel."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views stayed at about the usual level; no specific event was found"
     }
    ],
    "charted": [
@@ -10052,6 +10362,13 @@
      "views": 137562,
      "confidence": "md",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 9,
+     "views": 137221,
+     "confidence": "md",
+     "anchor": "a6"
     }
    ]
   },
@@ -11039,12 +11356,32 @@
     {
      "title": "Filmibeat",
      "url": "https://www.filmibeat.com/bollywood/box-office/2026/eetha-ww-box-office-day-1-shraddha-film-see-disastrous-start-in-overseas-amid-clash-with-maatrubhumi-540313.html"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/04/eetha-movie-box-office-collection-maatrubhumi-day-one.amp.html"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/eetha-box-office-day-1-early-trends-did-shraddha-kapoor-surpass-opening-day-collection-of-stree-opening-better-than-maatrubhumi"
+    },
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/eetha-movie-review-this-tamasha-needs-a-little-less-tamasha-4242127"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Second_Day_Advance_Booking_Report"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-04",
      "text": "Hindi dance drama starring Shraddha Kapoor, inspired by performer Vithabai Narayangaonkar. It opened on 4th Dec as a court refused to halt screenings."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "First Saturday of the run, with advance bookings above day one"
     }
    ],
    "charted": [
@@ -11054,6 +11391,13 @@
      "views": 90311,
      "confidence": "hi",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 6,
+     "views": 156287,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -11065,8 +11409,8 @@
    "type": "Entrepreneur",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Continued interest linked to the documentary You Can See Everything, which is also in this ranking",
-    "confidence": "md"
+    "text": "The stored cause stands: interest linked to the documentary You Can See Everything; no new trigger was found for 5th Dec",
+    "confidence": "lo"
    },
    "cause_history": [
     {
@@ -11134,17 +11478,15 @@
      "text": "Continued interest linked to the documentary You Can See Everything, which is also in this ranking",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "The stored cause stands: interest linked to the documentary You Can See Everything; no new trigger was found for 5th Dec",
+     "confidence": "lo",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Fox 4 News",
-     "url": "https://www.fox4news.com/news/elizabeth-holmes-meme"
-    },
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/elizabeth-holmes-partner-billy-evans-blood-testing-startup-1821777"
-    },
     {
      "title": "IBTimes UK",
      "url": "https://www.ibtimes.co.uk/elizabeth-holmes-halfway-house-transfer-2027-1821773"
@@ -11184,6 +11526,14 @@
     {
      "title": "Axios",
      "url": "https://www.axios.com/2026/10/19/elizabeth-holmes-prison-documentary-release"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/awards/critics-choice-documentary-awards-winners-2026/"
+    },
+    {
+     "title": "LiveNOW from Fox",
+     "url": "https://www.livenowfox.com/news/trump-signs-63-pardons-commutations-heres-who-got-them"
     }
    ],
    "timeline": [
@@ -11302,6 +11652,10 @@
     {
      "date": "2026-12-04",
      "text": "No new event about Holmes was found; interest tied to the documentary continued."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Saturday rise to 94,515; no event about Holmes found"
     }
    ],
    "charted": [
@@ -11521,6 +11875,13 @@
      "views": 68056,
      "confidence": "md",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 20,
+     "views": 94515,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -11655,6 +12016,14 @@
     {
      "title": "CinemaBlend",
      "url": "https://www.cinemablend.com/streaming-news/netflix-pride-prejudice-dropped-reviews-agreement-darcy-elizabeth-chemistry-emma-corrin-jack-lowden"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064"
     }
    ],
    "timeline": [
@@ -11665,6 +12034,10 @@
     {
      "date": "2026-12-04",
      "text": "Reviews and viewer reaction to the series, including Corrin's Elizabeth Bennet, continued a day after release."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Debate over her performance continued; views reached a new peak two days after release"
     }
    ],
    "charted": [
@@ -11681,6 +12054,13 @@
      "views": 80193,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 23,
+     "views": 84578,
+     "confidence": "hi",
+     "anchor": "a20"
     }
    ]
   },
@@ -11794,6 +12174,51 @@
      "views": 156871,
      "confidence": "hi",
      "anchor": "a10"
+    }
+   ]
+  },
+  {
+   "id": "execution-by-firing-squad",
+   "title": "Execution by firing squad",
+   "canonical": "Execution_by_firing_squad",
+   "url": "https://en.wikipedia.org/wiki/Execution_by_firing_squad",
+   "type": "Execution method",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The firing-squad execution of Nidal Hasan on 5th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The firing-squad execution of Nidal Hasan on 5th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+    },
+    {
+     "title": "Human Rights Watch",
+     "url": "https://hrw.org/news/2026/12/04/us-firing-squad-execution-to-proceed-despite-legal-challenges"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Method of capital punishment. The US Army executed Nidal Hasan this way on 5th Dec, the first US military use since 1945."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 32,
+     "views": 62732,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -12892,10 +13317,6 @@
    "sources": [
     {
      "title": "Game Informer",
-     "url": "https://gameinformer.com/2026/12/01/satirical-holiday-ads-suddenly-appearing-in-grand-theft-auto-vi"
-    },
-    {
-     "title": "Game Informer",
      "url": "https://gameinformer.com/2026/11/30/grand-theft-auto-vi-new-update-fixes-visual-bugs-framerate-issues-dynamic-weather"
     },
     {
@@ -12937,6 +13358,10 @@
     {
      "title": "MIXED",
      "url": "https://mixed-news.com/en/gta-6-panini-sports-trading-cards-december-2026/"
+    },
+    {
+     "title": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1375599.shtml"
     }
    ],
    "timeline": [
@@ -12995,6 +13420,10 @@
     {
      "date": "2026-12-04",
      "text": "A Chinese backlash over Taiwan's flag in the game drew international coverage."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views slipped further despite the flag row"
     }
    ],
    "charted": [
@@ -13095,6 +13524,13 @@
      "views": 57805,
      "confidence": "md",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 42,
+     "views": 56109,
+     "confidence": "md",
+     "anchor": "a39"
     }
    ]
   },
@@ -15138,6 +15574,55 @@
    ]
   },
   {
+   "id": "israel-adesanya",
+   "title": "Israel Adesanya",
+   "canonical": "Israel_Adesanya",
+   "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
+   "type": "MMA fighter",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "His main-event loss to Roman Kopylov at UFC Saudi Arabia on 5th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "His main-event loss to Roman Kopylov at UFC Saudi Arabia on 5th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "theScore",
+     "url": "https://www.thescore.com/mma/news/3676478/kopylov-beats-adesanya-in-ufc-saudi-arabia-main-event"
+    },
+    {
+     "title": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/en/alerts/israel-adesanya-loses-to-roman-kopylov-in-riyadh/"
+    },
+    {
+     "title": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/03/ufc-saudi-arab-new-headliner-roman-kopylov-israel-adesanya/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Mixed martial artist. He lost a unanimous decision to Roman Kopylov in Riyadh on 5th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 34,
+     "views": 60015,
+     "confidence": "hi",
+     "anchor": "a31"
+    }
+   ]
+  },
+  {
    "id": "j-j-mccarthy",
    "title": "J. J. McCarthy",
    "canonical": "J._J._McCarthy",
@@ -15270,12 +15755,24 @@
     {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/creative-content/movies/jack-lowden-dodges-questions-losing-james-bond-casting/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/what-to-watch/pride-and-prejudice-netflix-series-review/"
+    },
+    {
+     "title": "CinemaBlend",
+     "url": "https://www.cinemablend.com/streaming-news/netflix-pride-prejudice-dropped-reviews-agreement-darcy-elizabeth-chemistry-emma-corrin-jack-lowden"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-04",
      "text": "Scottish actor known for Slow Horses. He plays Mr Darcy in Netflix's Pride and Prejudice, released on 3rd Dec."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views eased slightly as reaction to the series continued"
     }
    ],
    "charted": [
@@ -15285,6 +15782,13 @@
      "views": 49958,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 44,
+     "views": 55050,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -15835,6 +16339,55 @@
      "views": 172365,
      "confidence": "lo",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "jake-dickert",
+   "title": "Jake Dickert",
+   "canonical": "Jake_Dickert",
+   "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
+   "type": "College football coach",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Wake Forest's win over Miami in the ACC championship game on 5th Dec, with Dickert as head coach",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Wake Forest's win over Miami in the ACC championship game on 5th Dec, with Dickert as head coach",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FootballScoop",
+     "url": "https://www.footballscoop.com/2026/12/05/jake-dickert-thanks-wife-family-sacrifice-acc-title"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/wake-forest-jake-dickert-sends-235123799.html"
+    },
+    {
+     "title": "Wake Forest Athletics",
+     "url": "https://godeacs.com/news/2026/12/3/football-jake-dickert-named-walter-camp-coach-of-the-year-finalist"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Head coach of Wake Forest. His team beat Miami 34-31 in the ACC Championship Game on 5th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 30,
+     "views": 68304,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -17041,18 +17594,6 @@
    ],
    "sources": [
     {
-     "title": "Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
-    },
-    {
-     "title": "Fortune",
-     "url": "https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
-    },
-    {
      "title": "Fox News",
      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
     },
@@ -17087,6 +17628,18 @@
     {
      "title": "BigGo Finance",
      "url": "https://finance.biggo.com/news/4fedc8ad-35aa-4300-ac74-29ea64e6633c"
+    },
+    {
+     "title": "OPB (NPR)",
+     "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/"
+    },
+    {
+     "title": "SFist",
+     "url": "https://sfist.com/2026/12/02/nvidia-subpoenaed-by-doj-as-part-of-china-investigation/"
+    },
+    {
+     "title": "NeoTeo",
+     "url": "https://www.neoteo.com/en/jensen-huangs-congressional-testimony-what-happened"
     }
    ],
    "timeline": [
@@ -17137,6 +17690,10 @@
     {
      "date": "2026-12-04",
      "text": "House committees released the transcript of Huang's closed-door interview as fallout from the Senate testimony continued."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views fell by half from 4th Dec with no new development found"
     }
    ],
    "charted": [
@@ -17223,6 +17780,13 @@
      "views": 175820,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 25,
+     "views": 83070,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -17556,6 +18120,59 @@
      "views": 59157,
      "confidence": "hi",
      "anchor": "a34"
+    }
+   ]
+  },
+  {
+   "id": "jo-bachay-hain-sang-samait-lo",
+   "title": "Jo Bachay Hain Sang Samait Lo",
+   "canonical": "Jo_Bachay_Hain_Sang_Samait_Lo",
+   "url": "https://en.wikipedia.org/wiki/Jo_Bachay_Hain_Sang_Samait_Lo",
+   "type": "TV series",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Netflix's premiere of Pakistan's first Netflix original on 4th Dec and the buzz around it",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Netflix's premiere of Pakistan's first Netflix original on 4th Dec and the buzz around it",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thursday Times",
+     "url": "https://thursdaytimes.com/2026/12/04/life/culture/pakistans-first-netflix-original-premieres-no-date-for-part-2/"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/entertainment/jo-bache-hain-sang-samit-low-review-moving-story-generational-trauma"
+    },
+    {
+     "title": "UrduPoint",
+     "url": "https://www.urdupoint.com/showbiz/en/showbiz-updates/jo-bachay-hain-sang-samait-lo-cast-letters-characters-netflix-premiere-december-4.html"
+    },
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/entertainment/why-jo-bachay-hain-is-creating-buzz-in-india/story"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Pakistani Urdu drama on Netflix. It premiered on 4th Dec amid an India-Pakistan row over Pakistani content."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 41,
+     "views": 57517,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -18243,12 +18860,32 @@
     {
      "title": "EEW Magazine",
      "url": "https://www.eewmagazineonline.com/latest-news/2026/11/29/john-wayne-airport-name-change-orange-county"
+    },
+    {
+     "title": "CBS News Los Angeles",
+     "url": "https://www.cbsnews.com/losangeles/news/faa-john-wayne-name-orange-county-airport-trump-adminiatration/"
+    },
+    {
+     "title": "MyNewsLA",
+     "url": "https://mynewsla.com/government/2026/12/04/transportation-secretary-locks-in-john-wayne-airport-name-on-faa-charts-2/"
+    },
+    {
+     "title": "LAist",
+     "url": "https://laist.com/news/politics/president-trump-vows-to-block-john-wayne-airport-name-change"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/04/orange-county-supervisor-reacts-trump-funding-threat-john-wayne-airport/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-02",
      "text": "Hollywood star of Westerns who died in 1979. On 1st Dec Orange County voted to drop his name from its airport, and Trump objected on 2nd Dec."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views rose again as the federal counter-moves of 4th Dec spread"
     }
    ],
    "charted": [
@@ -18258,6 +18895,13 @@
      "views": 83731,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 27,
+     "views": 75028,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -21060,8 +21704,8 @@
    "type": "List",
    "first_charted": "2026-11-09",
    "cause": {
-    "text": "Readers checking where Ramayana: Part 1 ranks after its 5th Nov release; no source links the page to the film, so this is inference",
-    "confidence": "md"
+    "text": "The stored inference stands: readers checking where Ramayana: Part 1 ranks; no source links the page to the film",
+    "confidence": "lo"
    },
    "cause_history": [
     {
@@ -21069,17 +21713,15 @@
      "text": "Readers checking where Ramayana: Part 1 ranks after its 5th Nov release; no source links the page to the film, so this is inference",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "The stored inference stands: readers checking where Ramayana: Part 1 ranks; no source links the page to the film",
+     "confidence": "lo",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Sacnilk news",
-     "url": "https://www.sacnilk.com/news/ramayana-joins-1000-crore-india-gross-club-in-14-days-becomes-only-sixth-indian-film-to-achieve-the-milestone"
-    },
-    {
-     "title": "Business Today",
-     "url": "https://www.businesstoday.in/trending/entertainment/photo/ramayana-is-indias-no-5-film-worldwide-what-it-needs-to-pass-pushpa-2-baahubali-2-and-dangal-567714-2026-11-16"
-    },
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_16"
@@ -21119,6 +21761,14 @@
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/11/30/ramayana-part-1-hindi-only-collection-record-behind-dhurandhar.html"
+    },
+    {
+     "title": "The Hollywood Reporter India",
+     "url": "https://www.hollywoodreporterindia.com/features/insight/ramayana-box-office-ranbir-kapoor-yash-starrer-is-205-crore-shy-of-dangal-as-eetha-and-maatrubhumi-gear-up-for-release"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html"
     }
    ],
    "timeline": [
@@ -21181,6 +21831,10 @@
     {
      "date": "2026-12-04",
      "text": "No new ranking change was found; Ramayana: Part 1 remained behind Dangal in the latest figures."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "No ranking change or new event was found"
     }
    ],
    "charted": [
@@ -21288,6 +21942,13 @@
      "views": 93821,
      "confidence": "md",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 18,
+     "views": 94881,
+     "confidence": "lo",
+     "anchor": "a15"
     }
    ]
   },
@@ -21960,12 +22621,32 @@
     {
      "title": "Outlook India (background)",
      "url": "https://www.outlookindia.com/art-entertainment/salman-khan-rubbishes-govt-pressure-on-maatrubhumi-as-nonsense-denies-negative-arc"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_1"
+    },
+    {
+     "title": "Bar and Bench",
+     "url": "https://www.barandbench.com/news/litigation/salman-khans-maatrubhumi-cannot-be-released-with-madirapan-song-punjab-haryana-high-court"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/05/maatrubhumi-madirapan-song-ban-salman-khan-films-supreme-court-appeal.html"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/maatrubhumi-box-office-day-1-early-trends-escapes-becoming-salman-khans-lowest-opening-in-10-years-antim-stays-true-to-its-name/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-04",
      "text": "Hindi war film starring Salman Khan, once titled Battle of Galwan. It opened on 4th Dec to harsh early reviews."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "First weekend day, with the High Court song order and the makers' Supreme Court appeal in the news"
     }
    ],
    "charted": [
@@ -21975,6 +22656,66 @@
      "views": 162602,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 5,
+     "views": 218221,
+     "confidence": "hi",
+     "anchor": "a2"
+    }
+   ]
+  },
+  {
+   "id": "macaulay-culkin",
+   "title": "Macaulay Culkin",
+   "canonical": "Macaulay_Culkin",
+   "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
+   "type": "Actor",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Unknown; a Walk of Fame ceremony for Chris Columbus and a reported Home Alone reboot are possible drivers, but no page ties either to 5th Dec",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Unknown; a Walk of Fame ceremony for Chris Columbus and a reported Home Alone reboot are possible drivers, but no page ties either to 5th Dec",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bro Bible",
+     "url": "https://brobible.com/culture/article/macaulay-culkin-chris-columbus-walk-of-fame/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1307145/emma-watson-macaulay-culkin-chris-columbus-hollywood-walk-of-fame-ceremony/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/news/story/emma-watson-honors-director-chris-columbus-walk-fame/?id=138660629"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/film/news/home-alone-reboot-disney-macaulay-culkin-seth-rogen-42789/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "American actor. No confirmed trigger was found; he spoke at Chris Columbus's Walk of Fame ceremony on 3rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 45,
+     "views": 54590,
+     "confidence": "lo",
+     "anchor": "a42"
     }
    ]
   },
@@ -22291,6 +23032,55 @@
      "views": 50399,
      "confidence": "md",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "marlyne-barrett",
+   "title": "Marlyne Barrett",
+   "canonical": "Marlyne_Barrett",
+   "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Her death on 5th Dec, announced the same evening, which fits the edit times near 20:15 UTC",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Her death on 5th Dec, announced the same evening, which fits the edit times near 20:15 UTC",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Entertainment Weekly via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chicago-med-star-marlyne-barrett-212553103.html"
+    },
+    {
+     "title": "NBC Chicago",
+     "url": "https://www.nbcchicago.com/news/local/invaluable-chicago-med-star-marlyne-barrett-dies-at-48-after-brief-illness/4025232/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/marlyne-barrett-dies-chicago-med-200000178.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "American actress who played nurse Maggie Lockwood on Chicago Med. She died on 5th Dec aged 48 after a brief illness."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 17,
+     "views": 99776,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -22712,18 +23502,6 @@
    ],
    "sources": [
     {
-     "title": "Latin Times",
-     "url": "https://www.latintimes.com/michael-caine-dies-93-602090"
-    },
-    {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/michael-caine-death-tribute-christopher-nolan/"
-    },
-    {
-     "title": "IBTimes UK",
-     "url": "https://ibtimes.co.uk/sir-michael-caine-dies-aged-93-family-says-1836072"
-    },
-    {
      "title": "AOL UK",
      "url": "https://www.aol.co.uk/articles/blew-doors-off-life-royal-085940000.html"
     },
@@ -22758,6 +23536,18 @@
     {
      "title": "RTE",
      "url": "https://www.rte.ie/entertainment/2026/1202/1601401-shaw-credits-caine-for-making-acting-for-everybody/"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/894689/michael-caine-friend-shadow-final-days/"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/christopher-nolan-pays-tribute-to-michael-caine"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/michael-caine-funeral-memorial-what-happens-next-where-to-watch"
     }
    ],
    "timeline": [
@@ -22776,6 +23566,10 @@
     {
      "date": "2026-12-04",
      "text": "Outlets continued to look back on Caine's films and interviews; no major new development was found."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views fell further from the peak; no new development was found"
     }
    ],
    "charted": [
@@ -22806,6 +23600,13 @@
      "views": 208019,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 7,
+     "views": 153230,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -23180,6 +23981,59 @@
    ]
   },
   {
+   "id": "mike-waltz",
+   "title": "Mike Waltz",
+   "canonical": "Mike_Waltz",
+   "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
+   "type": "Politician",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Trump's announcement late on 4th Dec (US time) naming Waltz White House press secretary",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Trump's announcement late on 4th Dec (US time) naming Waltz White House press secretary",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+     "title": "WAMC",
+     "url": "https://www.wamc.org/2026-12-05/what-you-need-to-know-about-new-white-house-press-secretary-mike-waltz"
+    },
+    {
+     "title": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "US Ambassador to the UN. Trump named him White House press secretary late on 4th Dec (US time), to start on 1st Jan 2027."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 13,
+     "views": 115128,
+     "confidence": "hi",
+     "anchor": "a10"
+    }
+   ]
+  },
+  {
    "id": "milwaukee-brewers",
    "title": "Milwaukee Brewers",
    "canonical": "Milwaukee_Brewers",
@@ -23266,6 +24120,59 @@
      "views": 100427,
      "confidence": "hi",
      "anchor": "a10"
+    }
+   ]
+  },
+  {
+   "id": "miss-charm-2026",
+   "title": "Miss Charm 2026",
+   "canonical": "Miss_Charm_2026",
+   "url": "https://en.wikipedia.org/wiki/Miss_Charm_2026",
+   "type": "Beauty pageant",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The Miss Charm 2026 final, won by Apriel Smith of the Philippines, with a very large editing burst on 5th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The Miss Charm 2026 final, won by Apriel Smith of the Philippines, with a very large editing burst on 5th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "DZRH",
+     "url": "https://www.dzrh.com.ph/post/apriel-smith-crowned-phs-first-miss-charm"
+    },
+    {
+     "title": "News Minimalist",
+     "url": "https://www.newsminimalist.com/articles/apriel-smith-of-the-philippines-wins-miss-charm-2026-1ef408c5"
+    },
+    {
+     "title": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/06/apriel-smith-honors-cebus-sinulog-filipino-faith-in-miss-charm-2026-win"
+    },
+    {
+     "title": "GMA Network",
+     "url": "https://www.gmanetwork.com/news/lifestyle/artandculture/987328/who-is-miss-charm-philippines-2026-apriel-smith/story/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "International pageant held in Ho Chi Minh City. Apriel Smith of the Philippines won on 5th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 40,
+     "views": 57851,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -23364,6 +24271,55 @@
      "views": 132656,
      "confidence": "lo",
      "anchor": "a12"
+    }
+   ]
+  },
+  {
+   "id": "murder-of-tara-lynn-grant",
+   "title": "Murder of Tara Lynn Grant",
+   "canonical": "Murder_of_Tara_Lynn_Grant",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Tara_Lynn_Grant",
+   "type": "Murder case",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "Unknown; a viral true-crime mention, possibly the Arcuri anecdote on Dropout's Crowd Control, is a guess that no source supports",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "Unknown; a viral true-crime mention, possibly the Arcuri anecdote on Dropout's Crowd Control, is a guess that no source supports",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TheTVDB",
+     "url": "https://thetvdb.com/series/crowd-control-468012/allseasons/official"
+    },
+    {
+     "title": "iHeart",
+     "url": "https://www.iheart.com/podcast/867-murder-in-america-80553595/episode/ep-254-michigan-when-jealousy-340526234/"
+    },
+    {
+     "title": "Grokipedia",
+     "url": "https://grokipedia.com/page/Murder_of_Tara_Lynn_Grant"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "2007 Michigan murder of Tara Grant by her husband Stephen Grant. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 21,
+     "views": 93464,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
@@ -23671,14 +24627,6 @@
    ],
    "sources": [
     {
-     "title": "ABC News",
-     "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution"
-    },
-    {
      "title": "Yahoo News (wire report)",
      "url": "https://www.yahoo.com/news/us/articles/supreme-court-weighs-fort-hood-152202034.html"
     },
@@ -23713,6 +24661,18 @@
     {
      "title": "CBS Austin",
      "url": "https://cbsaustin.com/newsletter-daily/nidal-hasan-asks-federal-judge-again-to-halt-execution-after-supreme-court-ruling"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+    },
+    {
+     "title": "Stars and Stripes",
+     "url": "https://www.stripes.com/branches/army/2026-12-04/nidal-hasan-execution-supreme-court-23662369.html"
+    },
+    {
+     "title": "ABC7 (AP)",
+     "url": "https://abc7news.com/story/nidal-hasan-execution-supreme-court-wont-halt-firing-squad-man-killed-13-people-fort-hood/20118594/"
     }
    ],
    "timeline": [
@@ -23723,6 +24683,10 @@
     {
      "date": "2026-12-04",
      "text": "The Supreme Court refused to stay the execution and Hasan's lawyers filed a fresh motion in Kansas."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "The Army executed Hasan by firing squad at Fort Hood at 19:17 UTC, the peak day"
     }
    ],
    "charted": [
@@ -23739,6 +24703,13 @@
      "views": 83110,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 4,
+     "views": 525694,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -24465,6 +25436,47 @@
      "views": 83074,
      "confidence": "lo",
      "anchor": "a25"
+    }
+   ]
+  },
+  {
+   "id": "panic-carefully",
+   "title": "Panic Carefully",
+   "canonical": "Panic_Carefully",
+   "url": "https://en.wikipedia.org/wiki/Panic_Carefully",
+   "type": "Film",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The trailer release on 4th Dec for the Sam Esmail film with Julia Roberts and Elizabeth Olsen",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The trailer release on 4th Dec for the Sam Esmail film with Julia Roberts and Elizabeth Olsen",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dread Central",
+     "url": "https://www.dreadcentral.com/trailer/599624/panic-carefully-trailer-julia-roberts/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Sam Esmail cyber-thriller starring Julia Roberts, due on 9th Apr 2027. Its first trailer was released on 4th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 43,
+     "views": 55435,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -25635,10 +26647,6 @@
    ],
    "sources": [
     {
-     "title": "Netflix Tudum",
-     "url": "https://www.netflix.com/tudum/articles/pride-and-prejudice-photos-release-date-teaser-art"
-    },
-    {
      "title": "What's on Netflix",
      "url": "https://www.whats-on-netflix.com/news/pride-and-prejudice-netflix-release-date-images/"
     },
@@ -25673,6 +26681,18 @@
     {
      "title": "The Tab",
      "url": "https://thetab.com/filmshrine/2026/12/04/pride-and-prejudice-writer-explains-why-netflix-version-sensual-darcy-fan-response/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/what-to-watch/pride-and-prejudice-netflix-series-review/"
+    },
+    {
+     "title": "City AM",
+     "url": "https://www.cityam.com/?p=2486331"
     }
    ],
    "timeline": [
@@ -25683,6 +26703,10 @@
     {
      "date": "2026-12-04",
      "text": "Critics and viewers remained divided over the series, particularly the central chemistry."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views rose slightly to a new peak on a Saturday; no separate event was found"
     }
    ],
    "charted": [
@@ -25699,6 +26723,13 @@
      "views": 71875,
      "confidence": "hi",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 26,
+     "views": 76140,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -25769,12 +26800,28 @@
     {
      "title": "Gulf News",
      "url": "https://gulfnews.com/sport/cricket/rinku-singhs-bride-mp-priya-saroj-leaves-haldi-ceremony-midway-to-attend-parliament-1.500766968"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/indian-cricketer-rinku-singh-ties-the-knot-with-mp-priya-saroj-in-lucknow-571370-2026-12-04"
+    },
+    {
+     "title": "CricTracker",
+     "url": "https://www.crictracker.com/social-tracker-cricket/rinku-singh-and-priya-saroj-marry-in-lucknow-first-wedding-video-surfaces-7321/"
+    },
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/politics/samajwadi-mp-who-left-haldi-ceremony-midway-marries-rinku-singh/story"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-04",
      "text": "Samajwadi Party MP from Uttar Pradesh. She married Indian cricketer Rinku Singh in Lucknow on 4th Dec."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Wedding coverage and viral videos continued; views rose to a new peak"
     }
    ],
    "charted": [
@@ -25782,6 +26829,13 @@
      "date": "2026-12-04",
      "rank": 22,
      "views": 75569,
+     "confidence": "hi",
+     "anchor": "a19"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 22,
+     "views": 89935,
      "confidence": "hi",
      "anchor": "a19"
     }
@@ -25844,8 +26898,8 @@
    "type": "Film",
    "first_charted": "2026-12-01",
    "cause": {
-    "text": "Continuing theatrical run of the Indian epic film; the 30th Nov page move shifted readers to this title",
-    "confidence": "hi"
+    "text": "The stored continuing theatrical run and near-record worldwide gross stand; the new 28-day peak on a Saturday has no documented separate trigger",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -25853,21 +26907,15 @@
      "text": "Continuing theatrical run of the Indian epic film; the 30th Nov page move shifted readers to this title",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "The stored continuing theatrical run and near-record worldwide gross stand; the new 28-day peak on a Saturday has no documented separate trigger",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "The Open Press",
-     "url": "https://theopenpress.in/article/ramayana-box-office-collection-day-27-worldwide-1900-crore"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/ramayana-eyes-early-2027-release-in-china-russia-japan-and-south-korea-as-censor-process-begins"
-    },
-    {
-     "title": "Business Standard",
-     "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
-    },
     {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-27-ranbir-kapoor-yash-starrer-nears-rs1900-crore-worldwide-570656-2026-12-02"
@@ -25903,6 +26951,18 @@
     {
      "title": "Movified",
      "url": "https://movified.co/ramayana-day-30-holds-rs-3-crore/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_30"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-eyes-chinese-new-year-release-as-dangals-historic-worldwide-box-office-record-comes-under-threat"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html"
     }
    ],
    "timeline": [
@@ -25921,6 +26981,10 @@
     {
      "date": "2026-12-04",
      "text": "The film played its 30th day with its lowest daily net so far, about Rs 3 crore."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "First Saturday after day 30 and a new peak; China release plans and the near-record gross stayed in the news"
     }
    ],
    "charted": [
@@ -25951,6 +27015,13 @@
      "views": 107289,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 8,
+     "views": 145213,
+     "confidence": "md",
+     "anchor": "a5"
     }
    ]
   },
@@ -27991,8 +29062,8 @@
    "type": "Film",
    "first_charted": "2026-11-06",
    "cause": {
-    "text": "Continuing second-weekend run; the stored cause is confirmed.",
-    "confidence": "hi"
+    "text": "Revised from the stored second-weekend cause to the Netflix streaming debut on 4th Dec, with 5th Dec its first full day",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -28012,13 +29083,15 @@
      "text": "Continuing second-weekend run; the stored cause is confirmed.",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Revised from the stored second-weekend cause to the Netflix streaming debut on 4th Dec, with 5th Dec its first full day",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/Scene_2026_Eighth_Day_Advance_Booking_Report"
-    },
     {
      "title": "Esquire India",
      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/scene-ott-release-date-when-and-where-to-watch-suriya-nazriya-and-naslen-tamil-film-online-netflix"
@@ -28062,6 +29135,10 @@
     {
      "title": "The Morning Voice",
      "url": "https://tmv.in/article/suriyas-scene-makes-its-ott-debut-on-netflix-after-260-crore-theatrical-run"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/suriya-starrer-scene-reportedly-fetches-88-cr-from-netflix-nearly-3x-its-production-budget"
     }
    ],
    "timeline": [
@@ -28100,6 +29177,10 @@
     {
      "date": "2026-12-04",
      "text": "Scene began streaming on Netflix in Tamil and four dubbed languages."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "First full day of streaming and the highest views since 13th Nov"
     }
    ],
    "charted": [
@@ -28165,6 +29246,13 @@
      "views": 87989,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 12,
+     "views": 119743,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -28773,14 +29861,6 @@
    ],
    "sources": [
     {
-     "title": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/01/michael-caine-death-2026/"
-    },
-    {
-     "title": "HELLO!",
-     "url": "https://www.hellomagazine.com/celebrities/938424/inside-michael-caine-family-life-famous-wife-before-death-in-his-own-words/"
-    },
-    {
      "title": "Yahoo Entertainment - Page Six",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/unexpected-way-michael-caine-met-185053707.html"
     },
@@ -28819,6 +29899,14 @@
     {
      "title": "IBTimes UK (love story)",
      "url": "https://www.ibtimes.co.uk/michael-caine-shakira-maxwell-house-advert-love-story-1836189"
+    },
+    {
+     "title": "IBTimes",
+     "url": "https://www.ibtimes.co.uk/shakira-baksh-michael-caine-wife-life-career-1836355"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/michael-caine-funeral-memorial-what-happens-next-where-to-watch"
     }
    ],
    "timeline": [
@@ -28837,6 +29925,10 @@
     {
      "date": "2026-12-04",
      "text": "No new development about her was found as views fell."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views kept decaying from the 2nd Dec peak; funeral and memorial coverage continued"
     }
    ],
    "charted": [
@@ -28867,6 +29959,13 @@
      "views": 76417,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 36,
+     "views": 59799,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -31420,18 +32519,6 @@
    ],
    "sources": [
     {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/hunger-games-box-office-preview/"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/the-hunger-games-sunrise-on-the-reaping-review/"
-    },
-    {
-     "title": "SlashFilm",
-     "url": "https://www.slashfilm.com/2312000/the-hunger-games-sunrise-on-the-reaping-katniss-peeta-scene-explained/"
-    },
-    {
      "title": "Forbes via Yahoo",
      "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/hunger-games-sunrise-reaping-dominates-215727440.html"
     },
@@ -31466,6 +32553,18 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)"
+    },
+    {
+     "title": "Screen Dollars",
+     "url": "https://screendollars.com/news/dick-walshs-industry-update/the-hunger-games-maintains-its-grip/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/"
+    },
+    {
+     "title": "The Tab",
+     "url": "https://thetab.com/filmshrine/2026/12/02/sunrise-on-the-reaping-has-a-reported-digital-release-date-so-when-is-it-actually-coming/"
     }
    ],
    "timeline": [
@@ -31500,6 +32599,10 @@
     {
      "date": "2026-12-04",
      "text": "The theatrical run continued; no new event was found."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views rose from the 4th Dec level on a Saturday; no new event was found"
     }
    ],
    "charted": [
@@ -31558,6 +32661,13 @@
      "views": 48082,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 38,
+     "views": 58502,
+     "confidence": "md",
+     "anchor": "a35"
     }
    ]
   },
@@ -32264,22 +33374,6 @@
    ],
    "sources": [
     {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/trinity-season-1-review/"
-    },
-    {
-     "title": "Rotten Tomatoes",
-     "url": "https://www.rottentomatoes.com/tv/trinity_2026/s01"
-    },
-    {
-     "title": "What's on Netflix",
-     "url": "https://www.whats-on-netflix.com/news/trinity-netflix-release-date-richard-madden/"
-    },
-    {
-     "title": "Collider",
-     "url": "https://collider.com/netflix-richard-madden-trinity-streaming-success-december-2026/"
-    },
-    {
      "title": "Forbes via Yahoo",
      "url": "https://www.yahoo.com/entertainment/tv/articles/netflix-big-top-10-show-160705816.html"
     },
@@ -32310,6 +33404,22 @@
     {
      "title": "ScreenRant (review scores)",
      "url": "https://screenrant.com/netflix-trinity-show-rotten-tomatoes-score-richard-madden-record/"
+    },
+    {
+     "title": "ThatLovePodcast",
+     "url": "https://www.thatlovepodcast.com/post/trinity-netflix-number-1-rotten-tomatoes-score-explained/"
+    },
+    {
+     "title": "IBTimes",
+     "url": "https://www.ibtimes.co.uk/trinity-webb-preston-fate-finale-1836327"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/film/938504/netflix-viewers-binge-watch-edge-of-your-seat-thriller-trinity/"
+    },
+    {
+     "title": "Serienjunkies",
+     "url": "https://www.serienjunkies.de/news/serien/neue-thrillerserie-erobert-netflix-charts-doch-es-gibt-einen-grossen-haken-94620301.html"
     }
    ],
    "timeline": [
@@ -32324,6 +33434,10 @@
     {
      "date": "2026-12-04",
      "text": "Views held steady as the series stayed high in Netflix's charts."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views edged up with the series still in the Netflix charts"
     }
    ],
    "charted": [
@@ -32347,6 +33461,13 @@
      "views": 52049,
      "confidence": "hi",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 39,
+     "views": 57869,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -32549,6 +33670,59 @@
      "views": 321149,
      "confidence": "hi",
      "anchor": "a5"
+    }
+   ]
+  },
+  {
+   "id": "ufc-fight-night-adesanya-vs-kopylov",
+   "title": "UFC Fight Night: Adesanya vs. Kopylov",
+   "canonical": "UFC_Fight_Night:_Adesanya_vs._Kopylov",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov",
+   "type": "UFC event",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The UFC card held in Riyadh on 5th Dec, with a late main-event change",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The UFC card held in Riyadh on 5th Dec, with a late main-event change",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/03/ufc-saudi-arab-new-headliner-roman-kopylov-israel-adesanya/"
+    },
+    {
+     "title": "theScore",
+     "url": "https://www.thescore.com/mma/news/3676478/kopylov-beats-adesanya-in-ufc-saudi-arabia-main-event"
+    },
+    {
+     "title": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/en/alerts/israel-adesanya-loses-to-roman-kopylov-in-riyadh/"
+    },
+    {
+     "title": "CBS Sports",
+     "url": "https://www.cbssports.com/ufc/news/ufc-fight-night-results-live-updates-israel-adesanya-roman-kopylov-card/live/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Mixed martial arts card held in Riyadh on 5th Dec. Roman Kopylov beat Israel Adesanya by unanimous decision after replacing Shara Magomedov."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 15,
+     "views": 107621,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -33261,6 +34435,55 @@
    ]
   },
   {
+   "id": "vithabai-bhau-mang-narayangaonkar",
+   "title": "Vithabai Bhau Mang Narayangaonkar",
+   "canonical": "Vithabai_Bhau_Mang_Narayangaonkar",
+   "url": "https://en.wikipedia.org/wiki/Vithabai_Bhau_Mang_Narayangaonkar",
+   "type": "Dancer",
+   "first_charted": "2026-12-05",
+   "cause": {
+    "text": "The release of Eetha, the Shraddha Kapoor biopic, on 4th Dec and the family dispute over it",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-05",
+     "text": "The release of Eetha, the Shraddha Kapoor biopic, on 4th Dec and the family dispute over it",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/art-entertainment/behind-the-eetha-storm-who-was-vithabai-narayangaonkar-and-why-is-her-family-fighting-shraddha-kapoors-film"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/04/eetha-movie-box-office-collection-maatrubhumi-day-one.amp.html"
+    },
+    {
+     "title": "Niguro",
+     "url": "https://www.niguro.com/news/shraddha-kapoor-eetha-vithabai-tamasha"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Lavani and tamasha dancer. The biopic Eetha, based on her life, opened on 4th Dec amid a title row with her family."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-05",
+     "rank": 33,
+     "views": 60757,
+     "confidence": "hi",
+     "anchor": "a30"
+    }
+   ]
+  },
+  {
    "id": "vivek-ramaswamy",
    "title": "Vivek Ramaswamy",
    "canonical": "Vivek_Ramaswamy",
@@ -33513,10 +34736,6 @@
    ],
    "sources": [
     {
-     "title": "Investing.com (Reuters)",
-     "url": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969"
-    },
-    {
      "title": "CTV News",
      "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
     },
@@ -33559,6 +34778,10 @@
     {
      "title": "WVLT (AP)",
      "url": "https://www.wvlt.tv/2026/12/04/warren-buffett-has-been-buried-small-ceremony-his-son-tells-ap/"
+    },
+    {
+     "title": "TIKR",
+     "url": "https://www.tikr.com/blog/buffett-dies-at-96-cfra-on-berkshire-this-is-greg-on-his-own"
     }
    ],
    "timeline": [
@@ -33577,6 +34800,10 @@
     {
      "date": "2026-12-04",
      "text": "AP reported that Buffett had been buried on 3rd Dec in a small family ceremony, at a place his son declined to name."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Estate and succession coverage continued; views fell from the peak"
     }
    ],
    "charted": [
@@ -33607,6 +34834,13 @@
      "views": 208979,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 10,
+     "views": 134235,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -34285,10 +35519,6 @@
    ],
    "sources": [
     {
-     "title": "RPC",
-     "url": "https://www.rpclegal.com/snapshots/technology-digital/autumn-2026/online-safety-act-ofcom-fines-two-adult-sites-for-age-verification-failures/"
-    },
-    {
      "title": "SCL",
      "url": "https://www.scl.org/european-commission-preliminarily-finds-pornhub-stripchat-xnxx-and-xvideos-in-breach-of-dsa/"
     },
@@ -34331,6 +35561,10 @@
     {
      "title": "ICANN registry agreement page",
      "url": "https://www.icann.org/en/about/agreements/registries/xxx"
+    },
+    {
+     "title": "Ofcom",
+     "url": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-programme-to-protect-children-from-encountering-pornographic-content-through-the-use-of-age-assurance"
     }
    ],
    "timeline": [
@@ -34449,6 +35683,10 @@
     {
      "date": "2026-12-04",
      "text": "Views fell from the 3rd Dec level; no trigger was found."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Views fell to 0.6 times baseline; no trigger found"
     }
    ],
    "charted": [
@@ -34654,6 +35892,13 @@
      "views": 100281,
      "confidence": "lo",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 19,
+     "views": 94576,
+     "confidence": "lo",
+     "anchor": "a16"
     }
    ]
   },
@@ -35227,8 +36472,8 @@
    "type": "Documentary",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Continued interest after the cinema run, with the 24th Nov digital release now confirmed",
-    "confidence": "md"
+    "text": "The stored cause stands: continued interest after the cinema run, awards and the 24th Nov digital release; no 5th Dec trigger was found",
+    "confidence": "lo"
    },
    "cause_history": [
     {
@@ -35260,17 +36505,15 @@
      "text": "Continued interest after the cinema run, with the 24th Nov digital release now confirmed",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "The stored cause stands: continued interest after the cinema run, awards and the 24th Nov digital release; no 5th Dec trigger was found",
+     "confidence": "lo",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "JoBlo",
-     "url": "https://www.joblo.com/?p=958331"
-    },
-    {
-     "title": "HollywoodLife",
-     "url": "https://hollywoodlife.com/feature/when-will-you-can-see-everything-doc-streaming-5562522/"
-    },
     {
      "title": "World of Reel",
      "url": "https://www.worldofreel.com/blog/2026/11/19/you-can-see-everything-hits-digital-november-24"
@@ -35310,6 +36553,14 @@
     {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/industry-news/awards/you-can-see-everything-makes-cinema-eye-honors-list/"
+    },
+    {
+     "title": "ABC7",
+     "url": "https://abc7news.com/19955218/"
+    },
+    {
+     "title": "Show Biz Junkies",
+     "url": "https://www.showbizjunkies.com/movies/critics-choice-documentary-awards-2026-winners/"
     }
    ],
    "timeline": [
@@ -35388,6 +36639,10 @@
     {
      "date": "2026-12-04",
      "text": "No new development was found; interest continued after recent awards."
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Saturday rise to 1.2 times baseline; no new event was found"
     }
    ],
    "charted": [
@@ -35544,6 +36799,13 @@
      "views": 66525,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-05",
+     "rank": 24,
+     "views": 83359,
+     "confidence": "lo",
+     "anchor": "a21"
     }
    ]
   },
