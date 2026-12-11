@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-09",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -603,6 +603,36 @@
    "members": [
     "ufc-fight-night-adesanya-vs-kopylov",
     "israel-adesanya"
+   ]
+  },
+  {
+   "id": "rock-hall-2026-broadcast",
+   "title": "Rock and Roll Hall of Fame 2026 broadcast",
+   "summary": "ABC's 8th Dec broadcast of the 2026 Rock and Roll Hall of Fame ceremony and the inductees and honourees who charted.",
+   "members": [
+    "phil-collins",
+    "sade-singer",
+    "billy-idol",
+    "luther-vandross",
+    "rick-rubin"
+   ]
+  },
+  {
+   "id": "alan-jackson-last-show",
+   "title": "Alan Jackson: The Last Show",
+   "summary": "NBC's broadcast of Alan Jackson's farewell concert and the nerve condition he has spoken about.",
+   "members": [
+    "alan-jackson",
+    "charcot-marie-tooth-disease"
+   ]
+  },
+  {
+   "id": "hilton-lobster-salad-row",
+   "title": "Nicky Hilton nanny anecdote row",
+   "summary": "Backlash over Nicky Hilton's podcast story about a nanny's lobster salad order, which also drew readers to her husband James Rothschild.",
+   "members": [
+    "nicky-hilton",
+    "james-rothschild"
    ]
   }
  ],
@@ -1771,6 +1801,59 @@
      "views": 158747,
      "confidence": "hi",
      "anchor": "a35"
+    }
+   ]
+  },
+  {
+   "id": "2026-tumbler-ridge-shooting",
+   "title": "2026 Tumbler Ridge shooting",
+   "canonical": "2026_Tumbler_Ridge_shooting",
+   "url": "https://en.wikipedia.org/wiki/2026_Tumbler_Ridge_shooting",
+   "type": "Mass shooting",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Coverage of the shooter's ChatGPT conversations made public on 8th Dec in lawsuits against OpenAI, with the 7th Dec custody ruling a secondary factor",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Coverage of the shooter's ChatGPT conversations made public on 8th Dec in lawsuits against OpenAI, with the 7th Dec custody ruling a secondary factor",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Logic",
+     "url": "https://thelogic.co/news/unsealed-court-documents-tumbler-ridge-chatgpt/"
+    },
+    {
+     "title": "Abbotsford News",
+     "url": "https://abbynews.com/2026/12/09/tumbler-ridge-shooters-messages-with-chatgpt-incredibly-violent-lawsuit/"
+    },
+    {
+     "title": "The Canadian Press via paNOW",
+     "url": "https://panow.com/2026/12/07/cp-newsalert-u-s-judge-orders-tumbler-ridge-co-accused-to-remain-in-custody/"
+    },
+    {
+     "title": "Today in BC",
+     "url": "https://todayinbc.com/2026/12/08/tumbler-ridge-accused-co-conspirator-denied-release-from-u-s-custody-for-2nd-time/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Mass shooting in British Columbia in February. Court filings made public on 8th Dec quoted the shooter's ChatGPT chats."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 24,
+     "views": 68216,
+     "confidence": "md",
+     "anchor": "a21"
     }
    ]
   },
@@ -3339,6 +3422,59 @@
    ]
   },
   {
+   "id": "alan-jackson",
+   "title": "Alan Jackson",
+   "canonical": "Alan_Jackson",
+   "url": "https://en.wikipedia.org/wiki/Alan_Jackson",
+   "type": "Country singer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "NBC's broadcast of Alan Jackson: The Last Show on 8th Dec (from 01:00 UTC on 9th Dec) and its Peacock release on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "NBC's broadcast of Alan Jackson: The Last Show on 8th Dec (from 01:00 UTC on 9th Dec) and its Peacock release on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NBC Insider",
+     "url": "https://www.nbc.com/nbc-insider/how-to-watch-alan-jackson-the-last-show"
+    },
+    {
+     "title": "Saving Country Music",
+     "url": "https://savingcountrymusic.com/an-honest-review-of-alan-jackson-the-last-show-tv-special/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/music/article/alan-jacksons-emotional-farewell-concert-brings-together-country-musics-biggest-stars-it-made-me-want-to-tear-up-102613046.html"
+    },
+    {
+     "title": "The Music Universe",
+     "url": "https://themusicuniverse.com/alan-jackson-shares-heartfelt-thanks-with-fans-and-team/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "American country singer. NBC aired a special on his final touring concert on 8th Dec, with George Strait among the guests."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 4,
+     "views": 262426,
+     "confidence": "hi",
+     "anchor": "a1"
+    }
+   ]
+  },
+  {
    "id": "alan-ritchson",
    "title": "Alan Ritchson",
    "canonical": "Alan_Ritchson",
@@ -3448,6 +3584,55 @@
      "views": 87200,
      "confidence": "hi",
      "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "alexandria-ocasio-cortez",
+   "title": "Alexandria Ocasio-Cortez",
+   "canonical": "Alexandria_Ocasio-Cortez",
+   "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+   "type": "Politician",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Her 8th Dec declaration of a 2028 Senate run, with follow-up coverage on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Her 8th Dec declaration of a 2028 Senate run, with follow-up coverage on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/ocasio-cortez-says-she-run-132916576.html"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/politics/aoc-rakes-2m-overnight-bid-claim-schumers-coveted-new-york-senate-seat"
+    },
+    {
+     "title": "Democracy Now!",
+     "url": "https://www.democracynow.org/2026/12/9/aoc_senate_run"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "New York Democratic congresswoman. She declared a 2028 Senate run on 8th Dec; her campaign reported $2 million raised in a day."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 7,
+     "views": 161742,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -4066,6 +4251,55 @@
    ]
   },
   {
+   "id": "andrew-tate",
+   "title": "Andrew Tate",
+   "canonical": "Andrew_Tate",
+   "url": "https://en.wikipedia.org/wiki/Andrew_Tate",
+   "type": "Influencer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "The announcement of new UK charges on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "The announcement of new UK charges on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/09/uk-prosecutors-charge-influencer-andrew-tate-with-4-new-counts-of-sexual-activity"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/these-are-serious-charges-andrew-tate-faces-46-uk-criminal-charges-ahead-us-extradition-hearing-1837887"
+    },
+    {
+     "title": "KCRA",
+     "url": "https://www.kcra.com/article/andrew-tate-four-new-charges-of-sexual-activity/74652573"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Influencer and former kickboxer facing UK charges. Prosecutors charged him with four new counts on 9th Dec, which he denies."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 40,
+     "views": 45771,
+     "confidence": "hi",
+     "anchor": "a36"
+    }
+   ]
+  },
+  {
    "id": "anirudh-ravichander",
    "title": "Anirudh Ravichander",
    "canonical": "Anirudh_Ravichander",
@@ -4217,12 +4451,24 @@
     {
      "title": "Boing Boing",
      "url": "https://boingboing.net/2026/05/20/annas-archive-hit-with-19-5m-judgment-and-global-domain-order.html"
+    },
+    {
+     "title": "TorrentFreak",
+     "url": "https://torrentfreak.com/riaa-flags-annas-archive-and-ai-voice-cloner-to-u-s-government/"
+    },
+    {
+     "title": "BetaNews",
+     "url": "https://betanews.com/article/annas-archive-has-its-main-domain-suspended/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-01",
      "text": "Shadow library and search engine for pirated books and other material. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "A modest 28-day high with no news trigger found"
     }
    ],
    "charted": [
@@ -4232,6 +4478,13 @@
      "views": 47102,
      "confidence": "lo",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 31,
+     "views": 51869,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
@@ -4407,10 +4660,6 @@
    ],
    "sources": [
     {
-     "title": "Victoria News",
-     "url": "https://vicnews.com/2026/10/31/matisse-to-ansel-adams-wosk-collection-adds-wonder-to-art-gallery-of-greater-victoria/"
-    },
-    {
      "title": "Bloomberg Law",
      "url": "https://news.bloomberglaw.com/ip-law/ansel-adams-gallery-denied-early-order-in-trade-secrets-case"
     },
@@ -4453,6 +4702,10 @@
     {
      "title": "Hachette Book Group",
      "url": "https://www.hachettebookgroup.com/titles/ansel-adams/ansel-adams-2027-wall-calendar/9780316602778/?lens=ansel-adams"
+    },
+    {
+     "title": "The Ansel Adams Gallery",
+     "url": "https://www.anseladams.com/pages/ansel-adams-timeline"
     }
    ],
    "timeline": [
@@ -4559,6 +4812,10 @@
     {
      "date": "2026-12-05",
      "text": "Saturday rise to 1.4 times baseline; still no trigger found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were slightly below the usual level; no trigger was found"
     }
    ],
    "charted": [
@@ -4743,6 +5000,13 @@
      "views": 111017,
      "confidence": "lo",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 25,
+     "views": 67781,
+     "confidence": "lo",
+     "anchor": "a22"
     }
    ]
   },
@@ -5186,18 +5450,6 @@
    ],
    "sources": [
     {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-re-release-confirmed-to-feature-new-avengers-doomsday-scene-a231218?rc=fp"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-bbfc-rating-and-runtime-revealed-as-first-footage-preview-details-surface-a231306"
-    },
-    {
-     "title": "ComicBook.com",
-     "url": "https://comicbook.com/movies/news/avengers-doomsdays-final-runtime-confirmed-and-its-not-as-long-as-we-expected/"
-    },
-    {
      "title": "SlashFilm",
      "url": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/"
     },
@@ -5232,6 +5484,18 @@
     {
      "title": "Comic Book Movie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-promo-stars-chris-evans-chris-hemsworth-and-chris-pratt-is-star-lord-returning-a231319"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2240807-avengers-doomsday-poster-different-look-captain-america"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/movies/avengers-doomsday-thor-steve-clip-4-interconnected-posters/"
+    },
+    {
+     "title": "The Irish News",
+     "url": "https://www.irishnews.com/entertainment/florence-pugh-and-pedro-pascal-lead-stars-at-avengers-doomsday-fan-event-EG2BYL33MBOJRKXL6UK342YBTE/"
     }
    ],
    "timeline": [
@@ -5258,6 +5522,10 @@
     {
      "date": "2026-12-05",
      "text": "Views eased from the 4th Dec level; no new event was found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Promotion from the London fan event and new poster of 7th and 8th Dec carried on"
     }
    ],
    "charted": [
@@ -5302,6 +5570,13 @@
      "views": 74533,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 12,
+     "views": 102535,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -5560,6 +5835,55 @@
      "views": 63049,
      "confidence": "hi",
      "anchor": "a35"
+    }
+   ]
+  },
+  {
+   "id": "ben-cleveland",
+   "title": "Ben Cleveland",
+   "canonical": "Ben_Cleveland",
+   "url": "https://en.wikipedia.org/wiki/Ben_Cleveland",
+   "type": "NFL player",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Police bodycam video of his July speeding arrest, published on 8th Dec and widely picked up on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Police bodycam video of his July speeding arrest, published on 8th Dec and widely picked up on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Sports (California Post)",
+     "url": "https://sports.yahoo.com/nfl/articles/police-bodycam-shows-lineman-predicted-225431965.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-ben-cleveland-georgia-lineman-ravens-chargers-career"
+    },
+    {
+     "title": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/nfl-active-news-former-chargers-guard-predicted-his-nfl-release-after-speeding-arrest-in-latest-bodycam-footage/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "American football guard without a team. Police bodycam video of his July speeding arrest was published on 8th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 19,
+     "views": 78533,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -6023,6 +6347,59 @@
      "views": 57522,
      "confidence": "lo",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "billy-idol",
+   "title": "Billy Idol",
+   "canonical": "Billy_Idol",
+   "url": "https://en.wikipedia.org/wiki/Billy_Idol",
+   "type": "Musician",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony inducting Idol",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony inducting Idol",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC",
+     "url": "https://abc.com/news/44b957d3-03f1-4b72-ac3c-de6d45ebd4b0/category/1138628"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/08/rock-roll-hall-of-fame-2026-performers-songs-inductees-abc/"
+    },
+    {
+     "title": "Daily Express US via NewsBreak",
+     "url": "https://www.newsbreak.com/express-u-s--316349130/5057223397539-rock-roll-hall-of-fame-viewers-slam-gwen-stefani-for-ruining-duet-with-billy-idol"
+    },
+    {
+     "title": "Parade via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/music/articles/billy-idol-presents-rock-history-185143701.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "English rock singer. ABC aired his Rock Hall induction on 8th Dec, including a duet with Gwen Stefani."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 36,
+     "views": 47531,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -6877,6 +7254,59 @@
      "views": 70752,
      "confidence": "hi",
      "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "charcot-marie-tooth-disease",
+   "title": "Charcot–Marie–Tooth disease",
+   "canonical": "Charcot–Marie–Tooth_disease",
+   "url": "https://en.wikipedia.org/wiki/Charcot%E2%80%93Marie%E2%80%93Tooth_disease",
+   "type": "Medical condition",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "NBC's 8th Dec broadcast of Alan Jackson's farewell concert drew attention to his condition; this was not a new diagnosis",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "NBC's 8th Dec broadcast of Alan Jackson's farewell concert drew attention to his condition; this was not a new diagnosis",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Swikblog",
+     "url": "https://swikblog.com/alan-jackson-health-condition-retirement/"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/alan-jackson-health-charcot-marie-tooth-5077973/"
+    },
+    {
+     "title": "Men's Journal",
+     "url": "https://mensjournal.com/news/alan-jackson-revealed-his-incurable-disease-years-before-his-final-concert"
+    },
+    {
+     "title": "The Music Universe",
+     "url": "https://themusicuniverse.com/nbc-sets-alan-jackson-the-last-show/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Inherited nerve disorder. Alan Jackson, who has it, had his farewell concert aired by NBC on 8th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 22,
+     "views": 69739,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -7773,6 +8203,55 @@
      "views": 55683,
      "confidence": "hi",
      "anchor": "a35"
+    }
+   ]
+  },
+  {
+   "id": "christian-eriksen",
+   "title": "Christian Eriksen",
+   "canonical": "Christian_Eriksen",
+   "url": "https://en.wikipedia.org/wiki/Christian_Eriksen",
+   "type": "Footballer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "His retirement announcement on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "His retirement announcement on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/denmark-christian-eriksen-announces-retirement-131148658.html"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/9/23/wolfsburg-terminate-christian-eriksens-contract-by-mutual-consent"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Danish midfielder, formerly of Tottenham and Manchester United. He announced his retirement on 9th Dec, aged 34."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 38,
+     "views": 46114,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -9953,14 +10432,6 @@
    ],
    "sources": [
     {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/2026/12/01/mike-love-spent-time-in-malibu-before-death/"
-    },
-    {
-     "title": "LiveNOW from FOX",
-     "url": "https://www.livenowfox.com/news/maceo-parker-dead"
-    },
-    {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/"
     },
@@ -9999,6 +10470,14 @@
     {
      "title": "Dead-People",
      "url": "https://www.dead-people.com/tag/04-december-2026"
+    },
+    {
+     "title": "Associated Press via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frank-miller-creator-sin-city-183845200.html"
+    },
+    {
+     "title": "Associated Press via Breitbart",
+     "url": "https://www.breitbart.com/news/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/"
     }
    ],
    "timeline": [
@@ -10129,6 +10608,10 @@
     {
      "date": "2026-12-05",
      "text": "Views stayed at about the usual level; no specific event was found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were at the usual level; no single death accounts for them"
     }
    ],
    "charted": [
@@ -10367,6 +10850,13 @@
      "date": "2026-12-05",
      "rank": 9,
      "views": 137221,
+     "confidence": "md",
+     "anchor": "a6"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 9,
+     "views": 141150,
      "confidence": "md",
      "anchor": "a6"
     }
@@ -11113,8 +11603,8 @@
    "type": "Film",
    "first_charted": "2026-12-03",
    "cause": {
-    "text": "The Los Angeles world premiere and the first reactions to it",
-    "confidence": "hi"
+    "text": "The review embargo lifting on 9th Dec, on top of interest since the world premiere and first reactions",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -11122,6 +11612,12 @@
      "text": "The Los Angeles world premiere and the first reactions to it",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "The review embargo lifting on 9th Dec, on top of interest since the world premiere and first reactions",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -11144,12 +11640,32 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/movies/articles/afi-top-10-disclosure-day-200000647.html"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/sci_fi/dune/dune-part-three-rotten-tomatoes-score-revealed-as-first-reviews-tease-spectacular-but-flawed-conclusion-a231432"
+    },
+    {
+     "title": "Totally The Bomb",
+     "url": "https://totallythebomb.com/dune-part-three-reviews/"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/09/dune-part-three-rotten-tomatoes-score-reviews/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-rotten-tomatoes-222014624.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-03",
      "text": "Denis Villeneuve's third Dune film, due in December 2026. Mostly glowing first reactions to its 2nd Dec Los Angeles premiere appeared on 3rd Dec."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Full reviews were published"
     }
    ],
    "charted": [
@@ -11158,6 +11674,13 @@
      "rank": 45,
      "views": 47642,
      "confidence": "hi",
+     "anchor": "a41"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 45,
+     "views": 44331,
+     "confidence": "md",
      "anchor": "a41"
     }
    ]
@@ -11372,6 +11895,22 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Second_Day_Advance_Booking_Report"
+    },
+    {
+     "title": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/entertainment/news/shraddha-kapoor-eetha-earns-3-times-more-than-salman-khan-maatrubhumi-despite-fewer-shows-box-office-report-10339328"
+    },
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/eetha-box-office-collection-day-5-shraddha-kapoors-musical-drama-jumps-167-on-tuesday-crosses-rs-40-crore-net-in-india-4247542"
+    },
+    {
+     "title": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-5-shraddha-kapoors-film-collects-7-crore-maintains-lead-over-salman-khan-starrer-maatrubhumi"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_4"
     }
    ],
    "timeline": [
@@ -11382,6 +11921,10 @@
     {
      "date": "2026-12-05",
      "text": "First Saturday of the run, with advance bookings above day one"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Earned about Rs 6 crore net in India, well ahead of Maatrubhumi"
     }
    ],
    "charted": [
@@ -11398,6 +11941,13 @@
      "views": 156287,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 13,
+     "views": 98589,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -11409,8 +11959,8 @@
    "type": "Entrepreneur",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "The stored cause stands: interest linked to the documentary You Can See Everything; no new trigger was found for 5th Dec",
-    "confidence": "lo"
+    "text": "The stored cause stands, interest linked to the documentary You Can See Everything and its awards coverage",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -11484,17 +12034,15 @@
      "text": "The stored cause stands: interest linked to the documentary You Can See Everything; no new trigger was found for 5th Dec",
      "confidence": "lo",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "The stored cause stands, interest linked to the documentary You Can See Everything and its awards coverage",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/elizabeth-holmes-halfway-house-transfer-2027-1821773"
-    },
-    {
-     "title": "Techloy",
-     "url": "https://www.techloy.com/you-can-see-everything-critics-choice-awards/"
-    },
     {
      "title": "TechRadar",
      "url": "https://www.techradar.com/entertainment/how-to-watch/where-to-watch-you-can-see-everything"
@@ -11534,6 +12082,14 @@
     {
      "title": "LiveNOW from Fox",
      "url": "https://www.livenowfox.com/news/trump-signs-63-pardons-commutations-heres-who-got-them"
+    },
+    {
+     "title": "Fast Company",
+     "url": "https://fastcompany.com/91654220/golden-globe-nominations-christopher-nolans-odyssey-lead"
+    },
+    {
+     "title": "Business Today (Malaysia)",
+     "url": "https://www.businesstoday.com.my/2026/12/07/you-can-see-everything-but-can-you/"
     }
    ],
    "timeline": [
@@ -11656,6 +12212,10 @@
     {
      "date": "2026-12-05",
      "text": "Saturday rise to 94,515; no event about Holmes found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were below the usual level as the documentary stayed in awards news"
     }
    ],
    "charted": [
@@ -11882,6 +12442,13 @@
      "views": 94515,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 27,
+     "views": 55190,
+     "confidence": "md",
+     "anchor": "a24"
     }
    ]
   },
@@ -12024,6 +12591,14 @@
     {
      "title": "ABC News (Australia)",
      "url": "https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064"
+    },
+    {
+     "title": "Good Morning America",
+     "url": "https://www.goodmorningamerica.com/culture/story/emma-corrin-jack-lowden-talk-new-pride-prejudice-138583534"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/netflix-pride-prejudice-casting-divides-viewers-1837165"
     }
    ],
    "timeline": [
@@ -12038,6 +12613,10 @@
     {
      "date": "2026-12-05",
      "text": "Debate over her performance continued; views reached a new peak two days after release"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were easing but still far above the usual level"
     }
    ],
    "charted": [
@@ -12061,6 +12640,13 @@
      "views": 84578,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 35,
+     "views": 47950,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -12389,6 +12975,59 @@
      "views": 111517,
      "confidence": "hi",
      "anchor": "a20"
+    }
+   ]
+  },
+  {
+   "id": "frank-miller",
+   "title": "Frank Miller",
+   "canonical": "Frank_Miller",
+   "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+   "type": "Deceased comics creator",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "The 8th Dec announcement of his death on 6th Dec, with tributes and obituaries continuing on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "The 8th Dec announcement of his death on 6th Dec, with tributes and obituaries continuing on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/frank-miller-comic-writer-landmark-batman-daredevil-stories/story?id=138757413"
+    },
+    {
+     "title": "CGMagazine via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frank-miller-legendary-comic-book-171251909.html"
+    },
+    {
+     "title": "Fox 8 Cleveland via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frank-miller-comic-book-legend-174207337.html"
+    },
+    {
+     "title": "downthetubes.net",
+     "url": "https://downthetubes.net/in-memoriam-frank-miller/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Creator of Sin City and The Dark Knight Returns. His death at 69, on 6th Dec, was announced on 8th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 8,
+     "views": 144351,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -13017,6 +13656,59 @@
    ]
   },
   {
+   "id": "godzilla-x-kong-supernova",
+   "title": "Godzilla x Kong: Supernova",
+   "canonical": "Godzilla_x_Kong:_Supernova",
+   "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong:_Supernova",
+   "type": "Film",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "The first teaser trailer released on 8th Dec, with coverage continuing on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "The first teaser trailer released on 8th Dec, with coverage continuing on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GamesRadar+",
+     "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/the-interstellar-godzilla-x-kong-supernova-trailer/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/godzilla-x-kong-supernova-trailer-185252107.html"
+    },
+    {
+     "title": "Space.com",
+     "url": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video"
+    },
+    {
+     "title": "SFF Gazette",
+     "url": "https://sffgazette.com/sci_fi/movies/godzilla-x-kong-supernova-leak-reveals-spacegodzilla-berserker-kong-and-more-a11830"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "MonsterVerse film due on 26th Mar 2027. Its first teaser trailer was released on 8th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 33,
+     "views": 48342,
+     "confidence": "hi",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "golden-state-valkyries",
    "title": "Golden State Valkyries",
    "canonical": "Golden_State_Valkyries",
@@ -13316,14 +14008,6 @@
    ],
    "sources": [
     {
-     "title": "Game Informer",
-     "url": "https://gameinformer.com/2026/11/30/grand-theft-auto-vi-new-update-fixes-visual-bugs-framerate-issues-dynamic-weather"
-    },
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/washington-man-claims-gta-6-character-after-alleged-burglary-1836334"
-    },
-    {
      "title": "Screen Rant",
      "url": "https://screenrant.com/gta-6-new-merch-collection-december-2026/"
     },
@@ -13362,6 +14046,14 @@
     {
      "title": "Global Times",
      "url": "https://www.globaltimes.cn/page/202612/1375599.shtml"
+    },
+    {
+     "title": "Game Rant",
+     "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
+    },
+    {
+     "title": "PlayStation LifeStyle",
+     "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
     }
    ],
    "timeline": [
@@ -13424,6 +14116,10 @@
     {
      "date": "2026-12-05",
      "text": "Views slipped further despite the flag row"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views kept falling; a routine update had been released on 8th Dec"
     }
    ],
    "charted": [
@@ -13531,6 +14227,13 @@
      "views": 56109,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 39,
+     "views": 45796,
+     "confidence": "md",
+     "anchor": "a35"
     }
    ]
   },
@@ -14546,6 +15249,59 @@
    ]
   },
   {
+   "id": "harry-mckirdy",
+   "title": "Harry McKirdy",
+   "canonical": "Harry_McKirdy",
+   "url": "https://en.wikipedia.org/wiki/Harry_McKirdy",
+   "type": "Footballer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "His Undr The Cosh podcast interview released on 7th Dec, whose stories spread through social media and football sites",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "His Undr The Cosh podcast interview released on 7th Dec, whose stories spread through social media and football sites",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Podcast Rex",
+     "url": "https://podcastrex.com/shows/undr-the-cosh/harry-mckirdy-misunderstood-maverick"
+    },
+    {
+     "title": "News and Star via Yahoo Sports",
+     "url": "https://uk.sports.yahoo.com/news/mckirdy-exaggerated-illness-skipped-carlisle-160354223.html"
+    },
+    {
+     "title": "SSBCrack News",
+     "url": "https://news.ssbcrack.com/harry-mckirdy-reveals-lee-johnsons-bizarre-explanation-for-substituting-him-at-celtic-park/"
+    },
+    {
+     "title": "The Scotsman",
+     "url": "https://www.scotsman.com/sport/football/hibs/ex-hibs-man-pokes-fun-at-previous-easter-road-controversy-after-shock-retirement-football-owes-you-nothing-9266386"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "English footballer who retired in October. A podcast interview released on 7th Dec drew coverage of his dressing-room stories."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 29,
+     "views": 54027,
+     "confidence": "hi",
+     "anchor": "a25"
+    }
+   ]
+  },
+  {
    "id": "harry-shum-jr",
    "title": "Harry Shum Jr.",
    "canonical": "Harry_Shum_Jr.",
@@ -15190,6 +15946,55 @@
    ]
   },
   {
+   "id": "i-robot-film",
+   "title": "I, Robot (film)",
+   "canonical": "I,_Robot_(film)",
+   "url": "https://en.wikipedia.org/wiki/I,_Robot_(film)",
+   "type": "Film",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Unknown; no event was found for a rise that built from 6th Dec",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Unknown; no event was found for a rise that built from 6th Dec",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JustWatch",
+     "url": "https://www.justwatch.com/us/movie/i-robot"
+    },
+    {
+     "title": "World of Reel",
+     "url": "https://www.worldofreel.com/blog/2026/11/27/hancock-2-is-moving-forward-peter-berg-says-will-smith-sent-him-an-incredibly-funny-script-hed-return-to-direct"
+    },
+    {
+     "title": "Movie Insider",
+     "url": "https://www.movieinsider.com/m234/i-robot"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "2004 science fiction film starring Will Smith, set in 2035. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 44,
+     "views": 44672,
+     "confidence": "lo",
+     "anchor": "a40"
+    }
+   ]
+  },
+  {
    "id": "ian-mckellen",
    "title": "Ian McKellen",
    "canonical": "Ian_McKellen",
@@ -15715,6 +16520,55 @@
      "date": "2026-11-02",
      "rank": 17,
      "views": 128845,
+     "confidence": "hi",
+     "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "jack-clayton-cricketer",
+   "title": "Jack Clayton (cricketer)",
+   "canonical": "Jack_Clayton_(cricketer)",
+   "url": "https://en.wikipedia.org/wiki/Jack_Clayton_(cricketer)",
+   "type": "Cricketer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "An unbeaten 109 on Test debut for Australia against New Zealand in Perth on 9th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "An unbeaten 109 on Test debut for Australia against New Zealand in Perth on 9th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/sports/cricket/australia-vs-new-zealand-1st-test-2026-jack-clayton-century-record"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-10/australia-vs-newzealand-first-test-jack-clayton-explainer/107482528"
+    },
+    {
+     "title": "cricket.com.au",
+     "url": "https://www.cricket.com.au/players/CA:2445/jack-clayton"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Australian batter from Queensland. On his Test debut against New Zealand in Perth on 9th Dec, he made 109 not out."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 17,
+     "views": 84157,
      "confidence": "hi",
      "anchor": "a14"
     }
@@ -16373,12 +17227,32 @@
     {
      "title": "Wake Forest Athletics",
      "url": "https://godeacs.com/news/2026/12/3/football-jake-dickert-named-walter-camp-coach-of-the-year-finalist"
+    },
+    {
+     "title": "JOX FM",
+     "url": "https://www.joxfm.com/2026/12/08/reports-michigan-meets-with-wake-forest-coach-jake-dickert/"
+    },
+    {
+     "title": "MLive via Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-reportedly-speaks-wake-forest-215452321.html"
+    },
+    {
+     "title": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25543428-new-michigan-hc-rumors-update-jake-dickert-interest-after-wake-forest-clinches-cfp-bye"
+    },
+    {
+     "title": "Larry Brown Sports via Yardbarker",
+     "url": "https://www.yardbarker.com/college_football/articles/details_emerge_from_jake_dickerts_meeting_with_wake_forest_amid_michigan_rumors/s1_127_44689469"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-05",
      "text": "Head coach of Wake Forest. His team beat Miami 34-31 in the ACC Championship Game on 5th Dec."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Reports linked him with the Michigan head coaching job"
     }
    ],
    "charted": [
@@ -16388,6 +17262,13 @@
      "views": 68304,
      "confidence": "hi",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 46,
+     "views": 43229,
+     "confidence": "hi",
+     "anchor": "a42"
     }
    ]
   },
@@ -16626,6 +17507,55 @@
      "views": 99527,
      "confidence": "md",
      "anchor": "a17"
+    }
+   ]
+  },
+  {
+   "id": "james-rothschild",
+   "title": "James Rothschild",
+   "canonical": "James_Rothschild",
+   "url": "https://en.wikipedia.org/wiki/James_Rothschild",
+   "type": "Financier",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Spillover from the row over his wife's anecdote",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Spillover from the row over his wife's anecdote",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BuzzFeed",
+     "url": "https://www.buzzfeed.com/ellendurney/nicky-hilton-rothschild-slammed-nanny-lobster-salad-story"
+    },
+    {
+     "title": "The Tab",
+     "url": "https://thetab.com/realityshrine/2026/12/09/as-nicky-hiltons-lobster-salad-story-goes-viral-meet-her-husband-james-rothschild/"
+    },
+    {
+     "title": "E! News via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hiltons-husband-meet-billionaire-184452778.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "British financier married to Nicky Hilton. Outlets profiled him on 9th Dec amid the backlash over her nanny story."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 42,
+     "views": 44982,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -17111,7 +18041,7 @@
    "type": "Businessman",
    "first_charted": "2026-11-03",
    "cause": {
-    "text": "Remarks at a Semafor event reported on 17th and 18th Nov remain the stored cause; no new event for 1st Dec, so this looks like background interest with that story still circulating",
+    "text": "Revised to coverage of Blue Origin's 7th Dec funding round and the homelessness grants, on top of the background interest stored since the November remarks",
     "confidence": "lo"
    },
    "cause_history": [
@@ -17132,25 +18062,15 @@
      "text": "Remarks at a Semafor event reported on 17th and 18th Nov remain the stored cause; no new event for 1st Dec, so this looks like background interest with that story still circulating",
      "confidence": "lo",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Revised to coverage of Blue Origin's 7th Dec funding round and the homelessness grants, on top of the background interest stored since the November remarks",
+     "confidence": "lo",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/jeff-bezos-defends-trump-ties-democratic-oversight-1833466"
-    },
-    {
-     "title": "Fortune",
-     "url": "https://fortune.com/2026/11/22/jeff-bezos-amazon-stock-donations-200-million-school-earth-fund/"
-    },
-    {
-     "title": "GeekWire",
-     "url": "https://www.geekwire.com/2026/amazon-blue-origin-what-jeff-bezos-said-when-asked-about-following-musks-merger-playbook/"
-    },
-    {
-     "title": "The Frontier",
-     "url": "https://wearethefrontier.org/world/us/2026/11/30/bezos-chatbots-fall-short-engineering-prometheus"
-    },
     {
      "title": "HotNews.ro",
      "url": "https://hotnews.ro/jeff-bezos-explica-de-ce-ai-ul-actual-nu-poate-construi-obiecte-fizice-exemplul-celor-1-000-de-carti-2419887"
@@ -17182,6 +18102,22 @@
     {
      "title": "Yahoo",
      "url": "https://www.yahoo.com/news/us/articles/jeff-bezos-lauren-sanchez-face-175836013.html"
+    },
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+    },
+    {
+     "title": "TheStreet",
+     "url": "https://www.thestreet.com/investing/bezos-blue-origin-series-a-amazon-nvidia-openai"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/"
+    },
+    {
+     "title": "Billionaires.Africa",
+     "url": "https://www.billionaires.africa/2026/12/07/american-billionaire-jeff-bezoss-amazon-stake-loses-25-9-billion-since-his-august-sale/"
     }
    ],
    "timeline": [
@@ -17236,6 +18172,10 @@
     {
      "date": "2026-12-04",
      "text": "Homelessness grants from the Bezos Day 1 Families Fund were reported; no major new story was found."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Coverage followed up the Blue Origin funding round of 7th Dec"
     }
    ],
    "charted": [
@@ -17329,6 +18269,13 @@
      "views": 75208,
      "confidence": "lo",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 15,
+     "views": 91287,
+     "confidence": "lo",
+     "anchor": "a12"
     }
    ]
   },
@@ -20219,6 +21166,55 @@
    ]
   },
   {
+   "id": "killing-of-jacky-jie-cai-liang",
+   "title": "Killing of Jacky Jie Cai Liang",
+   "canonical": "Killing_of_Jacky_Jie_Cai_Liang",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+   "type": "Homicide case",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Heavy continuing coverage of the 25th Nov subway beating and Liang's death on 4th Dec, the murder charges of 7th Dec, political reaction and the mayor's 9th Dec meeting",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Heavy continuing coverage of the 25th Nov subway beating and Liang's death on 4th Dec, the murder charges of 7th Dec, political reaction and the mayor's 9th Dec meeting",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TIME",
+     "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+    },
+    {
+     "title": "ABC7 New York",
+     "url": "https://abc7ny.com/post/jacky-liang-killing-2-teens-due-court-mamdani-meets-aapi-leaders/20140944/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Fatal beating of a Brooklyn chef on the New York subway. Mayor Mamdani met Asian American leaders on 9th Dec amid criticism of his response."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 5,
+     "views": 229483,
+     "confidence": "hi",
+     "anchor": "a2"
+    }
+   ]
+  },
+  {
    "id": "kim-jong-un",
    "title": "Kim Jong Un",
    "canonical": "Kim_Jong_Un",
@@ -21723,14 +22719,6 @@
    ],
    "sources": [
     {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_16"
-    },
-    {
-     "title": "Business Today",
-     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-crosses-rs1000-crore-in-india-overtakes-dhurandhar-2-and-baahubali-2-570116-2026-11-29"
-    },
-    {
      "title": "Koimoi",
      "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal/"
     },
@@ -21769,6 +22757,14 @@
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/ramayana-crosses-rs-19-billion-worldwide-second-film-after-dangal-to-hit-the-milestone-1.500773915"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal"
     }
    ],
    "timeline": [
@@ -21835,6 +22831,10 @@
     {
      "date": "2026-12-05",
      "text": "No ranking change or new event was found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were below the usual level with no new ranking change"
     }
    ],
    "charted": [
@@ -21949,6 +22949,13 @@
      "views": 94881,
      "confidence": "lo",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 20,
+     "views": 74492,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -22547,6 +23554,59 @@
    ]
   },
   {
+   "id": "luther-vandross",
+   "title": "Luther Vandross",
+   "canonical": "Luther_Vandross",
+   "url": "https://en.wikipedia.org/wiki/Luther_Vandross",
+   "type": "Deceased singer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony inducting him",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony inducting him",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Music Universe",
+     "url": "https://themusicuniverse.com/rock-roll-hall-of-fame-celebrates-the-2026-inductee-class-at-41st-annual-induction-ceremony/"
+    },
+    {
+     "title": "uDiscover Music",
+     "url": "https://www.udiscovermusic.com/news/2026-rock-hall-induction-ceremony-airs-tonight/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-performed-rock-and-roll-hall-of-fame-2026-ceremony-performers-presenters"
+    },
+    {
+     "title": "TheGrio",
+     "url": "https://thegrio.com/2026/12/04/sza-helps-usher-in-a-new-era-at-alvin-ailey-with-a-tribute-to-luther-vandross/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Late American R&B singer. ABC aired the Rock Hall ceremony that inducted him on 8th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 41,
+     "views": 45704,
+     "confidence": "hi",
+     "anchor": "a37"
+    }
+   ]
+  },
+  {
    "id": "m-ori-people",
    "title": "Māori people",
    "canonical": "Māori_people",
@@ -22603,10 +23663,6 @@
    ],
    "sources": [
     {
-     "title": "Outlook India",
-     "url": "https://www.outlookindia.com/art-entertainment/movie-review/maatrubhumi-review-salman-khans-war-drama-loses-its-way-in-a-battle-for-peace"
-    },
-    {
      "title": "The Week",
      "url": "https://www.theweek.in/review/movies/2026/12/04/maatrubhumi-salman-khan-movie-review.html"
     },
@@ -22637,6 +23693,22 @@
     {
      "title": "Koimoi",
      "url": "https://www.koimoi.com/box-office/maatrubhumi-box-office-day-1-early-trends-escapes-becoming-salman-khans-lowest-opening-in-10-years-antim-stays-true-to-its-name/"
+    },
+    {
+     "title": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-salman-khan-films-plea-against-direction-to-remove-maatrubhumi-film-song-561437"
+    },
+    {
+     "title": "Siasat",
+     "url": "https://www.siasat.com/apoorva-lakhia-opens-up-on-maatrubhumi-hurdles-amid-sc-blow-3595510/"
+    },
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/eetha-box-office-collection-day-5-shraddha-kapoors-musical-drama-jumps-167-on-tuesday-crosses-rs-40-crore-net-in-india-4247542"
+    },
+    {
+     "title": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/entertainment/news/shraddha-kapoor-eetha-earns-3-times-more-than-salman-khan-maatrubhumi-despite-fewer-shows-box-office-report-10339328"
     }
    ],
    "timeline": [
@@ -22647,6 +23719,10 @@
     {
      "date": "2026-12-05",
      "text": "First weekend day, with the High Court song order and the makers' Supreme Court appeal in the news"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Earned about Rs 1.75 crore net in India as weak collections continued"
     }
    ],
    "charted": [
@@ -22663,6 +23739,13 @@
      "views": 218221,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 14,
+     "views": 95703,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -23502,18 +24585,6 @@
    ],
    "sources": [
     {
-     "title": "AOL UK",
-     "url": "https://www.aol.co.uk/articles/blew-doors-off-life-royal-085940000.html"
-    },
-    {
-     "title": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/steve-martin-pays-tribute-dirty-223150048.html"
-    },
-    {
-     "title": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/bwwtv/article/TCM-to-Honor-Michael-Caine-with-Six-Film-Tribute-Including-THE-IPCRESS-FILE-and-THE-ITALIAN-JOB-20261203"
-    },
-    {
      "title": "Aleteia",
      "url": "https://aleteia.org/2026/12/03/michael-caine-a-resonating-voice/"
     },
@@ -23548,6 +24619,18 @@
     {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/michael-caine-funeral-memorial-what-happens-next-where-to-watch"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-07/banksy-pays-tribute-to-sir-michael-caine-with-artwork-on-london-wall"
+    },
+    {
+     "title": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/07/a-mouth-a-nose-two-cameras---banksy-unveils-tribute-to-actor-michael-caine"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://ibtimes.co.uk/sir-michael-caine-dies-aged-93-family-says-1836072"
     }
    ],
    "timeline": [
@@ -23570,6 +24653,10 @@
     {
      "date": "2026-12-05",
      "text": "Views fell further from the peak; no new development was found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views kept falling; Banksy's 7th Dec tribute was the latest notable event"
     }
    ],
    "charted": [
@@ -23607,6 +24694,13 @@
      "views": 153230,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 32,
+     "views": 51501,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -24603,6 +25697,59 @@
      "views": 145546,
      "confidence": "md",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "nicky-hilton",
+   "title": "Nicky Hilton",
+   "canonical": "Nicky_Hilton",
+   "url": "https://en.wikipedia.org/wiki/Nicky_Hilton",
+   "type": "Fashion designer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Viral backlash over her podcast story about a nanny's lobster salad order and her defence of it",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Viral backlash over her podcast story about a nanny's lobster salad order and her defence of it",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BuzzFeed",
+     "url": "https://www.buzzfeed.com/ellendurney/nicky-hilton-rothschild-slammed-nanny-lobster-salad-story"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/nicky-hilton-lobster-salad-nanny-allegation-1837595"
+    },
+    {
+     "title": "E! News via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hiltons-husband-meet-billionaire-184452778.html"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/10/nicky-hilton-apologizes-amid-backlash-over-ex-nannys-lobster-salad-order-the-anecdote-i-shared-was-insensitive/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Designer and sister of Paris Hilton. Backlash over her podcast story about a nanny's lobster salad order spread on 9th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 21,
+     "views": 73659,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -26222,6 +27369,22 @@
     {
      "title": "My Radio Link",
      "url": "https://www.myradiolink.com/2026/11/16/phil-collins-honored-at-rock-roll-hall-of-fame-with-emotional-speech-and-star-studded-tribute/"
+    },
+    {
+     "title": "ABC",
+     "url": "https://abc.com/news/44b957d3-03f1-4b72-ac3c-de6d45ebd4b0/category/1138628"
+    },
+    {
+     "title": "Ultimate Classic Rock",
+     "url": "https://ultimateclassicrock.com/2026-rock-and-roll-hall-of-fame-broadcast/"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/08/rock-roll-hall-of-fame-2026-performers-songs-inductees-abc/"
+    },
+    {
+     "title": "Good Morning America",
+     "url": "https://www.goodmorningamerica.com/culture/story/phil-collins-opens-health-struggles-death-experience-138707635"
     }
    ],
    "timeline": [
@@ -26232,6 +27395,10 @@
     {
      "date": "2026-11-16",
      "text": "English drummer and singer. He was inducted into the Rock and Roll Hall of Fame on 14th Nov and spoke about performing again."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "ABC's broadcast of the induction ceremony ran in the early hours UTC"
     }
    ],
    "charted": [
@@ -26248,6 +27415,13 @@
      "views": 64816,
      "confidence": "hi",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 16,
+     "views": 84529,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -26734,6 +27908,47 @@
    ]
   },
   {
+   "id": "primitive-accumulation",
+   "title": "Primitive accumulation",
+   "canonical": "Primitive_accumulation",
+   "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+   "type": "Economic concept",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Unknown; no trigger was found for the surge that began on 8th Dec, and automated traffic is possible but unconfirmed",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Unknown; no trigger was found for the surge that began on 8th Dec, and automated traffic is possible but unconfirmed",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "World Socialist Web Site",
+     "url": "https://www.wsws.org/en/articles/2026/12/09/atla-d09.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Marxist term for the process that set up the conditions for capitalism. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 11,
+     "views": 105195,
+     "confidence": "lo",
+     "anchor": "a8"
+    }
+   ]
+  },
+  {
    "id": "privacy-policy",
    "title": "privacy_policy",
    "canonical": "privacy_policy",
@@ -26917,18 +28132,6 @@
    ],
    "sources": [
     {
-     "title": "Business Today",
-     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-27-ranbir-kapoor-yash-starrer-nears-rs1900-crore-worldwide-570656-2026-12-02"
-    },
-    {
-     "title": "Business Today",
-     "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
-    },
-    {
-     "title": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/bollywood/ramayana-enters-oscars-2027-best-visual-effects-top-20-alongside-dune-3-avengers-doomsday-1.500760462"
-    },
-    {
      "title": "India.com",
      "url": "https://www.india.com/entertainment/bollywood/ramayana-box-office-collection-day-29-film-sees-slowdown-as-salman-khan-shraddha-kapoors-films-arrive-in-theatres-8550286/"
     },
@@ -26963,6 +28166,18 @@
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/ramayana-crosses-rs-19-billion-worldwide-second-film-after-dangal-to-hit-the-milestone-1.500773915"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/entertainment/when-will-ramayana-release-in-china-embassy-in-india-offers-a-hint"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/Ramayana_Part_1_2026_Box_Office_Collection_Day_Wise_Worldwide"
     }
    ],
    "timeline": [
@@ -26985,6 +28200,10 @@
     {
      "date": "2026-12-05",
      "text": "First Saturday after day 30 and a new peak; China release plans and the near-record gross stayed in the news"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "The worldwide gross stood at about Rs 1,924 crore, with China release talk continuing"
     }
    ],
    "charted": [
@@ -27022,6 +28241,13 @@
      "views": 145213,
      "confidence": "md",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 10,
+     "views": 110644,
+     "confidence": "md",
+     "anchor": "a7"
     }
    ]
   },
@@ -27729,6 +28955,59 @@
    ]
   },
   {
+   "id": "rick-rubin",
+   "title": "Rick Rubin",
+   "canonical": "Rick_Rubin",
+   "url": "https://en.wikipedia.org/wiki/Rick_Rubin",
+   "type": "Record producer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony, where he received the Musical Excellence Award",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony, where he received the Musical Excellence Award",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "uDiscover Music",
+     "url": "https://www.udiscovermusic.com/news/2026-rock-hall-induction-ceremony-airs-tonight/"
+    },
+    {
+     "title": "Billboard via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/music/articles/red-hot-chili-peppers-chad-152529235.html"
+    },
+    {
+     "title": "No Treble",
+     "url": "https://www.notreble.com/buzz/2026/12/09/red-hot-chili-peppers-give-it-away-in-rick-rubin-disguises-at-the-rock-hall/"
+    },
+    {
+     "title": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/rick-rubin-rock-hall-speech-you-cant-kill-rock-and-roll"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "American record producer. ABC aired the Rock Hall ceremony honouring him on 8th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 43,
+     "views": 44968,
+     "confidence": "hi",
+     "anchor": "a39"
+    }
+   ]
+  },
+  {
    "id": "ricky-hatton",
    "title": "Ricky Hatton",
    "canonical": "Ricky_Hatton",
@@ -28414,6 +29693,55 @@
    ]
   },
   {
+   "id": "ruby-franke",
+   "title": "Ruby Franke",
+   "canonical": "Ruby_Franke",
+   "url": "https://en.wikipedia.org/wiki/Ruby_Franke",
+   "type": "Former YouTuber",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Coverage of her first parole hearing on 7th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Coverage of her first parole hearing on 7th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/ruby-franke-utah-parole-board-hearing/"
+    },
+    {
+     "title": "East Idaho News",
+     "url": "https://www.eastidahonews.com/2026/12/ruby-franke-says-she-treated-her-children-worse-than-war-prisoners/"
+    },
+    {
+     "title": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/ruby-franke-admitted-she-treated-194800889.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Family vlogger imprisoned for child abuse. At her first parole hearing on 7th Dec she said she had treated her children like prisoners."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 37,
+     "views": 47437,
+     "confidence": "hi",
+     "anchor": "a33"
+    }
+   ]
+  },
+  {
    "id": "russell-brand",
    "title": "Russell Brand",
    "canonical": "Russell_Brand",
@@ -28658,6 +29986,59 @@
      "views": 57818,
      "confidence": "md",
      "anchor": "a36"
+    }
+   ]
+  },
+  {
+   "id": "sade-singer",
+   "title": "Sade (singer)",
+   "canonical": "Sade_(singer)",
+   "url": "https://en.wikipedia.org/wiki/Sade_(singer)",
+   "type": "Singer",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony inducting the band Sade",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "ABC's 8th Dec broadcast of the Rock Hall ceremony inducting the band Sade",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC",
+     "url": "https://abc.com/news/44b957d3-03f1-4b72-ac3c-de6d45ebd4b0/category/1138628"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/music/a/bernadette-giacomazzo/andra-day-honors-sade"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/08/rock-roll-hall-of-fame-2026-performers-songs-inductees-abc/"
+    },
+    {
+     "title": "People via AOL",
+     "url": "https://www.aol.com/articles/why-did-iron-maiden-oasis-003200000.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "British singer who fronts the band Sade. ABC aired the band's Rock Hall induction on 8th Dec; the members did not attend."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 26,
+     "views": 67313,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -30091,6 +31472,59 @@
      "views": 62714,
      "confidence": "lo",
      "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "sonic-the-hedgehog-4-film",
+   "title": "Sonic the Hedgehog 4 (film)",
+   "canonical": "Sonic_the_Hedgehog_4_(film)",
+   "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_4_(film)",
+   "type": "Film",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Release of the first full trailer on 9th Dec, announced with a teaser on 8th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Release of the first full trailer on 9th Dec, announced with a teaser on 8th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/sonic-4-movie-trailer-is-here-introducing-a-time-travelling-amy-rose"
+    },
+    {
+     "title": "CGMagazine",
+     "url": "https://www.cgmagonline.com/news/sonic-the-hedgehog-4-trailer"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2240391-lee-majdoub-agent-stone-sonic-4-interview-teaser"
+    },
+    {
+     "title": "Final Weapon",
+     "url": "https://finalweapon.net/2026/12/08/sonic-the-hedgehog-4-movie-trailer-release-date/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Video game film due on 19th Mar 2027. Its first full trailer came out on 9th Dec, introducing Amy Rose."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 18,
+     "views": 80896,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -31788,6 +33222,51 @@
      "views": 88011,
      "confidence": "lo",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "tamilrockers",
+   "title": "TamilRockers",
+   "canonical": "TamilRockers",
+   "url": "https://en.wikipedia.org/wiki/TamilRockers",
+   "type": "Piracy website",
+   "first_charted": "2026-12-09",
+   "cause": {
+    "text": "Unknown; no event was found, and a one-day jump with no news or edits may point to automated traffic, which is unconfirmed",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-09",
+     "text": "Unknown; no event was found, and a one-day jump with no news or edits may point to automated traffic, which is unconfirmed",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Shifter",
+     "url": "https://shifter.io/blog/tamilblasters-proxy"
+    },
+    {
+     "title": "Esquire India",
+     "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/south-indian-ott-releases-december-2026-scene-summer-holidays-srimathi-and-more-on-netflix-sonyliv-and-sun-nxt"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "India-based film piracy network, listed as closed. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-09",
+     "rank": 23,
+     "views": 68866,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -35519,10 +36998,6 @@
    ],
    "sources": [
     {
-     "title": "SCL",
-     "url": "https://www.scl.org/european-commission-preliminarily-finds-pornhub-stripchat-xnxx-and-xvideos-in-breach-of-dsa/"
-    },
-    {
      "title": "ABTDomain weekly report",
      "url": "https://abtdomain.com/periodic-reports/2026-11/domain-intelligence-weekly-2026-11-11/"
     },
@@ -35565,6 +37040,10 @@
     {
      "title": "Ofcom",
      "url": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-programme-to-protect-children-from-encountering-pornographic-content-through-the-use-of-age-assurance"
+    },
+    {
+     "title": "Domain Incite",
+     "url": "https://domainincite.com/30552-godaddys-xxx-contract-renewed"
     }
    ],
    "timeline": [
@@ -35687,6 +37166,10 @@
     {
      "date": "2026-12-05",
      "text": "Views fell to 0.6 times baseline; no trigger found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were 1.2 times baseline; no trigger was found"
     }
    ],
    "charted": [
@@ -35899,6 +37382,13 @@
      "views": 94576,
      "confidence": "lo",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 6,
+     "views": 169217,
+     "confidence": "lo",
+     "anchor": "a3"
     }
    ]
   },
@@ -36200,6 +37690,18 @@
     {
      "title": "ABTdomain",
      "url": "https://abtdomain.com/newly-registered-domains/2026-11/2026-11-08-all-tlds/"
+    },
+    {
+     "title": "WhoisFreaks",
+     "url": "https://whoisfreaks.com/resources/domain-analytic/monthly-insights-radar-newly-registered-domain-analytics-for-november-2026"
+    },
+    {
+     "title": "Instant Domain Search",
+     "url": "https://instantdomainsearch.com/trends/december-2026"
+    },
+    {
+     "title": "XYZ Registry",
+     "url": "https://gen.xyz/blog/anti-abuse-quarterly-2026-q3"
     }
    ],
    "timeline": [
@@ -36226,6 +37728,10 @@
     {
      "date": "2026-11-09",
      "text": "101,534 views, 56% below the 8th Nov level after a plateau of about 210,000 to 256,000 from 4th to 8th Nov"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Returned to the list after a rise from 5th Dec; no trigger was found"
     }
    ],
    "charted": [
@@ -36270,6 +37776,13 @@
      "views": 101534,
      "confidence": "lo",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 30,
+     "views": 53351,
+     "confidence": "lo",
+     "anchor": "a26"
     }
    ]
   },
@@ -36472,8 +37985,8 @@
    "type": "Documentary",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "The stored cause stands: continued interest after the cinema run, awards and the 24th Nov digital release; no 5th Dec trigger was found",
-    "confidence": "lo"
+    "text": "Continued interest after the cinema run, awards and the 24th Nov digital release",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -36511,21 +38024,15 @@
      "text": "The stored cause stands: continued interest after the cinema run, awards and the 24th Nov digital release; no 5th Dec trigger was found",
      "confidence": "lo",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Continued interest after the cinema run, awards and the 24th Nov digital release",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "World of Reel",
-     "url": "https://www.worldofreel.com/blog/2026/11/19/you-can-see-everything-hits-digital-november-24"
-    },
-    {
-     "title": "Rotten Tomatoes",
-     "url": "https://editorial.rottentomatoes.com/article/new-york-film-critics-circle-winners-2026/"
-    },
-    {
-     "title": "World of Reel",
-     "url": "https://www.worldofreel.com/blog/2026/12/1/new-york-film-critics-circle-2026-winners-updating-live-james-gray-wins-best-director-for-paper-tiger"
-    },
     {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/industry-news/awards/gotham-awards-2026-complete-list-of-winners/"
@@ -36561,6 +38068,18 @@
     {
      "title": "Show Biz Junkies",
      "url": "https://www.showbizjunkies.com/movies/critics-choice-documentary-awards-2026-winners/"
+    },
+    {
+     "title": "NPR via WUNC",
+     "url": "https://www.wunc.org/2026-12-07/2027-golden-globe-nominations-the-full-list"
+    },
+    {
+     "title": "Fast Company",
+     "url": "https://fastcompany.com/91654220/golden-globe-nominations-christopher-nolans-odyssey-lead"
+    },
+    {
+     "title": "Film Daily",
+     "url": "https://filmdaily.co/news/palm-springs-honors-you-can-see-everything-with-visionary-award/"
     }
    ],
    "timeline": [
@@ -36643,6 +38162,10 @@
     {
      "date": "2026-12-05",
      "text": "Saturday rise to 1.2 times baseline; no new event was found"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Views were below the usual level during awards season, including the 7th Dec nomination"
     }
    ],
    "charted": [
@@ -36806,6 +38329,13 @@
      "views": 83359,
      "confidence": "lo",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-09",
+     "rank": 34,
+     "views": 48272,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },

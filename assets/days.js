@@ -1,4 +1,5 @@
 window.DAYS = [
+  { d: '2026-12-09', label: 'Wed 9th Dec 2026' },
   { d: '2026-12-05', label: 'Sat 5th Dec 2026' },
   { d: '2026-12-04', label: 'Fri 4th Dec 2026' },
   { d: '2026-12-03', label: 'Thu 3rd Dec 2026' },
