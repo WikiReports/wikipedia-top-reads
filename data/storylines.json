@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -102,7 +102,8 @@
    "summary": "The 27th Oct 2026 Israeli parliamentary election and challenger Gadi Eisenkot.",
    "members": [
     "2026-israeli-legislative-election",
-    "gadi-eisenkot"
+    "gadi-eisenkot",
+    "prime-minister-of-israel"
    ]
   },
   {
@@ -633,6 +634,33 @@
    "members": [
     "nicky-hilton",
     "james-rothschild"
+   ]
+  },
+  {
+   "id": "eamonn-holmes-death",
+   "title": "Death of Eamonn Holmes",
+   "summary": "The 10th Dec announcement of Eamonn Holmes's death and readers looking up his co-presenter and estranged wife, Ruth Langsford.",
+   "members": [
+    "eamonn-holmes",
+    "ruth-langsford"
+   ]
+  },
+  {
+   "id": "fury-joshua-2026",
+   "title": "Fury v Joshua",
+   "summary": "Fight-week build-up to Tyson Fury against Anthony Joshua, with the weigh-in on 10th Dec.",
+   "members": [
+    "tyson-fury",
+    "anthony-joshua"
+   ]
+  },
+  {
+   "id": "spaceballs-sequel-2026",
+   "title": "Spaceballs sequel teaser",
+   "summary": "The 9th Dec teaser for Spaceballs: The New One, with Mel Brooks returning as Yogurt.",
+   "members": [
+    "spaceballs-the-new-one",
+    "mel-brooks"
    ]
   }
  ],
@@ -1276,18 +1304,6 @@
    ],
    "sources": [
     {
-     "title": "i24NEWS final results page",
-     "url": "https://www.i24news.tv/en/news/israel-election-s-2026/final-results"
-    },
-    {
-     "title": "OPB/NPR",
-     "url": "https://www.opb.org/article/2026/10/31/what-are-the-next-steps-after-israel-election-ends-in-deadlock/"
-    },
-    {
-     "title": "Kaieteur News",
-     "url": "https://kaieteurnewsonline.com/2026/10/31/israeli-opposition-parties-explore-coalition-as-no-party-secures-61-seats-for-parliamentary-majority/"
-    },
-    {
      "title": "Fox News",
      "url": "https://www.foxnews.com/world/netanyahus-bloc-falls-short-longtime-allies-reportedly-weigh-move-could-end-his-rule"
     },
@@ -1322,6 +1338,18 @@
     {
      "title": "Organiser",
      "url": "https://organiser.org/2026/11/02/423273/international/israel-election-2026-president-herzog-presses-rival-blocs-to-unite-as-arab-parties-become-key-to-govt-formation-talks/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+     "title": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
     }
    ],
    "timeline": [
@@ -1356,6 +1384,10 @@
     {
      "date": "2026-11-03",
      "text": "60,786 views, 15% below 2nd Nov; a falling tail."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "The Knesset approved Eisenkot's government 58-50."
     }
    ],
    "charted": [
@@ -1414,6 +1446,13 @@
      "views": 60786,
      "confidence": "hi",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 43,
+     "views": 47013,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -3618,12 +3657,32 @@
     {
      "title": "Democracy Now!",
      "url": "https://www.democracynow.org/2026/12/9/aoc_senate_run"
+    },
+    {
+     "title": "Yahoo News (NJ.com)",
+     "url": "https://www.yahoo.com/news/politics/articles/aoc-potential-future-gop-colleague-222054701.html"
+    },
+    {
+     "title": "Newsweek",
+     "url": "https://newsweek.com/list-democrats-endorse-aoc-senate-alexandria-ocasio-cortez-12806987"
+    },
+    {
+     "title": "Reuters via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/trump-praises-ocasio-cortez-rise-161652567.html"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/trump-praises-aoc-2028-senate-bid-1838067"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-09",
      "text": "New York Democratic congresswoman. She declared a 2028 Senate run on 8th Dec; her campaign reported $2 million raised in a day."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "President Trump praised her and predicted she would likely become a senator."
     }
    ],
    "charted": [
@@ -3633,6 +3692,13 @@
      "views": 161742,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 30,
+     "views": 61411,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -4469,6 +4535,10 @@
     {
      "date": "2026-12-09",
      "text": "A modest 28-day high with no news trigger found"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "No new event was found; readership stayed modestly above usual."
     }
    ],
    "charted": [
@@ -4485,6 +4555,13 @@
      "views": 51869,
      "confidence": "lo",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 42,
+     "views": 47192,
+     "confidence": "lo",
+     "anchor": "a38"
     }
    ]
   },
@@ -4816,6 +4893,10 @@
     {
      "date": "2026-12-09",
      "text": "Views were slightly below the usual level; no trigger was found"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "No event was found; traffic stayed near its usual high level."
     }
    ],
    "charted": [
@@ -5007,6 +5088,13 @@
      "views": 67781,
      "confidence": "lo",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 23,
+     "views": 69336,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -5067,6 +5155,55 @@
      "views": 105784,
      "confidence": "hi",
      "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "anthony-joshua",
+   "title": "Anthony Joshua",
+   "canonical": "Anthony_Joshua",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+   "type": "Boxer",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Fight-week build-up to Fury v Joshua, with the weigh-in on 10th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Fight-week build-up to Fury v Joshua, with the weigh-in on 10th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/8/fury-vs-joshua-boxers-heat-up-fight-talk-before-historic-cardiff-bout"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/sports/2026/12/09/fury-and-joshua-trade-barbs-after-prank-interrupts-press-conference-ring-walk-settled-by-coin-toss/"
+    },
+    {
+     "title": "BBC Sport via Yahoo",
+     "url": "https://sports.yahoo.com/boxing/articles/fired-fury-refuses-shake-joshuas-183807479.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "British former world heavyweight champion. Tyson Fury refused his handshake at the 10th Dec weigh-in for their Cardiff fight."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 28,
+     "views": 61975,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -5450,22 +5587,6 @@
    ],
    "sources": [
     {
-     "title": "SlashFilm",
-     "url": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/"
-    },
-    {
-     "title": "Cosmic Book News",
-     "url": "https://cosmicbook.news/doomsday-ccxp-footage"
-    },
-    {
-     "title": "The Disney Scoop",
-     "url": "https://thedisneyscoop.com/robert-downey-jr-surprise-appearance-ccxp-avengers-doomsday-panel-video"
-    },
-    {
-     "title": "MickeyBlog",
-     "url": "https://mickeyblog.com/2026/12/03/marvel-drops-new-avengers-doomsday-footage-at-ccxp-in-brazil"
-    },
-    {
      "title": "Fiction Horizon",
      "url": "https://fictionhorizon.com/?p=402224"
     },
@@ -5496,6 +5617,22 @@
     {
      "title": "The Irish News",
      "url": "https://www.irishnews.com/entertainment/florence-pugh-and-pedro-pascal-lead-stars-at-avengers-doomsday-fan-event-EG2BYL33MBOJRKXL6UK342YBTE/"
+    },
+    {
+     "title": "The Irish News",
+     "url": "https://www.irishnews.com/entertainment/avengers-doomsday-directors-urge-fans-not-to-spoil-film-keep-the-secrets-32SCSWKZAZLPVP7L5XKGQIRXAQ/"
+    },
+    {
+     "title": "ScreenRant",
+     "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/news/doomsday-soundtrack-leak-reveals-surprising-themes-that-spoil-unannounced-cameos/"
+    },
+    {
+     "title": "GamesRadar",
+     "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-soundtrack-reveal-may-have-spoiled-a-major-surprise-cameo-from-a-beloved-marvel-hero/"
     }
    ],
    "timeline": [
@@ -5526,6 +5663,10 @@
     {
      "date": "2026-12-09",
      "text": "Promotion from the London fan event and new poster of 7th and 8th Dec carried on"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Parts of the score surfaced early, prompting cameo speculation."
     }
    ],
    "charted": [
@@ -5577,6 +5718,13 @@
      "views": 102535,
      "confidence": "md",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 13,
+     "views": 112083,
+     "confidence": "md",
+     "anchor": "a10"
     }
    ]
   },
@@ -5895,8 +6043,8 @@
    "type": "Politician",
    "first_charted": "2026-10-28",
    "cause": {
-    "text": "The 27th Oct election left him caretaker prime minister at the head of the largest bloc but short of 61, and Likud's fraud allegation on 28th Oct added a second news line",
-    "confidence": "md"
+    "text": "His removal from office on 10th Dec, with a combative farewell speech and walkout",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -5904,6 +6052,12 @@
      "text": "The 27th Oct election left him caretaker prime minister at the head of the largest bloc but short of 61, and Likud's fraud allegation on 28th Oct added a second news line",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "His removal from office on 10th Dec, with a combative farewell speech and walkout",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -5926,12 +6080,32 @@
     {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/10/29/no-clear-winner-in-israeli-election-with-nearly-90-percent-of-votes-counted"
+    },
+    {
+     "title": "Axios",
+     "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+    },
+    {
+     "title": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+    },
+    {
+     "title": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-netanyahu-to-hold-brief-handover-meeting-without-formal-transition-ceremony/"
+    },
+    {
+     "title": "TRT World",
+     "url": "https://www.trtworld.com/article/869315069265"
     }
    ],
    "timeline": [
     {
      "date": "2026-10-28",
      "text": "His bloc finished about eight seats short of 61 in the 27th Oct election, leaving him caretaker prime minister; Likud called the vote \"stolen\" by Arab parties."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "He lost power as the Knesset approved Eisenkot's government 58-50."
     }
    ],
    "charted": [
@@ -5941,6 +6115,13 @@
      "views": 124772,
      "confidence": "md",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 8,
+     "views": 158409,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -8931,6 +9112,47 @@
    ]
   },
   {
+   "id": "clear-and-present-danger",
+   "title": "Clear and Present Danger",
+   "canonical": "Clear_and_Present_Danger",
+   "url": "https://en.wikipedia.org/wiki/Clear_and_Present_Danger",
+   "type": "Novel",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Unknown; the streaming release concerns the film and does not fit the one-day jump, and automated traffic is possible but not checked",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Unknown; the streaming release concerns the film and does not fit the one-day jump, and automated traffic is possible but not checked",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Collider",
+     "url": "https://collider.com/harrison-ford-clear-and-present-danger-streaming-free-tubi-december-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Tom Clancy's 1989 thriller about a covert war on a drug cartel. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 20,
+     "views": 83503,
+     "confidence": "lo",
+     "anchor": "a17"
+    }
+   ]
+  },
+  {
    "id": "colette-kress",
    "title": "Colette Kress",
    "canonical": "Colette_Kress",
@@ -9937,6 +10159,18 @@
     {
      "title": "The American Bazaar",
      "url": "https://americanbazaaronline.com/2026/11/20/meet-anthropics-seven-billionaire-founders-and-their-net-worth-492733/"
+    },
+    {
+     "title": "Daily Caller",
+     "url": "https://dailycaller.com/2026/12/10/time-person-of-the-year-dario-amodei-anthropic/"
+    },
+    {
+     "title": "PR Newswire (TIME release)",
+     "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+    },
+    {
+     "title": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/73014"
     }
    ],
    "timeline": [
@@ -9947,6 +10181,10 @@
     {
      "date": "2026-11-20",
      "text": "Founders' net-worth and profile coverage continued; no event specific to him was found"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Time magazine named him its 2026 Person of the Year."
     }
    ],
    "charted": [
@@ -9963,6 +10201,13 @@
      "views": 121762,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 22,
+     "views": 70818,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -10432,18 +10677,6 @@
    ],
    "sources": [
     {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/"
-    },
-    {
-     "title": "FOX 6 Milwaukee",
-     "url": "https://www.fox6now.com/news/celebrity-deaths-2026-list"
-    },
-    {
-     "title": "ABC News",
-     "url": "https://abcnews.com/Entertainment/wireStory/year-review-influential-people-died-2026-138656265"
-    },
-    {
      "title": "FOX 10 Phoenix",
      "url": "https://www.fox10phoenix.com/news/celebrity-deaths-2026-list"
     },
@@ -10478,6 +10711,18 @@
     {
      "title": "Associated Press via Breitbart",
      "url": "https://www.breitbart.com/news/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/"
+    },
+    {
+     "title": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/"
+    },
+    {
+     "title": "TheJournal.ie",
+     "url": "https://www.thejournal.ie/broadcaster-eamonn-holmes-has-died-aged-67-7254572-Dec2026/"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/10/don-mclean-dead/"
     }
    ],
    "timeline": [
@@ -10612,6 +10857,10 @@
     {
      "date": "2026-12-09",
      "text": "Views were at the usual level; no single death accounts for them"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Views stayed usual as the deaths of Eamonn Holmes and Don McLean were announced."
     }
    ],
    "charted": [
@@ -10859,6 +11108,13 @@
      "views": 141150,
      "confidence": "md",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 10,
+     "views": 147983,
+     "confidence": "md",
+     "anchor": "a7"
     }
    ]
   },
@@ -11239,6 +11495,55 @@
      "views": 86467,
      "confidence": "hi",
      "anchor": "a19"
+    }
+   ]
+  },
+  {
+   "id": "don-mclean",
+   "title": "Don McLean",
+   "canonical": "Don_McLean",
+   "url": "https://en.wikipedia.org/wiki/Don_McLean",
+   "type": "Deceased singer-songwriter",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "News of his death on 10th Dec, which arrived late in the UTC day",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "News of his death on 10th Dec, which arrived late in the UTC day",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/10/don-mclean-dead/"
+    },
+    {
+     "title": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/10/don-mclean-american-pie-singer-dies-at-81/"
+    },
+    {
+     "title": "SPIN",
+     "url": "https://www.spinmagazine.com/2026/12/don-mclean-obituary/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "American writer of \"American Pie\" and \"Vincent\". His death at 81 was announced on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 6,
+     "views": 192046,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -11656,6 +11961,18 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-rotten-tomatoes-222014624.html"
+    },
+    {
+     "title": "Eastern Herald",
+     "url": "https://easternherald.com/2026/12/10/dune-part-three-reviews-critics-villeneuve/"
+    },
+    {
+     "title": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/article/dune-part-three-has-the-trilogys-lowest-rotten-tomatoes-score-heres-why-102652775.html"
+    },
+    {
+     "title": "Yahoo / IndieWire",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-oscar-hopes-213000800.html"
     }
    ],
    "timeline": [
@@ -11666,6 +11983,10 @@
     {
      "date": "2026-12-09",
      "text": "Full reviews were published"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Coverage focused on divided reviews and the trilogy's lowest score."
     }
    ],
    "charted": [
@@ -11682,6 +12003,13 @@
      "views": 44331,
      "confidence": "md",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 17,
+     "views": 89322,
+     "confidence": "md",
+     "anchor": "a14"
     }
    ]
   },
@@ -11723,6 +12051,59 @@
      "views": 82077,
      "confidence": "hi",
      "anchor": "a15"
+    }
+   ]
+  },
+  {
+   "id": "eamonn-holmes",
+   "title": "Eamonn Holmes",
+   "canonical": "Eamonn_Holmes",
+   "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+   "type": "Deceased broadcaster",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "The announcement of his death on 10th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "The announcement of his death on 10th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/eamonn-holmes-moved-hospital-hometown-094842529.html"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-10/broadcaster-eamonn-holmes-dies-aged-67"
+    },
+    {
+     "title": "Heart",
+     "url": "https://www.heart.co.uk/showbiz/eamonn-holmes-dies-aged-67/"
+    },
+    {
+     "title": "Yahoo News UK / Evening Standard",
+     "url": "https://uk.news.yahoo.com/inside-eamonn-holmes-health-battles-160927176.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Belfast-born presenter of GMTV, Sky News and GB News. His family announced on 10th Dec that he had died, aged 67."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 4,
+     "views": 490657,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -11865,22 +12246,6 @@
    ],
    "sources": [
     {
-     "title": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/mumbai/bombay-hc-refuses-to-stay-shraddha-kapoor-starrer-eetha-says-family-can-seek-damages-over-alleged-defamatory-portrayal"
-    },
-    {
-     "title": "Free Press Journal (family petition)",
-     "url": "https://www.freepressjournal.in/entertainment/eetha-controversy-vithabai-narayangaonkars-family-moves-bombay-hc-over-shraddha-kapoors-film-alleges-inaccurate-portrayal"
-    },
-    {
-     "title": "India.com",
-     "url": "https://www.india.com/entertainment/bollywood/eetha-box-office-collection-day-1-shraddha-kapoors-big-budget-film-struggles-to-make-strong-start-against-salman-khans-maatrubhumi-check-earnings-8550555/"
-    },
-    {
-     "title": "Filmibeat",
-     "url": "https://www.filmibeat.com/bollywood/box-office/2026/eetha-ww-box-office-day-1-shraddha-film-see-disastrous-start-in-overseas-amid-clash-with-maatrubhumi-540313.html"
-    },
-    {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/04/eetha-movie-box-office-collection-maatrubhumi-day-one.amp.html"
     },
@@ -11911,6 +12276,22 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_4"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/09/eetha-box-office-collection-raazi-day-6.amp.html"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-7-shraddha-kapoor-film-crosses-rs-50-crores-in-week-1-collects-rs-5-25-crores-on-thursday/"
+    },
+    {
+     "title": "Pinkvilla",
+     "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-opening-week-box-office-shraddha-kapoor-starrer-records-superb-hold-nets-rs-51-crore-in-7-days-1406887"
+    },
+    {
+     "title": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-7-shraddha-kapoor-starrer-earns-550-crore-on-thursday-crosses-50-crore-mark"
     }
    ],
    "timeline": [
@@ -11925,6 +12306,10 @@
     {
      "date": "2026-12-09",
      "text": "Earned about Rs 6 crore net in India, well ahead of Maatrubhumi"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Closed its first week above Rs 50 crore net in India."
     }
    ],
    "charted": [
@@ -11948,6 +12333,13 @@
      "views": 98589,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 16,
+     "views": 90783,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -11959,8 +12351,8 @@
    "type": "Entrepreneur",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "The stored cause stands, interest linked to the documentary You Can See Everything and its awards coverage",
-    "confidence": "md"
+    "text": "The stored cause stands, fading interest linked to the documentary You Can See Everything",
+    "confidence": "lo"
    },
    "cause_history": [
     {
@@ -12040,13 +12432,15 @@
      "text": "The stored cause stands, interest linked to the documentary You Can See Everything and its awards coverage",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "The stored cause stands, fading interest linked to the documentary You Can See Everything",
+     "confidence": "lo",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "TechRadar",
-     "url": "https://www.techradar.com/entertainment/how-to-watch/where-to-watch-you-can-see-everything"
-    },
     {
      "title": "Pocket-lint",
      "url": "https://www.pocket-lint.com/you-can-see-everything-digital-release/"
@@ -12090,6 +12484,10 @@
     {
      "title": "Business Today (Malaysia)",
      "url": "https://www.businesstoday.com.my/2026/12/07/you-can-see-everything-but-can-you/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/elizabeth-holmes-halfway-house-transfer-2027-1821773"
     }
    ],
    "timeline": [
@@ -12216,6 +12614,10 @@
     {
      "date": "2026-12-09",
      "text": "Views were below the usual level as the documentary stayed in awards news"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "No new development was found as interest eased."
     }
    ],
    "charted": [
@@ -12449,6 +12851,13 @@
      "views": 55190,
      "confidence": "md",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 40,
+     "views": 48498,
+     "confidence": "lo",
+     "anchor": "a36"
     }
    ]
   },
@@ -13013,12 +13422,28 @@
     {
      "title": "downthetubes.net",
      "url": "https://downthetubes.net/in-memoriam-frank-miller/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/frank-miller-dies-new-sin-city-projects-1837549"
+    },
+    {
+     "title": "Smash Pages",
+     "url": "https://smashpages.net/2026/12/09/rest-in-peace-frank-miller/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/noah-callahan-bever/frank-miller-interview-batman-sin-city"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-09",
      "text": "Creator of Sin City and The Dark Knight Returns. His death at 69, on 6th Dec, was announced on 8th Dec."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Interest continued to fade with no major new development."
     }
    ],
    "charted": [
@@ -13028,6 +13453,13 @@
      "views": 144351,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 27,
+     "views": 65607,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -13154,10 +13586,6 @@
    ],
    "sources": [
     {
-     "title": "Jerusalem Post",
-     "url": "https://www.jpost.com/israel-election-2026/article-913070"
-    },
-    {
      "title": "Gulf News",
      "url": "https://gulfnews.com/world/mena/we-won-eisenkot-claims-victory-in-israel-as-exit-polls-show-netanyahus-bloc-collapsing-but-no-one-has-61-seat-majority-yet-1.500726234"
     },
@@ -13188,6 +13616,22 @@
     {
      "title": "RTE",
      "url": "https://www.rte.ie/news/world/2026/1028/1597028-israel-election/"
+    },
+    {
+     "title": "OPB (NPR)",
+     "url": "https://www.opb.org/article/2026/12/07/who-is-gadi-eisenkot-israel-s-likely-next-prime-minister/"
+    },
+    {
+     "title": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "title": "Axios",
+     "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
     }
    ],
    "timeline": [
@@ -13198,6 +13642,10 @@
     {
      "date": "2026-10-28",
      "text": "186,080 views, the peak, as the count showed his bloc on 48 seats against 53, with Yashar second on about 21"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "The Knesset approved his government 58-50 and he was sworn in as prime minister."
     }
    ],
    "charted": [
@@ -13214,6 +13662,13 @@
      "views": 186080,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 5,
+     "views": 263558,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -14008,18 +14463,6 @@
    ],
    "sources": [
     {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/gta-6-new-merch-collection-december-2026/"
-    },
-    {
-     "title": "Notebookcheck",
-     "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
-    },
-    {
-     "title": "TweakTown",
-     "url": "https://www.tweaktown.com/news/114877/gta-6-pc-port-takedown-confirmed-take-two-cites-rockstars-ban-on-reverse-engineering/index.html"
-    },
-    {
      "title": "The Boston Globe",
      "url": "https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/"
     },
@@ -14054,6 +14497,18 @@
     {
      "title": "PlayStation LifeStyle",
      "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+    },
+    {
+     "title": "Newsweek",
+     "url": "https://newsweek.com/gta-vi-exposes-the-limit-of-chinas-censorial-tantrums-12799754"
+    },
+    {
+     "title": "TweakTown",
+     "url": "https://www.tweaktown.com/news/115164/new-gta-6-update-fixes-3-more-broken-missions-graphical-defects-and-displayed-languages/index.html"
+    },
+    {
+     "title": "PC Gamer",
+     "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
     }
    ],
    "timeline": [
@@ -14120,6 +14575,10 @@
     {
      "date": "2026-12-09",
      "text": "Views kept falling; a routine update had been released on 8th Dec"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Views held level ahead of The Game Awards."
     }
    ],
    "charted": [
@@ -14234,6 +14693,13 @@
      "views": 45796,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 46,
+     "views": 45203,
+     "confidence": "md",
+     "anchor": "a42"
     }
    ]
   },
@@ -15289,6 +15755,10 @@
     {
      "date": "2026-12-09",
      "text": "English footballer who retired in October. A podcast interview released on 7th Dec drew coverage of his dressing-room stories."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Interest stayed high with no new development."
     }
    ],
    "charted": [
@@ -15298,6 +15768,13 @@
      "views": 54027,
      "confidence": "hi",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 41,
+     "views": 47200,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -17243,6 +17720,22 @@
     {
      "title": "Larry Brown Sports via Yardbarker",
      "url": "https://www.yardbarker.com/college_football/articles/details_emerge_from_jake_dickerts_meeting_with_wake_forest_amid_michigan_rumors/s1_127_44689469"
+    },
+    {
+     "title": "WSAW",
+     "url": "https://www.wsaw.com/2026/12/10/report-uwsp-grad-dickert-agrees-be-next-michigan-head-coach/"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert"
+    },
+    {
+     "title": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/jake-dickert-accepts-head-coaching-job-at-michigan-per-wake-forest-statement/"
+    },
+    {
+     "title": "Yardbarker",
+     "url": "https://www.yardbarker.com/college_football/articles/wake_forest_comments_on_jake_dickert_taking_the_job_at_michigan/s1_13132_44695252"
     }
    ],
    "timeline": [
@@ -17253,6 +17746,10 @@
     {
      "date": "2026-12-09",
      "text": "Reports linked him with the Michigan head coaching job"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Wake Forest confirmed that evening, US time, that he had accepted the Michigan job."
     }
    ],
    "charted": [
@@ -17269,6 +17766,66 @@
      "views": 43229,
      "confidence": "hi",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 11,
+     "views": 140057,
+     "confidence": "hi",
+     "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "jalen-kitna",
+   "title": "Jalen Kitna",
+   "canonical": "Jalen_Kitna",
+   "url": "https://en.wikipedia.org/wiki/Jalen_Kitna",
+   "type": "American footballer",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Coverage of the Saints tryout and its defence, which revived attention on the 2022 case",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Coverage of the Saints tryout and its defence, which revived attention on the 2022 case",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News via Good Morning America",
+     "url": "https://www.goodmorningamerica.com/living/story/jalen-kitna-child-porn-charges-dropped-part-plea-100728153"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
+    },
+    {
+     "title": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-explains-decision-to-give-qb-jalen-kitna-a-workout"
+    },
+    {
+     "title": "Field Level Media via KFGO",
+     "url": "https://kfgo.com/2026/12/10/saints-work-out-qb-jalen-kitna-4-years-after-arrest/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Quarterback and son of Jon Kitna. His Saints tryout drew criticism over a 2022 arrest whose felony charges were dropped."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 39,
+     "views": 48730,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -17541,12 +18098,24 @@
     {
      "title": "E! News via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hiltons-husband-meet-billionaire-184452778.html"
+    },
+    {
+     "title": "The Tab",
+     "url": "https://thetab.com/realityshrine/2026/12/09/as-nicky-hiltons-lobster-salad-story-goes-viral-meet-her-husband-james-rothschild"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://thewrap.com/culture-lifestyle/culture/the-view-criticizes-nicky-hilton-lobster-salad-story"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-09",
      "text": "British financier married to Nicky Hilton. Outlets profiled him on 9th Dec amid the backlash over her nanny story."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Attention continued as Nicky Hilton apologised."
     }
    ],
    "charted": [
@@ -17556,6 +18125,13 @@
      "views": 44982,
      "confidence": "hi",
      "anchor": "a38"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 29,
+     "views": 61444,
+     "confidence": "hi",
+     "anchor": "a26"
     }
    ]
   },
@@ -18072,14 +18648,6 @@
    ],
    "sources": [
     {
-     "title": "HotNews.ro",
-     "url": "https://hotnews.ro/jeff-bezos-explica-de-ce-ai-ul-actual-nu-poate-construi-obiecte-fizice-exemplul-celor-1-000-de-carti-2419887"
-    },
-    {
-     "title": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs"
-    },
-    {
      "title": "Yahoo Finance (Moby)",
      "url": "https://finance.yahoo.com/technology/articles/jeff-bezos-brokering-deals-between-135823823.html"
     },
@@ -18118,6 +18686,14 @@
     {
      "title": "Billionaires.Africa",
      "url": "https://www.billionaires.africa/2026/12/07/american-billionaire-jeff-bezoss-amazon-stake-loses-25-9-billion-since-his-august-sale/"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/01/jeff-bezos-amazon-stock-donations-2026/"
+    },
+    {
+     "title": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/"
     }
    ],
    "timeline": [
@@ -18176,6 +18752,10 @@
     {
      "date": "2026-12-09",
      "text": "Coverage followed up the Blue Origin funding round of 7th Dec"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "No major new story was found; readership was about usual."
     }
    ],
    "charted": [
@@ -18276,6 +18856,13 @@
      "views": 91287,
      "confidence": "lo",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 38,
+     "views": 49028,
+     "confidence": "lo",
+     "anchor": "a34"
     }
    ]
   },
@@ -21053,6 +21640,55 @@
    ]
   },
   {
+   "id": "kelsey-grammer",
+   "title": "Kelsey Grammer",
+   "canonical": "Kelsey_Grammer",
+   "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer",
+   "type": "Actor",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Backlash on 10th Dec to his remarks on Fox News",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Backlash on 10th Dec to his remarks on Fox News",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Consequence",
+     "url": "https://consequence.net/2026/12/kelsey-grammer-advice-move-second-job/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/obsessed/kelsey-grammer-gives-jaw-dropping-lecture-to-struggling-americans"
+    },
+    {
+     "title": "Page Six via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/kelsey-grammer-slammed-silver-spooned-160959922.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Star of Frasier. His Fox News advice that struggling Americans should move or take a second job drew criticism on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 33,
+     "views": 56980,
+     "confidence": "hi",
+     "anchor": "a30"
+    }
+   ]
+  },
+  {
    "id": "ken-mcelroy",
    "title": "Ken McElroy",
    "canonical": "Ken_McElroy",
@@ -21196,12 +21832,28 @@
     {
      "title": "ABC7 New York",
      "url": "https://abc7ny.com/post/jacky-liang-killing-2-teens-due-court-mamdani-meets-aapi-leaders/20140944/"
+    },
+    {
+     "title": "Daily Wire",
+     "url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings"
+    },
+    {
+     "title": "AJC (AP)",
+     "url": "https://www.ajc.com/news/2026/12/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his-death/"
+    },
+    {
+     "title": "FOX 5 New York",
+     "url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-09",
      "text": "Fatal beating of a Brooklyn chef on the New York subway. Mayor Mamdani met Asian American leaders on 9th Dec amid criticism of his response."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Protesters delayed a Family Court hearing for two young suspects."
     }
    ],
    "charted": [
@@ -21211,6 +21863,62 @@
      "views": 229483,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 7,
+     "views": 175043,
+     "confidence": "hi",
+     "anchor": "a4"
+    }
+   ]
+  },
+  {
+   "id": "killing-of-jonben-t-ramsey",
+   "title": "Killing of JonBenét Ramsey",
+   "canonical": "Killing_of_JonBenét_Ramsey",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+   "type": "Unsolved murder",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "The 10th Dec release of Netflix's series The Murder of JonBenét Ramsey",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "The 10th Dec release of Netflix's series The Murder of JonBenét Ramsey",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/john-ramsey-netflix-jonbenet-drama-family-1834534"
+    },
+    {
+     "title": "City of Boulder",
+     "url": "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
+    },
+    {
+     "title": "Time",
+     "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "The 1996 killing of a six-year-old in Boulder, Colorado. Netflix released a drama series about the case on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 12,
+     "views": 139972,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -22719,14 +23427,6 @@
    ],
    "sources": [
     {
-     "title": "Koimoi",
-     "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal/"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/ramayana-day-23-box-office-just-1106-crore-away-from-ending-baahubali-2s-nine-year-run-in-indian-cinemas-top-3-globally"
-    },
-    {
      "title": "Business Standard",
      "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
     },
@@ -22765,6 +23465,14 @@
     {
      "title": "Koimoi",
      "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-after-striking-dhurandhar-2-as-the-2nd-highest-grossing-film-of-indian-cinema-stands-193-27-crore-away-from-dangal"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-at-30-days-from-record-breaking-box-office-collections-to-historic-cross-language-success-and-new-career-milestones"
+    },
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/entertainment/box-office-performance-ramayana-on-day-34/story"
     }
    ],
    "timeline": [
@@ -22835,6 +23543,10 @@
     {
      "date": "2026-12-09",
      "text": "Views were below the usual level with no new ranking change"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "No ranking change or new event was found."
     }
    ],
    "charted": [
@@ -22956,6 +23668,13 @@
      "views": 74492,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 25,
+     "views": 68404,
+     "confidence": "lo",
+     "anchor": "a22"
     }
    ]
   },
@@ -23340,6 +24059,51 @@
    ]
   },
   {
+   "id": "louis-slotin",
+   "title": "Louis Slotin",
+   "canonical": "Louis_Slotin",
+   "url": "https://en.wikipedia.org/wiki/Louis_Slotin",
+   "type": "Physicist",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Main Page featured article on 10th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Main Page featured article on 10th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US National Park Service",
+     "url": "https://www.nps.gov/places/000/slotin-building.htm"
+    },
+    {
+     "title": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/manitoba/louis-slotin-oppenheimer-atomic-bomb-winnipeg-1.6915932"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Canadian Manhattan Project scientist fatally irradiated in 1946. His biography was the featured article on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 21,
+     "views": 75680,
+     "confidence": "hi",
+     "anchor": "a18"
+    }
+   ]
+  },
+  {
    "id": "lucia-caminos",
    "title": "Lucia Caminos",
    "canonical": "Lucia_Caminos",
@@ -23663,22 +24427,6 @@
    ],
    "sources": [
     {
-     "title": "The Week",
-     "url": "https://www.theweek.in/review/movies/2026/12/04/maatrubhumi-salman-khan-movie-review.html"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/maatrubhumi-box-office-salman-khan-records-his-lowest-solo-lead-opening-in-nearly-two-decades"
-    },
-    {
-     "title": "India.com",
-     "url": "https://www.india.com/entertainment/bollywood/eetha-box-office-collection-day-1-shraddha-kapoors-big-budget-film-struggles-to-make-strong-start-against-salman-khans-maatrubhumi-check-earnings-8550555/"
-    },
-    {
-     "title": "Outlook India (background)",
-     "url": "https://www.outlookindia.com/art-entertainment/salman-khan-rubbishes-govt-pressure-on-maatrubhumi-as-nonsense-denies-negative-arc"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_1"
     },
@@ -23709,6 +24457,22 @@
     {
      "title": "Daily Jagran",
      "url": "https://www.thedailyjagran.com/entertainment/news/shraddha-kapoor-eetha-earns-3-times-more-than-salman-khan-maatrubhumi-despite-fewer-shows-box-office-report-10339328"
+    },
+    {
+     "title": "The Federal",
+     "url": "https://thefederal.com/films/maatrubhumi-salman-khan-army-265596"
+    },
+    {
+     "title": "WION",
+     "url": "https://www.wionews.com/entertainment/bollywood/salman-khan-removes-controversial-song-madirapan-from-his-film-maatrubhumi-after-facing-backlash-1796830162718"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/maatrubhumi-box-office-day-7-salman-khan-film-ends-week-1-at-just-rs-28-16-crores-thursday-collections-fall-to-rs-1-51-crores/"
+    },
+    {
+     "title": "India.com",
+     "url": "https://www.india.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-7-salman-khans-film-ends-first-week-at-rs-29-85-crore-faces-tough-road-ahead-8552176/"
     }
    ],
    "timeline": [
@@ -23723,6 +24487,10 @@
     {
      "date": "2026-12-09",
      "text": "Earned about Rs 1.75 crore net in India as weak collections continued"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Closed a weak first week as cinemas moved to prints without the disputed song."
     }
    ],
    "charted": [
@@ -23746,6 +24514,13 @@
      "views": 95703,
      "confidence": "hi",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 24,
+     "views": 68736,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -24561,6 +25336,55 @@
      "views": 79188,
      "confidence": "hi",
      "anchor": "a25"
+    }
+   ]
+  },
+  {
+   "id": "mel-brooks",
+   "title": "Mel Brooks",
+   "canonical": "Mel_Brooks",
+   "url": "https://en.wikipedia.org/wiki/Mel_Brooks",
+   "type": "Filmmaker",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "The Spaceballs sequel teaser of 9th Dec with his return as Yogurt",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "The Spaceballs sequel teaser of 9th Dec with his return as Yogurt",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "SlashFilm",
+     "url": "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/"
+    },
+    {
+     "title": "KUTV",
+     "url": "https://kutv.com/news/entertainment/spaceballs-the-new-one-teaser-trailer-drops-with-rick-moranis-return-as-dark-helmet"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/mel-brooks-health-5422716/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Comedy director, aged 100, who made Spaceballs. The sequel's 9th Dec teaser showed him returning as Yogurt."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 31,
+     "views": 59429,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -25735,12 +26559,36 @@
     {
      "title": "Just Jared",
      "url": "https://www.justjared.com/2026/12/10/nicky-hilton-apologizes-amid-backlash-over-ex-nannys-lobster-salad-order-the-anecdote-i-shared-was-insensitive/"
+    },
+    {
+     "title": "HOLA!",
+     "url": "https://www.hola.com/us/celebrities/20261209939933/nicky-hilton-vs-lobster-salad-nanny-story-explained/"
+    },
+    {
+     "title": "Good Morning America",
+     "url": "https://www.goodmorningamerica.com/culture/story/nicky-hilton-responds-backlash-nannys-lobster-salad-order-138787487"
+    },
+    {
+     "title": "NBC Los Angeles",
+     "url": "https://www.nbclosangeles.com/entertainment/entertainment-news/nicky-hilton-apologizes-insensitive-comments-lobster-salad-former-nanny/3981415/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/article/nicky-hiltons-nanny-comment-made-the-ivys-lobster-salad-famous-now-its-back-on-the-menu-115606149.html"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://thewrap.com/culture-lifestyle/culture/the-view-criticizes-nicky-hilton-lobster-salad-story"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-09",
      "text": "Designer and sister of Paris Hilton. Backlash over her podcast story about a nanny's lobster salad order spread on 9th Dec."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "She apologised on Instagram for the story."
     }
    ],
    "charted": [
@@ -25750,6 +26598,13 @@
      "views": 73659,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 18,
+     "views": 88165,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -27908,6 +28763,55 @@
    ]
   },
   {
+   "id": "prime-minister-of-israel",
+   "title": "Prime Minister of Israel",
+   "canonical": "Prime_Minister_of_Israel",
+   "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel",
+   "type": "Political office",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "The change of prime minister on 10th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "The change of prime minister on 10th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al-Monitor / Reuters",
+     "url": "https://al-monitor.com/originals/2026/12/israels-eisenkot-set-oust-netanyahu-after-sealing-deal-religious-party"
+    },
+    {
+     "title": "PBS NewsHour / AP",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+    },
+    {
+     "title": "Axios",
+     "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Israel's head of government. Gadi Eisenkot was sworn into the post on 10th Dec, replacing Benjamin Netanyahu."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 44,
+     "views": 46818,
+     "confidence": "hi",
+     "anchor": "a40"
+    }
+   ]
+  },
+  {
    "id": "primitive-accumulation",
    "title": "Primitive accumulation",
    "canonical": "Primitive_accumulation",
@@ -28132,14 +29036,6 @@
    ],
    "sources": [
     {
-     "title": "India.com",
-     "url": "https://www.india.com/entertainment/bollywood/ramayana-box-office-collection-day-29-film-sees-slowdown-as-salman-khan-shraddha-kapoors-films-arrive-in-theatres-8550286/"
-    },
-    {
-     "title": "The Open Press",
-     "url": "https://theopenpress.in/article/ramayana-box-office-collection-day-29-worldwide-1881-crore"
-    },
-    {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/ranbir-kapoors-ramayana-wont-release-on-ott-anytime-soon-confirms-producer-namit-malhotra-1.500765669"
     },
@@ -28178,6 +29074,14 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/Ramayana_Part_1_2026_Box_Office_Collection_Day_Wise_Worldwide"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/bollywood/ramayana-closes-in-on-dangal-record-with-rs-192-billion-worldwide-new-devotional-song-released-1.500777371"
+    },
+    {
+     "title": "DNA India",
+     "url": "https://www.dnaindia.com/bollywood/report-ramayana-ott-release-ranbir-kapoor-yash-nitesh-tiwari-sai-pallavi-blockbuster-will-be-streaming-on-jiohotstar-in-december-with-a-bonus-of-extended-version-3225369"
     }
    ],
    "timeline": [
@@ -28204,6 +29108,10 @@
     {
      "date": "2026-12-09",
      "text": "The worldwide gross stood at about Rs 1,924 crore, with China release talk continuing"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Still in cinemas and chasing Dangal's record; no separate development was found."
     }
    ],
    "charted": [
@@ -28248,6 +29156,13 @@
      "views": 110644,
      "confidence": "md",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 14,
+     "views": 103101,
+     "confidence": "md",
+     "anchor": "a11"
     }
    ]
   },
@@ -29990,6 +30905,55 @@
    ]
   },
   {
+   "id": "ruth-langsford",
+   "title": "Ruth Langsford",
+   "canonical": "Ruth_Langsford",
+   "url": "https://en.wikipedia.org/wiki/Ruth_Langsford",
+   "type": "TV presenter",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Readers looking up Holmes's co-presenter and estranged wife after his death and her tribute",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Readers looking up Holmes's co-presenter and estranged wife after his death and her tribute",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hello!",
+     "url": "https://www.hellomagazine.com/celebrities/940194/eamonn-holmes-dies-age-67/"
+    },
+    {
+     "title": "Evoke",
+     "url": "https://evoke.ie/2026/12/10/entertainment/ruth-langsford-eamonn-statement"
+    },
+    {
+     "title": "Yahoo News UK / BANG Showbiz",
+     "url": "https://uk.news.yahoo.com/ruth-langsford-pays-tribute-eamonn-180000515.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Loose Women presenter who was married to Eamonn Holmes. She paid tribute to him on 10th Dec after his death."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 15,
+     "views": 96010,
+     "confidence": "hi",
+     "anchor": "a12"
+    }
+   ]
+  },
+  {
    "id": "sade-singer",
    "title": "Sade (singer)",
    "canonical": "Sade_(singer)",
@@ -31525,6 +32489,55 @@
      "views": 80896,
      "confidence": "hi",
      "anchor": "a15"
+    }
+   ]
+  },
+  {
+   "id": "spaceballs-the-new-one",
+   "title": "Spaceballs: The New One",
+   "canonical": "Spaceballs:_The_New_One",
+   "url": "https://en.wikipedia.org/wiki/Spaceballs:_The_New_One",
+   "type": "Film",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "The first teaser trailer of 9th Dec; 10th Dec was its first full UTC day",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "The first teaser trailer of 9th Dec; 10th Dec was its first full UTC day",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/news/spaceballs-the-new-one-trailer-roasts-the-force-awakens-dune-and-more/"
+    },
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/spaceballs-the-new-one-looks-hilarious-in-its-perfect-first-trailer-2000850806"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/spaceballs-2-official-trailer-taken-down-release-date-cast"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Sequel to Mel Brooks's 1987 science-fiction spoof, due in April 2027. Its first teaser was released on 9th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 34,
+     "views": 56698,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -33898,6 +34911,59 @@
    ]
   },
   {
+   "id": "the-game-awards-2026",
+   "title": "The Game Awards 2026",
+   "canonical": "The_Game_Awards_2026",
+   "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+   "type": "Awards show",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Anticipation on the day of the ceremony; the show itself began just after the UTC day ended",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Anticipation on the day of the ceremony; the show itself began just after the UTC day ended",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GameSpot",
+     "url": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/"
+    },
+    {
+     "title": "Dot Esports",
+     "url": "https://dotesports.com/general/news/the-game-awards-2026-date-announcements-nominees"
+    },
+    {
+     "title": "Beebom",
+     "url": "https://beebom.com/the-game-awards-2026-confirmed-game-announcements/"
+    },
+    {
+     "title": "PC Gamer",
+     "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Annual video game awards show hosted by Geoff Keighley. Its Los Angeles ceremony took place on the evening of 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 26,
+     "views": 66047,
+     "confidence": "hi",
+     "anchor": "a23"
+    }
+   ]
+  },
+  {
    "id": "the-great-escaper",
    "title": "The Great Escaper",
    "canonical": "The_Great_Escaper",
@@ -34611,6 +35677,59 @@
    ]
   },
   {
+   "id": "time-person-of-the-year",
+   "title": "Time Person of the Year",
+   "canonical": "Time_Person_of_the_Year",
+   "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year",
+   "type": "Magazine honour",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Time's announcement of its 2026 Person of the Year on 10th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Time's announcement of its 2026 Person of the Year on 10th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Newsweek",
+     "url": "https://newsweek.com/james-talarico-takes-the-lead-in-time-person-of-the-year-odds-12776284"
+    },
+    {
+     "title": "PR Newswire (TIME release)",
+     "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+    },
+    {
+     "title": "BNN Bloomberg (AFP)",
+     "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
+    },
+    {
+     "title": "Parade",
+     "url": "https://parade.com/news/dario-amodei-time-person-of-the-year-2026"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Time magazine's annual choice of the year's most influential figure. It named Anthropic chief Dario Amodei on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 19,
+     "views": 85064,
+     "confidence": "hi",
+     "anchor": "a16"
+    }
+   ]
+  },
+  {
    "id": "tom-skerritt",
    "title": "Tom Skerritt",
    "canonical": "Tom_Skerritt",
@@ -34983,6 +36102,55 @@
      "views": 192363,
      "confidence": "lo",
      "anchor": "a4"
+    }
+   ]
+  },
+  {
+   "id": "tyson-fury",
+   "title": "Tyson Fury",
+   "canonical": "Tyson_Fury",
+   "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+   "type": "Boxer",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Fight-week build-up to Fury v Joshua, with the weigh-in on 10th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Fight-week build-up to Fury v Joshua, with the weigh-in on 10th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/sports/2026/12/09/fury-and-joshua-trade-barbs-after-prank-interrupts-press-conference-ring-walk-settled-by-coin-toss/"
+    },
+    {
+     "title": "BBC Sport via Yahoo",
+     "url": "https://sports.yahoo.com/boxing/articles/fired-fury-refuses-shake-joshuas-183807479.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "British former world heavyweight champion. He refused Anthony Joshua's handshake at the 10th Dec weigh-in for their title fight."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 32,
+     "views": 58046,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -36384,6 +37552,55 @@
    ]
   },
   {
+   "id": "werwulf",
+   "title": "Werwulf",
+   "canonical": "Werwulf",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "type": "Film",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "The premiere and the wave of first reactions",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "The premiere and the wave of first reactions",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/is-werwulf-as-amazing-as-we-all-hope-it-will-be-2000851025"
+    },
+    {
+     "title": "World of Reel",
+     "url": "https://www.worldofreel.com/blog/2026/12/10/werwulf-first-reactions-robert-eggers-has-made-the-sickest-most-depraved-movie-of-his-career-critics-rattled"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/werwulf-first-reactions-robert-eggers/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Robert Eggers' medieval werewolf film, due on 25th Dec. First reactions to its 9th Dec premiere spread on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 45,
+     "views": 46372,
+     "confidence": "hi",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "wicker-film",
    "title": "Wicker (film)",
    "canonical": "Wicker_(film)",
@@ -37170,6 +38387,10 @@
     {
      "date": "2026-12-09",
      "text": "Views were 1.2 times baseline; no trigger was found"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Views were at baseline; no trigger was found."
     }
    ],
    "charted": [
@@ -37389,6 +38610,13 @@
      "views": 169217,
      "confidence": "lo",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 9,
+     "views": 148961,
+     "confidence": "lo",
+     "anchor": "a6"
     }
    ]
   },
@@ -37600,6 +38828,42 @@
      "views": 60318,
      "confidence": "lo",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "xxxx",
+   "title": "XXXX",
+   "canonical": "XXXX",
+   "url": "https://en.wikipedia.org/wiki/XXXX",
+   "type": "Disambiguation page",
+   "first_charted": "2026-12-10",
+   "cause": {
+    "text": "Unknown; a steady climb on an unedited index page suggests non-news or automated traffic, which was not checked",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-10",
+     "text": "Unknown; a steady climb on an unedited index page suggests non-news or automated traffic, which was not checked",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Index page for uses of the name, including an Australian beer. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-10",
+     "rank": 36,
+     "views": 51065,
+     "confidence": "lo",
+     "anchor": "a32"
     }
    ]
   },
@@ -37817,12 +39081,32 @@
     {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/10/28/five-key-takeaways-from-israels-parliamentary-elections"
+    },
+    {
+     "title": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/"
+    },
+    {
+     "title": "JNS",
+     "url": "https://jns.org/news/israel-news/united-torah-judaism-party-joins-eisenkot-coalition-ahead-of-swearing-in"
+    },
+    {
+     "title": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+    },
+    {
+     "title": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-election-2026/2026-12-10/live-updates-917699"
     }
    ],
    "timeline": [
     {
      "date": "2026-10-28",
      "text": "Gadi Eisenkot's party won about 21 seats in the 27th Oct election, second to Likud's 26, and anchors the 48-seat opposition bloc."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Came to power as Eisenkot's government won the confidence vote."
     }
    ],
    "charted": [
@@ -37832,6 +39116,13 @@
      "views": 125428,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-10",
+     "rank": 37,
+     "views": 49641,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
