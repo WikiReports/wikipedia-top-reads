@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -662,6 +662,45 @@
     "spaceballs-the-new-one",
     "mel-brooks"
    ]
+  },
+  {
+   "id": "game-awards-2026",
+   "title": "The Game Awards 2026",
+   "summary": "The 2026 Game Awards ceremony, its winners and the people on stage.",
+   "members": [
+    "the-game-awards-2026",
+    "the-game-awards",
+    "big-walk",
+    "dylan-rourke"
+   ]
+  },
+  {
+   "id": "zaire-wade-indictment",
+   "title": "Zaire Wade indictment",
+   "summary": "The unsealed indictment against Zaire Wade and interest in his father, Dwyane Wade.",
+   "members": [
+    "zaire-wade",
+    "dwyane-wade"
+   ]
+  },
+  {
+   "id": "ramsey-netflix-drama",
+   "title": "JonBenét Ramsey Netflix drama",
+   "summary": "A Netflix drama about the killing of JonBenét Ramsey sent readers to the case and her parents.",
+   "members": [
+    "killing-of-jonben-t-ramsey",
+    "john-bennett-ramsey",
+    "patsy-ramsey"
+   ]
+  },
+  {
+   "id": "don-mclean-death",
+   "title": "Death of Don McLean",
+   "summary": "Don McLean's death and his signature song, American Pie.",
+   "members": [
+    "don-mclean",
+    "american-pie-song"
+   ]
   }
  ],
  "aliases": {},
@@ -1147,6 +1186,59 @@
      "views": 141044,
      "confidence": "hi",
      "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "2026-bwf-world-tour-finals",
+   "title": "2026 BWF World Tour Finals",
+   "canonical": "2026_BWF_World_Tour_Finals",
+   "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
+   "type": "Badminton tournament",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "The last day of the group stage, led by An Se-young's shock elimination",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "The last day of the group stage, led by An Se-young's shock elimination",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BWF World Tour Finals",
+     "url": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/12/11/ans-epic-quest-ends"
+    },
+    {
+     "title": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/sports/20261211/top-shuttler-an-se-young-suffers-shock-loss-misses-chance-to-set-wins-record"
+    },
+    {
+     "title": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/sports/bwf-world-tour-finals-2026-lakshya-sen-reach-semifinal-beating-world-champion-alex-lanier-enn26121105506"
+    },
+    {
+     "title": "StarNews Korea",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/12/2026121210552153492"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Badminton's season-ending tournament in Hangzhou, China. On 11th Dec Wang Zhiyi beat top-ranked An Se-young, ending her 57-match winning streak."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 38,
+     "views": 59141,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -2607,6 +2699,59 @@
    ]
   },
   {
+   "id": "2027-fifa-women-s-world-cup",
+   "title": "2027 FIFA Women's World Cup",
+   "canonical": "2027_FIFA_Women's_World_Cup",
+   "url": "https://en.wikipedia.org/wiki/2027_FIFA_Women's_World_Cup",
+   "type": "Football tournament",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "The final group draw on 11th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "The final group draw on 11th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/live/2027-fifa-womens-world-cup-uswnt-drawn-with-philippines-republic-of-ireland-sweden-brazil-faces-new-zealand-in-opening-match-174921302.html"
+    },
+    {
+     "title": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/news/2027-womens-world-cup-qualified-teams-draw-date-schedule-as-uswnt-seek-fifth-star"
+    },
+    {
+     "title": "FIFA",
+     "url": "https://inside.fifa.com/news/pot-allocation-womens-world-cup-brazil-2027-draws-confirmed"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/article/2027-womens-world-cup-fifa-releases-full-schedule-for-next-summers-tournament-in-brazil-234542136.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "32-team football tournament in Brazil. The 11th Dec draw in Rio de Janeiro set eight groups, with the hosts opening against New Zealand."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 45,
+     "views": 55116,
+     "confidence": "hi",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "2028-united-states-senate-elections",
    "title": "2028 United States Senate elections",
    "canonical": "2028_United_States_Senate_elections",
@@ -4061,6 +4206,59 @@
    ]
   },
   {
+   "id": "american-pie-song",
+   "title": "American Pie (song)",
+   "canonical": "American_Pie_(song)",
+   "url": "https://en.wikipedia.org/wiki/American_Pie_%28song%29",
+   "type": "Song",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "McLean's death on 10th Dec sent readers to his signature song",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "McLean's death on 10th Dec sent readers to his signature song",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Showbiz411",
+     "url": "https://www.showbiz411.com/2026/12/11/don-mclean-sudden-death-at-81-sends-american-pie-single-and-album-vincent-greatest-hits-to-top-itunes-top-100-after-50-years"
+    },
+    {
+     "title": "PopVortex",
+     "url": "https://www.popvortex.com/music/charts/top-100-songs.php"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/what-is-american-pie-about-don-mclean-song-meaning-day-the-music-died"
+    },
+    {
+     "title": "Billboard via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/forever-no-1-don-mclean-194842073.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Don McLean's 1971 hit, which opens with Buddy Holly's fatal plane crash. After McLean died on 10th Dec, it topped iTunes on 11th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 26,
+     "views": 79558,
+     "confidence": "hi",
+     "anchor": "a23"
+    }
+   ]
+  },
+  {
    "id": "amon-ra-st-brown",
    "title": "Amon-Ra St. Brown",
    "canonical": "Amon-Ra_St._Brown",
@@ -4737,10 +4935,6 @@
    ],
    "sources": [
     {
-     "title": "Bloomberg Law",
-     "url": "https://news.bloomberglaw.com/ip-law/ansel-adams-gallery-denied-early-order-in-trade-secrets-case"
-    },
-    {
      "title": "The Art Newspaper",
      "url": "https://www.theartnewspaper.com/2026/05/27/ansel-adams-photograph-ai-colourised-danziger-aipad-controversy"
     },
@@ -4783,6 +4977,10 @@
     {
      "title": "The Ansel Adams Gallery",
      "url": "https://www.anseladams.com/pages/ansel-adams-timeline"
+    },
+    {
+     "title": "The Westmoreland Museum",
+     "url": "https://thewestmoreland.org/exhibitions/ansel-adams-majestic-lands/"
     }
    ],
    "timeline": [
@@ -4896,6 +5094,10 @@
     },
     {
      "date": "2026-12-10",
+     "text": "No event was found; traffic stayed near its usual high level."
+    },
+    {
+     "date": "2026-12-11",
      "text": "No event was found; traffic stayed near its usual high level."
     }
    ],
@@ -5095,6 +5297,13 @@
      "views": 69336,
      "confidence": "lo",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 27,
+     "views": 76483,
+     "confidence": "lo",
+     "anchor": "a24"
     }
    ]
   },
@@ -5189,12 +5398,32 @@
     {
      "title": "BBC Sport via Yahoo",
      "url": "https://sports.yahoo.com/boxing/articles/fired-fury-refuses-shake-joshuas-183807479.html"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout"
+    },
+    {
+     "title": "Boxing Insider",
+     "url": "https://www.boxinginsider.com/headlines/fight-day-in-cardiff-fury-refuses-joshua-handshake-hours-before-the-biggest-british-heavyweight-fight-in-a-generation/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
+    },
+    {
+     "title": "Malay Mail",
+     "url": "https://www.malaymail.com/news/sports/2026/12/12/joshua-beats-fury-in-150m-grudge-fight-marred-by-boos-and-jeers/246927"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "British former world heavyweight champion. Tyson Fury refused his handshake at the 10th Dec weigh-in for their Cardiff fight."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Fight day in Cardiff; the bout itself began after the UTC day ended."
     }
    ],
    "charted": [
@@ -5204,6 +5433,13 @@
      "views": 61975,
      "confidence": "hi",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 18,
+     "views": 109759,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -5587,22 +5823,6 @@
    ],
    "sources": [
     {
-     "title": "Fiction Horizon",
-     "url": "https://fictionhorizon.com/?p=402224"
-    },
-    {
-     "title": "Yahoo (SuperHeroHype)",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/jason-momoa-isn-t-worried-143400214.html"
-    },
-    {
-     "title": "Epicstream",
-     "url": "https://epicstream.com/article/spider-man-brand-new-day-re-release-will-feature-new-avengers-doomsday-footage"
-    },
-    {
-     "title": "Comic Basics",
-     "url": "https://www.comicbasics.com/?p=205112"
-    },
-    {
      "title": "Comic Book Movie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-promo-stars-chris-evans-chris-hemsworth-and-chris-pratt-is-star-lord-returning-a231319"
     },
@@ -5633,6 +5853,22 @@
     {
      "title": "GamesRadar",
      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-soundtrack-reveal-may-have-spoiled-a-major-surprise-cameo-from-a-beloved-marvel-hero/"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/10/robert-downey-jr-chris-evans-chris-hemsworth-reunite-in-china-for-latest-avengers-doomsday-fan-event/"
+    },
+    {
+     "title": "The Direct",
+     "url": "https://thedirect.com/article/disney-plus-avengers-doomsday-live-stream"
+    },
+    {
+     "title": "Tom + Lorenzo",
+     "url": "https://tomandlorenzo.com/2026/12/chris-hemsworth-robert-downey-jr-and-chris-evans-at-the-avengers-doomsday-shanghai-fan-event/"
+    },
+    {
+     "title": "9to5Marvel",
+     "url": "https://www.9to5marvel.com/avengers-doomsday-countdown-every-date-before-release/"
     }
    ],
    "timeline": [
@@ -5667,6 +5903,10 @@
     {
      "date": "2026-12-10",
      "text": "Parts of the score surfaced early, prompting cameo speculation."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Release build-up continued with the Shanghai event days before the premiere."
     }
    ],
    "charted": [
@@ -5725,6 +5965,13 @@
      "views": 112083,
      "confidence": "md",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 16,
+     "views": 116995,
+     "confidence": "md",
+     "anchor": "a13"
     }
    ]
   },
@@ -6062,10 +6309,6 @@
    ],
    "sources": [
     {
-     "title": "Times of Israel",
-     "url": "https://www.timesofisrael.com/with-85-of-votes-counted-netanyahu-bloc-has-53-seats-eisenkots-48-arab-parties-surge-to-19/"
-    },
-    {
      "title": "Ynetnews",
      "url": "https://www.ynetnews.com/article/hjnatbkaml"
     },
@@ -6096,6 +6339,22 @@
     {
      "title": "TRT World",
      "url": "https://www.trtworld.com/article/869315069265"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "title": "AP via News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/11/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
+    },
+    {
+     "title": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/hkv11511dlmg"
     }
    ],
    "timeline": [
@@ -6106,6 +6365,10 @@
     {
      "date": "2026-12-10",
      "text": "He lost power as the Knesset approved Eisenkot's government 58-50."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Held the handover with Eisenkot, attacked the new government and called for a protest."
     }
    ],
    "charted": [
@@ -6120,6 +6383,13 @@
      "date": "2026-12-10",
      "rank": 8,
      "views": 158409,
+     "confidence": "hi",
+     "anchor": "a5"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 8,
+     "views": 206154,
      "confidence": "hi",
      "anchor": "a5"
     }
@@ -6255,6 +6525,59 @@
      "views": 52768,
      "confidence": "hi",
      "anchor": "a40"
+    }
+   ]
+  },
+  {
+   "id": "big-walk",
+   "title": "Big Walk",
+   "canonical": "Big_Walk",
+   "url": "https://en.wikipedia.org/wiki/Big_Walk",
+   "type": "Video game",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "Two Game Awards wins and the widely reported Xbox boycott speech in the first hours of 11th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "Two Game Awards wins and the widely reported Xbox boycott speech in the first hours of 11th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GameSpot",
+     "url": "https://www.gamespot.com/articles/big-walk-devs-ask-you-to-boycott-xbox-after-the-game-awards-win/"
+    },
+    {
+     "title": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    },
+    {
+     "title": "Game Informer",
+     "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription"
+    },
+    {
+     "title": "Kotaku",
+     "url": "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Co-op adventure game from Australian studio House House. It won two Game Awards on 10th Dec, where co-founder Jake Strasser urged an Xbox boycott."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 46,
+     "views": 53700,
+     "confidence": "hi",
+     "anchor": "a42"
     }
    ]
   },
@@ -10133,10 +10456,6 @@
    ],
    "sources": [
     {
-     "title": "Fortune",
-     "url": "https://fortune.com/2026/11/18/anthropic-prices-ipo-83-per-share-1-5-trillion/"
-    },
-    {
      "title": "Anthropic",
      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     },
@@ -10171,6 +10490,18 @@
     {
      "title": "TokenPost",
      "url": "https://www.tokenpost.com/news/technology/73014"
+    },
+    {
+     "title": "The Next Web",
+     "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"
+    },
+    {
+     "title": "ABC15",
+     "url": "https://www.abc15.com/us-news/why-time-named-anthropic-ceo-dario-amodei-its-2026-person-of-the-year"
+    },
+    {
+     "title": "RealClearPolitics",
+     "url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-were-aware-of-the-powers-were-giving-the-government-here-2026-12-10"
     }
    ],
    "timeline": [
@@ -10185,6 +10516,10 @@
     {
      "date": "2026-12-10",
      "text": "Time magazine named him its 2026 Person of the Year."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Follow-on interest in the Time honour; views eased."
     }
    ],
    "charted": [
@@ -10208,6 +10543,13 @@
      "views": 70818,
      "confidence": "hi",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 37,
+     "views": 59406,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -10677,10 +11019,6 @@
    ],
    "sources": [
     {
-     "title": "FOX 10 Phoenix",
-     "url": "https://www.fox10phoenix.com/news/celebrity-deaths-2026-list"
-    },
-    {
      "title": "OPB",
      "url": "https://www.opb.org/article/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
     },
@@ -10723,6 +11061,10 @@
     {
      "title": "TMZ",
      "url": "https://www.tmz.com/2026/12/10/don-mclean-dead/"
+    },
+    {
+     "title": "FOX 10 Phoenix",
+     "url": "https://www.fox10phoenix.com/news/don-mclean-american-pie-singer-dead-81"
     }
    ],
    "timeline": [
@@ -10861,6 +11203,10 @@
     {
      "date": "2026-12-10",
      "text": "Views stayed usual as the deaths of Eamonn Holmes and Don McLean were announced."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Views stayed at the usual level; no single death accounts for them."
     }
    ],
    "charted": [
@@ -11115,6 +11461,13 @@
      "views": 147983,
      "confidence": "md",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 12,
+     "views": 149513,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -11529,12 +11882,36 @@
     {
      "title": "SPIN",
      "url": "https://www.spinmagazine.com/2026/12/don-mclean-obituary/"
+    },
+    {
+     "title": "JamBase",
+     "url": "https://www.jambase.com/article/don-mclean-american-pie-obituary"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-10/american-pie-singer-don-mclean-dies-aged-81"
+    },
+    {
+     "title": "Kent Online",
+     "url": "https://www.kentonline.co.uk/news/national/tributes-paid-to-extraordinary-talent-don-mclean-after-singer-dies-aged-81-175440/"
+    },
+    {
+     "title": "Showbiz411",
+     "url": "https://www.showbiz411.com/2026/12/11/don-mclean-sudden-death-at-81-sends-american-pie-single-and-album-vincent-greatest-hits-to-top-itunes-top-100-after-50-years"
+    },
+    {
+     "title": "Guitar Player",
+     "url": "https://www.guitarplayer.com/guitarists/don-mclean-singer-songwriter-behind-american-pie-and-vincent-dies-at-81"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "American writer of \"American Pie\" and \"Vincent\". His death at 81 was announced on 10th Dec."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "First full day of obituaries and tributes after the announcement."
     }
    ],
    "charted": [
@@ -11544,6 +11921,13 @@
      "views": 192046,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 5,
+     "views": 393476,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -11927,14 +12311,6 @@
    ],
    "sources": [
     {
-     "title": "The Hollywood Reporter via Yahoo News UK",
-     "url": "https://uk.news.yahoo.com/dune-part-three-first-reactions-053131279.html"
-    },
-    {
-     "title": "Gizmodo",
-     "url": "https://gizmodo.com/the-first-reactions-to-dune-part-three-are-here-2000848195"
-    },
-    {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/movies/articles/dune-3-first-reactions-compare-093848580.html"
     },
@@ -11973,6 +12349,14 @@
     {
      "title": "Yahoo / IndieWire",
      "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-oscar-hopes-213000800.html"
+    },
+    {
+     "title": "Fiction Horizon",
+     "url": "https://fictionhorizon.com/dune-part-three-opens-as-the-lowest-rated-film-of-villeneuves-trilogy-on-rotten-tomatoes/"
+    },
+    {
+     "title": "Dispatch Daily News",
+     "url": "https://dispatchdailynews.com/dune-part-three-turns-leicester-square-into-a-desert-for-its-london-premiere/"
     }
    ],
    "timeline": [
@@ -11987,6 +12371,10 @@
     {
      "date": "2026-12-10",
      "text": "Coverage focused on divided reviews and the trilogy's lowest score."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Views eased after the reviews and London premiere; no new development was found."
     }
    ],
    "charted": [
@@ -12010,6 +12398,115 @@
      "views": 89322,
      "confidence": "md",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 36,
+     "views": 60564,
+     "confidence": "md",
+     "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "dwyane-wade",
+   "title": "Dwyane Wade",
+   "canonical": "Dwyane_Wade",
+   "url": "https://en.wikipedia.org/wiki/Dwyane_Wade",
+   "type": "Basketball player",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "News of the charges against his son Zaire; Wade is not accused of anything in the case",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "News of the charges against his son Zaire; Wade is not accused of anything in the case",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/dwyane-wades-son-zaire-charged-attempted-murder/story?id=138846321"
+    },
+    {
+     "title": "Fox News (OutKick)",
+     "url": "https://www.foxnews.com/outkick-sports/dwyane-wade-eldest-son-zaire-pleads-not-guilty-attempted-murder-domestic-violence-animal-torture"
+    },
+    {
+     "title": "Yahoo Sports (New York Post)",
+     "url": "https://sports.yahoo.com/general/articles/staggering-bond-payment-took-keep-220741810.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Retired NBA star and Hall of Famer. News on 10th Dec said his son Zaire had been charged with attempted murder."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 35,
+     "views": 63588,
+     "confidence": "hi",
+     "anchor": "a32"
+    }
+   ]
+  },
+  {
+   "id": "dylan-rourke",
+   "title": "Dylan Rourke",
+   "canonical": "Dylan_Rourke",
+   "url": "https://en.wikipedia.org/wiki/Dylan_Rourke",
+   "type": "Actor",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "His appearance beside Perez at The Game Awards and her winning moment, with unconfirmed dating speculation",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "His appearance beside Perez at The Game Awards and her winning moment, with unconfirmed dating speculation",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/gaming/gta-6-manni-perez-dylan-rourke-dating-lucia-688766-20261211"
+    },
+    {
+     "title": "HOLA!",
+     "url": "https://www.hola.com/us/celebrities/20261211940419/manni-perez-gta-6-lucia-wins-game-awards/"
+    },
+    {
+     "title": "PlayerOne",
+     "url": "https://www.player.one/gta-6-jason-lucia-actors-spark-real-life-dating-rumors-after-emotional-game-awards-moment-164820"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/why-wasnt-dylan-rourke-nominated-game-awards-gta-6-jason-bafta-longlist"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Actor who plays Jason in Grand Theft Auto VI. He cheered co-star Manni L. Perez's win at The Game Awards on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 24,
+     "views": 80749,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -12089,12 +12586,24 @@
     {
      "title": "Yahoo News UK / Evening Standard",
      "url": "https://uk.news.yahoo.com/inside-eamonn-holmes-health-battles-160927176.html"
+    },
+    {
+     "title": "ITV News tributes",
+     "url": "https://www.itv.com/news/2026-12-10/eamonn-holmes-remembered-as-king-of-breakfast-television-after-death-at-67"
+    },
+    {
+     "title": "Female First",
+     "url": "https://www.femalefirst.co.uk/tv/news/morning-pays-tribute-former-host-eamonn-holmes-following-passing-1455066.html?f=rss"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "Belfast-born presenter of GMTV, Sky News and GB News. His family announced on 10th Dec that he had died, aged 67."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Tributes continued, including on This Morning; views fell from the 10th Dec peak."
     }
    ],
    "charted": [
@@ -12104,6 +12613,13 @@
      "views": 490657,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 10,
+     "views": 160008,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -12246,18 +12762,6 @@
    ],
    "sources": [
     {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/04/eetha-movie-box-office-collection-maatrubhumi-day-one.amp.html"
-    },
-    {
-     "title": "Koimoi",
-     "url": "https://www.koimoi.com/box-office/eetha-box-office-day-1-early-trends-did-shraddha-kapoor-surpass-opening-day-collection-of-stree-opening-better-than-maatrubhumi"
-    },
-    {
-     "title": "Deccan Herald",
-     "url": "https://www.deccanherald.com/entertainment/eetha-movie-review-this-tamasha-needs-a-little-less-tamasha-4242127"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Second_Day_Advance_Booking_Report"
     },
@@ -12292,6 +12796,18 @@
     {
      "title": "Free Press Journal",
      "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-7-shraddha-kapoor-starrer-earns-550-crore-on-thursday-crosses-50-crore-mark"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/12/eetha-box-office-collection-day-8.html"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-8-shraddha-kapoor-film-roars-on-second-friday-jumps-26-to-rs-6-63-crores/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/Eetha_2026_Box_Office_Collection_Day_Wise_Worldwide"
     }
    ],
    "timeline": [
@@ -12310,6 +12826,10 @@
     {
      "date": "2026-12-10",
      "text": "Closed its first week above Rs 50 crore net in India."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Second-Friday takings rose; views eased from the 6th Dec peak."
     }
    ],
    "charted": [
@@ -12340,6 +12860,13 @@
      "views": 90783,
      "confidence": "hi",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 25,
+     "views": 80271,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -13586,22 +14113,6 @@
    ],
    "sources": [
     {
-     "title": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/we-won-eisenkot-claims-victory-in-israel-as-exit-polls-show-netanyahus-bloc-collapsing-but-no-one-has-61-seat-majority-yet-1.500726234"
-    },
-    {
-     "title": "Times of Israel liveblog",
-     "url": "https://www.timesofisrael.com/liveblog-october-27-2026/"
-    },
-    {
-     "title": "Jerusalem Post",
-     "url": "https://www.jpost.com/israel-election-2026/article-912743"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/10/17/the-israeli-politicians-seeking-to-replace-netanyahu"
-    },
-    {
      "title": "Times of Israel",
      "url": "https://www.timesofisrael.com/with-85-of-votes-counted-netanyahu-bloc-has-53-seats-eisenkots-48-arab-parties-surge-to-19/"
     },
@@ -13632,6 +14143,22 @@
     {
      "title": "Axios",
      "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "title": "AP via News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/11/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
+    },
+    {
+     "title": "Times of Israel liveblog",
+     "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
     }
    ],
    "timeline": [
@@ -13646,6 +14173,10 @@
     {
      "date": "2026-12-10",
      "text": "The Knesset approved his government 58-50 and he was sworn in as prime minister."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "First full day in office, with a handover meeting and congratulations from world leaders."
     }
    ],
    "charted": [
@@ -13669,6 +14200,13 @@
      "views": 263558,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 6,
+     "views": 371420,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -14414,8 +14952,8 @@
    "type": "Video game",
    "first_charted": "2026-11-10",
    "cause": {
-    "text": "Fading launch interest after the 19th Nov release; the China flag row was a notable new story but views still slipped",
-    "confidence": "md"
+    "text": "The Game Awards sweep and Game of the Year win, a new rise on top of the fading launch interest",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -14459,21 +14997,15 @@
      "text": "Fading launch interest after the 19th Nov release; the China flag row was a notable new story but views still slipped",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "The Game Awards sweep and Game of the Year win, a new rise on top of the fading launch interest",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "The Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/"
-    },
-    {
-     "title": "GV Wire (Reuters)",
-     "url": "https://gvwire.com/2026/11/20/take-two-shatters-sales-record-as-gta-vi-launches-to-massive-fanfare/"
-    },
-    {
-     "title": "Yahoo Finance (Bloomberg)",
-     "url": "https://uk.finance.yahoo.com/news/grand-theft-auto-vi-draws-094758170.html"
-    },
     {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/brianmazique/2026/12/04/a-gta-6-auto-shop-is-flying-one-flag-chinas-state-media-wants-taken-down/"
@@ -14509,6 +15041,18 @@
     {
      "title": "PC Gamer",
      "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    },
+    {
+     "title": "Al Arabiya (Reuters)",
+     "url": "https://english.alarabiya.net/life-style/entertainment/2026/12/11/-grand-theft-auto-vi-caps-recordbreaking-run-with-top-game-awards-win"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/grand-theft-auto-vi-floored-060941679.html"
+    },
+    {
+     "title": "Quartz",
+     "url": "https://qz.com/gta-vi-road-to-game-of-the-year"
     }
    ],
    "timeline": [
@@ -14579,6 +15123,10 @@
     {
      "date": "2026-12-10",
      "text": "Views held level ahead of The Game Awards."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Swept The Game Awards with eight wins including Game of the Year."
     }
    ],
    "charted": [
@@ -14700,6 +15248,13 @@
      "views": 45203,
      "confidence": "md",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 20,
+     "views": 107073,
+     "confidence": "hi",
+     "anchor": "a17"
     }
    ]
   },
@@ -17694,18 +18249,6 @@
    ],
    "sources": [
     {
-     "title": "FootballScoop",
-     "url": "https://www.footballscoop.com/2026/12/05/jake-dickert-thanks-wife-family-sacrifice-acc-title"
-    },
-    {
-     "title": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/wake-forest-jake-dickert-sends-235123799.html"
-    },
-    {
-     "title": "Wake Forest Athletics",
-     "url": "https://godeacs.com/news/2026/12/3/football-jake-dickert-named-walter-camp-coach-of-the-year-finalist"
-    },
-    {
      "title": "JOX FM",
      "url": "https://www.joxfm.com/2026/12/08/reports-michigan-meets-with-wake-forest-coach-jake-dickert/"
     },
@@ -17736,6 +18279,22 @@
     {
      "title": "Yardbarker",
      "url": "https://www.yardbarker.com/college_football/articles/wake_forest_comments_on_jake_dickert_taking_the_job_at_michigan/s1_13132_44695252"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp"
+    },
+    {
+     "title": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/will-jake-dickert-coach-wake-forest-college-football-playoff-2026/"
+    },
+    {
+     "title": "CBS Detroit",
+     "url": "https://www.cbsnews.com/detroit/news/jake-dickert-named-michigan-football-head-coach/"
+    },
+    {
+     "title": "University of Michigan",
+     "url": "https://president.umich.edu/news-communications/statements/statement-regarding-new-head-football-coach-jake-dickert/"
     }
    ],
    "timeline": [
@@ -17750,6 +18309,10 @@
     {
      "date": "2026-12-10",
      "text": "Wake Forest confirmed that evening, US time, that he had accepted the Michigan job."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Michigan announced his hiring and Wake Forest barred him from coaching its playoff game."
     }
    ],
    "charted": [
@@ -17773,6 +18336,13 @@
      "views": 140057,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 14,
+     "views": 129110,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -18553,6 +19123,59 @@
    ]
   },
   {
+   "id": "javokhir-sindarov",
+   "title": "Javokhir Sindarov",
+   "canonical": "Javokhir_Sindarov",
+   "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov",
+   "type": "Chess grandmaster",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "Winning the World Chess Championship late on 10th Dec, with coverage and reaction on 11th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "Winning the World Chess Championship late on 10th Dec, with coverage and reaction on 11th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FIDE",
+     "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
+    },
+    {
+     "title": "Chess.com",
+     "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"
+    },
+    {
+     "title": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion"
+    },
+    {
+     "title": "UzDaily",
+     "url": "https://www.uzdaily.uz/en/mirziyoyev-congratulates-sindarov-and-awards-him-an-order/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Uzbek chess grandmaster, aged 21. On 10th Dec he drew game 13 against Gukesh Dommaraju to win the World Championship 7.5-5.5."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 34,
+     "views": 63969,
+     "confidence": "hi",
+     "anchor": "a31"
+    }
+   ]
+  },
+  {
    "id": "jay-rockefeller",
    "title": "Jay Rockefeller",
    "canonical": "Jay_Rockefeller",
@@ -18648,18 +19271,6 @@
    ],
    "sources": [
     {
-     "title": "Yahoo Finance (Moby)",
-     "url": "https://finance.yahoo.com/technology/articles/jeff-bezos-brokering-deals-between-135823823.html"
-    },
-    {
-     "title": "WOSU",
-     "url": "https://www.wosu.org/2026-12-03/amazon-founder-jeff-bezos-gives-5-million-to-community-shelter-board-is-agencys-largest-ever-gift"
-    },
-    {
-     "title": "Maui Now",
-     "url": "https://mauinow.com/2026/12/03/jeff-bezos-and-lauren-sanchez-bezos-gift-2-5m-to-support-families-experiencing-homelessness-on-maui-and-kaua%CA%BBi/"
-    },
-    {
      "title": "Yahoo Finance",
      "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-103529118.html"
     },
@@ -18694,6 +19305,18 @@
     {
      "title": "SiliconANGLE",
      "url": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/"
+    },
+    {
+     "title": "Beinsure",
+     "url": "https://beinsure.com/news/blue-origin-raises-10bn/"
+    },
+    {
+     "title": "Political.org",
+     "url": "https://political.org/2026/12/08/blue-origin-raises-more-than-10-billion-in-first-outside-funding-round-at-140-billion-valuation/"
+    },
+    {
+     "title": "Yahoo (Fox Business account)",
+     "url": "https://www.yahoo.com/news/politics/articles/mamdani-says-billionaires-jeff-bezos-102544854.html"
     }
    ],
    "timeline": [
@@ -18756,6 +19379,10 @@
     {
      "date": "2026-12-10",
      "text": "No major new story was found; readership was about usual."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Views returned to the 7th to 9th Dec level; no new event was found."
     }
    ],
    "charted": [
@@ -18863,6 +19490,13 @@
      "views": 49028,
      "confidence": "lo",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 22,
+     "views": 84113,
+     "confidence": "lo",
+     "anchor": "a19"
     }
    ]
   },
@@ -19986,6 +20620,59 @@
      "views": 98885,
      "confidence": "hi",
      "anchor": "a11"
+    }
+   ]
+  },
+  {
+   "id": "john-bennett-ramsey",
+   "title": "John Bennett Ramsey",
+   "canonical": "John_Bennett_Ramsey",
+   "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+   "type": "Businessman",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "The 10th Dec Netflix drama in which he is a central character, plus coverage of his objections",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "The 10th Dec Netflix drama in which he is a central character, plus coverage of his objections",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/11/jonbenet-ramsey-father-brother-react-netflix-series/"
+    },
+    {
+     "title": "Decider via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/murder-jonbenet-ramsey-key-players-140054764.html"
+    },
+    {
+     "title": "WJLA",
+     "url": "https://wjla.com/criminally-obsessed/john-ramsey-opens-up-about-murder-accusations-zero-contact-from-netflix-about-series"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/where-jonbent-ramseys-family-is-now-as-her-father-continues-to-search-for-her-killer/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Father of JonBenét Ramsey. Netflix released a drama on 10th Dec with Clive Owen playing him; he said his family was never contacted."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 32,
+     "views": 65056,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -21670,12 +22357,32 @@
     {
      "title": "Page Six via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/articles/kelsey-grammer-slammed-silver-spooned-160959922.html"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/kelsey-grammer-fox-news-interview-struggling-americans-second-job/"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/tv/news/kelsey-grammer-americans-struggling-second-job-or-move-43536/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/kelsey-grammer-doubles-down-on-affordability-comments/"
+    },
+    {
+     "title": "CBR",
+     "url": "https://www.cbr.com/frasier-reunion-kelsey-grammer-david-hyde-pierce/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "Star of Frasier. His Fox News advice that struggling Americans should move or take a second job drew criticism on 10th Dec."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "His response to the backlash was reported, and the NBC100 special reunited the Frasier cast."
     }
    ],
    "charted": [
@@ -21685,6 +22392,13 @@
      "views": 56980,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 23,
+     "views": 83558,
+     "confidence": "hi",
+     "anchor": "a20"
     }
    ]
   },
@@ -21844,6 +22558,22 @@
     {
      "title": "FOX 5 New York",
      "url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
+    },
+    {
+     "title": "ABC7 New York",
+     "url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
+    },
+    {
+     "title": "Reuters via bdnews24",
+     "url": "https://bdnews24.com/world/b67w2pcehy"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/11/jacky-liang-alleged-teen-killer-avoid-stricter-detention-facility/"
     }
    ],
    "timeline": [
@@ -21854,6 +22584,10 @@
     {
      "date": "2026-12-10",
      "text": "Protesters delayed a Family Court hearing for two young suspects."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Family Court proceedings and rallies kept the case prominent; views fell from the 9th Dec peak."
     }
    ],
    "charted": [
@@ -21870,6 +22604,13 @@
      "views": 175043,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 15,
+     "views": 125990,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -21904,12 +22645,32 @@
     {
      "title": "Time",
      "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/"
+    },
+    {
+     "title": "Oxygen",
+     "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-murder-where-are-john-ramsey-patsy-ramsey-burke-ramsey"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/11/jonbenet-ramsey-father-brother-react-netflix-series/"
+    },
+    {
+     "title": "Tyla",
+     "url": "https://www.tyla.com/entertainment/celebrity/melissa-mccarthy-jonbenet-ramsey-patsy-theory-139911-20261211"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "The 1996 killing of a six-year-old in Boulder, Colorado. Netflix released a drama series about the case on 10th Dec."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "First full day after the Netflix release; views rose again with reaction coverage."
     }
    ],
    "charted": [
@@ -21919,6 +22680,13 @@
      "views": 139972,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 7,
+     "views": 226294,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -23427,10 +24195,6 @@
    ],
    "sources": [
     {
-     "title": "Business Standard",
-     "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
-    },
-    {
      "title": "ScreenStat",
      "url": "https://screenstat.in/ramayana-day-27-worldwide-1865-crore/"
     },
@@ -23473,6 +24237,10 @@
     {
      "title": "NewsBytes",
      "url": "https://www.newsbytesapp.com/news/entertainment/box-office-performance-ramayana-on-day-34/story"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/bollywood/ramayana-closes-in-on-dangal-record-with-rs-192-billion-worldwide-new-devotional-song-released-1.500777371"
     }
    ],
    "timeline": [
@@ -23546,6 +24314,10 @@
     },
     {
      "date": "2026-12-10",
+     "text": "No ranking change or new event was found."
+    },
+    {
+     "date": "2026-12-11",
      "text": "No ranking change or new event was found."
     }
    ],
@@ -23675,6 +24447,13 @@
      "views": 68404,
      "confidence": "lo",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 31,
+     "views": 68938,
+     "confidence": "lo",
+     "anchor": "a28"
     }
    ]
   },
@@ -24634,8 +25413,8 @@
    "type": "Actress",
    "first_charted": "2026-11-18",
    "cause": {
-    "text": "The Game Awards Best Performance nomination announced on 17th Nov, which publicly tied her to GTA VI's Lucia, followed by launch-eve profiles on 18th Nov",
-    "confidence": "md"
+    "text": "Revised for this date: her Best Performance win at The Game Awards on 10th Dec (US time) and coverage of her speech, replacing the earlier nomination and launch interest",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -24643,6 +25422,12 @@
      "text": "The Game Awards Best Performance nomination announced on 17th Nov, which publicly tied her to GTA VI's Lucia, followed by launch-eve profiles on 18th Nov",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Revised for this date: her Best Performance win at The Game Awards on 10th Dec (US time) and coverage of her speech, replacing the earlier nomination and launch interest",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -24681,6 +25466,18 @@
     {
      "title": "Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/article/the-lead-actress-in-grand-theft-auto-vi-has-finally-been-revealed-what-to-know-about-the-woman-behind-lucia-185317472.html"
+    },
+    {
+     "title": "HOLA!",
+     "url": "https://www.hola.com/us/celebrities/20261211940419/manni-perez-gta-6-lucia-wins-game-awards/"
+    },
+    {
+     "title": "Tech Times UK",
+     "url": "https://www.techtimes.co.uk/manni-perez-gta-vi-best-performance-awards-1811010"
+    },
+    {
+     "title": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/gaming/gta-6-manni-perez-dylan-rourke-dating-lucia-688766-20261211"
     }
    ],
    "timeline": [
@@ -24695,6 +25492,10 @@
     {
      "date": "2026-11-20",
      "text": "Launch-day attention on the game; views at 56,461"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Won Best Performance at The Game Awards and her speech drew wide coverage (revised from the earlier nomination and launch cause)."
     }
    ],
    "charted": [
@@ -24718,6 +25519,13 @@
      "views": 56461,
      "confidence": "md",
      "anchor": "a40"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 11,
+     "views": 155217,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -26579,6 +27387,18 @@
     {
      "title": "TheWrap",
      "url": "https://thewrap.com/culture-lifestyle/culture/the-view-criticizes-nicky-hilton-lobster-salad-story"
+    },
+    {
+     "title": "HOLA!",
+     "url": "https://www.hola.com/us/celebrities/20261210940265/nicky-hilton-apologizes-insensitive-nanny-lobster-salad-comments/"
+    },
+    {
+     "title": "ABC News via ABC7 Chicago",
+     "url": "https://abc7chicago.com/story/nicky-hilton-apologizes-comments-ex-nannys-lobster-salad-order/20142487/"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/10/nicky-hilton-apologizes-for-nanny-lobster-salad-remarks/"
     }
    ],
    "timeline": [
@@ -26589,6 +27409,10 @@
     {
      "date": "2026-12-10",
      "text": "She apologised on Instagram for the story."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Coverage of the apology continued; views fell from the 10th Dec peak."
     }
    ],
    "charted": [
@@ -26605,6 +27429,13 @@
      "views": 88165,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 33,
+     "views": 64395,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -27841,6 +28672,55 @@
    ]
   },
   {
+   "id": "patsy-ramsey",
+   "title": "Patsy Ramsey",
+   "canonical": "Patsy_Ramsey",
+   "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+   "type": "Beauty pageant winner",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "Viewers of the 10th Dec Netflix drama looking up JonBenét's mother (the viewing-to-page link is an inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "Viewers of the 10th Dec Netflix drama looking up JonBenét's mother (the viewing-to-page link is an inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Decider via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/murder-jonbenet-ramsey-key-players-140054764.html"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/where-jonbent-ramseys-family-is-now-as-her-father-continues-to-search-for-her-killer/"
+    },
+    {
+     "title": "Tyla",
+     "url": "https://www.tyla.com/entertainment/celebrity/melissa-mccarthy-jonbenet-ramsey-patsy-theory-139911-20261211"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Mother of JonBenét Ramsey, who died of cancer in 2006. Melissa McCarthy played her in the Netflix drama released on 10th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 29,
+     "views": 72214,
+     "confidence": "hi",
+     "anchor": "a26"
+    }
+   ]
+  },
+  {
    "id": "paul-mcgrath-footballer",
    "title": "Paul McGrath (footballer)",
    "canonical": "Paul_McGrath_(footballer)",
@@ -28770,7 +29650,7 @@
    "type": "Political office",
    "first_charted": "2026-12-10",
    "cause": {
-    "text": "The change of prime minister on 10th Dec",
+    "text": "The change of prime minister on 10th Dec and the handover on 11th Dec",
     "confidence": "hi"
    },
    "cause_history": [
@@ -28779,6 +29659,12 @@
      "text": "The change of prime minister on 10th Dec",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "The change of prime minister on 10th Dec and the handover on 11th Dec",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -28793,12 +29679,24 @@
     {
      "title": "Axios",
      "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
+    },
+    {
+     "title": "AP via News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/11/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "Israel's head of government. Gadi Eisenkot was sworn into the post on 10th Dec, replacing Benjamin Netanyahu."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "First full day after the change of prime minister, with the handover meeting."
     }
    ],
    "charted": [
@@ -28808,6 +29706,13 @@
      "views": 46818,
      "confidence": "hi",
      "anchor": "a40"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 40,
+     "views": 56826,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -28961,6 +29866,59 @@
    ]
   },
   {
+   "id": "punch-the-monkey",
+   "title": "Punch the Monkey",
+   "canonical": "Punch_the_Monkey",
+   "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey",
+   "type": "Japanese macaque",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "News of his death on 11th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "News of his death on 11th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/International/punch-monkey-dies-japan-zoo-treated-suspected-parasitic/story?id=138841153"
+    },
+    {
+     "title": "Oricon News (Japanese)",
+     "url": "https://www.oricon.co.jp/news/2499105/full/"
+    },
+    {
+     "title": "Tokyo Sports (Japanese)",
+     "url": "https://www.tokyo-sports.co.jp/articles/-/412950"
+    },
+    {
+     "title": "National Geographic",
+     "url": "https://www.nationalgeographic.com/animals/article/famous-punch-macaque-monkey-dies"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Japanese macaque famous for clinging to a plush orangutan at Ichikawa City Zoo. He died on 11th Dec, aged 16 months."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 9,
+     "views": 164041,
+     "confidence": "hi",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "quentin-grimes",
    "title": "Quentin Grimes",
    "canonical": "Quentin_Grimes",
@@ -29036,14 +29994,6 @@
    ],
    "sources": [
     {
-     "title": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/ranbir-kapoors-ramayana-wont-release-on-ott-anytime-soon-confirms-producer-namit-malhotra-1.500765669"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-box-office-collection.html"
-    },
-    {
      "title": "India TV News",
      "url": "https://www.indiatvnews.com/entertainment/news/ramayana-completes-30-days-in-theatres-the-records-it-broke-the-milestones-it-achieved-and-more-2026-12-04-1061094"
     },
@@ -29082,6 +30032,14 @@
     {
      "title": "DNA India",
      "url": "https://www.dnaindia.com/bollywood/report-ramayana-ott-release-ranbir-kapoor-yash-nitesh-tiwari-sai-pallavi-blockbuster-will-be-streaming-on-jiohotstar-in-december-with-a-bonus-of-extended-version-3225369"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/11/ramayana-part-1-jiohotstar-digital-debut.html"
+    },
+    {
+     "title": "Movified",
+     "url": "https://movified.co/ramayana-extended-cut-jiohotstar-dec-17/"
     }
    ],
    "timeline": [
@@ -29112,6 +30070,10 @@
     {
      "date": "2026-12-10",
      "text": "Still in cinemas and chasing Dangal's record; no separate development was found."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "An extended cut was announced for streaming; the theatrical run continued."
     }
    ],
    "charted": [
@@ -29163,6 +30125,13 @@
      "views": 103101,
      "confidence": "md",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 19,
+     "views": 108871,
+     "confidence": "md",
+     "anchor": "a16"
     }
    ]
   },
@@ -34911,6 +35880,55 @@
    ]
   },
   {
+   "id": "the-game-awards",
+   "title": "The Game Awards",
+   "canonical": "The_Game_Awards",
+   "url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+   "type": "Awards ceremony",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "Spillover from the 2026 ceremony, the same event as The Game Awards 2026",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "Spillover from the 2026 ceremony, the same event as The Game Awards 2026",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BGR",
+     "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+    },
+    {
+     "title": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    },
+    {
+     "title": "My Nintendo News",
+     "url": "https://mynintendonews.com/2026/12/11/the-game-awards-2026-breaks-viewership-records/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Annual video game awards show created by Geoff Keighley. Its 10th Dec ceremony named Grand Theft Auto VI Game of the Year."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 21,
+     "views": 89739,
+     "confidence": "hi",
+     "anchor": "a18"
+    }
+   ]
+  },
+  {
    "id": "the-game-awards-2026",
    "title": "The Game Awards 2026",
    "canonical": "The_Game_Awards_2026",
@@ -34945,12 +35963,32 @@
     {
      "title": "PC Gamer",
      "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    },
+    {
+     "title": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    },
+    {
+     "title": "BGR",
+     "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+    },
+    {
+     "title": "My Nintendo News",
+     "url": "https://mynintendonews.com/2026/12/11/the-game-awards-2026-breaks-viewership-records/"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/gaming/news/game-awards-2026-spoiled-gta-6s-final-mission-in-the-first-30-seconds-fans-are-mad-im-livid/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "Annual video game awards show hosted by Geoff Keighley. Its Los Angeles ceremony took place on the evening of 10th Dec."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "The ceremony aired in the first hours of the date; Grand Theft Auto VI took Game of the Year."
     }
    ],
    "charted": [
@@ -34960,6 +35998,13 @@
      "views": 66047,
      "confidence": "hi",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 4,
+     "views": 403393,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -35711,12 +36756,28 @@
     {
      "title": "Parade",
      "url": "https://parade.com/news/dario-amodei-time-person-of-the-year-2026"
+    },
+    {
+     "title": "Euronews",
+     "url": "https://euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-humiliated-as-tech-bro-dario-amodei-named-times-person-of-the-year"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "Time magazine's annual choice of the year's most influential figure. It named Anthropic chief Dario Amodei on 10th Dec."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Day-after readership of the announcement; views fell from the 10th Dec peak."
     }
    ],
    "charted": [
@@ -35726,6 +36787,13 @@
      "views": 85064,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 41,
+     "views": 56461,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -35842,6 +36910,59 @@
      "views": 137779,
      "confidence": "hi",
      "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "tommy-devito-american-football",
+   "title": "Tommy DeVito (American football)",
+   "canonical": "Tommy_DeVito_(American_football)",
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29",
+   "type": "NFL player",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "His nationally televised Thursday night start and late interception against Minnesota",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "His nationally televised Thursday night start and late interception against Minnesota",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NBC Sports Boston",
+     "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/tommy-devito-offense-borderline-not-professional-vikings/818788/"
+    },
+    {
+     "title": "CBS Sports",
+     "url": "https://www.cbssports.com/fantasy/football/news/patriots-tommy-devito-ragged-night-in-week-14-loss/"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/live/vikings-patriots-score-live-updates-inactives-highlights-stats-where-to-watch-week-14-thursday-night-football-000133331.html"
+    },
+    {
+     "title": "Boston.com",
+     "url": "https://boston.com/sports/new-england-patriots/2026/12/07/tommy-devito-nfl-football-new-england-patriots-minnesota-vikings"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "New England Patriots stand-in quarterback. On 10th Dec (US time) he threw two interceptions in a 10-9 televised loss to Minnesota."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 39,
+     "views": 57095,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -36136,12 +37257,28 @@
     {
      "title": "BBC Sport via Yahoo",
      "url": "https://sports.yahoo.com/boxing/articles/fired-fury-refuses-shake-joshuas-183807479.html"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout"
+    },
+    {
+     "title": "Boxing Insider",
+     "url": "https://www.boxinginsider.com/headlines/fight-day-in-cardiff-fury-refuses-joshua-handshake-hours-before-the-biggest-british-heavyweight-fight-in-a-generation/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "British former world heavyweight champion. He refused Anthony Joshua's handshake at the 10th Dec weigh-in for their title fight."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Fight day in Cardiff; the bout itself began after the UTC day ended."
     }
    ],
    "charted": [
@@ -36151,6 +37288,13 @@
      "views": 58046,
      "confidence": "hi",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 17,
+     "views": 113078,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -37582,12 +38726,24 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/werwulf-first-reactions-robert-eggers/"
+    },
+    {
+     "title": "People via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/aaron-taylor-johnson-lily-rose-185835027.html"
+    },
+    {
+     "title": "Dread Central",
+     "url": "https://www.dreadcentral.com/interviews/600213/heres-why-robert-eggers-is-hiding-the-big-werwulf-reveal/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-10",
      "text": "Robert Eggers' medieval werewolf film, due on 25th Dec. First reactions to its 9th Dec premiere spread on 10th Dec."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Second day of first-reaction coverage; views reached a new high."
     }
    ],
    "charted": [
@@ -37597,6 +38753,13 @@
      "views": 46372,
      "confidence": "hi",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 42,
+     "views": 56156,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -38215,10 +39378,6 @@
    ],
    "sources": [
     {
-     "title": "ABTDomain weekly report",
-     "url": "https://abtdomain.com/periodic-reports/2026-11/domain-intelligence-weekly-2026-11-11/"
-    },
-    {
      "title": "DomainIncite .xxx tag page",
      "url": "https://domainincite.com/tag/xxx"
     },
@@ -38261,6 +39420,10 @@
     {
      "title": "Domain Incite",
      "url": "https://domainincite.com/30552-godaddys-xxx-contract-renewed"
+    },
+    {
+     "title": "not-ship",
+     "url": "https://www.not-ship.com/wikipedi/"
     }
    ],
    "timeline": [
@@ -38391,6 +39554,10 @@
     {
      "date": "2026-12-10",
      "text": "Views were at baseline; no trigger was found."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Views were level with the usual figure; no trigger was found."
     }
    ],
    "charted": [
@@ -38617,6 +39784,58 @@
      "views": 148961,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 13,
+     "views": 139573,
+     "confidence": "lo",
+     "anchor": "a10"
+    }
+   ]
+  },
+  {
+   "id": "xxx",
+   "title": "XXX",
+   "canonical": "XXX",
+   "url": "https://en.wikipedia.org/wiki/XXX",
+   "type": "Disambiguation page",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "Unknown: no release, announcement, news, edit or Talk page trigger was found",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "Unknown: no release, announcement, news, edit or Talk page trigger was found",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.com/news/new-netflix-shows-and-movies-december-2026/"
+    },
+    {
+     "title": "Gaming.net",
+     "url": "https://www.gaming.net/the-game-awards-2026-winners-premieres-announcements/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Disambiguation page listing films, music and other topics called XXX. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 43,
+     "views": 55907,
+     "confidence": "lo",
+     "anchor": "a40"
     }
    ]
   },
@@ -39097,6 +40316,22 @@
     {
      "title": "The Jerusalem Post",
      "url": "https://www.jpost.com/israel-election-2026/2026-12-10/live-updates-917699"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "title": "AP via OPB",
+     "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/after-sons-memorial-eisenkot-promises-to-write-a-new-chapter-for-israel/"
     }
    ],
    "timeline": [
@@ -39107,6 +40342,10 @@
     {
      "date": "2026-12-10",
      "text": "Came to power as Eisenkot's government won the confidence vote."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "First full day of the government built around the party."
     }
    ],
    "charted": [
@@ -39123,6 +40362,13 @@
      "views": 49641,
      "confidence": "hi",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-11",
+     "rank": 30,
+     "views": 69597,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -39627,6 +40873,59 @@
      "views": 48272,
      "confidence": "md",
      "anchor": "a30"
+    }
+   ]
+  },
+  {
+   "id": "zaire-wade",
+   "title": "Zaire Wade",
+   "canonical": "Zaire_Wade",
+   "url": "https://en.wikipedia.org/wiki/Zaire_Wade",
+   "type": "Basketball player",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "News of the unsealed indictment adding an attempted murder charge; he has pleaded not guilty",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "News of the unsealed indictment adding an attempted murder charge; he has pleaded not guilty",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/dwyane-wades-son-zaire-charged-attempted-murder/story?id=138846321"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50747556/dwyane-wade-son-zaire-charged-attempted-murder"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/10/zaire-wade-charged-with-attempted-murder-animal-cruelty/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/sports/a/markelibert/zaire-wade-french-bulldogs-court-order-attempted-murder"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Former basketball player and Dwyane Wade's eldest son. Reports on 10th Dec revealed an indictment charging attempted murder; he pleaded not guilty."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 28,
+     "views": 76133,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
