@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -651,7 +651,13 @@
    "summary": "Fight-week build-up to Tyson Fury against Anthony Joshua, with the weigh-in on 10th Dec.",
    "members": [
     "tyson-fury",
-    "anthony-joshua"
+    "anthony-joshua",
+    "martin-bakole",
+    "deontay-wilder",
+    "oleksandr-usyk",
+    "daniel-dubois",
+    "rosie-huntington-whiteley",
+    "joseph-parker"
    ]
   },
   {
@@ -700,6 +706,15 @@
    "members": [
     "don-mclean",
     "american-pie-song"
+   ]
+  },
+  {
+   "id": "pdc-worlds-2027",
+   "title": "2027 PDC World Darts Championship",
+   "summary": "The 2027 PDC World Darts Championship, where Beau Greaves beat the eighth seed on 12th Dec.",
+   "members": [
+    "2027-pdc-world-darts-championship",
+    "beau-greaves"
    ]
   }
  ],
@@ -1621,6 +1636,63 @@
      "views": 58545,
      "confidence": "hi",
      "anchor": "a42"
+    }
+   ]
+  },
+  {
+   "id": "2026-milwaukee-islamic-dawa-center-shooting",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting",
+   "canonical": "2026_Milwaukee_Islamic_Dawa_Center_shooting",
+   "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting",
+   "type": "Mass shooting",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "News of the shooting on 11th Dec and the details released on 12th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "News of the shooting on 11th Dec and the details released on 12th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+    },
+    {
+     "title": "WPR",
+     "url": "https://www.wpr.org/news/police-respond-milwaukee-islamic-center-shooting-multiple-victims"
+    },
+    {
+     "title": "WPR",
+     "url": "https://www.wpr.org/news/david-alston-killed-anti-muslim-shooting-milwaukee"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/12/milwaukee-mosque-shooter-manifesto/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Mosque shooting in Wisconsin. A gunman killed a volunteer guard on 11th Dec; details and reaction followed on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 23,
+     "views": 79982,
+     "confidence": "hi",
+     "anchor": "a20"
     }
    ]
   },
@@ -2748,6 +2820,55 @@
      "views": 55116,
      "confidence": "hi",
      "anchor": "a41"
+    }
+   ]
+  },
+  {
+   "id": "2027-pdc-world-darts-championship",
+   "title": "2027 PDC World Darts Championship",
+   "canonical": "2027_PDC_World_Darts_Championship",
+   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+   "type": "Darts tournament",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "The start of the championship on 11th Dec and the 12th Dec matches",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "The start of the championship on 11th Dec and the 12th Dec matches",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+     "title": "Flashscore",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-littler-makes-light-work-of-kist-as-world-darts-championship-kicks-off/8dUEbSeE/"
+    },
+    {
+     "title": "DAVE.sport",
+     "url": "https://dave.sport/daily-talking-points/darts-talking-points-13-december-2026"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "World championship at Alexandra Palace. It opened on 11th Dec, and Beau Greaves won her first match on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 33,
+     "views": 60375,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -5099,6 +5220,10 @@
     {
      "date": "2026-12-11",
      "text": "No event was found; traffic stayed near its usual high level."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "A Saturday rise above the usual level; no event was found."
     }
    ],
    "charted": [
@@ -5304,6 +5429,13 @@
      "views": 76483,
      "confidence": "lo",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 16,
+     "views": 110812,
+     "confidence": "lo",
+     "anchor": "a13"
     }
    ]
   },
@@ -5414,6 +5546,22 @@
     {
      "title": "Malay Mail",
      "url": "https://www.malaymail.com/news/sports/2026/12/12/joshua-beats-fury-in-150m-grudge-fight-marred-by-boos-and-jeers/246927"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/boxing/news/13622882/anthony-joshua-rules-out-retirement-for-himself-and-tyson-fury-its-tough-to-leave-the-game-ive-got-loads-left"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/boxing/article/anthony-joshua-hospitalized-with-potential-broken-jaw-after-long-awaited-win-over-tyson-fury-144156504.html"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/anthony-joshua-taken-hospital-broken-113603485.html"
+    },
+    {
+     "title": "Heavy via Yahoo Sports",
+     "url": "https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-172242751.html"
     }
    ],
    "timeline": [
@@ -5424,6 +5572,10 @@
     {
      "date": "2026-12-11",
      "text": "Fight day in Cardiff; the bout itself began after the UTC day ended."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Beat Fury by majority decision to win a WBA heavyweight title."
     }
    ],
    "charted": [
@@ -5440,6 +5592,13 @@
      "views": 109759,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 4,
+     "views": 440358,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -5750,6 +5909,55 @@
    ]
   },
   {
+   "id": "army-navy-game",
+   "title": "Army–Navy Game",
+   "canonical": "Army–Navy_Game",
+   "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game",
+   "type": "Football rivalry",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "The annual game played on 12th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "The annual game played on 12th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Navy Athletics",
+     "url": "https://navysports.com/news/2026/12/12/football-navy-falls-to-army-27-24-in-highest-scoring-army-navy-game-in-21-years.aspx"
+    },
+    {
+     "title": "AP via KPRC",
+     "url": "https://www.click2houston.com/sports/2026/12/12/army-beats-navy-27-24-in-a-high-scoring-offensive-showcase-game-with-5-touchdown-passes/"
+    },
+    {
+     "title": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25544490-army-vs-navy-winner-top-box-score-player-stats-and-highlights-2026-game"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Annual US college football match. Army beat Navy 27–24 in New Jersey on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 37,
+     "views": 57403,
+     "confidence": "hi",
+     "anchor": "a34"
+    }
+   ]
+  },
+  {
    "id": "avatar-seven-havens",
    "title": "Avatar: Seven Havens",
    "canonical": "Avatar:_Seven_Havens",
@@ -5823,18 +6031,6 @@
    ],
    "sources": [
     {
-     "title": "Comic Book Movie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-promo-stars-chris-evans-chris-hemsworth-and-chris-pratt-is-star-lord-returning-a231319"
-    },
-    {
-     "title": "ComingSoon",
-     "url": "https://www.comingsoon.net/movies/news/2240807-avengers-doomsday-poster-different-look-captain-america"
-    },
-    {
-     "title": "Bleeding Cool",
-     "url": "https://bleedingcool.com/movies/avengers-doomsday-thor-steve-clip-4-interconnected-posters/"
-    },
-    {
      "title": "The Irish News",
      "url": "https://www.irishnews.com/entertainment/florence-pugh-and-pedro-pascal-lead-stars-at-avengers-doomsday-fan-event-EG2BYL33MBOJRKXL6UK342YBTE/"
     },
@@ -5869,6 +6065,18 @@
     {
      "title": "9to5Marvel",
      "url": "https://www.9to5marvel.com/avengers-doomsday-countdown-every-date-before-release/"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-avengers-doomsday-7-day-countdown-features-mf-dooms-all-caps-and-major-doctor-doom-aura-farming-a231468"
+    },
+    {
+     "title": "The Main Street Mouse",
+     "url": "https://themainstreetmouse.com/2026/12/12/avengers-doomsday-presales-record-opening-box-office/"
+    },
+    {
+     "title": "A Digital Boom",
+     "url": "https://adigitalboom.com/culture/avengers-doomsday-trailer/"
     }
    ],
    "timeline": [
@@ -5907,6 +6115,10 @@
     {
      "date": "2026-12-11",
      "text": "Release build-up continued with the Shanghai event days before the premiere."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "A countdown teaser and record presales kept interest up."
     }
    ],
    "charted": [
@@ -5972,6 +6184,13 @@
      "views": 116995,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 14,
+     "views": 115046,
+     "confidence": "md",
+     "anchor": "a11"
     }
    ]
   },
@@ -6234,6 +6453,59 @@
    ]
   },
   {
+   "id": "beau-greaves",
+   "title": "Beau Greaves",
+   "canonical": "Beau_Greaves",
+   "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+   "type": "Darts player",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "Her 3-0 win over eighth seed James Wade on 12th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "Her 3-0 win over eighth seed James Wade on 12th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13623164/world-darts-championship-beau-greaves-dominates-james-wade-to-become-second-woman-ever-to-reach-second-round-at-alexandra-palace"
+    },
+    {
+     "title": "AP via ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/brilliant-beau-greaves-woman-win-match-world-darts-138878343"
+    },
+    {
+     "title": "The42",
+     "url": "https://www.the42.ie/darts-8-7256971-Dec2026/"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/darts/story/_/id/50764004/beau-greaves-james-wade-darts"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "English darts player. She beat eighth seed James Wade 3-0 at the PDC World Championship on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 42,
+     "views": 53459,
+     "confidence": "hi",
+     "anchor": "a39"
+    }
+   ]
+  },
+  {
    "id": "ben-cleveland",
    "title": "Ben Cleveland",
    "canonical": "Ben_Cleveland",
@@ -6309,18 +6581,6 @@
    ],
    "sources": [
     {
-     "title": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/hjnatbkaml"
-    },
-    {
-     "title": "The New Arab",
-     "url": "https://www.newarab.com/news/netanyahus-likud-accuses-arab-parties-having-stolen-election"
-    },
-    {
-     "title": "RTE",
-     "url": "https://www.rte.ie/news/world/2026/1028/1597028-israel-election/"
-    },
-    {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/10/29/no-clear-winner-in-israeli-election-with-nearly-90-percent-of-votes-counted"
     },
@@ -6355,6 +6615,18 @@
     {
      "title": "Ynetnews",
      "url": "https://www.ynetnews.com/article/hkv11511dlmg"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-israelis-to-make-voices-heard-against-government-of-deception/"
+    },
+    {
+     "title": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261213/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government"
     }
    ],
    "timeline": [
@@ -6369,6 +6641,10 @@
     {
      "date": "2026-12-11",
      "text": "Held the handover with Eisenkot, attacked the new government and called for a protest."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Addressed the Tel Aviv protest by video."
     }
    ],
    "charted": [
@@ -6392,6 +6668,13 @@
      "views": 206154,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 29,
+     "views": 65164,
+     "confidence": "hi",
+     "anchor": "a26"
     }
    ]
   },
@@ -6586,11 +6869,11 @@
    "title": "Bigg Boss (Hindi TV series) season 20",
    "canonical": "Bigg_Boss_(Hindi_TV_series)_season_20",
    "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
-   "type": "TV series",
+   "type": "TV season",
    "first_charted": "2026-12-05",
    "cause": {
-    "text": "The Weekend Ka Vaar episode of 5th Dec with the eviction of Mahhi Vij, shortly before the finale; heavy editing and the new protection fit a surge of attention",
-    "confidence": "md"
+    "text": "The 12th Dec weekend episode and eviction, close to the finale",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -6598,6 +6881,12 @@
      "text": "The Weekend Ka Vaar episode of 5th Dec with the eviction of Mahhi Vij, shortly before the finale; heavy editing and the new protection fit a surge of attention",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "The 12th Dec weekend episode and eviction, close to the finale",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -6612,12 +6901,28 @@
     {
      "title": "Deccan Chronicle",
      "url": "https://www.deccanchronicle.com/amp/entertainment/television/bigg-boss-20-week-13-voting-trends-amrapali-dubey-and-mahhi-vij-in-danger-zone-2009978"
+    },
+    {
+     "title": "WION",
+     "url": "https://www.wionews.com/entertainment/bigg-boss-20-kanika-mann-evicted-days-before-grand-finale-show-moves-ahead-with-its-top-6-1797141497599"
+    },
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/entertainment/kanika-mann-s-eviction-from-bigg-boss-20/story"
+    },
+    {
+     "title": "India TV",
+     "url": "https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-remark-backs-public-s-verdict-2026-12-12-1061697"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-05",
      "text": "Hindi reality show season. Mahhi Vij was evicted in the 5th Dec Weekend Ka Vaar episode, guest-hosted by Karan Johar."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Kanika Mann was evicted, leaving six contestants."
     }
    ],
    "charted": [
@@ -6627,6 +6932,13 @@
      "views": 72139,
      "confidence": "md",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 40,
+     "views": 55618,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -7548,6 +7860,55 @@
      "views": 77860,
      "confidence": "md",
      "anchor": "a30"
+    }
+   ]
+  },
+  {
+   "id": "cameron-diaz",
+   "title": "Cameron Diaz",
+   "canonical": "Cameron_Diaz",
+   "url": "https://en.wikipedia.org/wiki/Cameron_Diaz",
+   "type": "Actor",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "The Netflix release of Bad Day on 11th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "The Netflix release of Bad Day on 11th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "MovieWeb",
+     "url": "https://movieweb.com/bad-day-rotten-tomatoes-audience-score/"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/cameron-diaz-bad-day-rotten-tomotatoes-score-career-streak/"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/939518/cameron-diaz-54-showcases-youthful-glow-in-stylish-premiere-appearance/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "American actress. Her Netflix film Bad Day was released on 11th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 43,
+     "views": 53440,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -10293,6 +10654,59 @@
    ]
   },
   {
+   "id": "daniel-dubois",
+   "title": "Daniel Dubois",
+   "canonical": "Daniel_Dubois",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
+   "type": "Boxer",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "Talk of a rematch with Joshua after the 12th Dec fight",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "Talk of a rematch with Joshua after the 12th Dec fight",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Boxing News",
+     "url": "https://boxingnewsonline.net/news/joshua-names-who-fury-should-fight-next/"
+    },
+    {
+     "title": "SPORTbible",
+     "url": "https://www.sportbible.com/boxing/anthony-joshua-next-opponent-wba-heavyweight-tyson-fury-184036-20261212"
+    },
+    {
+     "title": "DAVE.sport",
+     "url": "https://dave.sport/news/daniel-dubois-next-fight-joshua-rematch-parker/"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/boxing/news/13620416/daniel-dubois-says-winner-of-tyson-fury-vs-anthony-joshua-will-come-looking-for-him"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "British heavyweight champion. Joshua named him as a possible rematch opponent after the 12th Dec fight."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 24,
+     "views": 75893,
+     "confidence": "md",
+     "anchor": "a21"
+    }
+   ]
+  },
+  {
    "id": "daniela-amodei",
    "title": "Daniela Amodei",
    "canonical": "Daniela_Amodei",
@@ -11019,18 +11433,6 @@
    ],
    "sources": [
     {
-     "title": "OPB",
-     "url": "https://www.opb.org/article/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
-    },
-    {
-     "title": "HELLO!",
-     "url": "https://www.hellomagazine.com/us/938394/sir-michael-caine-dead-at-93-family-statement/"
-    },
-    {
-     "title": "PinkNews",
-     "url": "https://thepinknews.com/2026/12/01/michael-caine-death-2026"
-    },
-    {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/culture-lifestyle/culture/chi-mcbride-remembered-kristin-chenoweth-david-e-kelley/"
     },
@@ -11065,6 +11467,18 @@
     {
      "title": "FOX 10 Phoenix",
      "url": "https://www.fox10phoenix.com/news/don-mclean-american-pie-singer-dead-81"
+    },
+    {
+     "title": "USA TODAY via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/al-leong-die-hard-star-213356778.html"
+    },
+    {
+     "title": "Roya News",
+     "url": "https://en.royanews.tv/news/77112"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/categories/celebrity-death/"
     }
    ],
    "timeline": [
@@ -11206,6 +11620,10 @@
     },
     {
      "date": "2026-12-11",
+     "text": "Views stayed at the usual level; no single death accounts for them."
+    },
+    {
+     "date": "2026-12-12",
      "text": "Views stayed at the usual level; no single death accounts for them."
     }
    ],
@@ -11468,6 +11886,13 @@
      "views": 149513,
      "confidence": "md",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 12,
+     "views": 132011,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -11616,6 +12041,59 @@
      "views": 56409,
      "confidence": "hi",
      "anchor": "a40"
+    }
+   ]
+  },
+  {
+   "id": "deontay-wilder",
+   "title": "Deontay Wilder",
+   "canonical": "Deontay_Wilder",
+   "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+   "type": "Boxer",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "His third-round defeat to Martin Bakole and the retirement questions",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "His third-round defeat to Martin Bakole and the retirement questions",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Ring",
+     "url": "https://www.ringmagazine.com/news/7zXo6ykwFmSsLPDQlO94gk"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/brianmazique/2026/12/11/deontay-wilder-got-destroyed-by-a-304-pound-opponent-in-cardiff-and-its-time-for-the-bronze-bomber-to-hang-up-the-gloves/"
+    },
+    {
+     "title": "VAVEL",
+     "url": "https://www.vavel.com/en/more-sport/2026/12/12/1283488-deontay-wilder-knocked-out-by-martin-bakole-is-this-the-end.html"
+    },
+    {
+     "title": "Yardbarker",
+     "url": "https://www.yardbarker.com/boxing/articles/martin_bakole_destroys_deontay_wilder_in_three_rounds_raises_questions_about_bronze_bombers_future/s1_17391_44702065"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "American former world champion. Martin Bakole stopped him in the third round in Cardiff on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 8,
+     "views": 215453,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -11856,7 +12334,7 @@
    "title": "Don McLean",
    "canonical": "Don_McLean",
    "url": "https://en.wikipedia.org/wiki/Don_McLean",
-   "type": "Deceased singer-songwriter",
+   "type": "Deceased musician",
    "first_charted": "2026-12-10",
    "cause": {
     "text": "News of his death on 10th Dec, which arrived late in the UTC day",
@@ -11902,6 +12380,18 @@
     {
      "title": "Guitar Player",
      "url": "https://www.guitarplayer.com/guitarists/don-mclean-singer-songwriter-behind-american-pie-and-vincent-dies-at-81"
+    },
+    {
+     "title": "ABC Australia",
+     "url": "https://abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/12/don-mclean-girlfriend-paris-dylan-slams-ex-wife/"
+    },
+    {
+     "title": "People via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/don-mclean-girlfriend-paris-dylan-025454313.html"
     }
    ],
    "timeline": [
@@ -11912,6 +12402,10 @@
     {
      "date": "2026-12-11",
      "text": "First full day of obituaries and tributes after the announcement."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Obituary interest eased as a public family dispute drew coverage."
     }
    ],
    "charted": [
@@ -11928,6 +12422,13 @@
      "views": 393476,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 17,
+     "views": 101258,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -12312,14 +12813,6 @@
    "sources": [
     {
      "title": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/dune-3-first-reactions-compare-093848580.html"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/dune-part-three-delays-premiere-storm/"
-    },
-    {
-     "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/movies/articles/afi-top-10-disclosure-day-200000647.html"
     },
     {
@@ -12357,6 +12850,14 @@
     {
      "title": "Dispatch Daily News",
      "url": "https://dispatchdailynews.com/dune-part-three-turns-leicester-square-into-a-desert-for-its-london-premiere/"
+    },
+    {
+     "title": "Latin Times",
+     "url": "https://latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"
+    },
+    {
+     "title": "Red Carpet Fashion Awards",
+     "url": "https://www.redcarpet-fashionawards.com/2026/12/12/zendaya-and-timothee-chalamet-are-back-to-coordinating-their-dune-press-tour-looks/"
     }
    ],
    "timeline": [
@@ -12375,6 +12876,10 @@
     {
      "date": "2026-12-11",
      "text": "Views eased after the reviews and London premiere; no new development was found."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Release build-up continued."
     }
    ],
    "charted": [
@@ -12405,6 +12910,13 @@
      "views": 60564,
      "confidence": "md",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 41,
+     "views": 54146,
+     "confidence": "md",
+     "anchor": "a38"
     }
    ]
   },
@@ -12762,18 +13274,6 @@
    ],
    "sources": [
     {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Second_Day_Advance_Booking_Report"
-    },
-    {
-     "title": "Daily Jagran",
-     "url": "https://www.thedailyjagran.com/entertainment/news/shraddha-kapoor-eetha-earns-3-times-more-than-salman-khan-maatrubhumi-despite-fewer-shows-box-office-report-10339328"
-    },
-    {
-     "title": "Deccan Herald",
-     "url": "https://www.deccanherald.com/entertainment/eetha-box-office-collection-day-5-shraddha-kapoors-musical-drama-jumps-167-on-tuesday-crosses-rs-40-crore-net-in-india-4247542"
-    },
-    {
      "title": "Free Press Journal",
      "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-5-shraddha-kapoors-film-collects-7-crore-maintains-lead-over-salman-khan-starrer-maatrubhumi"
     },
@@ -12808,6 +13308,18 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/Eetha_2026_Box_Office_Collection_Day_Wise_Worldwide"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-9-second-saturday-bigger-than-first-saturday-by-28-collects-rs-12-11-crores/"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/13/shraddha-kapoor-eetha-box-office-day-9-second-saturday.html"
+    },
+    {
+     "title": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-9-shraddha-kapoors-film-witnesses-massive-second-weekend-growth-inches-closer-to-100-crore-worldwide"
     }
    ],
    "timeline": [
@@ -12830,6 +13342,10 @@
     {
      "date": "2026-12-11",
      "text": "Second-Friday takings rose; views eased from the 6th Dec peak."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Second-Saturday takings beat the first Saturday."
     }
    ],
    "charted": [
@@ -12867,6 +13383,13 @@
      "views": 80271,
      "confidence": "hi",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 19,
+     "views": 87381,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -12875,7 +13398,7 @@
    "title": "Elizabeth Holmes",
    "canonical": "Elizabeth_Holmes",
    "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-   "type": "Entrepreneur",
+   "type": "Businesswoman",
    "first_charted": "2026-10-20",
    "cause": {
     "text": "The stored cause stands, fading interest linked to the documentary You Can See Everything",
@@ -13145,6 +13668,10 @@
     {
      "date": "2026-12-10",
      "text": "No new development was found as interest eased."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "A Saturday rise in views; no new development was found."
     }
    ],
    "charted": [
@@ -13385,6 +13912,13 @@
      "views": 48498,
      "confidence": "lo",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 36,
+     "views": 57992,
+     "confidence": "lo",
+     "anchor": "a33"
     }
    ]
   },
@@ -13696,6 +14230,59 @@
      "views": 156871,
      "confidence": "hi",
      "anchor": "a10"
+    }
+   ]
+  },
+  {
+   "id": "ethel-caterham",
+   "title": "Ethel Caterham",
+   "canonical": "Ethel_Caterham",
+   "url": "https://en.wikipedia.org/wiki/Ethel_Caterham",
+   "type": "Supercentenarian",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "News of her death, announced on 11th Dec, and tributes on 12th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "News of her death, announced on 11th Dec, and tributes on 12th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LongeviQuest",
+     "url": "https://longeviquest.com/2026/12/worlds-oldest-person-ethel-caterham-dies-at-117/"
+    },
+    {
+     "title": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
+    },
+    {
+     "title": "Irish News",
+     "url": "https://www.irishnews.com/news/uk/truly-inspiring-family-pay-tribute-to-worlds-oldest-person-who-died-aged-117-DJVKLEQKHFI7PFXKCJ74X4FB2Q/"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/12/ethel-caterham-the-worlds-oldest-person-dies-at-117-the-title-passes-to-an-american/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "British woman who was the world's oldest person. Her death at 117 on 10th Dec was announced on 11th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 27,
+     "views": 65633,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -14113,22 +14700,6 @@
    ],
    "sources": [
     {
-     "title": "Times of Israel",
-     "url": "https://www.timesofisrael.com/with-85-of-votes-counted-netanyahu-bloc-has-53-seats-eisenkots-48-arab-parties-surge-to-19/"
-    },
-    {
-     "title": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/hjnatbkaml"
-    },
-    {
-     "title": "Jerusalem Post",
-     "url": "https://www.jpost.com/israel-election-2026/article-913164"
-    },
-    {
-     "title": "RTE",
-     "url": "https://www.rte.ie/news/world/2026/1028/1597028-israel-election/"
-    },
-    {
      "title": "OPB (NPR)",
      "url": "https://www.opb.org/article/2026/12/07/who-is-gadi-eisenkot-israel-s-likely-next-prime-minister/"
     },
@@ -14159,6 +14730,22 @@
     {
      "title": "Times of Israel liveblog",
      "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+    },
+    {
+     "title": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkots-first-day-as-pm-takes-him-from-western-wall-to-a-memorial-for-his-fallen-son/"
+    },
+    {
+     "title": "Jerusalem Post",
+     "url": "https://www.jpost.com/israel-election-2026/2026-12-12/live-updates-917907"
+    },
+    {
+     "title": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261213/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government"
     }
    ],
    "timeline": [
@@ -14177,6 +14764,10 @@
     {
      "date": "2026-12-11",
      "text": "First full day in office, with a handover meeting and congratulations from world leaders."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Rival rallies for and against his government filled Tel Aviv."
     }
    ],
    "charted": [
@@ -14207,6 +14798,13 @@
      "views": 371420,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 15,
+     "views": 113072,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -14260,6 +14858,55 @@
      "views": 64081,
      "confidence": "hi",
      "anchor": "a34"
+    }
+   ]
+  },
+  {
+   "id": "george-michael",
+   "title": "George Michael",
+   "canonical": "George_Michael",
+   "url": "https://en.wikipedia.org/wiki/George_Michael",
+   "type": "Deceased singer",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "The BBC Two evening of programmes on 12th Dec and the concert film released in North America on 11th Dec",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "The BBC Two evening of programmes on 12th Dec and the concert film released in North America on 11th Dec",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "What's On TV Now",
+     "url": "https://whatsontvnow.co.uk/bbc-two/2026-12-12"
+    },
+    {
+     "title": "TVRadar",
+     "url": "https://tvradar.uk/bbc-two-tv-guide"
+    },
+    {
+     "title": "The Queer Review",
+     "url": "https://thequeerreview.com/2026/12/11/film-review-george-michael-the-faith-tour/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "British pop singer who died in 2016. BBC Two ran an evening of Wham! and George Michael programmes on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 28,
+     "views": 65434,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -15007,18 +15654,6 @@
    ],
    "sources": [
     {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/brianmazique/2026/12/04/a-gta-6-auto-shop-is-flying-one-flag-chinas-state-media-wants-taken-down/"
-    },
-    {
-     "title": "Taipei Times (Bloomberg)",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868926"
-    },
-    {
-     "title": "MIXED",
-     "url": "https://mixed-news.com/en/gta-6-panini-sports-trading-cards-december-2026/"
-    },
-    {
      "title": "Global Times",
      "url": "https://www.globaltimes.cn/page/202612/1375599.shtml"
     },
@@ -15053,6 +15688,18 @@
     {
      "title": "Quartz",
      "url": "https://qz.com/gta-vi-road-to-game-of-the-year"
+    },
+    {
+     "title": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win/"
+    },
+    {
+     "title": "Leonida Verse",
+     "url": "https://leonidaverse.com/en/news"
+    },
+    {
+     "title": "Player.One",
+     "url": "https://www.player.one/gta-6-reportedly-nears-60-million-copies-sold-generates-5-billion-record-time-164744"
     }
    ],
    "timeline": [
@@ -15127,6 +15774,10 @@
     {
      "date": "2026-12-11",
      "text": "Swept The Game Awards with eight wins including Game of the Year."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Interest eased after the awards."
     }
    ],
    "charted": [
@@ -15255,6 +15906,13 @@
      "views": 107073,
      "confidence": "hi",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 34,
+     "views": 59809,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -19271,14 +19929,6 @@
    ],
    "sources": [
     {
-     "title": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-103529118.html"
-    },
-    {
-     "title": "West Philly Local",
-     "url": "https://www.westphillylocal.com/2026/12/04/west-philly-nonprofit-receives-5-million-award-from-jeff-bezos-and-lauren-sanchez-bezos/"
-    },
-    {
      "title": "Yahoo",
      "url": "https://www.yahoo.com/news/us/articles/jeff-bezos-lauren-sanchez-face-175836013.html"
     },
@@ -19317,6 +19967,14 @@
     {
      "title": "Yahoo (Fox Business account)",
      "url": "https://www.yahoo.com/news/politics/articles/mamdani-says-billionaires-jeff-bezos-102544854.html"
+    },
+    {
+     "title": "Billionaires.Africa",
+     "url": "https://www.billionaires.africa/2026/12/11/american-billionaire-jeff-bezoss-homeless-families-fund-passes-950-million-in-grants/"
+    },
+    {
+     "title": "petertheil.com",
+     "url": "https://www.petertheil.com/179373/"
     }
    ],
    "timeline": [
@@ -19383,6 +20041,10 @@
     {
      "date": "2026-12-11",
      "text": "Views returned to the 7th to 9th Dec level; no new event was found."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "No new event was found."
     }
    ],
    "charted": [
@@ -19497,6 +20159,13 @@
      "views": 84113,
      "confidence": "lo",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 31,
+     "views": 63587,
+     "confidence": "lo",
+     "anchor": "a28"
     }
    ]
   },
@@ -20658,12 +21327,32 @@
     {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/where-jonbent-ramseys-family-is-now-as-her-father-continues-to-search-for-her-killer/"
+    },
+    {
+     "title": "Deadline via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/jonben-t-ramsey-family-reacts-023521252.html"
+    },
+    {
+     "title": "CTC News",
+     "url": "https://ctcnews.ca/2026/12/12/john-ramsey-jonbenet-case-answers-2026/"
+    },
+    {
+     "title": "Oxygen",
+     "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/john-ramsey-netflix-jonbenet-drama-family-1834534"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-11",
      "text": "Father of JonBenét Ramsey. Netflix released a drama on 10th Dec with Clive Owen playing him; he said his family was never contacted."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "His reaction to the drama was widely reported."
     }
    ],
    "charted": [
@@ -20673,6 +21362,13 @@
      "views": 65056,
      "confidence": "hi",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 22,
+     "views": 81746,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -21043,6 +21739,59 @@
      "views": 89468,
      "confidence": "hi",
      "anchor": "a25"
+    }
+   ]
+  },
+  {
+   "id": "john-nellis",
+   "title": "John Nellis",
+   "canonical": "John_Nellis",
+   "url": "https://en.wikipedia.org/wiki/John_Nellis",
+   "type": "Social media personality",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "His dances in the Strictly Come Dancing semi-final on 12th Dec",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "His dances in the Strictly Come Dancing semi-final on 12th Dec",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/strictly-come-dancing-semi-final-scores-leaderboard-2026"
+    },
+    {
+     "title": "Newsbeep",
+     "url": "https://www.newsbeep.com/844951/"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/strictlys-john-nellis-to-miss-out-on-final-as-fans-say-set-up.html"
+    },
+    {
+     "title": "Hidden Remote",
+     "url": "https://hiddenremote.com/john-nellis-strictly-wife-job-dances-everything-know"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Northern Irish football content creator. He danced in the Strictly Come Dancing semi-final on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 21,
+     "views": 85612,
+     "confidence": "md",
+     "anchor": "a18"
     }
    ]
   },
@@ -21593,6 +22342,55 @@
      "views": 70132,
      "confidence": "hi",
      "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "joseph-parker",
+   "title": "Joseph Parker",
+   "canonical": "Joseph_Parker",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Parker",
+   "type": "Boxer",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "Spillover from the fight, as a past Joshua opponent who had tipped Fury",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "Spillover from the fight, as a past Joshua opponent who had tipped Fury",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GiveMeSport",
+     "url": "https://www.givemesport.com/tyson-fury-anthony-joshua-joseph-parker-prediction-boxing/"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/boxing/articles/joseph-parker-makes-pick-tyson-203911633.html"
+    },
+    {
+     "title": "DAVE.sport",
+     "url": "https://dave.sport/news/daniel-dubois-next-fight-joshua-rematch-parker/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "New Zealand former world champion. The 12th Dec fight drew attention to him as a past Joshua opponent who had tipped Fury."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 45,
+     "views": 52692,
+     "confidence": "lo",
+     "anchor": "a42"
     }
    ]
   },
@@ -22536,10 +23334,6 @@
    ],
    "sources": [
     {
-     "title": "TIME",
-     "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/"
-    },
-    {
      "title": "ABC News",
      "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
     },
@@ -22574,6 +23368,18 @@
     {
      "title": "TMZ",
      "url": "https://www.tmz.com/2026/12/11/jacky-liang-alleged-teen-killer-avoid-stricter-detention-facility/"
+    },
+    {
+     "title": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/article/national-jacky-liang-day-rallies-to-be-held-saturday-in-remembrance-of-father-chef-who-died-from-subway-attack-183300642.html"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26"
+    },
+    {
+     "title": "KATV",
+     "url": "https://katv.com/news/nation-world/brooklyn-chef-jacky-liangs-funeral-set-for-dec-18-after-deadly-subway-beating-new-york-city-relatives-chinese-immigrant-president-trump-visas-mayor-mamdani-gofundme-fundraiser-nypd-national-guard-teens-charged"
     }
    ],
    "timeline": [
@@ -22588,6 +23394,10 @@
     {
      "date": "2026-12-11",
      "text": "Family Court proceedings and rallies kept the case prominent; views fell from the 9th Dec peak."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Rallies across many US cities marked a remembrance day for Liang."
     }
    ],
    "charted": [
@@ -22611,6 +23421,13 @@
      "views": 125990,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 13,
+     "views": 120297,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -22619,7 +23436,7 @@
    "title": "Killing of JonBenét Ramsey",
    "canonical": "Killing_of_JonBenét_Ramsey",
    "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-   "type": "Unsolved murder",
+   "type": "Murder case",
    "first_charted": "2026-12-10",
    "cause": {
     "text": "The 10th Dec release of Netflix's series The Murder of JonBenét Ramsey",
@@ -22661,6 +23478,22 @@
     {
      "title": "Tyla",
      "url": "https://www.tyla.com/entertainment/celebrity/melissa-mccarthy-jonbenet-ramsey-patsy-theory-139911-20261211"
+    },
+    {
+     "title": "CBR",
+     "url": "https://www.cbr.com/the-murder-of-jonbenet-ramsey-netflix-success-december-2026/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-12-2026/"
+    },
+    {
+     "title": "CTC News",
+     "url": "https://ctcnews.ca/2026/12/12/john-ramsey-jonbenet-case-answers-2026/"
+    },
+    {
+     "title": "Deadline via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/jonben-t-ramsey-family-reacts-023521252.html"
     }
    ],
    "timeline": [
@@ -22671,6 +23504,10 @@
     {
      "date": "2026-12-11",
      "text": "First full day after the Netflix release; views rose again with reaction coverage."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "The first weekend of streaming kept the case in the news."
     }
    ],
    "charted": [
@@ -22687,6 +23524,13 @@
      "views": 226294,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 6,
+     "views": 262032,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -24173,7 +25017,7 @@
    "title": "List of highest-grossing Indian films",
    "canonical": "List_of_highest-grossing_Indian_films",
    "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-   "type": "List",
+   "type": "List article",
    "first_charted": "2026-11-09",
    "cause": {
     "text": "The stored inference stands: readers checking where Ramayana: Part 1 ranks; no source links the page to the film",
@@ -24194,10 +25038,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "ScreenStat",
-     "url": "https://screenstat.in/ramayana-day-27-worldwide-1865-crore/"
-    },
     {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoors-film-stays-the-course-may-top-rs1900-crore-worldwide-soon-570903-2026-12-03"
@@ -24241,6 +25081,10 @@
     {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/bollywood/ramayana-closes-in-on-dangal-record-with-rs-192-billion-worldwide-new-devotional-song-released-1.500777371"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-wins-against-dhurandhar-2-in-opening-day-multiplier-as-unexpected-films-dominate-the-box-office-rankings-2026-year-ender"
     }
    ],
    "timeline": [
@@ -24318,6 +25162,10 @@
     },
     {
      "date": "2026-12-11",
+     "text": "No ranking change or new event was found."
+    },
+    {
+     "date": "2026-12-12",
      "text": "No ranking change or new event was found."
     }
    ],
@@ -24454,6 +25302,13 @@
      "views": 68938,
      "confidence": "lo",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 26,
+     "views": 68673,
+     "confidence": "lo",
+     "anchor": "a23"
     }
    ]
   },
@@ -25193,8 +26048,8 @@
    "type": "Film",
    "first_charted": "2026-12-04",
    "cause": {
-    "text": "Theatrical release on 4th Dec, with reviews and opening-day interest",
-    "confidence": "hi"
+    "text": "Interest in the release and its poor run, including Salman Khan's comments on 12th Dec",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -25202,21 +26057,15 @@
      "text": "Theatrical release on 4th Dec, with reviews and opening-day interest",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Interest in the release and its poor run, including Salman Khan's comments on 12th Dec",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_1"
-    },
-    {
-     "title": "Bar and Bench",
-     "url": "https://www.barandbench.com/news/litigation/salman-khans-maatrubhumi-cannot-be-released-with-madirapan-song-punjab-haryana-high-court"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/05/maatrubhumi-madirapan-song-ban-salman-khan-films-supreme-court-appeal.html"
-    },
     {
      "title": "Koimoi",
      "url": "https://www.koimoi.com/box-office/maatrubhumi-box-office-day-1-early-trends-escapes-becoming-salman-khans-lowest-opening-in-10-years-antim-stays-true-to-its-name/"
@@ -25252,6 +26101,18 @@
     {
      "title": "India.com",
      "url": "https://www.india.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-7-salman-khans-film-ends-first-week-at-rs-29-85-crore-faces-tough-road-ahead-8552176/"
+    },
+    {
+     "title": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/entertainment/picture-ne-business-nahi-kiya-salman-khan-addresses-maatrubhumis-box-office-disappointment-on-bigg-boss-20-weekend-ka-vaar-video"
+    },
+    {
+     "title": "T2 Online",
+     "url": "https://t2online.in/screen/bollywood/maatrubhumi-box-office--salman-khan-gets-real-on-the-numbers--the-trolls-and-his-next-big-film/2009806"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/maatrubhumi-box-office-day-9-salman-khan-film-grows-28-on-second-saturday-collects-rs-1-15-crores/"
     }
    ],
    "timeline": [
@@ -25270,6 +26131,10 @@
     {
      "date": "2026-12-10",
      "text": "Closed a weak first week as cinemas moved to prints without the disputed song."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Salman Khan acknowledged the weak takings on television."
     }
    ],
    "charted": [
@@ -25300,6 +26165,13 @@
      "views": 68736,
      "confidence": "hi",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 39,
+     "views": 56385,
+     "confidence": "md",
+     "anchor": "a36"
     }
    ]
   },
@@ -25410,7 +26282,7 @@
    "title": "Manni L. Perez",
    "canonical": "Manni_L._Perez",
    "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
-   "type": "Actress",
+   "type": "Actor",
    "first_charted": "2026-11-18",
    "cause": {
     "text": "Revised for this date: her Best Performance win at The Game Awards on 10th Dec (US time) and coverage of her speech, replacing the earlier nomination and launch interest",
@@ -25431,18 +26303,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Gematsu",
-     "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
-    },
-    {
-     "title": "ComicBook.com",
-     "url": "https://comicbook.com/gaming/news/gta-6s-lucia-actress-finally-confirmed-after-years-of-speculation/"
-    },
-    {
-     "title": "PlayStation LifeStyle",
-     "url": "https://www.playstationlifestyle.net/2026/11/18/manni-l-perez-gta-6-lucia-law-and-order-svu"
-    },
     {
      "title": "LADbible",
      "url": "https://www.ladbible.com/entertainment/gaming/gta-6-lucia-actor-confirmed-manni-l-perez-582090-20261117"
@@ -25478,6 +26338,18 @@
     {
      "title": "LADbible",
      "url": "https://www.ladbible.com/entertainment/gaming/gta-6-manni-perez-dylan-rourke-dating-lucia-688766-20261211"
+    },
+    {
+     "title": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gta-6-lucia-star-manni-012152294.html"
+    },
+    {
+     "title": "iXBT.games",
+     "url": "https://ixbt.games/en/news/2026/12/12/lucia-from-gta-vi-won-over-the-game-awards-2026-her-speech-is-being-called-the-best-moment-of-the-evening.html"
+    },
+    {
+     "title": "Kotaku",
+     "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921"
     }
    ],
    "timeline": [
@@ -25496,6 +26368,10 @@
     {
      "date": "2026-12-11",
      "text": "Won Best Performance at The Game Awards and her speech drew wide coverage (revised from the earlier nomination and launch cause)."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Interest eased after the win."
     }
    ],
    "charted": [
@@ -25526,6 +26402,13 @@
      "views": 155217,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 25,
+     "views": 71728,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -25747,6 +26630,59 @@
      "views": 99776,
      "confidence": "hi",
      "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "martin-bakole",
+   "title": "Martin Bakole",
+   "canonical": "Martin_Bakole",
+   "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+   "type": "Boxer",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "His third-round stoppage of Deontay Wilder on the Cardiff card",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "His third-round stoppage of Deontay Wilder on the Cardiff card",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Ring",
+     "url": "https://www.ringmagazine.com/news/7zXo6ykwFmSsLPDQlO94gk"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/martin-bakole-sets-target-handing-013337241.html"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/brianmazique/2026/12/11/deontay-wilder-got-destroyed-by-a-304-pound-opponent-in-cardiff-and-its-time-for-the-bronze-bomber-to-hang-up-the-gloves/"
+    },
+    {
+     "title": "The Ring",
+     "url": "https://www.ringmagazine.com/news/bakole-wants-joshua-bout-after-bulldozing-wilder-sHD7Cs39V2b2oLjKNqseJ"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Congolese heavyweight. A late replacement, he stopped Deontay Wilder in the third round in Cardiff on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 7,
+     "views": 231750,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -26193,6 +27129,55 @@
      "views": 59429,
      "confidence": "hi",
      "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "mgi-all-stars-2nd-edition",
+   "title": "MGI All Stars 2nd Edition",
+   "canonical": "MGI_All_Stars_2nd_Edition",
+   "url": "https://en.wikipedia.org/wiki/MGI_All_Stars_2nd_Edition",
+   "type": "Beauty pageant",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "The pageant final in Bangkok on 12th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "The pageant final in Bangkok on 12th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GMA News",
+     "url": "https://www.gmanetwork.com/news/lifestyle/content/1012467/vanessa-pulgarin-defends-mgi-all-stars-crown-for-its-2nd-edition/story/"
+    },
+    {
+     "title": "PhilSTAR Life",
+     "url": "https://philstarlife.com/celebrity/100653-mgi-all-stars-2nd-edition-winner"
+    },
+    {
+     "title": "Manila Times via Newswav",
+     "url": "https://newswav.com/article/colombia-s-vanessa-pulgar%C3%ADn-makes-history-with-back-to-back-mgi-all-stars-c-A2612_0l6oV0"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Miss Grand International spin-off contest. Colombia's Vanessa Pulgarín kept the title at the Bangkok final on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 35,
+     "views": 58948,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -28148,6 +29133,59 @@
    ]
   },
   {
+   "id": "oleksandr-usyk",
+   "title": "Oleksandr Usyk",
+   "canonical": "Oleksandr_Usyk",
+   "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
+   "type": "Boxer",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "His part in the fight night coverage and his call for a third Fury bout",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "His part in the fight night coverage and his call for a third Fury bout",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Boxing News",
+     "url": "https://boxingnewsonline.net/news/usyk-wants-trilogy-as-joshua-beats-fury/"
+    },
+    {
+     "title": "SPORTbible",
+     "url": "https://www.sportbible.com/boxing/oleksandr-usyk-anthony-joshua-tyson-fury-238003-20261212"
+    },
+    {
+     "title": "Boxing News",
+     "url": "https://boxingnewsonline.net/news/usyk-sums-up-furys-defeat-to-joshua/"
+    },
+    {
+     "title": "BoxingScene",
+     "url": "https://www.boxingscene.com/articles/oleksandr-usyk-open-to-third-tyson-fury-fight-but-rules-out-anthony-joshua"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Ukrainian heavyweight champion. He was ringside and in Joshua's corner on 12th Dec and called for a third Fury fight."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 10,
+     "views": 171394,
+     "confidence": "hi",
+     "anchor": "a7"
+    }
+   ]
+  },
+  {
    "id": "omar-abdullah",
    "title": "Omar Abdullah",
    "canonical": "Omar_Abdullah",
@@ -28676,7 +29714,7 @@
    "title": "Patsy Ramsey",
    "canonical": "Patsy_Ramsey",
    "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-   "type": "Beauty pageant winner",
+   "type": "Deceased pageant winner",
    "first_charted": "2026-12-11",
    "cause": {
     "text": "Viewers of the 10th Dec Netflix drama looking up JonBenét's mother (the viewing-to-page link is an inference)",
@@ -28702,12 +29740,32 @@
     {
      "title": "Tyla",
      "url": "https://www.tyla.com/entertainment/celebrity/melissa-mccarthy-jonbenet-ramsey-patsy-theory-139911-20261211"
+    },
+    {
+     "title": "TIME",
+     "url": "https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/what-to-watch/the-murder-of-jonbenet-ramsey-netflix-review/"
+    },
+    {
+     "title": "Parade via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/patsy-ramsey-died-cancer-2006-191847597.html"
+    },
+    {
+     "title": "Yahoo Canada",
+     "url": "https://ca.news.yahoo.com/where-john-patsy-burke-ramsey-154413352.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-11",
      "text": "Mother of JonBenét Ramsey, who died of cancer in 2006. Melissa McCarthy played her in the Netflix drama released on 10th Dec."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "The first weekend of streaming sent more readers to her page."
     }
    ],
    "charted": [
@@ -28717,6 +29775,13 @@
      "views": 72214,
      "confidence": "hi",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 20,
+     "views": 86513,
+     "confidence": "hi",
+     "anchor": "a17"
     }
    ]
   },
@@ -29900,12 +30965,32 @@
     {
      "title": "National Geographic",
      "url": "https://www.nationalgeographic.com/animals/article/famous-punch-macaque-monkey-dies"
+    },
+    {
+     "title": "Tokyo Weekender",
+     "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/punch-monkey-ichikawa-zoo-dies/"
+    },
+    {
+     "title": "AP via Irish News",
+     "url": "https://www.irishnews.com/news/world/tearful-fans-pray-at-japanese-zoo-after-beloved-monkey-punch-dies-VSG2HVCPK5MA7OGNIGWXYGC4PE/"
+    },
+    {
+     "title": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261213/tearful-fans-pray-at-japanese-zoo-after-punch-the-orphaned-monkey-dies-suddenly"
+    },
+    {
+     "title": "PETA",
+     "url": "https://www.peta.org/media/news-releases/peta-statement-death-of-punch-the-monkey/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-11",
      "text": "Japanese macaque famous for clinging to a plush orangutan at Ichikawa City Zoo. He died on 11th Dec, aged 16 months."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Visitors mourned him at the zoo and coverage continued."
     }
    ],
    "charted": [
@@ -29915,6 +31000,13 @@
      "views": 164041,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 38,
+     "views": 57361,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -29994,18 +31086,6 @@
    ],
    "sources": [
     {
-     "title": "India TV News",
-     "url": "https://www.indiatvnews.com/entertainment/news/ramayana-completes-30-days-in-theatres-the-records-it-broke-the-milestones-it-achieved-and-more-2026-12-04-1061094"
-    },
-    {
-     "title": "Movified",
-     "url": "https://movified.co/ramayana-day-30-holds-rs-3-crore/"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_30"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayana-eyes-chinese-new-year-release-as-dangals-historic-worldwide-box-office-record-comes-under-threat"
     },
@@ -30040,6 +31120,18 @@
     {
      "title": "Movified",
      "url": "https://movified.co/ramayana-extended-cut-jiohotstar-dec-17/"
+    },
+    {
+     "title": "The Hollywood Reporter India",
+     "url": "https://www.hollywoodreporterindia.com/features/insight/ramayana-extended-cut-of-ranbir-kapoor-and-yashs-epic-sets-december-17-premiere-on-jiohotstar"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/12/ramayana-box-office-collection-day-38-1300-crore.html"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_38"
     }
    ],
    "timeline": [
@@ -30074,6 +31166,10 @@
     {
      "date": "2026-12-11",
      "text": "An extended cut was announced for streaming; the theatrical run continued."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "A sixth-weekend run and news of the extended streaming cut."
     }
    ],
    "charted": [
@@ -30132,6 +31228,13 @@
      "views": 108871,
      "confidence": "md",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 18,
+     "views": 97483,
+     "confidence": "md",
+     "anchor": "a15"
     }
    ]
   },
@@ -31572,6 +32675,55 @@
      "rank": 44,
      "views": 65734,
      "confidence": "hi",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
+   "id": "rosie-huntington-whiteley",
+   "title": "Rosie Huntington-Whiteley",
+   "canonical": "Rosie_Huntington-Whiteley",
+   "url": "https://en.wikipedia.org/wiki/Rosie_Huntington-Whiteley",
+   "type": "Model",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "Her ringside appearance at the Cardiff fight",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "Her ringside appearance at the Cardiff fight",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AOL UK",
+     "url": "https://www.aol.co.uk/articles/jason-statham-keenly-watches-tyson-022934000.html"
+    },
+    {
+     "title": "Eastern Eye",
+     "url": "https://www.easterneye.biz/jason-statham-rosie-guy-ritchie-fury-joshua-showdown/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/was-jason-statham-at-fury-vs-joshua-ringside-cardiff"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "English model. She was ringside with fiancé Jason Statham at Joshua v Fury on 12th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 44,
+     "views": 52825,
+     "confidence": "md",
      "anchor": "a41"
     }
    ]
@@ -35979,6 +37131,18 @@
     {
      "title": "ComicBook.com",
      "url": "https://comicbook.com/gaming/news/game-awards-2026-spoiled-gta-6s-final-mission-in-the-first-30-seconds-fans-are-mad-im-livid/"
+    },
+    {
+     "title": "Kotaku",
+     "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921"
+    },
+    {
+     "title": "Dexerto",
+     "url": "https://www.dexerto.com/gaming/microsoft-responds-after-big-walk-calls-for-xbox-boycott-at-the-game-awards-3435981/"
+    },
+    {
+     "title": "GameVicio",
+     "url": "https://www.gamevicio.com/noticias/2026/12/the-game-awards-2026-recorde-espectadores/"
     }
    ],
    "timeline": [
@@ -35989,6 +37153,10 @@
     {
      "date": "2026-12-11",
      "text": "The ceremony aired in the first hours of the date; Grand Theft Auto VI took Game of the Year."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Follow-up coverage of viewing records and reaction as interest eased."
     }
    ],
    "charted": [
@@ -36005,6 +37173,13 @@
      "views": 403393,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 32,
+     "views": 62376,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -37269,6 +38444,22 @@
     {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
+    },
+    {
+     "title": "Heavy via Yahoo Sports",
+     "url": "https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-172242751.html"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/tyson-fury-skips-post-fight-092250990.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/will-tyson-fury-retire-after-losing-to-anthony-joshua-whats-next"
+    },
+    {
+     "title": "Gigantum",
+     "url": "https://gigantum.net/article/sports/combat/f46af4e39a0037"
     }
    ],
    "timeline": [
@@ -37279,6 +38470,10 @@
     {
      "date": "2026-12-11",
      "text": "Fight day in Cardiff; the bout itself began after the UTC day ended."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Lost a majority decision to Joshua and faced calls to retire."
     }
    ],
    "charted": [
@@ -37295,6 +38490,13 @@
      "views": 113078,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 5,
+     "views": 384550,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -39133,6 +40335,59 @@
    ]
   },
   {
+   "id": "wrestlepalooza-2026",
+   "title": "Wrestlepalooza (2026)",
+   "canonical": "Wrestlepalooza_(2026)",
+   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29",
+   "type": "Wrestling event",
+   "first_charted": "2026-12-12",
+   "cause": {
+    "text": "The WWE event held in Perth on 12th Dec and its results",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-12",
+     "text": "The WWE event held in Perth on 12th Dec and its results",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/wwe/story/_/id/50747180/wwe-wrestlepalooza-2026-live-results-analysis"
+    },
+    {
+     "title": "TheSportster",
+     "url": "https://www.thesportster.com/wwe-wrestlepalooza-results-recap-december-12-2026/"
+    },
+    {
+     "title": "Voices of Wrestling",
+     "url": "https://www.voicesofwrestling.com/2026/12/12/wwe-wrestlepalooza-perth-december-12-2026-results-review/"
+    },
+    {
+     "title": "Wrestling Inc",
+     "url": "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "WWE premium live event. It was held in Perth, Australia, on 12th Dec, with a new Intercontinental champion."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-12",
+     "rank": 9,
+     "views": 206907,
+     "confidence": "hi",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "xavier-becerra",
    "title": "Xavier Becerra",
    "canonical": "Xavier_Becerra",
@@ -39362,7 +40617,7 @@
    "title": ".xxx",
    "canonical": ".xxx",
    "url": "https://en.wikipedia.org/wiki/.xxx",
-   "type": "Domain",
+   "type": "Web domain",
    "first_charted": "2026-10-24",
    "cause": {
     "text": "No confirmed trigger (low confidence). Volatile views all month (peak 385,909 on 4th Oct), only 2 edits, no news found; automated traffic not checked.",
@@ -39558,6 +40813,10 @@
     {
      "date": "2026-12-11",
      "text": "Views were level with the usual figure; no trigger was found."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Views stayed near the usual level; no trigger was found."
     }
    ],
    "charted": [
@@ -39791,6 +41050,13 @@
      "views": 139573,
      "confidence": "lo",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 11,
+     "views": 150672,
+     "confidence": "lo",
+     "anchor": "a8"
     }
    ]
   },
@@ -39821,12 +41087,20 @@
     {
      "title": "Gaming.net",
      "url": "https://www.gaming.net/the-game-awards-2026-winners-premieres-announcements/"
+    },
+    {
+     "title": "Northeast Times",
+     "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-11",
      "text": "Disambiguation page listing films, music and other topics called XXX. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Views rose again; no release, news, edit or Talk page trigger was found."
     }
    ],
    "charted": [
@@ -39836,6 +41110,13 @@
      "views": 55907,
      "confidence": "lo",
      "anchor": "a40"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 30,
+     "views": 63935,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
