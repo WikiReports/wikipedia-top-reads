@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -555,7 +555,9 @@
     "dune-part-three",
     "lisa-bonet",
     "jason-momoa",
-    "zendaya"
+    "zendaya",
+    "anya-taylor-joy",
+    "dune-2021-film"
    ]
   },
   {
@@ -575,7 +577,8 @@
    "members": [
     "avengers-doomsday",
     "spider-man-brand-new-day",
-    "list-of-marvel-cinematic-universe-films"
+    "list-of-marvel-cinematic-universe-films",
+    "avengers-secret-wars"
    ]
   },
   {
@@ -747,9 +750,29 @@
     "g20",
     "paul-martin"
    ]
+  },
+  {
+   "id": "raoni-metuktire-death",
+   "title": "Death of Raoni Metuktire",
+   "summary": "Kayapo chief Raoni Metuktire died on 14th Dec 2026; obituaries highlighted his wooden lip disc.",
+   "members": [
+    "raoni-metuktire",
+    "lip-plate"
+   ]
+  },
+  {
+   "id": "milwaukee-mosque-shooting-2026",
+   "title": "2026 Milwaukee mosque shooting",
+   "summary": "The 11th Dec 2026 attack; the article was renamed on 14th Dec from 2026 Milwaukee Islamic Dawa Center shooting.",
+   "members": [
+    "2026-milwaukee-islamic-dawa-center-shooting",
+    "2026-milwaukee-mosque-shooting"
+   ]
   }
  ],
- "aliases": {},
+ "aliases": {
+  "2026_Milwaukee_Islamic_Dawa_Center_shooting": "2026-milwaukee-mosque-shooting"
+ },
  "storylines": [
   {
    "id": "2009-fort-hood-shooting",
@@ -1399,12 +1422,36 @@
     {
      "title": "Al Jazeera",
      "url": "https://aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+    },
+    {
+     "title": "Kyiv Independent",
+     "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
+    },
+    {
+     "title": "CNN via KEYT",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/12/14/trump-facing-backlash-once-scrapped-plans-to-host-world-leaders-at-his-resort-not-this-year/"
+    },
+    {
+     "title": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/amp/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "Leaders' summit of the G20 at Trump National Doral in Miami. It opened on 14th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "The summit closed with the Doral Declaration and Trump's news conference."
     }
    ],
    "charted": [
@@ -1414,6 +1461,13 @@
      "views": 50405,
      "confidence": "hi",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 29,
+     "views": 53767,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -1777,6 +1831,55 @@
      "views": 79982,
      "confidence": "hi",
      "anchor": "a20"
+    }
+   ]
+  },
+  {
+   "id": "2026-milwaukee-mosque-shooting",
+   "title": "2026 Milwaukee mosque shooting",
+   "canonical": "2026_Milwaukee_mosque_shooting",
+   "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_mosque_shooting",
+   "type": "Shooting",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Heavy continuing coverage of the 11th Dec attack, with the 15th Dec funeral of David Alston and fallout from a far-right activist's visit. The 14th Dec page rename moved traffic to this title, so the jump under it overstates the real rise.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Heavy continuing coverage of the 11th Dec attack, with the 15th Dec funeral of David Alston and fallout from a far-right activist's visit. The 14th Dec page rename moved traffic to this title, so the jump under it overstates the real rise.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Milwaukee Journal Sentinel via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/funeral-victim-milwaukee-mosque-shooting-193708588.html"
+    },
+    {
+     "title": "WISN",
+     "url": "https://www.wisn.com/article/milwaukee-shooting-mosque-fitterer-islamic-center-updates/74708155"
+    },
+    {
+     "title": "Wisconsin Examiner",
+     "url": "https://wisconsinexaminer.com/2026/12/14/tense-mournful-weekend-follows-armed-attack-on-milwaukee-mosque/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Deadly 11th Dec attack on Milwaukee's Islamic Da'wa Center by a 19-year-old gunman. On 15th Dec, thousands attended the funeral of guard David Alston."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 25,
+     "views": 57969,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -2946,6 +3049,22 @@
     {
      "title": "Flashscore",
      "url": "https://www.flashscore.com/news/darts-pdc-world-championship-dekker-dumps-out-dobey-as-gilding-progresses-at-world-darts-championship/GYRk35lS/"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13624160/world-darts-championship-ryan-searle-beats-tom-sykes-in-first-round-classic-as-justin-hood-vows-to-hit-nine-darter"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13623753/world-darts-championship-michael-smith-sets-alexandra-palace-alight-as-rob-cross-ross-smith-also-progress"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.co.uk/darts/story/_/id/50789996/world-darts-championship-live-first-round-updates-jonny-clayton"
     }
    ],
    "timeline": [
@@ -2956,6 +3075,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 54,763, 19% below the 13th Dec peak of 67,886, during the second weekend-to-weekday card."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Joe Hunt beat fifth seed Jonny Clayton 3-2, and Ryan Searle edged Tom Sykes in a sudden-death leg."
     }
    ],
    "charted": [
@@ -2972,6 +3095,13 @@
      "views": 54763,
      "confidence": "hi",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 21,
+     "views": 68057,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -4955,6 +5085,14 @@
     {
      "title": "Gigazine",
      "url": "https://gigazine.net/gsc_news/en/20261210-anthropic-ceo-torrent"
+    },
+    {
+     "title": "BetaNews",
+     "url": "https://betanews.com/2026/01/05/annas-archive-has-its-main-domain-suspended/"
+    },
+    {
+     "title": "heise online",
+     "url": "https://heise.de/-11291713"
     }
    ],
    "timeline": [
@@ -4973,6 +5111,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 55,225, a new 28-day high (previous day 48,751), with no event found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "No news about the site was found and readership fell back towards its usual level."
     }
    ],
    "charted": [
@@ -5003,6 +5145,13 @@
      "views": 55225,
      "confidence": "lo",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 39,
+     "views": 44399,
+     "confidence": "lo",
+     "anchor": "a35"
     }
    ]
   },
@@ -5178,10 +5327,6 @@
    ],
    "sources": [
     {
-     "title": "The Art Newspaper",
-     "url": "https://www.theartnewspaper.com/2026/05/27/ansel-adams-photograph-ai-colourised-danziger-aipad-controversy"
-    },
-    {
      "title": "DIY Photography",
      "url": "https://www.diyphotography.net/tag/ansel-adams/"
     },
@@ -5224,6 +5369,10 @@
     {
      "title": "The Westmoreland Museum",
      "url": "https://thewestmoreland.org/exhibitions/ansel-adams-majestic-lands/"
+    },
+    {
+     "title": "inkl",
+     "url": "https://inkl.com/news/princeton-mansion-visited-by-georgia-okeeffe-and-ansel-adams-heads-to-auction"
     }
    ],
    "timeline": [
@@ -5350,6 +5499,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 67,748 (0.9 times baseline); no event found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "No news explaining the views was found; the level was below baseline."
     }
    ],
    "charted": [
@@ -5569,6 +5722,13 @@
      "views": 67748,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 23,
+     "views": 66716,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -5820,6 +5980,59 @@
      "views": 89567,
      "confidence": "hi",
      "anchor": "a17"
+    }
+   ]
+  },
+  {
+   "id": "anya-taylor-joy",
+   "title": "Anya Taylor-Joy",
+   "canonical": "Anya_Taylor-Joy",
+   "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+   "type": "Actress",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "The Dune: Part Three press tour: her 15th Dec surprise appearance with Zendaya at Law Roach's Fashion Institute of Technology talk, on top of coverage of the 14th Dec New York photocall (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "The Dune: Part Three press tour: her 15th Dec surprise appearance with Zendaya at Law Roach's Fashion Institute of Technology talk, on top of coverage of the 14th Dec New York photocall (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "WWD via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-anya-taylor-joy-join-224019686.html"
+    },
+    {
+     "title": "Reality Tea",
+     "url": "https://www.realitytea.com/2026/12/16/anya-taylor-joy-bodysuit-scales-mugler-fit-law-roach/"
+    },
+    {
+     "title": "Red Carpet Fashion Awards",
+     "url": "https://www.redcarpet-fashionawards.com/2026/12/15/anya-taylor-joy-channels-the-reverend-mother-for-dune-part-three-new-york-photocall/"
+    },
+    {
+     "title": "Lainey Gossip",
+     "url": "https://www.laineygossip.com/zendaya-winds-down-dune-3-press-in-spectacular-louche-cargo-suit-by-loewe/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Actress who plays Alia Atreides in Dune: Part Three. On 15th Dec she joined Zendaya as a surprise guest at a New York fashion school talk."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 22,
+     "views": 66902,
+     "confidence": "md",
+     "anchor": "a19"
     }
    ]
   },
@@ -6170,22 +6383,6 @@
    ],
    "sources": [
     {
-     "title": "GamesRadar",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-soundtrack-reveal-may-have-spoiled-a-major-surprise-cameo-from-a-beloved-marvel-hero/"
-    },
-    {
-     "title": "Just Jared",
-     "url": "https://www.justjared.com/2026/12/10/robert-downey-jr-chris-evans-chris-hemsworth-reunite-in-china-for-latest-avengers-doomsday-fan-event/"
-    },
-    {
-     "title": "The Direct",
-     "url": "https://thedirect.com/article/disney-plus-avengers-doomsday-live-stream"
-    },
-    {
-     "title": "Tom + Lorenzo",
-     "url": "https://tomandlorenzo.com/2026/12/chris-hemsworth-robert-downey-jr-and-chris-evans-at-the-avengers-doomsday-shanghai-fan-event/"
-    },
-    {
      "title": "9to5Marvel",
      "url": "https://www.9to5marvel.com/avengers-doomsday-countdown-every-date-before-release/"
     },
@@ -6216,6 +6413,22 @@
     {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/avengers-doomsday-smashes-the-pre-sales-record-leaving-spider-mans-run-in-the-dust/"
+    },
+    {
+     "title": "Parade",
+     "url": "https://parade.com/movies/avengers-doomsday-rotten-tomatoes-score-first-reactions"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/15/avengers-doomsday-rotten-tomatoes-critics-mostly-splatter-latest-mcu-movie/"
+    },
+    {
+     "title": "Totally The Bomb",
+     "url": "https://totallythebomb.com/avengers-doomsday-reviews/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/avengers-doomsday-crosses-500-million-in-global-pre-sales-eyes-endgames-historic-worldwide-opening-record"
     }
    ],
    "timeline": [
@@ -6262,6 +6475,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 193,043, a new 28-day peak, on the day of the world premiere at the Intuit Dome."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "First reactions and then full reviews arrived, with a mixed verdict and praise for Downey."
     }
    ],
    "charted": [
@@ -6341,6 +6558,66 @@
      "views": 193043,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 3,
+     "views": 595017,
+     "confidence": "hi",
+     "anchor": "a1"
+    }
+   ]
+  },
+  {
+   "id": "avengers-secret-wars",
+   "title": "Avengers: Secret Wars",
+   "canonical": "Avengers:_Secret_Wars",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+   "type": "Film",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Spillover from the premiere, reactions and reviews of Avengers: Doomsday, several of which discussed the lead-in to Secret Wars (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Spillover from the premiere, reactions and reviews of Avengers: Doomsday, several of which discussed the lead-in to Secret Wars (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/will-avengers-doomsday-reactions-change-secret-wars-russo-brothers"
+    },
+    {
+     "title": "Parade",
+     "url": "https://parade.com/movies/avengers-doomsday-rotten-tomatoes-score-first-reactions"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/is-chris-evans-in-avengers-secret-wars-steve-rogers-after-doomsday"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/kevin-feige-confirms-avengers-secret-wars-is-now-filming---and-will-keep-its-release-date-a231371"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "The Russo brothers' planned 2027 sequel to Avengers: Doomsday. Early verdicts on Doomsday on 15th Dec discussed how that film sets up this one."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 28,
+     "views": 53871,
+     "confidence": "md",
+     "anchor": "a24"
     }
    ]
   },
@@ -7081,6 +7358,14 @@
     {
      "title": "Filmibeat (earnings)",
      "url": "https://filmibeat.com/television/news/2026/bigg-boss-20-eviction-kanika-mann-eliminated-ahead-of-finale-week-here-s-how-much-she-earned-541071.html"
+    },
+    {
+     "title": "Business Standard",
+     "url": "https://www.business-standard.com/entertainment/bigg-boss-20-update-aamrapali-dubey-eliminated-in-midweek-eviction-nc-126121500911_1.html"
+    },
+    {
+     "title": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/entertainment/television/bigg-boss-20-aamrapali-dubey-evicted-in-mid-week-elimination-ahead-of-finale-2014032"
     }
    ],
    "timeline": [
@@ -7095,6 +7380,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 45,680, level with the previous day (45,577), in the final week."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Outlets reported that Aamrapali Dubey was evicted mid-week, leaving five finalists; the makers had not confirmed it."
     }
    ],
    "charted": [
@@ -7118,6 +7407,13 @@
      "views": 45680,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 37,
+     "views": 46386,
+     "confidence": "md",
+     "anchor": "a33"
     }
    ]
   },
@@ -8411,7 +8707,7 @@
    "type": "AI chatbot",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Stored cause kept for the late October rise (a probable but unproven news cluster), revised for this date: the 2nd Dec expansion of the dots assistant and the Salesforce announcement may have lifted views",
+    "text": "Unknown. Traffic was at baseline and no event explains it; the stored cause (a probable but unproven late October news cluster, revised for the 2nd Dec dots and Salesforce announcements) is kept.",
     "confidence": "lo"
    },
    "cause_history": [
@@ -8436,6 +8732,12 @@
     {
      "date": "2026-12-02",
      "text": "Stored cause kept for the late October rise (a probable but unproven news cluster), revised for this date: the 2nd Dec expansion of the dots assistant and the Salesforce announcement may have lifted views",
+     "confidence": "lo",
+     "note": "Cause revised"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Unknown. Traffic was at baseline and no event explains it; the stored cause (a probable but unproven late October news cluster, revised for the 2nd Dec dots and Salesforce announcements) is kept.",
      "confidence": "lo",
      "note": "Cause revised"
     }
@@ -8566,6 +8868,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 45,489 (1.1 times baseline), up 64% on the previous day's weekend low."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "OpenAI listed email addresses for dot assistants and new voices; no major event was found."
     }
    ],
    "charted": [
@@ -8715,6 +9021,13 @@
      "views": 45489,
      "confidence": "lo",
      "anchor": "a40"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 41,
+     "views": 42621,
+     "confidence": "lo",
+     "anchor": "a37"
     }
    ]
   },
@@ -11573,8 +11886,8 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "The stored inference of a run of prominent deaths continues: the 12th Dec deaths of Lee Majors and Deen Castronovo, announced on 13th Dec, add to the usual level (inference).",
-    "confidence": "lo"
+    "text": "Unknown. No single death explains the day; the stored inference of a run of prominent deaths is kept, and the page was near its usual level.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -11642,13 +11955,15 @@
      "text": "The stored inference of a run of prominent deaths continues: the 12th Dec deaths of Lee Majors and Deen Castronovo, announced on 13th Dec, add to the usual level (inference).",
      "confidence": "lo",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Unknown. No single death explains the day; the stored inference of a run of prominent deaths is kept, and the page was near its usual level.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Associated Press via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frank-miller-creator-sin-city-183845200.html"
-    },
     {
      "title": "Associated Press via Breitbart",
      "url": "https://www.breitbart.com/news/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/"
@@ -11692,6 +12007,10 @@
     {
      "title": "Fox 5 New York",
      "url": "https://www.fox5ny.com/news/lee-majors-dies"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/?ftag=YHF4eb9d17"
     }
    ],
    "timeline": [
@@ -11842,6 +12161,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 156,043, up 4% on the previous day, as the deaths of Lee Majors and Deen Castronovo were added."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "The list received routine additions; no prominent death dated 15th Dec was found."
     }
    ],
    "charted": [
@@ -12117,6 +12440,13 @@
      "views": 156043,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 7,
+     "views": 144993,
+     "confidence": "md",
+     "anchor": "a4"
     }
    ]
   },
@@ -12159,12 +12489,28 @@
     {
      "title": "Hello! Magazine",
      "url": "https://www.hellomagazine.com/us/940630/journey-deen-castronovo-dead-days-after-leaving-band/"
+    },
+    {
+     "title": "WSB-TV",
+     "url": "https://www.wsbtv.com/news/trending/deen-castronovo-longtime-drummer-journey-dies-62/XGLAWOTIRFBFLI5B3ZCZVLWQPI/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/journey-drummer-deen-castronovo-dies-arizona-medical-emergency-1838697"
+    },
+    {
+     "title": "Guitar Player",
+     "url": "https://www.guitarplayer.com/music/neal-schon-joe-satriani-sammy-hagar-and-more-lead-tributes-to-journey-drummer-deen-castronovo-he-was-my-brother"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "Drummer and singer of Journey. He died on 12th Dec after a medical emergency, three days after announcing he was leaving the band."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Coverage repeated that he suffered cardiac arrest, with the official cause still pending."
     }
    ],
    "charted": [
@@ -12174,6 +12520,13 @@
      "views": 162964,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 35,
+     "views": 49198,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -12472,8 +12825,8 @@
    "type": "Actor",
    "first_charted": "2026-12-14",
    "cause": {
-    "text": "His 101st birthday on 13th Dec; 14th Dec is the second day of the birthday coverage (8% below the 13th Dec peak).",
-    "confidence": "md"
+    "text": "Tail of the interest in his 101st birthday on 13th Dec; no new event was found.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -12481,6 +12834,12 @@
      "text": "His 101st birthday on 13th Dec; 14th Dec is the second day of the birthday coverage (8% below the 13th Dec peak).",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Tail of the interest in his 101st birthday on 13th Dec; no new event was found.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -12495,12 +12854,32 @@
     {
      "title": "Starts at 60",
      "url": "https://startsat60.com/media/entertainment/on-this-day-dick-van-dyke-turns-101"
+    },
+    {
+     "title": "WDW News Today",
+     "url": "https://wdwnt.com/2026/12/disney-legend-dick-van-dyke-celebrates-his-101st-birthday/"
+    },
+    {
+     "title": "The National Desk",
+     "url": "https://thenationaldesk.com/news/entertainment/dick-van-dyke-celebrates-turning-101-with-celebrity-tributes-led-by-wife-arlene-silver"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/dick-van-dyke-101st-birthday-longevity-1838510"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/dick-van-dyke-101-celebrates-birthday-in-photo-with-wife-arlene-55"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "American actor and entertainer, known for Mary Poppins and The Dick Van Dyke Show. He turned 101 on 13th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Interest in the 101st birthday of 13th Dec faded; no new event was found."
     }
    ],
    "charted": [
@@ -12510,6 +12889,13 @@
      "views": 119991,
      "confidence": "md",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 32,
+     "views": 51029,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -13116,6 +13502,59 @@
    ]
   },
   {
+   "id": "dune-2021-film",
+   "title": "Dune (2021 film)",
+   "canonical": "Dune_(2021_film)",
+   "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+   "type": "Film",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Audiences catching up before Dune: Part Three, with the 2021 film high on streaming charts (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Audiences catching up before Dune: Part Three, with the 2021 film high on streaming charts (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/dune-tames-spider-man-brand-new-day-hbo-max-streaming/"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/dune-streaming-success-hbo-max-december-2026/"
+    },
+    {
+     "title": "FlixPatrol",
+     "url": "https://flixpatrol.com/top10/hbo-max/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/where-to-watch-dune-1-part-one-streaming-before-dune-part-three"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Denis Villeneuve's 2021 film of the novel Dune. It was second on HBO Max's global film chart on 14th Dec, ahead of Dune: Part Three."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 45,
+     "views": 41492,
+     "confidence": "md",
+     "anchor": "a40"
+    }
+   ]
+  },
+  {
    "id": "dune-part-three",
    "title": "Dune: Part Three",
    "canonical": "Dune:_Part_Three",
@@ -13123,7 +13562,7 @@
    "type": "Film",
    "first_charted": "2026-12-03",
    "cause": {
-    "text": "The review embargo lifting on 9th Dec, on top of interest since the world premiere and first reactions",
+    "text": "Release-week interest: early Insider screenings (from 14th Dec, all IMAX from 15th Dec), openings abroad from 16th Dec, the 18th Dec US release and New York press events (inference). The stored 9th Dec review-embargo cause does not explain this new, higher peak. The cause is revised.",
     "confidence": "md"
    },
    "cause_history": [
@@ -13138,29 +13577,15 @@
      "text": "The review embargo lifting on 9th Dec, on top of interest since the world premiere and first reactions",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Release-week interest: early Insider screenings (from 14th Dec, all IMAX from 15th Dec), openings abroad from 16th Dec, the 18th Dec US release and New York press events (inference). The stored 9th Dec review-embargo cause does not explain this new, higher peak. The cause is revised.",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "Just Jared",
-     "url": "https://www.justjared.com/2026/12/09/dune-part-three-rotten-tomatoes-score-reviews/"
-    },
-    {
-     "title": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-rotten-tomatoes-222014624.html"
-    },
-    {
-     "title": "Eastern Herald",
-     "url": "https://easternherald.com/2026/12/10/dune-part-three-reviews-critics-villeneuve/"
-    },
-    {
-     "title": "Yahoo",
-     "url": "https://www.yahoo.com/entertainment/movies/article/dune-part-three-has-the-trilogys-lowest-rotten-tomatoes-score-heres-why-102652775.html"
-    },
-    {
-     "title": "Yahoo / IndieWire",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-oscar-hopes-213000800.html"
-    },
     {
      "title": "Fiction Horizon",
      "url": "https://fictionhorizon.com/dune-part-three-opens-as-the-lowest-rated-film-of-villeneuves-trilogy-on-rotten-tomatoes/"
@@ -13188,6 +13613,26 @@
     {
      "title": "Latin Times",
      "url": "https://www.latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"
+    },
+    {
+     "title": "Flickering Myth",
+     "url": "https://www.flickeringmyth.com/?p=1989703"
+    },
+    {
+     "title": "Cosmic Book News",
+     "url": "https://cosmicbook.news/dune-part-three"
+    },
+    {
+     "title": "Martin Cid Magazine",
+     "url": "https://www.martincid.com/movies/avengers-doomsday-dune-part-three-global-opening-box-office-forecast/"
+    },
+    {
+     "title": "WDW News Today",
+     "url": "https://wdwnt.com/2026/12/disney-and-warner-bros-poised-for-historic-box-office-weekend-as-avengers-doomsday-and-dune-part-three-hit-theaters/"
+    },
+    {
+     "title": "The AU Review",
+     "url": "https://www.theaureview.com/watch/interview-cast-dune-three/"
     }
    ],
    "timeline": [
@@ -13214,6 +13659,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 67,225, up 17% on the previous day, with release-week press interviews."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Early screenings widened to all IMAX cinemas a day before the first openings abroad, amid New York press events."
     }
    ],
    "charted": [
@@ -13258,6 +13707,13 @@
      "views": 67225,
      "confidence": "md",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 14,
+     "views": 106709,
+     "confidence": "md",
+     "anchor": "a11"
     }
    ]
   },
@@ -13514,6 +13970,55 @@
    ]
   },
   {
+   "id": "earth-s-inner-core",
+   "title": "Earth's inner core",
+   "canonical": "Earth's_inner_core",
+   "url": "https://en.wikipedia.org/wiki/Earth's_inner_core",
+   "type": "Earth science",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Unknown. No study, news event or anniversary was found that explains the rise from 265 views on 13th Dec to 6,239 on 14th and 41,737 on 15th Dec.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Unknown. No study, news event or anniversary was found that explains the rise from 265 views on 13th Dec to 6,239 on 14th and 41,737 on 15th Dec.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Scienmag",
+     "url": "https://scienmag.com/model-finds-core-limited-neutrino-shifts-near-earths-antipode"
+    },
+    {
+     "title": "GeologyPage",
+     "url": "https://www.geologypage.com/2026/12/core-mantle-boundary-relief-seismic-echoes.html"
+    },
+    {
+     "title": "BBC Science Focus",
+     "url": "https://www.sciencefocus.com/planet-earth/secret-realm-hidden-earths-core"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "The solid, mostly iron ball at the centre of the Earth. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 44,
+     "views": 41737,
+     "confidence": "lo",
+     "anchor": "a39"
+    }
+   ]
+  },
+  {
    "id": "ebenezer-2026-film",
    "title": "Ebenezer (2026 film)",
    "canonical": "Ebenezer_(2026_film)",
@@ -13639,8 +14144,8 @@
    "type": "Film",
    "first_charted": "2026-12-04",
    "cause": {
-    "text": "The stored theatrical release (4th Dec) with the High Court challenge and box-office clash; 14th Dec is a decay (9% below the previous day).",
-    "confidence": "md"
+    "text": "Continued interest in the theatrical run since the 4th Dec release, with a strong second weekend; a decay from the 6th Dec peak with no new event.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -13654,29 +14159,15 @@
      "text": "The stored theatrical release (4th Dec) with the High Court challenge and box-office clash; 14th Dec is a decay (9% below the previous day).",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Continued interest in the theatrical run since the 4th Dec release, with a strong second weekend; a decay from the 6th Dec peak with no new event.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/09/eetha-box-office-collection-raazi-day-6.amp.html"
-    },
-    {
-     "title": "Bollywood Hungama",
-     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-7-shraddha-kapoor-film-crosses-rs-50-crores-in-week-1-collects-rs-5-25-crores-on-thursday/"
-    },
-    {
-     "title": "Pinkvilla",
-     "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-opening-week-box-office-shraddha-kapoor-starrer-records-superb-hold-nets-rs-51-crore-in-7-days-1406887"
-    },
-    {
-     "title": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-7-shraddha-kapoor-starrer-earns-550-crore-on-thursday-crosses-50-crore-mark"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/12/eetha-box-office-collection-day-8.html"
-    },
     {
      "title": "Bollywood Hungama",
      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-8-shraddha-kapoor-film-roars-on-second-friday-jumps-26-to-rs-6-63-crores/"
@@ -13704,6 +14195,26 @@
     {
      "title": "Outlook India",
      "url": "https://www.outlookindia.com/art-entertainment/eetha-director-laxman-utekar-clears-rumours-around-nana-patekars-casting-dont-know-where-this-came-from"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-report-december-15-eetha-jumps-18-on-tuesday-inches-closer-to-rs-100-crores-ramayana-grows-22-on-day-41/"
+    },
+    {
+     "title": "ScreenStat",
+     "url": "https://screenstat.in/eetha-day-12-flat-tuesday-97-crore/"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/15/eetha-box-office-collection-day-12-shraddha-kapoor-100-crore-net.html"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_11"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/eetha-box-office-crosses-rs-100-crore-worldwide-eyes-2026s-first-female-led-bollywood-film-to-hit-rs-100-crore-india-net"
     }
    ],
    "timeline": [
@@ -13734,6 +14245,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 81,542, down 9% on the previous day during a strong second weekend."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "On its twelfth day Eetha took about ₹6 crore net in India, short of ₹100 crore in total."
     }
    ],
    "charted": [
@@ -13785,6 +14300,13 @@
      "views": 81542,
      "confidence": "md",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 24,
+     "views": 61520,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -15120,12 +15642,36 @@
     {
      "title": "Prime Minister of Canada",
      "url": "https://www.pm.gc.ca/en/node/54817"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+    },
+    {
+     "title": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+    },
+    {
+     "title": "Norwegian Government",
+     "url": "https://www.regjeringen.no/en/whats-new/norway-to-participate-in-g20-summit-in-the-us/id3197007/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "Forum of 19 countries, the EU and the African Union. Its 2026 leaders' summit opened at Trump National Doral in Miami on 14th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "The Miami summit ended with the Doral Declaration and the presidency passed to British Prime Minister Andy Burnham."
     }
    ],
    "charted": [
@@ -15135,6 +15681,13 @@
      "views": 107176,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 12,
+     "views": 114516,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -16185,14 +16738,6 @@
    ],
    "sources": [
     {
-     "title": "PlayStation LifeStyle",
-     "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
-    },
-    {
-     "title": "Newsweek",
-     "url": "https://newsweek.com/gta-vi-exposes-the-limit-of-chinas-censorial-tantrums-12799754"
-    },
-    {
      "title": "TweakTown",
      "url": "https://www.tweaktown.com/news/115164/new-gta-6-update-fixes-3-more-broken-missions-graphical-defects-and-displayed-languages/index.html"
     },
@@ -16231,6 +16776,14 @@
     {
      "title": "Geeks and Gamers",
      "url": "https://geeksandgamers.com/gta-vi-reportedly-sells-60-million-copies-in-just-21-days/"
+    },
+    {
+     "title": "Instant Gaming News",
+     "url": "https://news.instant-gaming.com/en/articles/23477-alinea-analytics-now-reports-that-gta-vi-has-sold-60-million-copies"
+    },
+    {
+     "title": "Insider Gaming",
+     "url": "https://insider-gaming.com/gta-6-patch-notes/"
     }
    ],
    "timeline": [
@@ -16313,6 +16866,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 50,742 (0.5 times baseline), level with the previous day; no new event found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "No new game news was found and interest kept easing."
     }
    ],
    "charted": [
@@ -16455,6 +17012,13 @@
      "views": 50742,
      "confidence": "md",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 47,
+     "views": 40125,
+     "confidence": "md",
+     "anchor": "a42"
     }
    ]
   },
@@ -18234,7 +18798,7 @@
    "type": "Actor",
    "first_charted": "2026-10-29",
    "cause": {
-    "text": "Continuing from 29th Oct: spillover from Patrick Stewart's death; the tail of the confusion",
+    "text": "Two film stories coincided: the 14th Dec teaser for The Hunt for Gollum showing him as Gandalf, and his 15th Dec post about being confused by Avengers: Doomsday. The stored Patrick Stewart cause no longer explains the rise. The cause is revised.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -18255,25 +18819,15 @@
      "text": "Continuing from 29th Oct: spillover from Patrick Stewart's death; the tail of the confusion",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Two film stories coincided: the 14th Dec teaser for The Hunt for Gollum showing him as Gandalf, and his 15th Dec post about being confused by Avengers: Doomsday. The stored Patrick Stewart cause no longer explains the rise. The cause is revised.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "Yahoo live blog",
-     "url": "https://www.yahoo.com/entertainment/celebrity/live/patrick-stewart-tributes-hollywood-celebrates-the-life-and-legacy-of-the-star-trek-star-following-his-death-at-86-204932222.html"
-    },
-    {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/2026/10/29/patrick-stewart-honored-by-ian-mckellen/"
-    },
-    {
-     "title": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/celebrity/sir-ian-mckellen-ays-tribute-sir-patrick-stewart-death-412690-20261030"
-    },
-    {
-     "title": "ITV News",
-     "url": "https://www.itv.com/news/2026-10-30/sir-ian-mckellen-leads-tributes-to-respected-and-beloved-sir-patrick-stewart"
-    },
     {
      "title": "ABC News",
      "url": "https://abcnews.com/GMA/Culture/hollywood-mourns-patrick-stewart-after-death-86/story?id=137685272"
@@ -18305,6 +18859,22 @@
     {
      "title": "PinkNews",
      "url": "https://www.thepinknews.com/2026/10/29/patrick-stewart-death-2026/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ian-mckellen-confused-magneto-plot/"
+    },
+    {
+     "title": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/obsessed/ian-mckellen-87-admits-ignorance-about-avengers-doomsday-plot"
+    },
+    {
+     "title": "SYFY Wire",
+     "url": "https://www.syfy.com/syfy-wire/andy-serkis-movie-the-hunt-for-gollum-teaser-trailer-shows-gandalf-aragorn"
+    },
+    {
+     "title": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/ian-mckellen-returns-gandalf-lord-204521663.html"
     }
    ],
    "timeline": [
@@ -18319,6 +18889,10 @@
     {
      "date": "2026-10-31",
      "text": "83,097 views, 61% below the peak"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "McKellen answered reports that he was baffled by Avengers: Doomsday, a day after the Gollum teaser showed him as Gandalf."
     }
    ],
    "charted": [
@@ -18342,6 +18916,13 @@
      "views": 83097,
      "confidence": "hi",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 43,
+     "views": 42154,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -20217,6 +20798,59 @@
    ]
   },
   {
+   "id": "jamie-o-hara-footballer",
+   "title": "Jamie O'Hara (footballer)",
+   "canonical": "Jamie_O'Hara_(footballer)",
+   "url": "https://en.wikipedia.org/wiki/Jamie_O'Hara_(footballer)",
+   "type": "Former footballer",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Hull City's Matt Crooks and Oli McBurnie wore O'Hara masks to celebrate goals in a 2-0 win over Tottenham on 14th Dec; coverage and O'Hara's reaction spread on 15th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Hull City's Matt Crooks and Oli McBurnie wore O'Hara masks to celebrate goals in a 2-0 win over Tottenham on 14th Dec; coverage and O'Hara's reaction spread on 15th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13624071/jamie-ohara-reacts-to-viral-mask-celebrations-by-hull-citys-oli-mcburnie-and-matt-crooks"
+    },
+    {
+     "title": "FootballTransfers",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/ohara-humbled-by-mask-celebration-this-is-worse-than-my-divorce"
+    },
+    {
+     "title": "Awful Announcing via Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/hull-city-trolls-radio-star-193018375.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "English former Tottenham midfielder turned talkSPORT host. On 14th Dec two Hull City players celebrated goals against Spurs wearing masks of his face."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 38,
+     "views": 46044,
+     "confidence": "hi",
+     "anchor": "a34"
+    }
+   ]
+  },
+  {
    "id": "jason-momoa",
    "title": "Jason Momoa",
    "canonical": "Jason_Momoa",
@@ -20472,14 +21106,6 @@
    "sources": [
     {
      "title": "Fortune",
-     "url": "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/"
-    },
-    {
-     "title": "Billionaires.Africa",
-     "url": "https://www.billionaires.africa/2026/12/07/american-billionaire-jeff-bezoss-amazon-stake-loses-25-9-billion-since-his-august-sale/"
-    },
-    {
-     "title": "Fortune",
      "url": "https://fortune.com/2026/12/01/jeff-bezos-amazon-stock-donations-2026/"
     },
     {
@@ -20517,6 +21143,14 @@
     {
      "title": "Finexus",
      "url": "https://api.finexus.net/api/news/earnings/137088/html"
+    },
+    {
+     "title": "Blue Origin",
+     "url": "https://www.blueorigin.com/news"
+    },
+    {
+     "title": "Bloomberg Billionaires Index",
+     "url": "https://www.bloomberg.com/billionaires/profiles/jeffrey-p-bezos/"
     }
    ],
    "timeline": [
@@ -20591,6 +21225,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 59,370 (1.0 times baseline), a rebound from 24,759 on Sunday 13th Dec; no new event."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "No major story about Bezos himself was found."
     }
    ],
    "charted": [
@@ -20719,6 +21357,13 @@
      "views": 59370,
      "confidence": "lo",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 10,
+     "views": 124754,
+     "confidence": "lo",
+     "anchor": "a7"
     }
    ]
   },
@@ -21872,18 +22517,6 @@
    ],
    "sources": [
     {
-     "title": "Just Jared",
-     "url": "https://www.justjared.com/2026/12/11/jonbenet-ramsey-father-brother-react-netflix-series/"
-    },
-    {
-     "title": "Decider via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/murder-jonbenet-ramsey-key-players-140054764.html"
-    },
-    {
-     "title": "WJLA",
-     "url": "https://wjla.com/criminally-obsessed/john-ramsey-opens-up-about-murder-accusations-zero-contact-from-netflix-about-series"
-    },
-    {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/where-jonbent-ramseys-family-is-now-as-her-father-continues-to-search-for-her-killer/"
     },
@@ -21914,6 +22547,22 @@
     {
      "title": "Eastern Herald",
      "url": "https://easternherald.com/2026/12/10/netflix-murder-of-jonbenet-ramsey-series-unsolved-case/"
+    },
+    {
+     "title": "Geo News",
+     "url": "https://www.geo.tv/latest/695090-who-killed-jobbent-ramsey-family-says-netflix-never-asked-them"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/14/john-ramsey-defends-patsy-infamous-ransom-note/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/"
+    },
+    {
+     "title": "WJLA",
+     "url": "https://wjla.com/news/nation-world/jonbenet-ramseys-father-pushes-for-new-dna-testing-30-years-after-daughters-murder-1996-murder-boulder-colorado-criminally-obsessed-anne-emerson-foresnic-unknown-male-1-investigation-ransom-demand"
     }
    ],
    "timeline": [
@@ -21928,6 +22577,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 83,376, down 13% from the 13th Dec peak of 95,503."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Coverage reported the family's complaint that it was not consulted on the drama."
     }
    ],
    "charted": [
@@ -21951,6 +22604,13 @@
      "views": 83376,
      "confidence": "md",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 20,
+     "views": 70960,
+     "confidence": "md",
+     "anchor": "a17"
     }
    ]
   },
@@ -23350,12 +24010,40 @@
     {
      "title": "CinemaBlend",
      "url": "https://www.cinemablend.com/streaming-news/britney-spears-responded-after-justin-timberlake-asked-about-her-book-claims-doc-timberlake"
+    },
+    {
+     "title": "Reality Tea",
+     "url": "https://www.realitytea.com/2026/12/15/justin-timberlake-britney-spears-abortion-mutual-decision-claims/"
+    },
+    {
+     "title": "Yahoo (SmartLess recap)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-admits-lost-mind-133020227.html"
+    },
+    {
+     "title": "Yahoo (Parade)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/director-fisher-stevens-teases-major-153705629.html"
+    },
+    {
+     "title": "Defector",
+     "url": "https://defector.com/justin-timberlake-doth-protest-too-much"
+    },
+    {
+     "title": "NBC New York",
+     "url": "https://www.nbcnewyork.com/entertainment/entertainment-news/justin-timberlake-memoir-release-britney-spears-breakup/6584404/"
+    },
+    {
+     "title": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-documentary-leaves-viewers-160259670.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "American singer and actor. Apple TV's docuseries about him premiered on 11th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Timberlake told a podcast that the abortion Britney Spears described in her memoir was a joint decision."
     }
    ],
    "charted": [
@@ -23365,6 +24053,13 @@
      "views": 51205,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 36,
+     "views": 47843,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -24088,6 +24783,59 @@
    ]
   },
   {
+   "id": "killing-of-alex-pretti",
+   "title": "Killing of Alex Pretti",
+   "canonical": "Killing_of_Alex_Pretti",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti",
+   "type": "Killing case",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 15th Dec with two counts of second-degree murder, the first charges over the killing.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 15th Dec with two counts of second-degree murder, the first charges over the killing.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Minnesota Reformer",
+     "url": "https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
+    },
+    {
+     "title": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+    },
+    {
+     "title": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/15/immigration-officer-charged-shooting-death-alex-pretti-minneapolis/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Minneapolis nurse shot dead by federal agents in January during an immigration crackdown. On 15th Dec, prosecutors charged agent Jesus Ochoa with murder."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 33,
+     "views": 49919,
+     "confidence": "hi",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "killing-of-jacky-jie-cai-liang",
    "title": "Killing of Jacky Jie Cai Liang",
    "canonical": "Killing_of_Jacky_Jie_Cai_Liang",
@@ -24107,26 +24855,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Fox News",
-     "url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
-    },
-    {
-     "title": "ABC7 New York",
-     "url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
-    },
-    {
-     "title": "Reuters via bdnews24",
-     "url": "https://bdnews24.com/world/b67w2pcehy"
-    },
-    {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/2026/12/11/jacky-liang-alleged-teen-killer-avoid-stricter-detention-facility/"
-    },
-    {
-     "title": "Yahoo News",
-     "url": "https://www.yahoo.com/news/us/article/national-jacky-liang-day-rallies-to-be-held-saturday-in-remembrance-of-father-chef-who-died-from-subway-attack-183300642.html"
-    },
     {
      "title": "Fox News",
      "url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26"
@@ -24154,6 +24882,26 @@
     {
      "title": "ABC7 News",
      "url": "https://abc7news.com/story/youngest-suspect-killing-brooklyn-chef-jacky-liang-due-family-court-monday/20127979/"
+    },
+    {
+     "title": "ABC7 New York",
+     "url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+    },
+    {
+     "title": "Law Commentary",
+     "url": "https://www.lawcommentary.com/articles/jacky-liang-subway-murder-teen-adult-court"
+    },
+    {
+     "title": "Charlotte Observer via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/video-shows-moments-fatal-nyc-181717453.html"
+    },
+    {
+     "title": "American Wire News",
+     "url": "https://americanwirenews.com/new-subway-footage-sheds-light-on-what-happened-to-jacky-liang-before-his-fatal-beating/"
+    },
+    {
+     "title": "The Daily Wire (opinion)",
+     "url": "https://www.dailywire.com/news/new-surveillance-video-shows-harassment-leading-up-to-jacky-liangs-murder"
     }
    ],
    "timeline": [
@@ -24176,6 +24924,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 119,127 (137,892 the previous day); a 17-year-old pleaded not guilty and Azealia Banks's concert was cancelled."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Subway footage shown in court on 14th Dec spread widely and sharpened online argument."
     }
    ],
    "charted": [
@@ -24213,6 +24965,13 @@
      "views": 119127,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 9,
+     "views": 133012,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -24236,18 +24995,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/"
-    },
-    {
-     "title": "Oxygen",
-     "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-murder-where-are-john-ramsey-patsy-ramsey-burke-ramsey"
-    },
-    {
-     "title": "Just Jared",
-     "url": "https://www.justjared.com/2026/12/11/jonbenet-ramsey-father-brother-react-netflix-series/"
-    },
     {
      "title": "Tyla",
      "url": "https://www.tyla.com/entertainment/celebrity/melissa-mccarthy-jonbenet-ramsey-patsy-theory-139911-20261211"
@@ -24283,6 +25030,18 @@
     {
      "title": "CNN via KEYT",
      "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/"
+    },
+    {
+     "title": "Geo News",
+     "url": "https://www.geo.tv/latest/695090-who-killed-jobbent-ramsey-family-says-netflix-never-asked-them"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/"
+    },
+    {
+     "title": "City of Boulder",
+     "url": "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
     }
    ],
    "timeline": [
@@ -24301,6 +25060,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 275,118, down about 10% from the 13th Dec peak of 305,916 as the Netflix series stayed at number one worldwide."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Outlets reported the family was not consulted on the Netflix drama."
     }
    ],
    "charted": [
@@ -24329,6 +25092,13 @@
      "date": "2026-12-14",
      "rank": 5,
      "views": 275118,
+     "confidence": "hi",
+     "anchor": "a2"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 5,
+     "views": 238596,
      "confidence": "hi",
      "anchor": "a2"
     }
@@ -24519,6 +25289,63 @@
      "views": 82033,
      "confidence": "hi",
      "anchor": "a24"
+    }
+   ]
+  },
+  {
+   "id": "king-2026-film",
+   "title": "King (2026 film)",
+   "canonical": "King_(2026_film)",
+   "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+   "type": "Film",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "The official trailer was released on 15th Dec at 06:45 UTC and drew very large viewing and industry reaction.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "The official trailer was released on 15th Dec at 06:45 UTC and drew very large viewing and industry reaction.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/bollywood/shah-rukh-khans-king-trailer-delayed-after-tech-outage-siddharth-anand-breaks-silence-1.500783571"
+    },
+    {
+     "title": "The Daily Star",
+     "url": "https://www.thedailystar.net/culture/entertainment/news/shah-rukh-khans-king-trailer-released-4361441"
+    },
+    {
+     "title": "Filmibeat",
+     "url": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-srk-s-film-s-trailer-beats-jawan-pathan-in-9-hours-to-create-this-record-ahead-of-rel-541333.html"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/features/king-trailer-out-karan-johar-declares-shah-rukh-khan-starrer-beyond-blockbuster-ram-gopal-varma-calls-it-avengers-ka-baap/"
+    },
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/ram-gopal-varma-hails-srks-king-as-bollywoods-ram-baan-against-raavan-like-south-blockbusters-4255989"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Hindi action film starring Shah Rukh Khan and daughter Suhana Khan, due on 24th Dec. Its trailer came out on 15th Dec, a day later than planned."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 13,
+     "views": 108216,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -25246,12 +26073,32 @@
     {
      "title": "Newsweek",
      "url": "https://newsweek.com/lee-majors-dead-wife-children-net-worth-farrah-fawcett-12820801"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/tv/lee-majors-co-stars-lindsay-wagner-heather-thomas-more-pay-tribute/"
+    },
+    {
+     "title": "Parade via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dolly-parton-lee-majors-stars-203255787.html"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1326022/lindsey-wagner-mourns-lee-majors-six-million-dollar-man-costar-emotional-tribute/"
+    },
+    {
+     "title": "Hollywood Life",
+     "url": "https://hollywoodlife.com/feature/lee-majors-cause-of-death-updates-5590197/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "Star of The Six Million Dollar Man and The Fall Guy. He died on 12th Dec aged 87; his wife confirmed it on 13th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Tributes and follow-ups continued; no cause of death had been disclosed."
     }
    ],
    "charted": [
@@ -25261,6 +26108,13 @@
      "views": 385034,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 11,
+     "views": 121015,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -25597,6 +26451,59 @@
      "views": 44449,
      "confidence": "md",
      "anchor": "a42"
+    }
+   ]
+  },
+  {
+   "id": "lip-plate",
+   "title": "Lip plate",
+   "canonical": "Lip_plate",
+   "url": "https://en.wikipedia.org/wiki/Lip_plate",
+   "type": "Body adornment",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Spillover from the death of Raoni Metuktire, whose obituaries and explainers highlighted his wooden lip disc (inference).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Spillover from the death of Raoni Metuktire, whose obituaries and explainers highlighted his wooden lip disc (inference).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RFI via Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/world-mourns-amazon-defender-chief-101737269.html"
+    },
+    {
+     "title": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/entenda-o-que-significa-o-botoque-adorno-que-cacique-raoni-usava-na-boca,1d6eedad8803edbc4137109f73ea639e9cd2d1r1.html"
+    },
+    {
+     "title": "Reuters via GV Wire",
+     "url": "https://gvwire.com/2026/12/14/raoni-amazon-rainforest-defender-and-indigenous-chief-dies-after-cancer-battle/"
+    },
+    {
+     "title": "The Rio Times",
+     "url": "https://www.riotimesonline.com/chief-raoni-amazon-defender-dies-at-94/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "A disc worn in a stretched lip among some peoples. Kayapo chief Raoni Metuktire, known for wearing one, died on 14th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 46,
+     "views": 40604,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -25945,10 +26852,6 @@
    ],
    "sources": [
     {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_28"
-    },
-    {
      "title": "Khaleej Times",
      "url": "https://www.khaleejtimes.com/entertainment/ramayana-part-1-box-office-history"
     },
@@ -25991,6 +26894,10 @@
     {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/trending/box-office/photo/2026-is-indias-biggest-box-office-year-ever-and-dhurandhar-2-earned-rs1-of-every-rs10-571659-2026-12-07"
+    },
+    {
+     "title": "Business Standard",
+     "url": "https://www.business-standard.com/entertainment/ramayana-becomes-highest-grossing-indian-film-worldwide-nc-126120100739_1.html"
     }
    ],
    "timeline": [
@@ -26077,6 +26984,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 63,004 (0.5 times baseline); a continuing decay with no event found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "No ranking change or new event was found, and views were about half the baseline."
     }
    ],
    "charted": [
@@ -26226,6 +27137,13 @@
      "views": 63004,
      "confidence": "lo",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 30,
+     "views": 52148,
+     "confidence": "lo",
+     "anchor": "a26"
     }
    ]
   },
@@ -26372,12 +27290,32 @@
     {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/avengers-doomsday-smashes-the-pre-sales-record-leaving-spider-mans-run-in-the-dust/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/culture/story/speed-ahead-avengers-doomsday/?id=138854656"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/article/heres-the-official-pre-avengers-doomsday-watchlist-everything-you-need-to-watch-and-know-before-marvels-movie-release-this-week-152946421.html"
+    },
+    {
+     "title": "The Ringer",
+     "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/15/avengers-doomsday-rotten-tomatoes-critics-mostly-splatter-latest-mcu-movie/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "List of the Marvel Studios films. The world premiere of Avengers: Doomsday was held on 14th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Doomsday reactions and reviews drew attention to the earlier Marvel films."
     }
    ],
    "charted": [
@@ -26387,6 +27325,13 @@
      "views": 47749,
      "confidence": "md",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 26,
+     "views": 57605,
+     "confidence": "md",
+     "anchor": "a23"
     }
    ]
   },
@@ -30740,14 +31685,6 @@
    ],
    "sources": [
     {
-     "title": "Decider via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/murder-jonbenet-ramsey-key-players-140054764.html"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/where-jonbent-ramseys-family-is-now-as-her-father-continues-to-search-for-her-killer/"
-    },
-    {
      "title": "Tyla",
      "url": "https://www.tyla.com/entertainment/celebrity/melissa-mccarthy-jonbenet-ramsey-patsy-theory-139911-20261211"
     },
@@ -30782,6 +31719,18 @@
     {
      "title": "Kicks and Grips",
      "url": "https://kicksandgrips.com/news/jonbenet-ramsey-s-family-says-netflix-never-contacted-them-about-series"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/14/john-ramsey-defends-patsy-infamous-ransom-note/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/"
+    },
+    {
+     "title": "Geo News",
+     "url": "https://www.geo.tv/latest/695090-who-killed-jobbent-ramsey-family-says-netflix-never-asked-them"
     }
    ],
    "timeline": [
@@ -30796,6 +31745,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 86,761, down 14% from the 13th Dec peak of 100,486."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Coverage noted the drama weighs two theories, one of them naming Patsy Ramsey."
     }
    ],
    "charted": [
@@ -30819,6 +31772,13 @@
      "views": 86761,
      "confidence": "md",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 18,
+     "views": 74624,
+     "confidence": "md",
+     "anchor": "a15"
     }
    ]
   },
@@ -32177,18 +33137,6 @@
    "sources": [
     {
      "title": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/ramayana-crosses-rs-19-billion-worldwide-second-film-after-dangal-to-hit-the-milestone-1.500773915"
-    },
-    {
-     "title": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/entertainment/when-will-ramayana-release-in-china-embassy-in-india-offers-a-hint"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/Ramayana_Part_1_2026_Box_Office_Collection_Day_Wise_Worldwide"
-    },
-    {
-     "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/bollywood/ramayana-closes-in-on-dangal-record-with-rs-192-billion-worldwide-new-devotional-song-released-1.500777371"
     },
     {
@@ -32222,6 +33170,18 @@
     {
      "title": "Sacnilk (Day 36 collection)",
      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_36"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_41"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-box-office-ranbir-kapoor-and-yash-starrer-registers-bollywoods-fourth-biggest-sixth-weekend-ahead-of-ott-debut"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/11/ramayana-part-1-jiohotstar-digital-debut.amp.html"
     }
    ],
    "timeline": [
@@ -32264,6 +33224,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 84,349, down 16% on the previous day, in the sixth week of the run."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "The film took about ₹1.70 crore net in India on its 41st day, two days before its extended cut streams."
     }
    ],
    "charted": [
@@ -32336,6 +33300,13 @@
      "views": 84349,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 19,
+     "views": 73536,
+     "confidence": "md",
+     "anchor": "a16"
     }
    ]
   },
@@ -32660,6 +33631,67 @@
      "views": 47246,
      "confidence": "hi",
      "anchor": "a42"
+    }
+   ]
+  },
+  {
+   "id": "raoni-metuktire",
+   "title": "Raoni Metuktire",
+   "canonical": "Raoni_Metuktire",
+   "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
+   "type": "Deceased chief",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "His death on 14th Dec in Mato Grosso, followed by worldwide obituaries and tributes.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "His death on 14th Dec in Mato Grosso, followed by worldwide obituaries and tributes.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RFI via Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/world-mourns-amazon-defender-chief-101737269.html"
+    },
+    {
+     "title": "Reuters via GV Wire",
+     "url": "https://gvwire.com/2026/12/14/raoni-amazon-rainforest-defender-and-indigenous-chief-dies-after-cancer-battle/"
+    },
+    {
+     "title": "The Rio Times",
+     "url": "https://www.riotimesonline.com/chief-raoni-amazon-defender-dies-at-94/"
+    },
+    {
+     "title": "Democracy Now!",
+     "url": "https://www.democracynow.org/2026/12/15/headlines/brazils_most_celebrated_indigenous_leader_chief_raoni_metuktire_dies"
+    },
+    {
+     "title": "Amazon Watch",
+     "url": "https://amazonwatch.org/news/2026/1214-in-memory-of-chief-raoni-metuktire"
+    },
+    {
+     "title": "Roya News",
+     "url": "https://en.royanews.tv/news/73683"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Kayapo chief from Brazil who campaigned worldwide to protect the Amazon. He died on 14th Dec, aged about 94, after a cancer diagnosis in September."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 15,
+     "views": 85061,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -38720,7 +39752,7 @@
    "type": "Film",
    "first_charted": "2026-12-14",
    "cause": {
-    "text": "The first teaser trailer, released on 14th Dec.",
+    "text": "Interest in the first teaser trailer of 14th Dec, with discussion of the cast, including the Aragorn recast, carrying into 15th Dec; no separate new event was found.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -38729,6 +39761,12 @@
      "text": "The first teaser trailer, released on 14th Dec.",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Interest in the first teaser trailer of 14th Dec, with discussion of the cast, including the Aragorn recast, carrying into 15th Dec; no separate new event was found.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -38747,12 +39785,28 @@
     {
      "title": "Dark Horizons",
      "url": "https://www.darkhorizons.com/teaser-lord-of-the-rings-the-hunt-for-gollum/"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/movies/the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer-16-images/"
+    },
+    {
+     "title": "HeyUGuys",
+     "url": "https://www.heyuguys.com/the-lord-of-the-rings-the-hunt-for-gollum-trailer/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/is-viggo-mortensen-in-hunt-for-gollum-why-jamie-dornan-plays-aragorn"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-14",
      "text": "Upcoming Middle-earth film directed by Andy Serkis. Warner Bros. released its first teaser trailer on 14th Dec."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Coverage of the teaser and its recast Aragorn carried on."
     }
    ],
    "charted": [
@@ -38762,6 +39816,13 @@
      "views": 130078,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 8,
+     "views": 140450,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -40951,18 +42012,6 @@
    ],
    "sources": [
     {
-     "title": "CTV News",
-     "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
-    },
-    {
-     "title": "News4Jax",
-     "url": "https://www.news4jax.com/news/world/2026/12/02/world-remembers-warren-buffett-after-his-death-at-96/"
-    },
-    {
-     "title": "Fortune",
-     "url": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/"
-    },
-    {
      "title": "24/7 Wall St.",
      "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-owned-156-billion-of-berkshire-hathaway-stock-heres-exactly-where-it-goes-now/"
     },
@@ -40997,6 +42046,18 @@
     {
      "title": "TIKR",
      "url": "https://www.tikr.com/blog/buffett-dies-at-96-cfra-on-berkshire-this-is-greg-on-his-own"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/"
+    },
+    {
+     "title": "Quartz",
+     "url": "https://qz.com/how-warren-buffett-plans-for-his-fortune-changed-over-the-years"
+    },
+    {
+     "title": "AP via WOWT",
+     "url": "https://www.wowt.com/2026/12/14/billionaire-warren-buffetts-will-sets-aside-money-all-longtime-employees-his-hq/?outputType=amp"
     }
    ],
    "timeline": [
@@ -41019,6 +42080,10 @@
     {
      "date": "2026-12-05",
      "text": "Estate and succession coverage continued; views fell from the peak"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Outlets widely reported his will: $100 million to his wife, $20 million to each child and at least $100,000 to eligible staff."
     }
    ],
    "charted": [
@@ -41056,6 +42121,13 @@
      "views": 134235,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 17,
+     "views": 81524,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -41855,10 +42927,6 @@
    ],
    "sources": [
     {
-     "title": "DomainIncite",
-     "url": "https://domainincite.com/30254-godaddy-likely-to-win-relaxed-xxx-deal"
-    },
-    {
      "title": "ABTdomain statistics",
      "url": "https://abtdomain.com/tlds-reports/2026-11/statistics-2026-11-16"
     },
@@ -41901,6 +42969,10 @@
     {
      "title": "Managing IP",
      "url": "https://www.managingip.com/article/b1mcvlypbwrzml/sunset-for-xxx-blocks-brings-new-tools-for-adult-tlds"
+    },
+    {
+     "title": "Domain Incite",
+     "url": "https://domainincite.com/tag/xxx"
     }
    ],
    "timeline": [
@@ -42043,6 +43115,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 164,874 (1.2 times baseline); no event found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Views stayed near the usual level and no trigger was found."
     }
    ],
    "charted": [
@@ -42290,6 +43366,13 @@
      "views": 164874,
      "confidence": "lo",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 6,
+     "views": 175968,
+     "confidence": "lo",
+     "anchor": "a3"
     }
    ]
   },
@@ -42365,6 +43448,55 @@
    ]
   },
   {
+   "id": "xxx-2002-film",
+   "title": "XXX (2002 film)",
+   "canonical": "XXX_(2002_film)",
+   "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)",
+   "type": "Film",
+   "first_charted": "2026-12-15",
+   "cause": {
+    "text": "Unknown. No news, anniversary, broadcast or streaming arrival was found; the reported Netflix exit on 1st Dec is too early to explain the rise.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-15",
+     "text": "Unknown. No news, anniversary, broadcast or streaming arrival was found; the reported Netflix exit on 1st Dec is too early to explain the rise.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ComingSoon.net",
+     "url": "https://www.comingsoon.net/movies/news/2219280-xxx-vin-diesel-movie-leaving-netflix-date"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/news/vin-diesels-panned-24-year-old-attempt-to-be-james-bond-is-about-to-get-harder-to-watch-in-december/"
+    },
+    {
+     "title": "Tubi",
+     "url": "https://tubitv.com/the-t/articles/xxx-directors-cut-2002"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "2002 action film by Rob Cohen, with Vin Diesel as extreme-sports daredevil Xander Cage. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-15",
+     "rank": 34,
+     "views": 49442,
+     "confidence": "lo",
+     "anchor": "a30"
+    }
+   ]
+  },
+  {
    "id": "xxx-film-series",
    "title": "XXX (film series)",
    "canonical": "XXX_(film_series)",
@@ -42395,12 +43527,28 @@
     {
      "title": "We Got This Covered",
      "url": "https://wegotthiscovered.com/movies/forgotten-vin-diesel-movie-finding-life-netflix/"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/news/vin-diesels-panned-24-year-old-attempt-to-be-james-bond-is-about-to-get-harder-to-watch-in-december/"
+    },
+    {
+     "title": "Northeast Times",
+     "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
+    },
+    {
+     "title": "ComingSoon.net",
+     "url": "https://www.comingsoon.net/movies/news/2228001-vin-diesel-new-action-movie-burial-hill-jacked-photos"
     }
    ],
    "timeline": [
     {
      "date": "2026-11-20",
      "text": "Vin Diesel action film series. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Views rose from 36,109 to 52,131 with no identified news trigger."
     }
    ],
    "charted": [
@@ -42410,6 +43558,13 @@
      "views": 58700,
      "confidence": "lo",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 31,
+     "views": 52131,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
@@ -42668,18 +43823,6 @@
    ],
    "sources": [
     {
-     "title": "Domain Name Wire",
-     "url": "https://domainnamewire.com/2026/10/07/xyz-revs-up-with-139-top-level-domain-name-applications/"
-    },
-    {
-     "title": "PR Newswire",
-     "url": "https://www.prnewswire.com/news-releases/xyz-turns-12-celebrating-10-million-domains-and-the-next-generation-building-on-xyz-302788078.html"
-    },
-    {
-     "title": "abtdomain.com",
-     "url": "https://abtdomain.com/periodic-reports/2026-11/domain-intelligence-weekly-2026-11-03/"
-    },
-    {
      "title": "abtdomain.com",
      "url": "https://abtdomain.com/periodic-reports/2026-10/domain-intelligence-weekly-2026-10-13/"
     },
@@ -42714,6 +43857,18 @@
     {
      "title": "Instant Domain Search (guide)",
      "url": "https://instantdomainsearch.com/learn/guides/what-is-xyz-domain"
+    },
+    {
+     "title": "abtdomain",
+     "url": "https://abtdomain.com/periodic-reports/2026-12/domain-intelligence-weekly-2026-12-15/"
+    },
+    {
+     "title": "XYZ Registry",
+     "url": "https://gen.xyz/blog/xyz-premium-sales-11-2026"
+    },
+    {
+     "title": "DomainsProject",
+     "url": "https://domainsproject.org/blog/xyz-for-sale"
     }
    ],
    "timeline": [
@@ -42748,6 +43903,10 @@
     {
      "date": "2026-12-14",
      "text": "Views 49,559, twice the previous day (24,290), with no event found."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "A report showed a larger .xyz registration wave and the registry published its November report."
     }
    ],
    "charted": [
@@ -42806,6 +43965,13 @@
      "views": 49559,
      "confidence": "lo",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 16,
+     "views": 82752,
+     "confidence": "lo",
+     "anchor": "a13"
     }
    ]
   },
@@ -43477,8 +44643,8 @@
    "type": "Actor",
    "first_charted": "2026-12-04",
    "cause": {
-    "text": "The Vogue cover story coverage of 3rd Dec, on top of the 2nd Dec Dune: Part Three premiere",
-    "confidence": "hi"
+    "text": "A heavy New York press day for Dune: Part Three in release week, with a Good Morning America interview and a Fashion Institute of Technology event (inference). The stored 3rd Dec Vogue cause no longer appears to be the driver. The cause is revised.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -43486,6 +44652,12 @@
      "text": "The Vogue cover story coverage of 3rd Dec, on top of the 2nd Dec Dune: Part Three premiere",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "A heavy New York press day for Dune: Part Three in release week, with a Good Morning America interview and a Fashion Institute of Technology event (inference). The stored 3rd Dec Vogue cause no longer appears to be the driver. The cause is revised.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -43508,12 +44680,32 @@
     {
      "title": "CinemaBlend",
      "url": "https://www.cinemablend.com/movies/sweet-relationship-rule-zendaya-tom-holland-never-broken-spider-man-brand-new-day-dune-3"
+    },
+    {
+     "title": "ABC News (GMA)",
+     "url": "https://abcnews.com/GMA/Culture/zendaya-talks-dune-part-bittersweet-wrap-trilogy/story?id=138912756"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/15/zendaya-steps-out-for-last-day-of-press-in-2026-promotes-dune-3-with-multiple-appearances/"
+    },
+    {
+     "title": "Yahoo (Mandatory)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-reveals-secret-behind-her-220247211.html"
+    },
+    {
+     "title": "Red Carpet Fashion Awards",
+     "url": "https://www.redcarpet-fashionawards.com/2026/12/15/zendaya-dials-down-the-thematic-dressing/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-04",
      "text": "American actress in Dune: Part Three. Her Vogue comments about husband Tom Holland, published on 3rd Dec, were widely reported."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Zendaya promoted Dune: Part Three on Good Morning America and attended a fashion school event."
     }
    ],
    "charted": [
@@ -43523,6 +44715,13 @@
      "views": 49570,
      "confidence": "hi",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-15",
+     "rank": 40,
+     "views": 42999,
+     "confidence": "md",
+     "anchor": "a36"
     }
    ]
   }
