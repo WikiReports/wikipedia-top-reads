@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -584,7 +584,10 @@
     "doctor-doom",
     "magneto-film-character",
     "robert-downey-jr",
-    "florence-pugh"
+    "florence-pugh",
+    "marvel-cinematic-universe",
+    "marvel-cinematic-universe-phase-six",
+    "secret-wars"
    ]
   },
   {
@@ -782,6 +785,25 @@
    "members": [
     "mackenzie-scott",
     "jeff-bezos"
+   ]
+  },
+  {
+   "id": "annas-archive-shutdown",
+   "title": "Anna's Archive shutdown",
+   "summary": "The shutdown of the shadow library Anna's Archive and the libraries it indexed.",
+   "members": [
+    "anna-s-archive",
+    "library-genesis",
+    "z-library"
+   ]
+  },
+  {
+   "id": "sara-duterte-impeachment",
+   "title": "Impeachment of Sara Duterte",
+   "summary": "The impeachment trial of Philippine Vice President Sara Duterte.",
+   "members": [
+    "sara-duterte",
+    "impeachment-trial-of-sara-duterte"
    ]
   }
  ],
@@ -3070,14 +3092,6 @@
    ],
    "sources": [
     {
-     "title": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
-    },
-    {
-     "title": "Flashscore",
-     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-littler-makes-light-work-of-kist-as-world-darts-championship-kicks-off/8dUEbSeE/"
-    },
-    {
      "title": "DAVE.sport",
      "url": "https://dave.sport/daily-talking-points/darts-talking-points-13-december-2026"
     },
@@ -3116,6 +3130,14 @@
     {
      "title": "Sporting Life",
      "url": "https://www.sportinglife.com/darts/news/darts-results-gary-anderson-slams-crp-pundits-after-resounding-win-at-the-world-darts-championship/236030"
+    },
+    {
+     "title": "Stadium Rant",
+     "url": "https://www.stadiumrant.com/world-darts-championship-2026-day-7-live/"
+    },
+    {
+     "title": "Sporting Life",
+     "url": "https://www.sportinglife.com/darts/news/darts-results-gary-anderson-and-gian-van-veen-both-win-first-round-ties-without-dropping-a-leg/236030"
     }
    ],
    "timeline": [
@@ -3134,6 +3156,10 @@
     {
      "date": "2026-12-16",
      "text": "Adam Gawlas knocked out 13th seed Josh Rock and Luke Humphries beat Owen Bates 3-0."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Third seed Gerwyn Price lost 3-2 to Raymond Smith in the first round."
     }
    ],
    "charted": [
@@ -3164,6 +3190,13 @@
      "views": 71720,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 22,
+     "views": 72202,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -3974,12 +4007,24 @@
     {
      "title": "Google Doodles",
      "url": "https://doodles.google/doodle/seasonal-holidays-2026/"
+    },
+    {
+     "title": "Asia News Network",
+     "url": "https://asianews.network/baby-orangutan-ayaan-ah-mengs-great-grandson-born-after-artificial-insemination-at-singapores-mandai/"
+    },
+    {
+     "title": "Deep Arrival",
+     "url": "https://deeparrival.com/news/singapore-zoo-christmas-orangutan-december-25-27-2026/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-16",
      "text": "Sumatran orangutan who became a Singapore Zoo star and died in 2008. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Views fell by more than half and no trigger was found."
     }
    ],
    "charted": [
@@ -3989,6 +4034,13 @@
      "views": 383741,
      "confidence": "lo",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 10,
+     "views": 171958,
+     "confidence": "lo",
+     "anchor": "a7"
     }
    ]
   },
@@ -5225,18 +5277,6 @@
    ],
    "sources": [
     {
-     "title": "Digital Music News",
-     "url": "https://www.digitalmusicnews.com/2026/10/15/riaa-notorious-markets-ustr-2026/"
-    },
-    {
-     "title": "Boing Boing",
-     "url": "https://boingboing.net/2026/05/20/annas-archive-hit-with-19-5m-judgment-and-global-domain-order.html"
-    },
-    {
-     "title": "TorrentFreak",
-     "url": "https://torrentfreak.com/riaa-flags-annas-archive-and-ai-voice-cloner-to-u-s-government/"
-    },
-    {
      "title": "BetaNews",
      "url": "https://betanews.com/article/annas-archive-has-its-main-domain-suspended/"
     },
@@ -5271,6 +5311,18 @@
     {
      "title": "Engadget",
      "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+    },
+    {
+     "title": "TorrentFreak",
+     "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement"
+    },
+    {
+     "title": "MediaNama",
+     "url": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/"
+    },
+    {
+     "title": "Good e-Reader",
+     "url": "https://goodereader.com/blog/ebook-and-audiobook-piracy-news/this-is-the-end-of-annas-archive"
     }
    ],
    "timeline": [
@@ -5297,6 +5349,10 @@
     {
      "date": "2026-12-16",
      "text": "The site posted a farewell notice saying it was locked out of its servers and would likely close for good."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Coverage of the shutdown widened, and Wikipedia editors discussed fraudulent lookalike sites."
     }
    ],
    "charted": [
@@ -5341,6 +5397,13 @@
      "views": 174912,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 7,
+     "views": 229018,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -5696,6 +5759,10 @@
     {
      "date": "2026-12-16",
      "text": "No event explaining the views was found, and the level was slightly below baseline."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "No event was found, and views stayed slightly below baseline."
     }
    ],
    "charted": [
@@ -5929,6 +5996,13 @@
      "views": 69571,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 23,
+     "views": 71607,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -6204,10 +6278,6 @@
    ],
    "sources": [
     {
-     "title": "WWD via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-anya-taylor-joy-join-224019686.html"
-    },
-    {
      "title": "Reality Tea",
      "url": "https://www.realitytea.com/2026/12/16/anya-taylor-joy-bodysuit-scales-mugler-fit-law-roach/"
     },
@@ -6238,6 +6308,22 @@
     {
      "title": "Khaleej Times",
      "url": "https://www.khaleejtimes.com/entertainment/hunt-for-gollum-trailer-jamie-dornan-aragorn"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://tomsguide.com/entertainment/movies/dune-part-three-review-denis-villeneuves-risky-trilogy-finale-is-thrilling-and-the-exact-opposite-of-avengers-doomsday"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/anya-taylor-joy-playing-alia-in-dune-3-was-healing/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29/international"
     }
    ],
    "timeline": [
@@ -6248,6 +6334,10 @@
     {
      "date": "2026-12-16",
      "text": "Dune: Part Three, in which she plays Alia Atreides, began opening in some international markets."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Dune: Part Three, in which she plays Alia Atreides, opened in more countries."
     }
    ],
    "charted": [
@@ -6264,6 +6354,13 @@
      "views": 50459,
      "confidence": "md",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 37,
+     "views": 54087,
+     "confidence": "md",
+     "anchor": "a33"
     }
    ]
   },
@@ -6535,6 +6632,55 @@
    ]
   },
   {
+   "id": "asa-tribe",
+   "title": "Asa Tribe",
+   "canonical": "Asa_Tribe",
+   "url": "https://en.wikipedia.org/wiki/Asa_Tribe",
+   "type": "Cricketer",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "His England Test debut against South Africa on 17th Dec, after a late call-up",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "His England Test debut against South Africa on 17th Dec, after a late call-up",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BBC Sport via Yahoo Sports",
+     "url": "https://sports.yahoo.com/cricket/articles/englands-batsman-asa-tribe-105046038.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-asa-tribe-england-test-debut-jersey-glamorgan-south-africa"
+    },
+    {
+     "title": "24 News HD (AFP)",
+     "url": "https://www.24newshd.tv/17-Dec-2026/asa-tribe-given-surprise-debut-england-south-africa-test"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Jersey-born batter who plays for Glamorgan. He made a surprise England Test debut against South Africa on 17th Dec after Jamie Smith fell ill."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 29,
+     "views": 63176,
+     "confidence": "hi",
+     "anchor": "a25"
+    }
+   ]
+  },
+  {
    "id": "avatar-seven-havens",
    "title": "Avatar: Seven Havens",
    "canonical": "Avatar:_Seven_Havens",
@@ -6614,18 +6760,6 @@
    ],
    "sources": [
     {
-     "title": "Totally the Bomb",
-     "url": "https://totallythebomb.com/avengers-doomsday-premiere/"
-    },
-    {
-     "title": "Comic Basics",
-     "url": "https://www.comicbasics.com/avengers-doomsday-smashes-the-pre-sales-record-leaving-spider-mans-run-in-the-dust/"
-    },
-    {
-     "title": "Parade",
-     "url": "https://parade.com/movies/avengers-doomsday-rotten-tomatoes-score-first-reactions"
-    },
-    {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/timlammers/2026/12/15/avengers-doomsday-rotten-tomatoes-critics-mostly-splatter-latest-mcu-movie/"
     },
@@ -6660,6 +6794,18 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-set-for-875-million-global-debut-with-dune-part-three-a-very-distant-second-a231497"
+    },
+    {
+     "title": "Screen Daily",
+     "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/avengers-doomsday-rotten-tomatoes-lowest-rated-avengers-film-1839028"
+    },
+    {
+     "title": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
     }
    ],
    "timeline": [
@@ -6714,6 +6860,10 @@
     {
      "date": "2026-12-16",
      "text": "The film opened in China, the UK, South Korea and other markets, and cameo and ending write-ups spread the same day."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "More markets, including India and Australia, opened the day after a $101.3m first day abroad."
     }
    ],
    "charted": [
@@ -6807,6 +6957,13 @@
      "views": 1499071,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 2,
+     "views": 1370914,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -6865,6 +7022,18 @@
     {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/does-avengers-doomsday-end-on-a-cliffhanger-russo-brothers-secret-wars"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/feature/whats-avengers-doomsdays-post-credits-scene-this-marvel-moment-teases-whats-next/"
+    },
+    {
+     "title": "Boston.com",
+     "url": "https://www.boston.com/culture/movie-reviews/2026/12/17/avengers-doomsday-review-2026/"
+    },
+    {
+     "title": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
     }
    ],
    "timeline": [
@@ -6875,6 +7044,10 @@
     {
      "date": "2026-12-16",
      "text": "Doomsday's first showings brought widespread explanations of how its ending sets up the sequel."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Reviews and post-credits explainers for Doomsday described its lead-in to this film."
     }
    ],
    "charted": [
@@ -6891,6 +7064,13 @@
      "views": 163040,
      "confidence": "md",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 6,
+     "views": 231356,
+     "confidence": "md",
+     "anchor": "a3"
     }
    ]
   },
@@ -8409,6 +8589,18 @@
     {
      "title": "TMZ",
      "url": "https://www.tmz.com/2026/12/16/bucky-irving-livestreams-amid-retirement-speculation/"
+    },
+    {
+     "title": "Sports Illustrated",
+     "url": "https://www.si.com/nfl/buccaneers-bucky-irving-announces-stunning-retirement-at-age-24"
+    },
+    {
+     "title": "FOX 13 Tampa Bay",
+     "url": "https://www.fox13news.com/sports/tampa-bay-bucs-bucky-irving-retirement-social-media-posts-nfl-football"
+    },
+    {
+     "title": "Tampa Bay Buccaneers",
+     "url": "https://www.buccaneers.com/news/todd-bowles-bucky-irving-status-fluid-has-team-support"
     }
    ],
    "timeline": [
@@ -8419,6 +8611,10 @@
     {
      "date": "2026-12-16",
      "text": "He posted that he was closing a chapter, an apparent retirement message, and the team excused him from practice."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "His status stayed unresolved, and an editor reverted a claim that he had officially retired."
     }
    ],
    "charted": [
@@ -8435,6 +8631,13 @@
      "views": 160013,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 25,
+     "views": 70462,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -12275,18 +12478,6 @@
    ],
    "sources": [
     {
-     "title": "TheJournal.ie",
-     "url": "https://www.thejournal.ie/broadcaster-eamonn-holmes-has-died-aged-67-7254572-Dec2026/"
-    },
-    {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/2026/12/10/don-mclean-dead/"
-    },
-    {
-     "title": "FOX 10 Phoenix",
-     "url": "https://www.fox10phoenix.com/news/don-mclean-american-pie-singer-dead-81"
-    },
-    {
      "title": "USA TODAY via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/al-leong-die-hard-star-213356778.html"
     },
@@ -12321,6 +12512,18 @@
     {
      "title": "Fox 10 Phoenix",
      "url": "https://www.fox10phoenix.com/news/celebrity-deaths-2026-list"
+    },
+    {
+     "title": "Deseret News",
+     "url": "https://www.deseret.com/entertainment/2026/12/16/remembering-entertainment-and-celebrity-figures-who-died-in-2026/"
+    },
+    {
+     "title": "Beloud",
+     "url": "https://www.beloud.com/news/152941686"
+    },
+    {
+     "title": "Mcgoo Magazine",
+     "url": "https://www.mcgoo.com.au/celebrity-deaths-today-december-17-2026/"
     }
    ],
    "timeline": [
@@ -12479,6 +12682,10 @@
     {
      "date": "2026-12-16",
      "text": "No prominent death dated that day stood out, and the list stayed at its usual level."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Promoter Harvey Goldsmith's death was announced, and the list stayed at its usual level."
     }
    ],
    "charted": [
@@ -12766,6 +12973,13 @@
      "date": "2026-12-16",
      "rank": 12,
      "views": 140260,
+     "confidence": "md",
+     "anchor": "a9"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 12,
+     "views": 138255,
      "confidence": "md",
      "anchor": "a9"
     }
@@ -13401,12 +13615,32 @@
     {
      "title": "Parade",
      "url": "https://parade.com/entertainment/avengers-doomsday-ending-explained-did-doctor-doom-change-reality-is-tony-stark-still-alive"
+    },
+    {
+     "title": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
+    },
+    {
+     "title": "KinoCheck",
+     "url": "https://kinocheck.com/news/904ddu/avengers-doomsday-ending-explained-breaking-down-the-finale-and-the-post-credit-scene"
+    },
+    {
+     "title": "Bam Smack Pow",
+     "url": "https://bamsmackpow.com/avengers-doomsday-ending-post-credits-scene-explained-tony-stark-returns-battleworld"
+    },
+    {
+     "title": "Screen Daily",
+     "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-16",
      "text": "Marvel Comics supervillain, the masked Victor von Doom. Avengers: Doomsday, with Robert Downey Jr. in the role, opened abroad on 16th Dec."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Explainers on Doom's face and fate spread as the film opened in more countries."
     }
    ],
    "charted": [
@@ -13416,6 +13650,13 @@
      "views": 42816,
      "confidence": "hi",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 40,
+     "views": 49293,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -13922,6 +14163,18 @@
     {
      "title": "Selectra UK",
      "url": "https://selectra.co.uk/tv-broadband/news/dune-most-searched-film-uk-dune-3-18-december-part-one-hbo-max-itvx-part-two-netflix"
+    },
+    {
+     "title": "Netzwelt",
+     "url": "https://www.netzwelt.de/news/258023-dune-part-three-kino-nur-noch-14-tage-zeit-teil-1-2-streamen.html"
+    },
+    {
+     "title": "DraftKings Network",
+     "url": "https://dknetwork.draftkings.com/2026/12/16/when-does-dune-part-three-come-out/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://slashfilm.com/2342286/dune-part-three-rotten-tomatoes-score-lowest-series/"
     }
    ],
    "timeline": [
@@ -13932,6 +14185,10 @@
     {
      "date": "2026-12-16",
      "text": "Interest continued as the second sequel began opening abroad."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Dune: Part Three opened in Germany and other markets, and views reached a 28-day high."
     }
    ],
    "charted": [
@@ -13948,6 +14205,13 @@
      "views": 51344,
      "confidence": "md",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 33,
+     "views": 56614,
+     "confidence": "md",
+     "anchor": "a29"
     }
    ]
   },
@@ -13990,18 +14254,6 @@
    ],
    "sources": [
     {
-     "title": "Good Morning America",
-     "url": "https://www.goodmorningamerica.com/culture/story/zendaya-timothe-chalamet-goodbye-dune-138892437"
-    },
-    {
-     "title": "Moviefone",
-     "url": "https://www.moviefone.com/news/dune-part-three-press-conference-with-zendaya-more/"
-    },
-    {
-     "title": "Latin Times",
-     "url": "https://www.latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"
-    },
-    {
      "title": "Flickering Myth",
      "url": "https://www.flickeringmyth.com/?p=1989703"
     },
@@ -14036,6 +14288,18 @@
     {
      "title": "One Mann's Movies",
      "url": "https://onemannsmovies.com/movie-news/movie-news-17th-december-2026/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29/international"
+    },
+    {
+     "title": "DraftKings Network",
+     "url": "https://dknetwork.draftkings.com/2026/12/16/when-does-dune-part-three-come-out/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/long-range-forecast-dune-part-3-aims-for-a-series-high-debut-as-it-opens-against-avengers-doomsday/"
     }
    ],
    "timeline": [
@@ -14070,6 +14334,10 @@
     {
      "date": "2026-12-16",
      "text": "The film began opening abroad, placing second to Avengers: Doomsday in South Korea."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "The film opened in Brazil, Italy, Mexico and other markets, with US previews the same day."
     }
    ],
    "charted": [
@@ -14128,6 +14396,13 @@
      "views": 188172,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 9,
+     "views": 199139,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -14139,8 +14414,8 @@
    "type": "Film",
    "first_charted": "2026-12-16",
    "cause": {
-    "text": "Audiences recapping before Dune: Part Three, which picks up its story and began opening abroad on 16th Dec (inference)",
-    "confidence": "md"
+    "text": "Audiences recapping before Dune: Part Three, which picks up its story and opened in more countries on 17th Dec (inference)",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -14148,6 +14423,12 @@
      "text": "Audiences recapping before Dune: Part Three, which picks up its story and began opening abroad on 16th Dec (inference)",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Audiences recapping before Dune: Part Three, which picks up its story and opened in more countries on 17th Dec (inference)",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -14166,12 +14447,32 @@
     {
      "title": "CBR",
      "url": "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/"
+    },
+    {
+     "title": "ScreenRant",
+     "url": "https://screenrant.com/dune-movies-recap-before-dune-3/"
+    },
+    {
+     "title": "ScreenCrush via AOL",
+     "url": "https://www.aol.com/articles/dune-recap-everything-know-part-144444000.html"
+    },
+    {
+     "title": "Netzwelt",
+     "url": "https://www.netzwelt.de/news/258023-dune-part-three-kino-nur-noch-14-tage-zeit-teil-1-2-streamen.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-16",
      "text": "Villeneuve's 2024 sequel, finishing the story of Herbert's first novel. It was third on HBO Max's global film chart on 14th Dec."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Dune: Part Three opened in more countries, after recaps pointed viewers back to this film."
     }
    ],
    "charted": [
@@ -14180,6 +14481,13 @@
      "rank": 42,
      "views": 44001,
      "confidence": "md",
+     "anchor": "a38"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 42,
+     "views": 48286,
+     "confidence": "hi",
      "anchor": "a38"
     }
    ]
@@ -14659,14 +14967,6 @@
    ],
    "sources": [
     {
-     "title": "Bollywood Hungama",
-     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-9-second-saturday-bigger-than-first-saturday-by-28-collects-rs-12-11-crores/"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/13/shraddha-kapoor-eetha-box-office-day-9-second-saturday.html"
-    },
-    {
      "title": "Free Press Journal",
      "url": "https://www.freepressjournal.in/entertainment/eetha-box-office-collection-day-9-shraddha-kapoors-film-witnesses-massive-second-weekend-growth-inches-closer-to-100-crore-worldwide"
     },
@@ -14705,6 +15005,14 @@
     {
      "title": "NewsBytes",
      "url": "https://www.newsbytesapp.com/news/entertainment/eetha-s-impressive-box-office-performance-day-13/story"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/eetha-box-office-day-12-after-100-budget-recovery-heres-how-much-profit-shraddha-kapoors-film-made/"
+    },
+    {
+     "title": "The Free Press Journal",
+     "url": "https://freepressjournal.in/entertainment/avengers-doomsday-set-for-huge-opening-at-box-office-in-india-eetha-continues-to-perform-well"
     }
    ],
    "timeline": [
@@ -14743,6 +15051,10 @@
     {
      "date": "2026-12-16",
      "text": "On its 13th day the film took about ₹4.75 crore net and passed ₹100 crore net in India."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Its run continued as Avengers: Doomsday opened in India."
     }
    ],
    "charted": [
@@ -14808,6 +15120,13 @@
      "views": 57017,
      "confidence": "hi",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 41,
+     "views": 48962,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -16014,12 +16333,24 @@
     {
      "title": "The Daily Beast",
      "url": "https://www.thedailybeast.com/florence-pugh-makes-first-public-appearance-after-new-face-rumors"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/entertainment/florence-pugh-makes-dunesday-her-own-with-roles-in-avengers-doomsday-dune-part-three"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29/international"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-16",
      "text": "Plays Princess Irulan in Dune: Part Three and Yelena Belova in Avengers: Doomsday. Both began opening abroad on 16th Dec."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Both of her films opened in more countries, and views reached a 28-day high."
     }
    ],
    "charted": [
@@ -16029,6 +16360,13 @@
      "views": 46715,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 34,
+     "views": 56302,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },
@@ -18724,6 +19062,59 @@
    ]
   },
   {
+   "id": "harvest-now-decrypt-later",
+   "title": "Harvest now, decrypt later",
+   "canonical": "Harvest_now,_decrypt_later",
+   "url": "https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later",
+   "type": "Cybersecurity term",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Unknown. Early-December cryptography news is background, but nothing dated 16th or 17th Dec was found for the jump from 404 to 110,187 views",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Unknown. Early-December cryptography news is background, but nothing dated 16th or 17th Dec was found for the jump from 404 to 110,187 views",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+    },
+    {
+     "title": "EFF",
+     "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"
+    },
+    {
+     "title": "Bloomberg Government",
+     "url": "https://news.bgov.com/artificial-intelligence/ai-shakes-the-technology-thats-protecting-the-worlds-secrets"
+    },
+    {
+     "title": "Complete AI Training",
+     "url": "https://completeaitraining.com/news/some-hackers-are-stealing-data-now-to-unlock-it-later/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "The practice of storing encrypted data now to decrypt it later, for example with quantum computers. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 14,
+     "views": 110187,
+     "confidence": "lo",
+     "anchor": "a11"
+    }
+   ]
+  },
+  {
    "id": "heath-ledger",
    "title": "Heath Ledger",
    "canonical": "Heath_Ledger",
@@ -18926,6 +19317,59 @@
    ]
   },
   {
+   "id": "house-of-lords",
+   "title": "House of Lords",
+   "canonical": "House_of_Lords",
+   "url": "https://en.wikipedia.org/wiki/House_of_Lords",
+   "type": "Legislature",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "The UK government's announcement on 17th Dec of a plan to replace the House of Lords with an elected senate",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "The UK government's announcement on 17th Dec of a plan to replace the House of Lords with an elected senate",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Politics.co.uk",
+     "url": "https://www.politics.co.uk/2026/12/burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/"
+    },
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-17/lords-to-be-replaced-with-senate-of-nations-and-regions-in-pms-10-year-plan"
+    },
+    {
+     "title": "UK Parliament",
+     "url": "https://parliament.uk/business/lords/lord-speaker/events/lord-speakers-statement-in-response-to-the-government-ten-year-plan"
+    },
+    {
+     "title": "Holyrood",
+     "url": "https://www.holyrood.com/news/view,andy-burnhams-lords-reforms-could-blow-a-constitutional-fuse"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Upper chamber of the UK Parliament. On 17th Dec Prime Minister Andy Burnham's ten-year plan proposed replacing it with an elected senate."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 31,
+     "views": 58481,
+     "confidence": "hi",
+     "anchor": "a27"
+    }
+   ]
+  },
+  {
    "id": "howard-buffett",
    "title": "Howard Buffett",
    "canonical": "Howard_Buffett",
@@ -19051,6 +19495,55 @@
      "views": 52273,
      "confidence": "hi",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "howard-lutnick",
+   "title": "Howard Lutnick",
+   "canonical": "Howard_Lutnick",
+   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+   "type": "Politician",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "His testimony to the Senate Banking Committee on 17th Dec about Nvidia chip exports and the Megaspeed case",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "His testimony to the Senate Banking Committee on 17th Dec about Nvidia chip exports and the Megaspeed case",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
+    },
+    {
+     "title": "The Daily Signal",
+     "url": "https://dailysignal.com/2026/12/03/jensen-huang-brings-bipartisan-unity-and-national-security-concerns-to-capitol-hill/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "US Commerce Secretary. He testified to the Senate Banking Committee on 17th Dec about Nvidia chips allegedly diverted to China."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 11,
+     "views": 153606,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -19552,6 +20045,59 @@
      "views": 103972,
      "confidence": "md",
      "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "impeachment-trial-of-sara-duterte",
+   "title": "Impeachment trial of Sara Duterte",
+   "canonical": "Impeachment_trial_of_Sara_Duterte",
+   "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte",
+   "type": "Impeachment trial",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "The verdict of the Philippine Senate on 17th Dec, which convicted Sara Duterte and removed her from office",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "The verdict of the Philippine Senate on 17th Dec, which convicted Sara Duterte and removed her from office",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Inquirer.net",
+     "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+    },
+    {
+     "title": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/"
+    },
+    {
+     "title": "Reuters via Internazionale",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial"
+    },
+    {
+     "title": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/17/2577321/live-coverage-verdict-sara-dutertes-impeachment-trial"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Philippine Senate trial of the vice president. It ended on 17th Dec with her conviction by 15 votes to 4, with one abstention."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 32,
+     "views": 57299,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -21735,14 +22281,6 @@
    ],
    "sources": [
     {
-     "title": "Yahoo (Fox Business account)",
-     "url": "https://www.yahoo.com/news/politics/articles/mamdani-says-billionaires-jeff-bezos-102544854.html"
-    },
-    {
-     "title": "Billionaires.Africa",
-     "url": "https://www.billionaires.africa/2026/12/11/american-billionaire-jeff-bezoss-homeless-families-fund-passes-950-million-in-grants/"
-    },
-    {
      "title": "petertheil.com",
      "url": "https://www.petertheil.com/179373/"
     },
@@ -21781,6 +22319,14 @@
     {
      "title": "Dagens",
      "url": "https://dagens.com/science/space/jeff-bezoss-space-empire-just-made-two-massive-moves-to-challenge-elon-musk-in-orbit"
+    },
+    {
+     "title": "Orbital Wire",
+     "url": "https://orbital-wire.com/commercial-spaceflight/blue-origin-closes-10-billion-series"
+    },
+    {
+     "title": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bezos-blue-origin-now-worth-162714448.html"
     }
    ],
    "timeline": [
@@ -21863,6 +22409,10 @@
     {
      "date": "2026-12-16",
      "text": "Coverage of MacKenzie Scott's gift repeatedly named him; no major new story about him was found."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Roundups recapped Blue Origin's funding round and his homelessness grants; no new event was found."
     }
    ],
    "charted": [
@@ -22005,6 +22555,13 @@
      "views": 97143,
      "confidence": "lo",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 17,
+     "views": 94883,
+     "confidence": "lo",
+     "anchor": "a14"
     }
    ]
   },
@@ -23226,6 +23783,10 @@
     {
      "date": "2026-12-16",
      "text": "A report carried his criticism of Boulder police leadership over the unsolved case."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "No new development was found as interest from the Netflix drama eased."
     }
    ],
    "charted": [
@@ -23263,6 +23824,13 @@
      "views": 61881,
      "confidence": "md",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 36,
+     "views": 55572,
+     "confidence": "md",
+     "anchor": "a32"
     }
    ]
   },
@@ -25682,22 +26250,6 @@
    ],
    "sources": [
     {
-     "title": "Fandomwire",
-     "url": "https://fandomwire.com/the-murder-of-jonbenet-ramsey-netflix-number-1-streaming-hit/"
-    },
-    {
-     "title": "Eastern Herald",
-     "url": "https://easternherald.com/2026/12/10/netflix-murder-of-jonbenet-ramsey-series-unsolved-case/"
-    },
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/does-netflix-murder-of-jonbenet-ramsey-blame-burke-ramsey-scene-cut"
-    },
-    {
-     "title": "CNN via KEYT",
-     "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/"
-    },
-    {
      "title": "Geo News",
      "url": "https://www.geo.tv/latest/695090-who-killed-jobbent-ramsey-family-says-netflix-never-asked-them"
     },
@@ -25728,6 +26280,22 @@
     {
      "title": "RadarOnline via AOL",
      "url": "https://www.aol.com/articles/john-ramsey-blames-boulder-police-231000000.html"
+    },
+    {
+     "title": "Selectra",
+     "url": "https://selectra.co.uk/tv-broadband/news/netflix-uk-top-10-week-pride-and-prejudice-number-one-seven-christmas-films-love-actually-bad-day"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://tomsguide.com/entertainment/netflix/netflix-top-10-shows-heres-the-3-to-watch-this-week-including-the-no-1-crime-drama-based-on-a-shocking-true-story-december-15-21"
+    },
+    {
+     "title": "Oxygen",
+     "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/"
     }
    ],
    "timeline": [
@@ -25754,6 +26322,10 @@
     {
      "date": "2026-12-16",
      "text": "Outlets revisited the evidence and media history of the case, and a report carried John Ramsey's criticism of Boulder police."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "No new case development was found; the Netflix series was still drawing readers a week after release."
     }
    ],
    "charted": [
@@ -25798,6 +26370,13 @@
      "views": 210496,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 8,
+     "views": 199747,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -27074,6 +27653,55 @@
    ]
   },
   {
+   "id": "library-genesis",
+   "title": "Library Genesis",
+   "canonical": "Library_Genesis",
+   "url": "https://en.wikipedia.org/wiki/Library_Genesis",
+   "type": "Website",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Spillover from the shutdown of Anna's Archive announced on 16th Dec, with readers looking up one of its main source libraries (inference)",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Spillover from the shutdown of Anna's Archive announced on 16th Dec, with readers looking up one of its main source libraries (inference)",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Good e-Reader",
+     "url": "https://goodereader.com/blog/ebook-and-audiobook-piracy-news/this-is-the-end-of-annas-archive"
+    },
+    {
+     "title": "MediaNama",
+     "url": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/"
+    },
+    {
+     "title": "CyberInsider",
+     "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Shadow library of books and papers, also called LibGen. Anna's Archive, which indexed it, announced on 16th Dec that it would likely close."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 13,
+     "views": 116417,
+     "confidence": "md",
+     "anchor": "a10"
+    }
+   ]
+  },
+  {
    "id": "limonene",
    "title": "Limonene",
    "canonical": "Limonene",
@@ -27577,14 +28205,6 @@
    "sources": [
     {
      "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/11/30/ramayana-part-1-hindi-only-collection-record-behind-dhurandhar.html"
-    },
-    {
-     "title": "The Hollywood Reporter India",
-     "url": "https://www.hollywoodreporterindia.com/features/insight/ramayana-box-office-ranbir-kapoor-yash-starrer-is-205-crore-shy-of-dangal-as-eetha-and-maatrubhumi-gear-up-for-release"
-    },
-    {
-     "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html"
     },
     {
@@ -27622,6 +28242,14 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayanas-overseas-gross-alone-surpasses-individual-worldwide-collections-of-8-of-bollywoods-top-10-films-of-2026"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-box-office-ranbir-kapoor-and-yash-starrer-eyes-entry-into-indias-exclusive-rs-1100-crore-club"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/11/ramayana-part-1-jiohotstar-digital-debut.html"
     }
    ],
    "timeline": [
@@ -27716,6 +28344,10 @@
     {
      "date": "2026-12-16",
      "text": "No ranking change or new event was found, and views stayed about half the baseline."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "No ranking change was found; views stayed about half the baseline."
     }
    ],
    "charted": [
@@ -27879,6 +28511,13 @@
      "views": 51447,
      "confidence": "lo",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 39,
+     "views": 51125,
+     "confidence": "lo",
+     "anchor": "a35"
     }
    ]
   },
@@ -28015,14 +28654,6 @@
    ],
    "sources": [
     {
-     "title": "Attractions Magazine",
-     "url": "https://attractionsmagazine.com/avengers-doomsday-world-premiere-live-updates/"
-    },
-    {
-     "title": "Comic Book Movie",
-     "url": "https://comicbookmovie.com/guardians-of-the-galaxy/nova-movie-will-be-directed-by-michael-waldron-a-thrilling-space-opera-starring-richard-rider-a231400?rc=np"
-    },
-    {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/avengers-doomsday-smashes-the-pre-sales-record-leaving-spider-mans-run-in-the-dust/"
     },
@@ -28057,6 +28688,18 @@
     {
      "title": "LADbible",
      "url": "https://www.ladbible.com/entertainment/film/avengers-doomsday-cameos-deaths-full-list-803780-20261216"
+    },
+    {
+     "title": "ScreenCrush",
+     "url": "https://screencrush.com/avengers-doomsday-lowest-rotten-tomatoes-score/"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/carolinereid/2026/12/16/avengers-doomsday-becomes-lowest-rated-marvel-mcu-movie-on-rotten-tomatoes/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores"
     }
    ],
    "timeline": [
@@ -28071,6 +28714,10 @@
     {
      "date": "2026-12-16",
      "text": "Avengers: Doomsday, the 39th MCU film, opened in its first international markets."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Reports ranked Avengers: Doomsday lowest of the 39 films with critics."
     }
    ],
    "charted": [
@@ -28092,6 +28739,13 @@
      "date": "2026-12-16",
      "rank": 15,
      "views": 85027,
+     "confidence": "md",
+     "anchor": "a12"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 15,
+     "views": 101834,
      "confidence": "md",
      "anchor": "a12"
     }
@@ -29481,6 +30135,108 @@
    ]
   },
   {
+   "id": "marvel-cinematic-universe",
+   "title": "Marvel Cinematic Universe",
+   "canonical": "Marvel_Cinematic_Universe",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+   "type": "Media franchise",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Spillover from the release of Avengers: Doomsday, the 39th film of the franchise (inference)",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Spillover from the release of Avengers: Doomsday, the 39th film of the franchise (inference)",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/avengers-doomsday-reviews-critics-call-it-one-of-the-worst-marvel-films-4257521"
+    },
+    {
+     "title": "Filmibeat",
+     "url": "https://www.filmibeat.com/bollywood/news/2026/ent-news-live-avengers-doomsday-hits-theatres-robert-downey-jr-doctor-doom-makes-big-screen-debut-541505.html"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "The linked films and series of Marvel Studios. Its 39th film, Avengers: Doomsday, opened in India and Australia on 17th Dec to poor reviews."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 46,
+     "views": 45360,
+     "confidence": "md",
+     "anchor": "a42"
+    }
+   ]
+  },
+  {
+   "id": "marvel-cinematic-universe-phase-six",
+   "title": "Marvel Cinematic Universe: Phase Six",
+   "canonical": "Marvel_Cinematic_Universe:_Phase_Six",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+   "type": "Film series",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Spillover from the release of Avengers: Doomsday, with readers checking which films come next (inference)",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Spillover from the release of Avengers: Doomsday, with readers checking which films come next (inference)",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Screen Daily",
+     "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
+    },
+    {
+     "title": "ScreenRant",
+     "url": "https://screenrant.com/marvel-upcoming-movies-list-release-dates/"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/avengers-doomsday-global-box-office-100-million/"
+    },
+    {
+     "title": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/entertainment-news/watched-avengers-doomsday-whats-next-marvel-has-6-big-superhero-movies-lined-up-for-2027-2029-nova-avengers-secret-wars-x-men-reboot-ghost-rider-black-panther-3-337437/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "The group of Marvel films and series that ends with Avengers: Secret Wars. Avengers: Doomsday, part of it, opened in more countries on 17th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 45,
+     "views": 45808,
+     "confidence": "md",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "mary-peltola",
    "title": "Mary Peltola",
    "canonical": "Mary_Peltola",
@@ -30731,6 +31487,59 @@
      "views": 61030,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "mohamed-simakan",
+   "title": "Mohamed Simakan",
+   "canonical": "Mohamed_Simakan",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Simakan",
+   "type": "Footballer",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Reports on 17th Dec that Manchester United had made contact over a January transfer",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Reports on 17th Dec that Manchester United had made contact over a January transfer",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender"
+    },
+    {
+     "title": "Football365",
+     "url": "https://www.football365.com/news/man-utd-response-favoured-january-signing-45m-star-reaches-verdict-joining"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund"
+    },
+    {
+     "title": "GOAL",
+     "url": "https://www.goal.com/en/news/talks-behind-closed-doors-and-a-public-denial-what-is-the-truth-about-an-al-nassr-player-s-move-to-manchester-united/blt38bef25e0212d881"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "French centre-back at Al Nassr. Manchester United were reported on 17th Dec to have made contact about signing him in January."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 43,
+     "views": 47305,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -32132,6 +32941,59 @@
    ]
   },
   {
+   "id": "pamela-smart",
+   "title": "Pamela Smart",
+   "canonical": "Pamela_Smart",
+   "url": "https://en.wikipedia.org/wiki/Pamela_Smart",
+   "type": "Prisoner",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "The Netflix documentary about her case, released on 16th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "The Netflix documentary about her case, released on 16th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hollywood Life",
+     "url": "https://hollywoodlife.com/feature/where-is-pamela-smart-now-5590809/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1326651/pamela-smart-now-netflix-documentary-billy-flynn-updates/"
+    },
+    {
+     "title": "New Hampshire Union Leader via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/pamela-smart-latest-conviction-challenge-234600436.html"
+    },
+    {
+     "title": "OK! via AOL",
+     "url": "https://www.aol.com/articles/pamela-smart-still-serving-life-012822000.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Serving life in prison over her husband's murder in New Hampshire in 1990. Netflix released a documentary about her on 16th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 44,
+     "views": 45828,
+     "confidence": "hi",
+     "anchor": "a40"
+    }
+   ]
+  },
+  {
    "id": "panic-carefully",
    "title": "Panic Carefully",
    "canonical": "Panic_Carefully",
@@ -32557,18 +33419,6 @@
    ],
    "sources": [
     {
-     "title": "Parade via Yahoo",
-     "url": "https://www.yahoo.com/news/us/articles/patsy-ramsey-died-cancer-2006-191847597.html"
-    },
-    {
-     "title": "Yahoo Canada",
-     "url": "https://ca.news.yahoo.com/where-john-patsy-burke-ramsey-154413352.html"
-    },
-    {
-     "title": "Fandomwire",
-     "url": "https://fandomwire.com/the-murder-of-jonbenet-ramsey-netflix-number-1-streaming-hit/"
-    },
-    {
      "title": "Hello!",
      "url": "https://www.hellomagazine.com/film/940301/netflix-viewers-binge-watch-crime-drama-the-murder-of-jonbenet-ramsey/"
     },
@@ -32603,6 +33453,18 @@
     {
      "title": "The Tab",
      "url": "https://thetab.com/2026/12/14/inside-the-tragic-life-and-passing-of-jonbenet-ramseys-mum-after-her-daughters-murder"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://tomsguide.com/entertainment/netflix/netflix-top-10-shows-heres-the-3-to-watch-this-week-including-the-no-1-crime-drama-based-on-a-shocking-true-story-december-15-21"
+    },
+    {
+     "title": "Selectra",
+     "url": "https://selectra.co.uk/tv-broadband/news/netflix-uk-top-10-week-pride-and-prejudice-number-one-seven-christmas-films-love-actually-bad-day"
     }
    ],
    "timeline": [
@@ -32625,6 +33487,10 @@
     {
      "date": "2026-12-16",
      "text": "Explainers on the disputed pineapple evidence revisited her account."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "No new development was found as interest from the Netflix drama eased."
     }
    ],
    "charted": [
@@ -32662,6 +33528,13 @@
      "views": 65310,
      "confidence": "md",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 30,
+     "views": 58482,
+     "confidence": "md",
+     "anchor": "a26"
     }
    ]
   },
@@ -34000,8 +34873,8 @@
    "type": "Film",
    "first_charted": "2026-12-01",
    "cause": {
-    "text": "The stored continuing theatrical run and near-record worldwide gross stand; the new 28-day peak on a Saturday has no documented separate trigger",
-    "confidence": "md"
+    "text": "A new rise with its own trigger: the extended cut began streaming as a paid rental on JioHotstar on 17th Dec, on top of the stored theatrical run",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -34015,25 +34888,15 @@
      "text": "The stored continuing theatrical run and near-record worldwide gross stand; the new 28-day peak on a Saturday has no documented separate trigger",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "A new rise with its own trigger: the extended cut began streaming as a paid rental on JioHotstar on 17th Dec, on top of the stored theatrical run",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Movified",
-     "url": "https://movified.co/ramayana-extended-cut-jiohotstar-dec-17/"
-    },
-    {
-     "title": "The Hollywood Reporter India",
-     "url": "https://www.hollywoodreporterindia.com/features/insight/ramayana-extended-cut-of-ranbir-kapoor-and-yashs-epic-sets-december-17-premiere-on-jiohotstar"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/12/ramayana-box-office-collection-day-38-1300-crore.html"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_38"
-    },
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayana-ott-release-date-confirmed-ranbir-kapoor-and-yashs-blockbuster-gets-an-extended-cut-on-jiohotstar-after-six-weeks-in-cinemas"
@@ -34065,6 +34928,22 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/Ramayana_part_1_2026_Box_Office_Collection_Day_41"
+    },
+    {
+     "title": "Siasat Daily",
+     "url": "https://www.siasat.com/ramayana-extended-ott-cut-what-audiences-missed-in-theatres-3603120/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-ott-rental-matches-kgf-2-pricing-will-it-also-turn-subscription-based-after-18-days"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/11/ramayana-part-1-jiohotstar-digital-debut.html"
+    },
+    {
+     "title": "afaqs!",
+     "url": "https://www.afaqs.com/companies/jiohotstar-brings-extended-edition-of-ramayana-to-streaming-12898654"
     }
    ],
    "timeline": [
@@ -34115,6 +34994,10 @@
     {
      "date": "2026-12-16",
      "text": "The film was in its sixth week in cinemas, on the eve of its extended cut's paid streaming debut."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "The extended cut began streaming on JioHotstar as a paid rental."
     }
    ],
    "charted": [
@@ -34201,6 +35084,13 @@
      "views": 76048,
      "confidence": "md",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 16,
+     "views": 99511,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -35314,12 +36204,28 @@
     {
      "title": "Parade",
      "url": "https://parade.com/entertainment/avengers-doomsday-ending-explained-did-doctor-doom-change-reality-is-tony-stark-still-alive"
+    },
+    {
+     "title": "The Ringer",
+     "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans"
+    },
+    {
+     "title": "Screen Daily",
+     "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/entertainment/florence-pugh-makes-dunesday-her-own-with-roles-in-avengers-doomsday-dune-part-three"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-16",
      "text": "American actor, formerly Iron Man and now Marvel's Doctor Doom. Avengers: Doomsday opened abroad on 16th Dec, a day after he got a Walk of Fame star."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "A review weighed his Doctor Doom as the film opened in more countries."
     }
    ],
    "charted": [
@@ -35329,6 +36235,13 @@
      "views": 83047,
      "confidence": "hi",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 26,
+     "views": 68708,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -36621,6 +37534,55 @@
    ]
   },
   {
+   "id": "sara-duterte",
+   "title": "Sara Duterte",
+   "canonical": "Sara_Duterte",
+   "url": "https://en.wikipedia.org/wiki/Sara_Duterte",
+   "type": "Politician",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Her conviction by the Philippine Senate on 17th Dec, which removed her from office",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Her conviction by the Philippine Senate on 17th Dec, which removed her from office",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Inquirer.net",
+     "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+    },
+    {
+     "title": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Philippine vice president until 17th Dec, when the Senate convicted her in her impeachment trial by 15 votes to 4 and barred her from public office."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 20,
+     "views": 86664,
+     "confidence": "hi",
+     "anchor": "a17"
+    }
+   ]
+  },
+  {
    "id": "saturn-devouring-his-son",
    "title": "Saturn Devouring His Son",
    "canonical": "Saturn_Devouring_His_Son",
@@ -37410,6 +38372,59 @@
      "views": 53231,
      "confidence": "hi",
      "anchor": "a37"
+    }
+   ]
+  },
+  {
+   "id": "secret-wars",
+   "title": "Secret Wars",
+   "canonical": "Secret_Wars",
+   "url": "https://en.wikipedia.org/wiki/Secret_Wars",
+   "type": "Comic series",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "The ending of Avengers: Doomsday, which leaves Doom ruling Battleworld and leads into Avengers: Secret Wars (inference)",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "The ending of Avengers: Doomsday, which leaves Doom ruling Battleworld and leads into Avengers: Secret Wars (inference)",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/"
+    },
+    {
+     "title": "Game Rant",
+     "url": "https://gamerant.com/avengers-doomsday-ending-explained-how-it-sets-up-secret-wars/"
+    },
+    {
+     "title": "CULTR",
+     "url": "https://www.cultr.com/news/avengers-doomsday-ending-and-post-credits-scene-explained/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Marvel comics crossover that gives the next Avengers film its name. Articles on 16th and 17th Dec tied the ending of Avengers: Doomsday to it."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 38,
+     "views": 53232,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -39020,6 +40035,51 @@
      "views": 58640,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "survivor-51",
+   "title": "Survivor 51",
+   "canonical": "Survivor_51",
+   "url": "https://en.wikipedia.org/wiki/Survivor_51",
+   "type": "TV season",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "The season finale on the evening of 16th Dec in the US, which was early on 17th Dec UTC",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "The season finale on the evening of 16th Dec in the US, which was early on 17th Dec UTC",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "A Digital Boom",
+     "url": "https://adigitalboom.com/culture/survivor-51-winner/"
+    },
+    {
+     "title": "Hollywood Life",
+     "url": "https://hollywoodlife.com/2026/12/17/survivor-51-winner-finale-recap/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "The 51st season of the US reality competition. Sharonda Cox won it by a 9-0-0 jury vote in the finale, shown on 16th Dec in the US."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 19,
+     "views": 92633,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -41532,6 +42592,55 @@
    ]
   },
   {
+   "id": "tommy-tuberville",
+   "title": "Tommy Tuberville",
+   "canonical": "Tommy_Tuberville",
+   "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville",
+   "type": "Politician",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "His sole Senate vote against overriding President Trump's veto of the Epstein files bill on 17th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "His sole Senate vote against overriding President Trump's veto of the Epstein files bill on 17th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Trussville Tribune",
+     "url": "https://www.trussvilletribune.com/2026/12/17/tommy-tuberville-issues-statement-on-decision-to-vote-no-on-overriding-trumps-veto-of-epstein-bill/"
+    },
+    {
+     "title": "Alabama Reflector",
+     "url": "https://alabamareflector.com/2026/12/17/tommy-tuberville-votes-to-sustain-donald-trumps-veto-of-epstein-files-bill/"
+    },
+    {
+     "title": "Alabama Political Reporter",
+     "url": "https://www.alreporter.com/2026/12/17/tuberville-senate-farewell-speech"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Alabama senator and governor-elect. On 17th Dec he was the only senator to vote against overriding President Trump's veto of an Epstein files bill."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 28,
+     "views": 65371,
+     "confidence": "hi",
+     "anchor": "a24"
+    }
+   ]
+  },
+  {
    "id": "tommy-walsh-builder",
    "title": "Tommy Walsh (builder)",
    "canonical": "Tommy_Walsh_(builder)",
@@ -44034,10 +45143,6 @@
    ],
    "sources": [
     {
-     "title": "ABTdomain statistics",
-     "url": "https://abtdomain.com/tlds-reports/2026-11/statistics-2026-11-16"
-    },
-    {
      "title": "Domain Name Wire",
      "url": "https://domainnamewire.com/2026/07/01/texas-gets-porn-site/"
     },
@@ -44080,6 +45185,10 @@
     {
      "title": "Domain Incite",
      "url": "https://domainincite.com/tag/xxx"
+    },
+    {
+     "title": "DataHub",
+     "url": "https://datahub.io/core/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -44230,6 +45339,10 @@
     {
      "date": "2026-12-16",
      "text": "Views rose to about 1.5 times baseline and no trigger was found."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Views reached 1.7 times baseline and no trigger was found."
     }
    ],
    "charted": [
@@ -44491,6 +45604,13 @@
      "views": 221697,
      "confidence": "lo",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 5,
+     "views": 261224,
+     "confidence": "lo",
+     "anchor": "a2"
     }
    ]
   },
@@ -44680,6 +45800,14 @@
     {
      "title": "Startefacts",
      "url": "https://startefacts.com/news/vin-diesel-guardians-of-the-galaxy-salary-groot"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/vin-diesel-xxx-streaming-paramount-plus-july-2026/"
+    },
+    {
+     "title": "SocialNews.XYZ",
+     "url": "https://www.socialnews.xyz/2026/12/17/vin-diesel-revisits-his-favourite-characters-in-a-nebulous-note/"
     }
    ],
    "timeline": [
@@ -44694,6 +45822,10 @@
     {
      "date": "2026-12-16",
      "text": "No new announcement, release or streaming change was found for the series."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Views rose to a 28-day high with no announcement or release found."
     }
    ],
    "charted": [
@@ -44717,6 +45849,13 @@
      "views": 54577,
      "confidence": "lo",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 18,
+     "views": 92911,
+     "confidence": "lo",
+     "anchor": "a15"
     }
    ]
   },
@@ -44949,6 +46088,14 @@
     {
      "title": "Food & Drink Business",
      "url": "https://www.foodanddrinkbusiness.com.au/news/xxxx-brewery-gets-major-upgrade"
+    },
+    {
+     "title": "PKN Packaging News",
+     "url": "https://www.packagingnews.com.au/beverage/xxxx-cans-mark-lions-three-peat"
+    },
+    {
+     "title": "State Library of Queensland",
+     "url": "https://www.slq.qld.gov.au/blog/beer-queensland-tastes-history-xxxx-and-castlemaine-perkins-brewery"
     }
    ],
    "timeline": [
@@ -44959,6 +46106,10 @@
     {
      "date": "2026-12-16",
      "text": "No new event was found; the latest brand news was a social series launched on 14th Dec."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Views reached a 28-day high with no brand news found for the date."
     }
    ],
    "charted": [
@@ -44975,6 +46126,13 @@
      "views": 49917,
      "confidence": "lo",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 21,
+     "views": 78458,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
@@ -44998,14 +46156,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "ABTDomain",
-     "url": "https://abtdomain.com/newly-registered-domains/2026-11/2026-11-05-all-tlds/"
-    },
-    {
-     "title": "NiceNIC",
-     "url": "https://nicenic.com/news/XYZ-Domain-Report-2026-Is-a-xyz-Domain-the-Right-Choice-for-Your-Startup-Web3-Project-or-Creative-Brand-42060"
-    },
     {
      "title": "Quiver Quantitative",
      "url": "https://www.quiverquant.com/news/BLOCK+%28%24XYZ%29+Releases+Q3+2026+Earnings%2C+Stock+Rises"
@@ -45045,6 +46195,14 @@
     {
      "title": "ABTdomain",
      "url": "https://abtdomain.com/periodic-reports/2026-12/domain-intelligence-weekly-2026-12-08/"
+    },
+    {
+     "title": "XYZ Registry",
+     "url": "https://gen.xyz/blog"
+    },
+    {
+     "title": "CircleID",
+     "url": "https://circleid.com/posts/global-domain-activity-trends-seen-in-q3-2026"
     }
    ],
    "timeline": [
@@ -45087,6 +46245,10 @@
     {
      "date": "2026-12-16",
      "text": "Views reached a 28-day high with no trigger found."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Views fell from the 28-day high with no trigger found."
     }
    ],
    "charted": [
@@ -45159,6 +46321,13 @@
      "views": 89637,
      "confidence": "lo",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-17",
+     "rank": 24,
+     "views": 70721,
+     "confidence": "lo",
+     "anchor": "a21"
     }
    ]
   },
@@ -45766,6 +46935,55 @@
      "views": 48272,
      "confidence": "md",
      "anchor": "a30"
+    }
+   ]
+  },
+  {
+   "id": "z-library",
+   "title": "Z-Library",
+   "canonical": "Z-Library",
+   "url": "https://en.wikipedia.org/wiki/Z-Library",
+   "type": "Website",
+   "first_charted": "2026-12-17",
+   "cause": {
+    "text": "Spillover from the shutdown of Anna's Archive announced on 16th Dec, with readers looking up an alternative library (inference)",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-17",
+     "text": "Spillover from the shutdown of Anna's Archive announced on 16th Dec, with readers looking up an alternative library (inference)",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "MediaNama",
+     "url": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/"
+    },
+    {
+     "title": "CyberInsider",
+     "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
+    },
+    {
+     "title": "TorrentFreak",
+     "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Shadow library of books and papers. Anna's Archive, which also indexed its collection, announced on 16th Dec that it would likely close."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-17",
+     "rank": 35,
+     "views": 56264,
+     "confidence": "md",
+     "anchor": "a31"
     }
    ]
   },
