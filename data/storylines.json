@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -804,6 +804,37 @@
    "members": [
     "sara-duterte",
     "impeachment-trial-of-sara-duterte"
+   ]
+  },
+  {
+   "id": "strictly-2026-final",
+   "title": "Strictly Come Dancing 2026 final",
+   "summary": "Tabby Stoecker and Mark Karmalita won the Strictly Come Dancing 2026 final on 19th Dec; Delta Goodrem and John Nellis (with Katya Jones) were fellow finalists.",
+   "members": [
+    "tabby-stoecker",
+    "mark-karmalita",
+    "delta-goodrem",
+    "katya-jones",
+    "john-nellis"
+   ]
+  },
+  {
+   "id": "mangione-sentencing",
+   "title": "Luigi Mangione sentencing",
+   "summary": "Luigi Mangione's federal sentencing on 18th Dec for the killing of UnitedHealthcare CEO Brian Thompson.",
+   "members": [
+    "luigi-mangione",
+    "killing-of-brian-thompson"
+   ]
+  },
+  {
+   "id": "cfp-first-round-2026",
+   "title": "College Football Playoff first round",
+   "summary": "First-round playoff games on 18th and 19th Dec: BYU beat defending champion Indiana 31-21, and Iowa beat Tennessee 25-24.",
+   "members": [
+    "bear-bachmeier",
+    "kalani-sitake",
+    "kirk-ferentz"
    ]
   }
  ],
@@ -3092,22 +3123,6 @@
    ],
    "sources": [
     {
-     "title": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13624160/world-darts-championship-ryan-searle-beats-tom-sykes-in-first-round-classic-as-justin-hood-vows-to-hit-nine-darter"
-    },
-    {
-     "title": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13623753/world-darts-championship-michael-smith-sets-alexandra-palace-alight-as-rob-cross-ross-smith-also-progress"
-    },
-    {
-     "title": "ESPN",
-     "url": "https://www.espn.co.uk/darts/story/_/id/50789996/world-darts-championship-live-first-round-updates-jonny-clayton"
-    },
-    {
-     "title": "ESPN",
-     "url": "https://www.espn.com/darts/story/_/id/50802956/world-darts-championship-luke-humphries-first-round-ally-pally"
-    },
-    {
      "title": "Flashscore",
      "url": "https://www.flashscore.com/news/humphries-humbles-bates-as-barney-gets-past-hayter-at-alexandra-palace/xzDKwjee/"
     },
@@ -3138,6 +3153,22 @@
     {
      "title": "Dave",
      "url": "https://dave.sport/news/darts-news-today-18-december-2026/"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry"
+    },
+    {
+     "title": "The Irish Times",
+     "url": "https://www.irishtimes.com/sport/2026/12/18/world-darts-championship-brendan-dolan-loses-sudden-death-thriller-to-ryuta-arihara/"
+    },
+    {
+     "title": "SportBible",
+     "url": "https://www.sportbible.com/darts/keane-barry-apology-fallon-sherrock-controversial-celebration-worlds-802685-20261219"
     }
    ],
    "timeline": [
@@ -3164,6 +3195,10 @@
     {
      "date": "2026-12-18",
      "text": "another day of upsets and big-name matches at Alexandra Palace; a new high"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Round one finished: Chisnall, Ratajski, Noppert (3-2 over Hall), Pietreczko and Aspinall won and Nitin Kumar beat Mike De Decker 3-2."
     }
    ],
    "charted": [
@@ -3208,6 +3243,13 @@
      "views": 82442,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 27,
+     "views": 75472,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -4030,6 +4072,10 @@
     {
      "title": "Trendoday",
      "url": "https://trendoday.com/wikipedia/article/ah-meng"
+    },
+    {
+     "title": "The Edge Malaysia",
+     "url": "https://theedgemalaysia.com/article/memory-ah-meng"
     }
    ],
    "timeline": [
@@ -4044,6 +4090,10 @@
     {
      "date": "2026-12-18",
      "text": "views fell again to 97,362, still far above the baseline"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views eased to 66,106, the fourth day of decline from the 16th Dec peak, with no news, edit or Talk page trigger found."
     }
    ],
    "charted": [
@@ -4067,6 +4117,13 @@
      "views": 97362,
      "confidence": "lo",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 37,
+     "views": 66106,
+     "confidence": "lo",
+     "anchor": "a34"
     }
    ]
   },
@@ -5303,10 +5360,6 @@
    ],
    "sources": [
     {
-     "title": "TorrentFreak (mirror copy)",
-     "url": "https://chat.macaw.me/community/news.movim.eu/TorrentFreak/https---torrentfreak.com-%3Fp%3D280215"
-    },
-    {
      "title": "Gigazine",
      "url": "https://gigazine.net/gsc_news/en/20261210-anthropic-ceo-torrent"
     },
@@ -5349,6 +5402,10 @@
     {
      "title": "BetaNews",
      "url": "https://betanews.com/article/annas-archive-shuts-down-server-lockout/"
+    },
+    {
+     "title": "Music Business Worldwide",
+     "url": "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/"
     }
    ],
    "timeline": [
@@ -5383,6 +5440,10 @@
     {
      "date": "2026-12-18",
      "text": "views fell to 106,505, the tail of the surge"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views fell to 72,987, the tail of the shutdown surge, with no new development found after 17th Dec."
     }
    ],
    "charted": [
@@ -5441,6 +5502,13 @@
      "views": 106505,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 31,
+     "views": 72987,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -5616,14 +5684,6 @@
    ],
    "sources": [
     {
-     "title": "AI-AP",
-     "url": "https://www.ai-ap.com/publications/article/36776/art-news-ansel-adams-trust-condemns-ai-colorized.html"
-    },
-    {
-     "title": "Visit Pittsburgh",
-     "url": "https://www.visitpittsburgh.com/events/ansel-adams-majestic-lands/"
-    },
-    {
      "title": "(Roughly) Daily",
      "url": "https://roughlydaily.com/tag/ansel-adams/"
     },
@@ -5662,6 +5722,14 @@
     {
      "title": "StupidDOPE",
      "url": "https://stupiddope.com/2026/12/sothebys-ansel-adams-at-125-february-2027/"
+    },
+    {
+     "title": "Capture magazine",
+     "url": "https://www.capturemag.com.au/news/ansel-adams-trust-condemns-unauthorised-ai-colourised-work"
+    },
+    {
+     "title": "Rago Arts (snippet only)",
+     "url": "https://www.ragoarts.com/auctions/2026/12/photographs-unlimited"
     }
    ],
    "timeline": [
@@ -5804,6 +5872,10 @@
     {
      "date": "2026-12-18",
      "text": "views at baseline with no event"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views rose to 106,699 (1.5x baseline) with no explaining event; a small Rago auction with Adams prints took place on 18th Dec."
     }
    ],
    "charted": [
@@ -6051,6 +6123,13 @@
      "views": 79359,
      "confidence": "lo",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 15,
+     "views": 106699,
+     "confidence": "lo",
+     "anchor": "a12"
     }
    ]
   },
@@ -6332,18 +6411,6 @@
    ],
    "sources": [
     {
-     "title": "NewsBreak (Reality Tea)",
-     "url": "https://www.newsbreak.com/reality-tea-1552139/5073158737637-anya-taylor-joy-s-mugler-bodysuit-is-covered-in-scales-at-fit-talk"
-    },
-    {
-     "title": "Business Today Malaysia",
-     "url": "https://www.businesstoday.com.my/2026/12/14/the-big-screen-battle-avengers-doomsday-and-dune-3-set-sights-on-us1-billion/"
-    },
-    {
-     "title": "LastNightOn",
-     "url": "https://lastnighton.com/dunesday-takes-over-late-night-tv-this-week-where-to-see-the-biggest-stars"
-    },
-    {
      "title": "Screen Daily",
      "url": "https://www.screendaily.com/reviews/dune-part-three-review-final-instalment-of-denis-villeneuve-trilogy-is-rousing-occasionally-lumbering-visual-spectacle/5222978.article"
     },
@@ -6378,6 +6445,18 @@
     {
      "title": "CinemaBlend",
      "url": "https://www.cinemablend.com/movies/anya-taylor-joy-rainbow-dress-giving-super-mario-than-dune"
+    },
+    {
+     "title": "Motion Pictures (reactions)",
+     "url": "https://www.motionpictures.org/2026/12/dune-part-three-reactions-a-ripping-rueful-sci-fi-epic-enlivened-by-peak-performances/"
+    },
+    {
+     "title": "Jamaica Gleaner (AP)",
+     "url": "https://jamaica-gleaner.com/index%2ephp/article/entertainment/20261216/movie-review-sci-fi-spectacle-dune-part-three-reaches-spicy"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
     }
    ],
    "timeline": [
@@ -6396,6 +6475,10 @@
     {
      "date": "2026-12-18",
      "text": "US release of Dune: Part Three, in which she plays Alia"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views eased from the 18th Dec peak on the first full day of Dune: Part Three in US cinemas."
     }
    ],
    "charted": [
@@ -6426,6 +6509,13 @@
      "views": 78060,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 34,
+     "views": 66755,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -6825,26 +6915,6 @@
    ],
    "sources": [
     {
-     "title": "Little Schmidt Productions",
-     "url": "https://littleschmidtproductions.com/avengers-doomsday-reviews/"
-    },
-    {
-     "title": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/film/avengers-doomsday-cameos-deaths-full-list-803780-20261216"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/16/will-avengers-doomsday-reviews-delay-avengers-secret-wars/"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-set-for-875-million-global-debut-with-dune-part-three-a-very-distant-second-a231497"
-    },
-    {
-     "title": "Screen Daily",
-     "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
-    },
-    {
      "title": "IBTimes UK",
      "url": "https://www.ibtimes.co.uk/avengers-doomsday-rotten-tomatoes-lowest-rated-avengers-film-1839028"
     },
@@ -6871,6 +6941,26 @@
     {
      "title": "ScreenCrush",
      "url": "https://screencrush.com/avengers-doomsday-lowest-rotten-tomatoes-score/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-passes-300m-after-record-breaking-thursday-as-fans-shrug-off-rotten-tomatoes-score-a231581"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/avengers-doomsday-critics-audience-refund-searches-1839552"
+    },
+    {
+     "title": "Fiction Horizon",
+     "url": "https://fictionhorizon.com/fans-are-overruling-the-critics-on-avengers-doomsday-and-the-rotten-tomatoes-gap-is-huge/"
+    },
+    {
+     "title": "BlogMickey",
+     "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
     }
    ],
    "timeline": [
@@ -6933,6 +7023,10 @@
     {
      "date": "2026-12-18",
      "text": "US release day with record previews and a 39% critics score; views level with 17th Dec, just below the 16th Dec peak"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Reports on 19th Dec confirmed a record $180m US opening day and about $533m worldwide, with a $380m+ opening weekend forecast."
     }
    ],
    "charted": [
@@ -7040,6 +7134,13 @@
      "views": 1372452,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 2,
+     "views": 1142950,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -7051,8 +7152,8 @@
    "type": "Film",
    "first_charted": "2026-12-15",
    "cause": {
-    "text": "Spillover from the premiere, reactions and reviews of Avengers: Doomsday, several of which discussed the lead-in to Secret Wars (inference).",
-    "confidence": "md"
+    "text": "Continuing: spillover from Avengers: Doomsday. After its 18th Dec US release, outlets on 18th Dec explained how the ending (Doom's Battleworld, Steve Rogers as gladiator Nomad, a Tony Stark variant in a Stark Solutions pod, a post-credits Red Hulk scene) sets up this film.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -7060,29 +7161,15 @@
      "text": "Spillover from the premiere, reactions and reviews of Avengers: Doomsday, several of which discussed the lead-in to Secret Wars (inference).",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Continuing: spillover from Avengers: Doomsday. After its 18th Dec US release, outlets on 18th Dec explained how the ending (Doom's Battleworld, Steve Rogers as gladiator Nomad, a Tony Stark variant in a Stark Solutions pod, a post-credits Red Hulk scene) sets up this film.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "GamesRadar+",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/16/will-avengers-doomsday-reviews-delay-avengers-secret-wars/"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/hannahabraham/2026/12/17/when-will-avengers-secret-wars-come-out-everything-to-know-about-doomsday-sequel/"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/kevin-feige-talks-avengers-secret-wars-release-date-some-new-some-different-mcu-reboot-and-kangs-future-a231517"
-    },
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/does-avengers-doomsday-end-on-a-cliffhanger-russo-brothers-secret-wars"
-    },
     {
      "title": "ComicBook.com",
      "url": "https://comicbook.com/movies/feature/whats-avengers-doomsdays-post-credits-scene-this-marvel-moment-teases-whats-next/"
@@ -7110,6 +7197,26 @@
     {
      "title": "India TV",
      "url": "https://www.indiatvnews.com/entertainment/news/avengers-secret-wars-cast-confirmed-stars-possible-returns-after-doomsday-and-what-we-know-so-far-2026-12-17-1062169"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-sets-up-secret-wars-with-a-huge-mcu-return-and-a-new-rumor-reveals-whats-next-a231575"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://www.slashfilm.com/2347883/avengers-doomsday-secret-wars-setup-explained/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/avengers-doomsday-reveals-iron-mans-shock-return-setting-possible-showdown-doctor-doom-1839537"
+    },
+    {
+     "title": "netzwelt",
+     "url": "https://www.netzwelt.de/news/262209-avengers-so-geht-secret-wars-schockierenden-doomsday-ende.html"
     }
    ],
    "timeline": [
@@ -7128,6 +7235,10 @@
     {
      "date": "2026-12-18",
      "text": "the ending and post-credits text reached US audiences; views reached a 28-day high"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Explainers and rumours on 19th Dec kept tying the Doomsday ending, a Tony Stark variant and Doom's Battleworld to this film, the day after the US release."
     }
    ],
    "charted": [
@@ -7157,6 +7268,13 @@
      "rank": 7,
      "views": 262411,
      "confidence": "md",
+     "anchor": "a4"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 7,
+     "views": 215420,
+     "confidence": "hi",
      "anchor": "a4"
     }
    ]
@@ -7416,6 +7534,55 @@
      "views": 63049,
      "confidence": "hi",
      "anchor": "a35"
+    }
+   ]
+  },
+  {
+   "id": "bear-bachmeier",
+   "title": "Bear Bachmeier",
+   "canonical": "Bear_Bachmeier",
+   "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
+   "type": "Quarterback",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "BYU beat defending champion Indiana 31-21 in the first round of the College Football Playoff on the evening of 18th Dec in Provo (kickoff 8pm ET, 01:00 UTC on 19th Dec), with Bachmeier accounting for three touchdowns.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "BYU beat defending champion Indiana 31-21 in the first round of the College Football Playoff on the evening of 18th Dec in Provo (kickoff 8pm ET, 01:00 UTC on 19th Dec), with Bachmeier accounting for three touchdowns.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RotoWire",
+     "url": "https://www.rotowire.com/cfootball/headlines/bear-bachmeier-news-excellent-against-defending-champions-243186"
+    },
+    {
+     "title": "USA Today Sports via Yahoo",
+     "url": "https://uk.sports.yahoo.com/news/peach-bowl-matchup-does-bear-100741807.html"
+    },
+    {
+     "title": "ClutchPoints",
+     "url": "https://clutchpoints.com/ncaa-football/byu-football-news-bear-bachmeier-secret-cougars-win-indiana"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Article on BYU's sophomore quarterback, a Stanford transfer. He threw three touchdowns in BYU's 31-21 College Football Playoff win over Indiana on 18th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 17,
+     "views": 96619,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -7864,14 +8031,6 @@
    ],
    "sources": [
     {
-     "title": "Outlook India",
-     "url": "https://www.outlookindia.com/art-entertainment/bigg-boss-20-weekend-ka-vaar-mahhi-vij-evicted-against-odds-qazi-touqeer-slams-uditi-singhs-false-allegations"
-    },
-    {
-     "title": "India.com",
-     "url": "https://www.india.com/entertainment/tv/bigg-boss-20-mahhi-vij-evicted-days-before-finale-week-after-emotional-reunion-with-children-and-jay-bhanushali-8550833/"
-    },
-    {
      "title": "Deccan Chronicle",
      "url": "https://www.deccanchronicle.com/amp/entertainment/television/bigg-boss-20-week-13-voting-trends-amrapali-dubey-and-mahhi-vij-in-danger-zone-2009978"
     },
@@ -7906,6 +8065,18 @@
     {
      "title": "Deccan Chronicle",
      "url": "https://www.deccanchronicle.com/entertainment/television/bigg-boss-20-aamrapali-dubey-evicted-in-mid-week-elimination-ahead-of-finale-2014032"
+    },
+    {
+     "title": "FilmiBeat",
+     "url": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-episode-105-dailymotion-yung-dsa-arishfa-khan-get-emotional-journey-video-gullu-541777.html"
+    },
+    {
+     "title": "FilmiBeat",
+     "url": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finalists-winner-case-each-contestant-541673.html"
+    },
+    {
+     "title": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/amp/entertainment/television/bigg-boss-20-grand-finale-date-time-where-to-watch-2014734"
     }
    ],
    "timeline": [
@@ -7924,6 +8095,10 @@
     {
      "date": "2026-12-15",
      "text": "Outlets reported that Aamrapali Dubey was evicted mid-week, leaving five finalists; the makers had not confirmed it."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Final pre-finale episode aired with journey videos for the five finalists; voting stayed open until 10 am IST on 20th Dec ahead of the grand finale."
     }
    ],
    "charted": [
@@ -7952,6 +8127,13 @@
      "date": "2026-12-15",
      "rank": 37,
      "views": 46386,
+     "confidence": "md",
+     "anchor": "a33"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 36,
+     "views": 66249,
      "confidence": "md",
      "anchor": "a33"
     }
@@ -7984,12 +8166,28 @@
     {
      "title": "FilmiBeat",
      "url": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-voting-trends-week-13-jason-lakshmipriya-or-ttf-vasan-who-gets-with-max-votes-540035.html"
+    },
+    {
+     "title": "FilmiBeat",
+     "url": "https://filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-grand-finale-timings-ott-platform-1st-finalist-all-about-vijay-sethupathi-show-540507.html"
+    },
+    {
+     "title": "FilmiBeat",
+     "url": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-elimination-week-14-muniyammal-to-be-evicted-tonight-here-s-how-many-votes-she-541111.html"
+    },
+    {
+     "title": "GoodReturns",
+     "url": "https://www.goodreturns.in/news/bigg-boss-tamil-10-finale-date-and-time-where-to-watch-vijay-sethupathis-show-online-finalists-1554707.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-05",
      "text": "Tamil reality show season hosted by Vijay Sethupathi. No news, edit or Talk page trigger was found for 5th Dec."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Final day before the 20th Dec grand finale (6 PM IST) with five finalists left: TTF Vasan, Dhanya, Jason, Lakshmi Priya and Vinoth Babu."
     }
    ],
    "charted": [
@@ -7999,6 +8197,13 @@
      "views": 59814,
      "confidence": "lo",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 20,
+     "views": 91555,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -12565,10 +12770,6 @@
    ],
    "sources": [
     {
-     "title": "USA TODAY via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/al-leong-die-hard-star-213356778.html"
-    },
-    {
      "title": "Roya News",
      "url": "https://en.royanews.tv/news/77112"
     },
@@ -12611,6 +12812,10 @@
     {
      "title": "Mcgoo Magazine",
      "url": "https://www.mcgoo.com.au/celebrity-deaths-today-december-17-2026/"
+    },
+    {
+     "title": "Music Times",
+     "url": "https://www.musictimes.com/articles/113587/20261217/harvey-goldsmith-promoter-who-helped-put-live-aid-stage-dies-80.htm"
     }
    ],
    "timeline": [
@@ -12777,6 +12982,10 @@
     {
      "date": "2026-12-18",
      "text": "views at the usual level with no single death explaining the day"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views stayed at the usual level (131,531); Genevieve Bujold, who died on 18th Dec, was added to the list."
     }
    ],
    "charted": [
@@ -13080,6 +13289,13 @@
      "views": 137205,
      "confidence": "md",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 11,
+     "views": 131531,
+     "confidence": "md",
+     "anchor": "a8"
     }
    ]
   },
@@ -13160,6 +13376,63 @@
      "views": 49198,
      "confidence": "hi",
      "anchor": "a31"
+    }
+   ]
+  },
+  {
+   "id": "delta-goodrem",
+   "title": "Delta Goodrem",
+   "canonical": "Delta_Goodrem",
+   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem",
+   "type": "Singer and actress",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Strictly Come Dancing 2026 final on 19th Dec: she was one of three finalists and reportedly finished second behind Tabby Stoecker and Mark Karmalita.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Strictly Come Dancing 2026 final on 19th Dec: she was one of three finalists and reportedly finished second behind Tabby Stoecker and Mark Karmalita.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/18/delta-goodrem-strictly-final-2026/"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/strictly-come-dancing-2026-winners-crowned-in-live-final.html"
+    },
+    {
+     "title": "MEMORABLE TV",
+     "url": "https://www.memorabletv.com/news/tabby-stoecker-wins-strictly-come-dancing-2026-after-three-way/"
+    },
+    {
+     "title": "Now To Love",
+     "url": "https://www.nowtolove.com.au/entertainment/delta-goodrem-strictly-come-dancing-final/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Australian singer and TV judge. She was one of three Strictly Come Dancing 2026 finalists and placed second on 19th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 14,
+     "views": 108393,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -14300,6 +14573,10 @@
     {
      "title": "JustWatch",
      "url": "https://guides.justwatch.com/uk/dune-2-recap"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/dune-prophecy-hbo-max-streaming-hit/"
     }
    ],
    "timeline": [
@@ -14318,6 +14595,10 @@
     {
      "date": "2026-12-18",
      "text": "a new high on the day Dune: Part Three opened in the US"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Interest peaked on the first full day of Dune: Part Three in US cinemas, with the 2021 film still high on streaming charts."
     }
    ],
    "charted": [
@@ -14348,6 +14629,13 @@
      "views": 76574,
      "confidence": "md",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 22,
+     "views": 87598,
+     "confidence": "md",
+     "anchor": "a19"
     }
    ]
   },
@@ -14390,18 +14678,6 @@
    ],
    "sources": [
     {
-     "title": "The AU Review",
-     "url": "https://www.theaureview.com/watch/interview-cast-dune-three/"
-    },
-    {
-     "title": "AJU Press",
-     "url": "https://www.ajupress.com/view/20261217084859019"
-    },
-    {
-     "title": "Star News Korea",
-     "url": "https://www.starnewskorea.com/en/movie/2026/12/17/2026121710002422241"
-    },
-    {
      "title": "World Today News",
      "url": "https://www.world-today-news.com/dune-part-three-opens-to-split-reviews-trails-avengers-in-pre-sales/"
     },
@@ -14436,6 +14712,18 @@
     {
      "title": "SlashFilm",
      "url": "https://slashfilm.com/2342286/dune-part-three-rotten-tomatoes-score-lowest-series/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+    },
+    {
+     "title": "Netflix Junkie",
+     "url": "https://www.netflixjunkie.com/hollywood-news-dune-part-three-tops-out-at-ninety-percent-with-audiences-on-rotten-tomatoes/"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/sci_fi/dune/dune-part-threes-audience-score-revealed-as-shock-ban-in-china-looms-for-the-threequel-a231582"
     }
    ],
    "timeline": [
@@ -14478,6 +14766,10 @@
     {
      "date": "2026-12-18",
      "text": "US opening, about $40m with previews and an $85m weekend estimate"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Saturday of the opening weekend: early estimates put the US debut near $80-85m behind Avengers: Doomsday, with an A- CinemaScore and news that China had cancelled weekend previews."
     }
    ],
    "charted": [
@@ -14550,6 +14842,13 @@
      "views": 294002,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 5,
+     "views": 329988,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -14628,6 +14927,10 @@
     {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/dune-part-three-the-complete-story-so-far-from-paul-atreides-to-chani-1.500779683"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/dune-prophecy-hbo-max-streaming-hit/"
     }
    ],
    "timeline": [
@@ -14642,6 +14945,10 @@
     {
      "date": "2026-12-18",
      "text": "a new high on the US opening day of Part Three"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views reached a new high on the first full day of the Dune: Part Three opening weekend."
     }
    ],
    "charted": [
@@ -14665,6 +14972,13 @@
      "views": 62783,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 30,
+     "views": 73452,
+     "confidence": "md",
+     "anchor": "a27"
     }
    ]
   },
@@ -16544,6 +16858,22 @@
     {
      "title": "Netflix Junkie",
      "url": "https://www.netflixjunkie.com/hollywood-news-early-avengers-doomsday-reactions-single-out-florence-pughs-yelena-belova-as-a-standout/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/florence-pugh-yelena-belova-fan-reactions-avengers-doomsday/"
+    },
+    {
+     "title": "Reality Tea",
+     "url": "https://www.realitytea.com/2026/12/14/florence-pugh-dune-3-avengers-doomsday-box-office-battle/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+    },
+    {
+     "title": "Dark Horizons",
+     "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
     }
    ],
    "timeline": [
@@ -16558,6 +16888,10 @@
     {
      "date": "2026-12-18",
      "text": "both of her films opened in the US"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Opening weekend of both her films: Avengers: Doomsday set an opening-day record and Dune: Part Three took about $40m on 18th Dec."
     }
    ],
    "charted": [
@@ -16581,6 +16915,13 @@
      "views": 59887,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 38,
+     "views": 63804,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -17069,6 +17410,59 @@
    ]
   },
   {
+   "id": "genevi-ve-bujold",
+   "title": "Geneviève Bujold",
+   "canonical": "Geneviève_Bujold",
+   "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold",
+   "type": "Deceased actress",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Her death on 18th Dec 2026, announced by her family and reported by AP, Variety and others; views doubled on 19th Dec as obituaries and tributes continued.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Her death on 18th Dec 2026, announced by her family and reported by AP, Variety and others; views doubled on 19th Dec as obituaries and tributes continued.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/genevieve-bujold-dead/"
+    },
+    {
+     "title": "AP via La Nacion",
+     "url": "https://www.lanacion.com.ar/usa/genevieve-bujold-oscar-nominated-star-of-anne-of-the-thousand-days-dies-at-84-nid18122026/"
+    },
+    {
+     "title": "JoBlo",
+     "url": "https://www.joblo.com/genevieve-bujold-passed-away/"
+    },
+    {
+     "title": "Noovo / La Presse Canadienne",
+     "url": "https://www.noovo.info/nouvelles/art-et-culture/article/lactrice-quebecoise-genevieve-bujold-est-decedee/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Canadian actress, Oscar-nominated for Anne of the Thousand Days and star of Coma and Dead Ringers. She died in Los Angeles on 18th Dec aged 84, her family announced."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 19,
+     "views": 92395,
+     "confidence": "hi",
+     "anchor": "a16"
+    }
+   ]
+  },
+  {
    "id": "george-michael",
    "title": "George Michael",
    "canonical": "George_Michael",
@@ -17552,6 +17946,59 @@
      "views": 48342,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "going-postal",
+   "title": "Going postal",
+   "canonical": "Going_postal",
+   "url": "https://en.wikipedia.org/wiki/Going_postal",
+   "type": "Slang term",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Unknown. No confirmed cause. The likeliest news peg is the viral video of a USPS clerk in Hialeah, Florida (posted 15th-16th Dec, USPS apology 17th Dec), but its coverage never used the phrase and its scale does not match a 580x rise. A bot or link-driven spike cannot be ruled out.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Unknown. No confirmed cause. The likeliest news peg is the viral video of a USPS clerk in Hialeah, Florida (posted 15th-16th Dec, USPS apology 17th Dec), but its coverage never used the phrase and its scale does not match a 580x rise. A bot or link-driven spike cannot be ruled out.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Nerd Stash",
+     "url": "https://thenerdstash.com/florida-postal-worker-screams-at-customer-over-package-gets-pulled-from-duty-do-we-know-what-triggered-her/"
+    },
+    {
+     "title": "Moonbattery",
+     "url": "https://moonbattery.com/going-postal/"
+    },
+    {
+     "title": "CubaHeadlines",
+     "url": "https://www.cubaheadlines.com/articles/348452"
+    },
+    {
+     "title": "Postal Times",
+     "url": "https://postaltimes.com/mail-thefts-robberies-fraud-and-other-postal-crimes-12-18-26/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Slang for violent workplace rage, tied to US postal shootings. A viral video of a Hialeah clerk berating a customer drew a USPS apology on 17th Dec; no firm link found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 6,
+     "views": 249437,
+     "confidence": "lo",
+     "anchor": "a3"
     }
    ]
   },
@@ -24537,8 +24984,8 @@
    "type": "Social media personality",
    "first_charted": "2026-12-12",
    "cause": {
-    "text": "His dances in the Strictly Come Dancing semi-final on 12th Dec",
-    "confidence": "md"
+    "text": "Stored cause (Strictly semi-final dances on 12th Dec) is supported and extended: he reached the Strictly Come Dancing final on 19th Dec, where Tabby Stoecker won and he was a beaten finalist (revised: peak is the final, not the semi-final).",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -24546,6 +24993,12 @@
      "text": "His dances in the Strictly Come Dancing semi-final on 12th Dec",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Stored cause (Strictly semi-final dances on 12th Dec) is supported and extended: he reached the Strictly Come Dancing final on 19th Dec, where Tabby Stoecker won and he was a beaten finalist (revised: peak is the final, not the semi-final).",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -24564,12 +25017,36 @@
     {
      "title": "Hidden Remote",
      "url": "https://hiddenremote.com/john-nellis-strictly-wife-job-dances-everything-know"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    },
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.co.uk/articles/strictly-come-dancing-2026-winner-final-results-tabby-stoecker-mark-karmalita/"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/tabby-stoecker-wins-strictly-come-210310963.html"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/strictly-come-dancing-2026-winners-crowned-in-live-final.html"
+    },
+    {
+     "title": "IBTimes Singapore",
+     "url": "https://www.ibtimes.sg/who-john-nellis-meet-katya-jones-strictly-partner-after-her-heartbreak-over-lewis-cope-94883"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-12",
      "text": "Northern Irish football content creator. He danced in the Strictly Come Dancing semi-final on 12th Dec."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Finished in the Strictly Come Dancing final with Katya Jones on 19th Dec; Tabby Stoecker and Mark Karmalita won the public vote."
     }
    ],
    "charted": [
@@ -24579,6 +25056,13 @@
      "views": 85612,
      "confidence": "md",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 32,
+     "views": 70543,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -25537,18 +26021,6 @@
    ],
    "sources": [
     {
-     "title": "Hola!",
-     "url": "https://www.hola.com/us/celebrities/20261211940453/justin-timberlake-britney-spears-janet-jackson-documentary-revelations/"
-    },
-    {
-     "title": "CinemaBlend",
-     "url": "https://www.cinemablend.com/streaming-news/britney-spears-responded-after-justin-timberlake-asked-about-her-book-claims-doc-timberlake"
-    },
-    {
-     "title": "Reality Tea",
-     "url": "https://www.realitytea.com/2026/12/15/justin-timberlake-britney-spears-abortion-mutual-decision-claims/"
-    },
-    {
      "title": "Yahoo (SmartLess recap)",
      "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-admits-lost-mind-133020227.html"
     },
@@ -25583,6 +26055,18 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/tv/article/the-final-2-episodes-of-timberlake-are-dropping-soon--and-critics-say-theyre-revelatory-165633698.html"
+    },
+    {
+     "title": "The FADER",
+     "url": "https://www.thefader.com/2026/12/18/justin-timberlake-says-he-was-sexually-abused-at-church-daycare"
+    },
+    {
+     "title": "Good Morning America",
+     "url": "https://goodmorningamerica.com/culture/story/justin-timberlake-opens-1st-time-abuse-experienced-child-139034195"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/music/a/alex-ocho/britney-spears-justin-timberlake-documentary-reaction"
     }
    ],
    "timeline": [
@@ -25597,6 +26081,10 @@
     {
      "date": "2026-12-18",
      "text": "episode 3 was released; the stored note that the series came out on 11th Dec was incomplete"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views stayed near the 18th Dec peak (55,917) as coverage of docuseries episode 3 continued; the finale is scheduled for 23rd Dec."
     }
    ],
    "charted": [
@@ -25620,6 +26108,13 @@
      "views": 58963,
      "confidence": "hi",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 45,
+     "views": 55917,
+     "confidence": "hi",
+     "anchor": "a42"
     }
    ]
   },
@@ -25673,6 +26168,59 @@
      "views": 59876,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "kalani-sitake",
+   "title": "Kalani Sitake",
+   "canonical": "Kalani_Sitake",
+   "url": "https://en.wikipedia.org/wiki/Kalani_Sitake",
+   "type": "College football coach",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "BYU (No. 8 seed) beat No. 9 Indiana 31-21 at LaVell Edwards Stadium; kickoff was 6 p.m. MST on 18th Dec, which is 01:00 UTC on 19th Dec, so the game and the coverage of it fall on 19th Dec UTC. BYU next plays Georgia in the Peach Bowl on 1st Jan.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "BYU (No. 8 seed) beat No. 9 Indiana 31-21 at LaVell Edwards Stadium; kickoff was 6 p.m. MST on 18th Dec, which is 01:00 UTC on 19th Dec, so the game and the coverage of it fall on 19th Dec UTC. BYU next plays Georgia in the Peach Bowl on 1st Jan.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/byu-hc-kalani-sitake-ready-074639426.html"
+    },
+    {
+     "title": "ClutchPoints",
+     "url": "https://clutchpoints.com/ncaa-football/byu-football-news-kalani-sitake-special-moment-curt-cignetti-cfp-win"
+    },
+    {
+     "title": "Yahoo Sports (UGA Wire)",
+     "url": "https://sports.yahoo.com/college-football/articles/byus-kalani-sitake-names-best-180110921.html"
+    },
+    {
+     "title": "Deseret News",
+     "url": "https://deseret.com/sports/2026/12/17/byu-indiana-college-football-playoff-matchup-how-to-watch"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "BYU head coach since 2016. BYU upset defending champion Indiana 31-21 in its first playoff game, kicked off at 01:00 UTC on 19th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 28,
+     "views": 74860,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -25885,6 +26433,63 @@
      "views": 62508,
      "confidence": "hi",
      "anchor": "a36"
+    }
+   ]
+  },
+  {
+   "id": "katya-jones",
+   "title": "Katya Jones",
+   "canonical": "Katya_Jones",
+   "url": "https://en.wikipedia.org/wiki/Katya_Jones",
+   "type": "Dancer",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Strictly Come Dancing 2026 final on 19th Dec: her partner John Nellis was a finalist, and Tabby Stoecker and Mark Karmalita won the public vote.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Strictly Come Dancing 2026 final on 19th Dec: her partner John Nellis was a finalist, and Tabby Stoecker and Mark Karmalita won the public vote.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/tabby-stoecker-wins-strictly-come-210310963.html"
+    },
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.co.uk/articles/strictly-come-dancing-2026-winner-final-results-tabby-stoecker-mark-karmalita/"
+    },
+    {
+     "title": "IBTimes Singapore",
+     "url": "https://www.ibtimes.sg/who-john-nellis-meet-katya-jones-strictly-partner-after-her-heartbreak-over-lewis-cope-94883"
+    },
+    {
+     "title": "Donaheys",
+     "url": "https://www.donaheys.co.uk/?p=16327"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Russian-born professional dancer on Strictly Come Dancing and its 2017 champion with Joe McFadden. She and John Nellis reached the 2026 final on 19th Dec but did not win."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 43,
+     "views": 57117,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -26419,15 +27024,68 @@
    ]
   },
   {
+   "id": "killing-of-brian-thompson",
+   "title": "Killing of Brian Thompson",
+   "canonical": "Killing_of_Brian_Thompson",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson",
+   "type": "Murder case",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Mangione's federal sentencing on 18th Dec 2026 (425 months), with victim impact statements from Thompson's widow Paulette and family, and the judge calling the killing an assassination; coverage continued on 19th Dec.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Mangione's federal sentencing on 18th Dec 2026 (425 months), with victim impact statements from Thompson's widow Paulette and family, and the judge calling the killing an assassination; coverage continued on 19th Dec.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/brian-thompsons-family-friends-describe-overwhelming-grief-sentencing/story?id=139040770"
+    },
+    {
+     "title": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/mangione-sentencing-united-healthcare-ceo-widow-family-shattered-killing/"
+    },
+    {
+     "title": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Article on the 4th Dec 2024 shooting of UnitedHealthcare chief executive Brian Thompson outside a Manhattan hotel. His killer, Luigi Mangione, was sentenced on 18th Dec to 425 months in prison."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 40,
+     "views": 61868,
+     "confidence": "md",
+     "anchor": "a37"
+    }
+   ]
+  },
+  {
    "id": "killing-of-jacky-jie-cai-liang",
    "title": "Killing of Jacky Jie Cai Liang",
    "canonical": "Killing_of_Jacky_Jie_Cai_Liang",
    "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-   "type": "Homicide case",
+   "type": "Murder case",
    "first_charted": "2026-12-09",
    "cause": {
-    "text": "Heavy continuing coverage of the 25th Nov subway beating and Liang's death on 4th Dec, the murder charges of 7th Dec, political reaction and the mayor's 9th Dec meeting",
-    "confidence": "hi"
+    "text": "Nationwide attention to the subway beating death of Chinese immigrant chef Jacky Liang: murder charges against two teens, rallies on 12th Dec, a release ruling for the 15-year-old on 17th Dec and a large funeral on 18th Dec.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -26435,21 +27093,15 @@
      "text": "Heavy continuing coverage of the 25th Nov subway beating and Liang's death on 4th Dec, the murder charges of 7th Dec, political reaction and the mayor's 9th Dec meeting",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Nationwide attention to the subway beating death of Chinese immigrant chef Jacky Liang: murder charges against two teens, rallies on 12th Dec, a release ruling for the 15-year-old on 17th Dec and a large funeral on 18th Dec.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "American Wire News",
-     "url": "https://americanwirenews.com/new-subway-footage-sheds-light-on-what-happened-to-jacky-liang-before-his-fatal-beating/"
-    },
-    {
-     "title": "The Daily Wire (opinion)",
-     "url": "https://www.dailywire.com/news/new-surveillance-video-shows-harassment-leading-up-to-jacky-liangs-murder"
-    },
-    {
-     "title": "Good Morning America",
-     "url": "https://goodmorningamerica.com/news/story/teen-suspects-brooklyn-chef-subway-killing-due-back-138873399"
-    },
     {
      "title": "amNewYork",
      "url": "https://www.amny.com/news/jacky-liang-murder-advocates-release-girl-brooklyn-beating/"
@@ -26485,6 +27137,18 @@
     {
      "title": "Korea Times",
      "url": "https://www.koreatimes.co.kr/world/20261218/funeral-to-be-held-for-chinese-chef-liang-jiecai-murdered-on-ny-subway"
+    },
+    {
+     "title": "amNY",
+     "url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+    },
+    {
+     "title": "The Free Press",
+     "url": "https://www.thefp.com/p/jacky-liang-mamdani-nypd-subway"
     }
    ],
    "timeline": [
@@ -26519,6 +27183,10 @@
     {
      "date": "2026-12-18",
      "text": "funeral in Brooklyn and burial on Staten Island, with the governor and the mayor speaking"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views peaked at 67,282 on 19th Dec, a day after the 18th Dec Brooklyn funeral attended by Mayor Mamdani and Gov. Hochul; the case is still in court and the 17-year-old returns on 8th Feb."
     }
    ],
    "charted": [
@@ -26577,6 +27245,13 @@
      "views": 52085,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 33,
+     "views": 67282,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },
@@ -26600,14 +27275,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "TV Insider",
-     "url": "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/"
-    },
-    {
-     "title": "City of Boulder",
-     "url": "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
-    },
     {
      "title": "What's on Netflix",
      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-bad-day-opens-to-23-5m-views-as-the-murder-of-jonbenet-ramsey-starts-solidly/"
@@ -26647,6 +27314,14 @@
     {
      "title": "Hello! magazine",
      "url": "https://www.hellomagazine.com/film/940301/netflix-viewers-binge-watch-crime-drama-the-murder-of-jonbenet-ramsey/"
+    },
+    {
+     "title": "Fandomwire",
+     "url": "https://fandomwire.com/the-murder-of-jonbenet-ramsey-netflix-number-1-streaming-hit/"
+    },
+    {
+     "title": "Epicstream",
+     "url": "https://epicstream.com/article/jonbenet-ramseys-family-breaks-silence-on-new-netflix-limited-series"
     }
    ],
    "timeline": [
@@ -26681,6 +27356,10 @@
     {
      "date": "2026-12-18",
      "text": "views fell to 182,134, a continued decay from the 13th Dec peak"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views fell again to 172,326 on 19th Dec; no new case development or news event found, Netflix series coverage and family reaction remain the driver."
     }
    ],
    "charted": [
@@ -26737,6 +27416,13 @@
      "date": "2026-12-18",
      "rank": 8,
      "views": 182134,
+     "confidence": "hi",
+     "anchor": "a5"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 8,
+     "views": 172326,
      "confidence": "hi",
      "anchor": "a5"
     }
@@ -27129,6 +27815,59 @@
      "views": 76919,
      "confidence": "hi",
      "anchor": "a27"
+    }
+   ]
+  },
+  {
+   "id": "kirk-ferentz",
+   "title": "Kirk Ferentz",
+   "canonical": "Kirk_Ferentz",
+   "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz",
+   "type": "College football coach",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Iowa (No. 11 seed) upset No. 6 Tennessee 25-24 in a CFP first-round game at Neyland Stadium on 19th Dec (noon ET, about 17:00 UTC), the program's first playoff appearance and win under the 71-year-old Ferentz; viral footage of him in tears followed.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Iowa (No. 11 seed) upset No. 6 Tennessee 25-24 in a CFP first-round game at Neyland Stadium on 19th Dec (noon ET, about 17:00 UTC), the program's first playoff appearance and win under the 71-year-old Ferentz; viral footage of him in tears followed.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/kirk-ferentz-tears-up-as-iowa-secures-cfp-victory-over-tennessee/"
+    },
+    {
+     "title": "The Big Lead",
+     "url": "https://www.thebiglead.com/kirk-ferentz-brought-to-tears-by-iowa-football-epic-cfp-upset-of-tennessee/"
+    },
+    {
+     "title": "Yahoo Sports (The Sporting News)",
+     "url": "https://sports.yahoo.com/college-football/articles/iowa-coach-kirk-ferentz-moved-213952120.html"
+    },
+    {
+     "title": "TSN (AP preview)",
+     "url": "https://www.tsn.ca/ncaa/football/article/what-to-know-iowa-faces-tennessees-home-field-edge-at-neyland-stadium-in-cfp-debut/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Longtime Iowa head coach, in his 28th season. Iowa beat Tennessee 25-24 on 19th Dec for its first College Football Playoff win, and he wept on the sideline."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 25,
+     "views": 80254,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -29016,18 +29755,6 @@
    ],
    "sources": [
     {
-     "title": "The Ringer",
-     "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/timlammers/2026/12/15/avengers-doomsday-rotten-tomatoes-critics-mostly-splatter-latest-mcu-movie/"
-    },
-    {
-     "title": "NME",
-     "url": "https://www.nme.com/news/film/avengers-fans-in-the-uk-will-be-able-to-watch-doomsday-early-3970760"
-    },
-    {
      "title": "VentureApp",
      "url": "https://ventureapp.world/box-office/avengers-doomsday/china/"
     },
@@ -29062,6 +29789,18 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/kevin-feige-talks-avengers-secret-wars-release-date-some-new-some-different-mcu-reboot-and-kangs-future-a231517?rc=nm"
+    },
+    {
+     "title": "BlogMickey",
+     "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
+    },
+    {
+     "title": "Fiction Horizon",
+     "url": "https://fictionhorizon.com/fans-are-overruling-the-critics-on-avengers-doomsday-and-the-rotten-tomatoes-gap-is-huge/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
     }
    ],
    "timeline": [
@@ -29084,6 +29823,10 @@
     {
      "date": "2026-12-18",
      "text": "a new high on the day of the US opening of Doomsday"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Coverage of Doomsday's record $180m opening day and its lowest-of-39 critics score continued, a decay from the 18th Dec high."
     }
    ],
    "charted": [
@@ -29121,6 +29864,13 @@
      "views": 108447,
      "confidence": "md",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 16,
+     "views": 99711,
+     "confidence": "md",
+     "anchor": "a13"
     }
    ]
   },
@@ -29596,8 +30346,8 @@
    "type": "Criminal defendant",
    "first_charted": "2026-12-18",
    "cause": {
-    "text": "Federal sentencing on 18th Dec to 425 months for two stalking counts",
-    "confidence": "hi"
+    "text": "Federal sentencing on 18th Dec to 425 months (35 years 5 months) for two stalking counts, above the 24 to 30 year guideline; coverage of the Thompson family statements and the state murder trial set for 9th Feb continued into 19th Dec.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -29605,6 +30355,12 @@
      "text": "Federal sentencing on 18th Dec to 425 months for two stalking counts",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Federal sentencing on 18th Dec to 425 months (35 years 5 months) for two stalking counts, above the 24 to 30 year guideline; coverage of the Thompson family statements and the state murder trial set for 9th Feb continued into 19th Dec.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -29619,12 +30375,32 @@
     {
      "title": "CBS News New York",
      "url": "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+    },
+    {
+     "title": "OPB (Associated Press)",
+     "url": "https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/"
+    },
+    {
+     "title": "Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/18/luigi-mangione-sentenced-to-more-than-35-years-in-federal-prison/"
+    },
+    {
+     "title": "NPR via WWNO",
+     "url": "https://www.wwno.org/npr-news/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/mangione-sentencing-united-healthcare-ceo-widow-family-shattered-killing/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-18",
      "text": "Man who killed UnitedHealthcare chief executive Brian Thompson in 2024. A federal judge sentenced him on 18th Dec to 35 years and 5 months."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views rose to 146,952 on 19th Dec, the highest of the 28 days; no new event found beyond reaction to the 18th Dec sentence, the Thompson family response and the state trial due 9th Feb."
     }
    ],
    "charted": [
@@ -29634,6 +30410,13 @@
      "views": 115920,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 10,
+     "views": 146952,
+     "confidence": "md",
+     "anchor": "a7"
     }
    ]
   },
@@ -30332,6 +31115,55 @@
    ]
   },
   {
+   "id": "mariah-carey",
+   "title": "Mariah Carey",
+   "canonical": "Mariah_Carey",
+   "url": "https://en.wikipedia.org/wiki/Mariah_Carey",
+   "type": "Singer-songwriter",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Unknown. Seasonal Christmas-song demand: All I Want for Christmas Is You held No. 1 on the Billboard Hot 100 chart dated 19th Dec (24th week at the top) and a record run on Streaming Songs. No specific trigger explains the jump on 19th Dec itself.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Unknown. Seasonal Christmas-song demand: All I Want for Christmas Is You held No. 1 on the Billboard Hot 100 chart dated 19th Dec (24th week at the top) and a record run on Streaming Songs. No specific trigger explains the jump on 19th Dec itself.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Union Star",
+     "url": "https://www.theunionstar.com/latest-celebrity-news-december-17-2026/"
+    },
+    {
+     "title": "The National",
+     "url": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/13/review-mariah-carey-brings-christmas-magic-to-abu-dhabis-etihad-arena/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-enters-billboard-hot-210000588.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Singer whose Christmas song returns to the charts each December. No news, edit or Talk page trigger for 19th Dec was found beyond the seasonal chart run."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 41,
+     "views": 60036,
+     "confidence": "lo",
+     "anchor": "a38"
+    }
+   ]
+  },
+  {
    "id": "mariella-frostrup",
    "title": "Mariella Frostrup",
    "canonical": "Mariella_Frostrup",
@@ -30447,6 +31279,67 @@
      "views": 54386,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "mark-karmalita",
+   "title": "Mark Karmalita",
+   "canonical": "Mark_Karmalita",
+   "url": "https://en.wikipedia.org/wiki/Mark_Karmalita",
+   "type": "Dancer",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Strictly Come Dancing 2026 final on 19th Dec: his celebrity partner Tabby Stoecker won the public vote and Glitterball, on his first series as a professional.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Strictly Come Dancing 2026 final on 19th Dec: his celebrity partner Tabby Stoecker won the public vote and Glitterball, on his first series as a professional.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    },
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.co.uk/articles/strictly-come-dancing-2026-winner-final-results-tabby-stoecker-mark-karmalita/"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/tabby-stoecker-wins-strictly-come-210310963.html"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/film/942041/strictly-2026-tabby-stoecker-mark-karmalita-crowned-champions-fans-react/"
+    },
+    {
+     "title": "MEMORABLE TV",
+     "url": "https://www.memorabletv.com/news/tabby-stoecker-wins-strictly-come-dancing-2026-after-three-way/"
+    },
+    {
+     "title": "Donaheys",
+     "url": "https://www.donaheys.co.uk/strictly-professionals/mark-karmalita/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Canadian Latin dancer and first-year Strictly Come Dancing professional. He and partner Tabby Stoecker won the 2026 Glitterball on 19th Dec after a three-way tie on judges' points."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 26,
+     "views": 76825,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -32356,6 +33249,59 @@
    ]
   },
   {
+   "id": "nick-cannon",
+   "title": "Nick Cannon",
+   "canonical": "Nick_Cannon",
+   "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
+   "type": "TV host and comedian",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Netflix released all eight episodes of Raising the Cannons on 18th Dec (3:01 a.m. ET); reviews and reactions from the mothers followed on 18th and 19th Dec.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Netflix released all eight episodes of Raising the Cannons on 18th Dec (3:01 a.m. ET); reviews and reactions from the mothers followed on 18th and 19th Dec.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Daily Beast",
+     "url": "https://thedailybeast.com/obsessed/raising-the-cannons-nick-cannons-netflix-family-show-is-a-real-life-horror-film"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/901326/nick-cannon-ignoring-texts-hang-out/"
+    },
+    {
+     "title": "Particle",
+     "url": "https://particle.news/story/nick-cannon-says-ego-ended-marriage-as-netflix-docuseries-debuts"
+    },
+    {
+     "title": "Bossip",
+     "url": "https://bossip.com/4668826/nick-cannon-baby-mama-lanisha-cole-abby-de-la-rosa-raising-the-cannons-reactions/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "American rapper, TV host and Wild 'N Out creator who has 12 children with six women. Netflix released his reality series Raising the Cannons on 18th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 18,
+     "views": 93551,
+     "confidence": "md",
+     "anchor": "a15"
+    }
+   ]
+  },
+  {
    "id": "nicki-minaj",
    "title": "Nicki Minaj",
    "canonical": "Nicki_Minaj",
@@ -33164,8 +34110,8 @@
    "type": "Film",
    "first_charted": "2026-11-20",
    "cause": {
-    "text": "Theatrical release of the Dhanush, Mammootty and Sai Pallavi film on 20th Nov, matching the 00:33 UTC Wikipedia edit that said the film had released",
-    "confidence": "hi"
+    "text": "Stored cause stands (theatrical release on 20th Nov, over 135 crore worldwide). New since then: Netflix streaming premiere on 18th Dec in Tamil, Hindi, Telugu, Kannada and Malayalam, which fits the jump in views from about 14,500 on 17th Dec to 48,555 on 18th and 58,461 on 19th Dec (inference).",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -33173,6 +34119,12 @@
      "text": "Theatrical release of the Dhanush, Mammootty and Sai Pallavi film on 20th Nov, matching the 00:33 UTC Wikipedia edit that said the film had released",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Stored cause stands (theatrical release on 20th Nov, over 135 crore worldwide). New since then: Netflix streaming premiere on 18th Dec in Tamil, Hindi, Telugu, Kannada and Malayalam, which fits the jump in views from about 14,500 on 17th Dec to 48,555 on 18th and 58,461 on 19th Dec (inference).",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -33195,12 +34147,36 @@
     {
      "title": "Outlook",
      "url": "https://www.outlookindia.com/art-entertainment/dhanushs-om-gets-ua-6-am-tamil-nadu-shows-actor-thanks-cm-vijay"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/14/operation-mole-final-box-office-collection-ott-release.amp.html"
+    },
+    {
+     "title": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/entertainment/om-ott-release-date-when-will-mammootty-dhanush-and-sai-pallavis-film-release-online"
+    },
+    {
+     "title": "Filmibeat",
+     "url": "https://www.filmibeat.com/tamil/news/2026/om-ott-release-date-platform-when-where-to-watch-dhanush-mammootty-film-online-541559.html"
+    },
+    {
+     "title": "IndiaGlitz",
+     "url": "https://indiaglitz.com/dhanushs-o-m-operation-mole-now-streaming-on-netflix-in-five-languages"
+    },
+    {
+     "title": "OTTweek",
+     "url": "https://ottweek.com/reviews/o-m-operation-mole-review"
     }
    ],
    "timeline": [
     {
      "date": "2026-11-20",
      "text": "Tamil spy thriller starring Dhanush and Mammootty. It opened in cinemas worldwide on 20th Nov."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Second day of the Netflix streaming run (premiered 18th Dec in five languages); views rose again from the 18th Dec jump."
     }
    ],
    "charted": [
@@ -33210,6 +34186,13 @@
      "views": 119692,
      "confidence": "hi",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 42,
+     "views": 58461,
+     "confidence": "md",
+     "anchor": "a39"
     }
    ]
   },
@@ -35432,14 +36415,6 @@
    ],
    "sources": [
     {
-     "title": "Sacnilk (Day 36 collection)",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_36"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_41"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayana-box-office-ranbir-kapoor-and-yash-starrer-registers-bollywoods-fourth-biggest-sixth-weekend-ahead-of-ott-debut"
     },
@@ -35478,6 +36453,14 @@
     {
      "title": "Particle",
      "url": "https://particle.news/story/ramayana-part-one-debuts-on-jiohotstar-as-paid-extended-cut"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayana-falls-below-rs-1-cr-for-first-time-on-day-43-as-doomsday-arrives"
+    },
+    {
+     "title": "FilmiBeat",
+     "url": "https://www.filmibeat.com/bollywood/box-office/2026/ramayana-worldwide-box-office-record-no-1-overseas-film-outperforms-2026-big-films-amid-hit-debate-541281.html"
     }
    ],
    "timeline": [
@@ -35536,6 +36519,10 @@
     {
      "date": "2026-12-18",
      "text": "views eased to 82,770, in line with the baseline of the whole window"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views held level at 83,540 as the paid extended-cut rental on JioHotstar ran for a third day and the theatrical window had ended on 17th Dec."
     }
    ],
    "charted": [
@@ -35636,6 +36623,13 @@
      "views": 82770,
      "confidence": "hi",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 23,
+     "views": 83540,
+     "confidence": "hi",
+     "anchor": "a20"
     }
    ]
   },
@@ -36082,12 +37076,32 @@
     {
      "title": "What’s on Netflix",
      "url": "https://www.whats-on-netflix.com/what-to-watch/ray-gunn-netflix-movie-review/"
+    },
+    {
+     "title": "Collider via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/incredibles-director-sci-fi-detective-140012492.html"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/whats-new/new-movies-series-top-10s-netflix-dec-19-2026/"
+    },
+    {
+     "title": "Stephane Larue",
+     "url": "https://stephanelarue.com/ray-gunn-arrive-sur-netflix-mieux-note-que-dune-3-et-avengers-doomsday/"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/scarlett-johansson-ray-gunn-netflix-dunesday/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-18",
      "text": "Brad Bird’s animated sci-fi noir film. Netflix released it worldwide on 18th Dec after a limited theatrical run from 4th Dec."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "First full day on Netflix: Ray Gunn was reported on the Netflix global Top 10 (FlixPatrol) with 91% critics and 97% audience scores on Rotten Tomatoes."
     }
    ],
    "charted": [
@@ -36097,6 +37111,13 @@
      "views": 51096,
      "confidence": "hi",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 21,
+     "views": 91332,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -36767,8 +37788,8 @@
    "type": "Actor",
    "first_charted": "2026-12-16",
    "cause": {
-    "text": "Release of Avengers: Doomsday, with Downey as Doctor Doom and spoilers about a Tony Stark link, on top of premiere coverage and his Walk of Fame star",
-    "confidence": "hi"
+    "text": "Continuing: release of Avengers: Doomsday with Downey as Doctor Doom, on top of premiere coverage and his Walk of Fame star on 15th Dec. On 18th Dec the US release and its ending, in which a Tony Stark variant arrives on Battleworld, kept attention on him, and audience reviews praised his Doom.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -36776,25 +37797,15 @@
      "text": "Release of Avengers: Doomsday, with Downey as Doctor Doom and spoilers about a Tony Stark link, on top of premiere coverage and his Walk of Fame star",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Continuing: release of Avengers: Doomsday with Downey as Doctor Doom, on top of premiere coverage and his Walk of Fame star on 15th Dec. On 18th Dec the US release and its ending, in which a Tony Stark variant arrives on Battleworld, kept attention on him, and audience reviews praised his Doom.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "GamesRadar+",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-the-doctor-doom-mask-is-a-great-filter-because-it-allows-him-to-speak-the-thing-that-if-they-could-read-your-face-they-wouldnt-believe/"
-    },
-    {
-     "title": "Inquirer.net",
-     "url": "https://entertainment.inquirer.net/694368/robert-downey-jr-honored-with-hollywood-walk-of-fame-star"
-    },
-    {
-     "title": "WDW News Today",
-     "url": "https://wdwnt.com/2026/12/robert-downey-jr-receives-hollywood-walk-of-fame-star-ahead-of-avengers-doomsday-release/"
-    },
-    {
-     "title": "Cineplay",
-     "url": "https://www.cineplay.co.kr/en-us/articles/31347"
-    },
     {
      "title": "Parade",
      "url": "https://parade.com/entertainment/avengers-doomsday-ending-explained-did-doctor-doom-change-reality-is-tony-stark-still-alive"
@@ -36822,6 +37833,26 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-has-already-grossed-100-million-worldwide-breaks-2026-presale-ticket-record-a231561"
+    },
+    {
+     "title": "Kotaku",
+     "url": "https://kotaku.com/avengers-doomsday-post-credits-tony-stark-iron-man-variant-reaction-2001010795"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/avengers-doomsday-reveals-iron-mans-shock-return-setting-possible-showdown-doctor-doom-1839537"
+    },
+    {
+     "title": "Entertainment Now",
+     "url": "https://entertainmentnow.com/marvel-studios-movies-comics/robert-downey-jr-marvel-return-doctor-doom-fear/"
+    },
+    {
+     "title": "Fiction Horizon",
+     "url": "https://fictionhorizon.com/fans-are-overruling-the-critics-on-avengers-doomsday-and-the-rotten-tomatoes-gap-is-huge/"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-sets-up-secret-wars-with-a-huge-mcu-return-and-a-new-rumor-reveals-whats-next-a231575"
     }
    ],
    "timeline": [
@@ -36836,6 +37867,10 @@
     {
      "date": "2026-12-18",
      "text": "views fell to 56,091 even as the film opened in the US"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Coverage of his Doctor Doom and the Tony Stark variant ending continued after the 18th Dec US release."
     }
    ],
    "charted": [
@@ -36859,6 +37894,13 @@
      "views": 56091,
      "confidence": "hi",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 44,
+     "views": 56185,
+     "confidence": "md",
+     "anchor": "a41"
     }
    ]
   },
@@ -39092,6 +40134,26 @@
     {
      "title": "9to5Marvel",
      "url": "https://www.9to5marvel.com/avengers-secret-wars/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://www.slashfilm.com/2347883/avengers-doomsday-secret-wars-setup-explained/"
+    },
+    {
+     "title": "Totally The Bomb",
+     "url": "https://totallythebomb.com/avengers-secret-wars-explained/"
+    },
+    {
+     "title": "Attractions Magazine",
+     "url": "https://attractionsmagazine.com/avengers-doomsday-whats-next-secret-wars/"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/comics/marvel-republish-jonathan-hickman-esad-ribic-secret-wars-as-facsimiles/"
     }
    ],
    "timeline": [
@@ -39102,6 +40164,10 @@
     {
      "date": "2026-12-18",
      "text": "views reached 70,652 on the US opening of Doomsday"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Explainers and reading guides on 18th-19th Dec compared the Doomsday ending with Hickman's comic, with Marvel facsimile reprints due from 20th Jan 2027."
     }
    ],
    "charted": [
@@ -39118,6 +40184,13 @@
      "views": 70652,
      "confidence": "hi",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 39,
+     "views": 63529,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -41342,6 +42415,22 @@
     {
      "title": "Paramount+",
      "url": "https://www.paramountplus.com/sneak-peak/frisco-king-taylor-sheridan-samuel-l-jackson/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1344419/tulsa-king-season-4-finale-ending-explained-new-york-move/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/garrett-hedlund-tulsa-king-season-finale"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/reviews/frisco-king-review-paramount-plus-samuel-l-jackson/"
+    },
+    {
+     "title": "Volksstimme (dpa)",
+     "url": "https://www.volksstimme.de/kultur/tv-und-streaming/sylvester-stallone-erhalt-golden-globe-ehrenpreis-4368403"
     }
    ],
    "timeline": [
@@ -41352,6 +42441,10 @@
     {
      "date": "2026-12-18",
      "text": "Paramount+ released the Tulsa King season 4 finale and the Frisco King premiere, with Stallone in a special appearance; the stored cause is revised"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views reached the 28-day peak, one day after the Tulsa King season 4 finale and Frisco King premiere (with a Stallone appearance) streamed on Paramount+; no new 19th Dec event found."
     }
    ],
    "charted": [
@@ -41368,6 +42461,13 @@
      "views": 48859,
      "confidence": "md",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 29,
+     "views": 74586,
+     "confidence": "md",
+     "anchor": "a26"
     }
    ]
   },
@@ -41404,6 +42504,55 @@
      "views": 88011,
      "confidence": "lo",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "tabby-stoecker",
+   "title": "Tabby Stoecker",
+   "canonical": "Tabby_Stoecker",
+   "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
+   "type": "Skeleton racer",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "She won the Strictly Come Dancing 2026 final on BBC One on the evening of 19th Dec with partner Mark Karmalita, taking the Glitterball by public vote after all three finalists tied on 118 points.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "She won the Strictly Come Dancing 2026 final on BBC One on the evening of 19th Dec with partner Mark Karmalita, taking the Glitterball by public vote after all three finalists tied on 118 points.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-19/olympian-tabby-stoecker-left-speechless-by-strictly-come-dancing-win"
+    },
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.co.uk/articles/strictly-come-dancing-2026-winner-final-results-tabby-stoecker-mark-karmalita/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Article on the British skeleton racer who won mixed team Olympic gold in 2026. She and Mark Karmalita won Strictly Come Dancing on 19th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 12,
+     "views": 114911,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -44479,6 +45628,55 @@
    ]
   },
   {
+   "id": "virat-kohli",
+   "title": "Virat Kohli",
+   "canonical": "Virat_Kohli",
+   "url": "https://en.wikipedia.org/wiki/Virat_Kohli",
+   "type": "Cricketer",
+   "first_charted": "2026-12-19",
+   "cause": {
+    "text": "Kohli scored 107 not out off 111 balls (57th ODI century, 88th international) in the deciding third ODI at Ahmedabad on 19th Dec, sharing an unbroken 273-run stand with Shubman Gill (172*) to chase 312 and win the series 2-1.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-19",
+     "text": "Kohli scored 107 not out off 111 balls (57th ODI century, 88th international) in the deciding third ODI at Ahmedabad on 19th Dec, sharing an unbroken 273-run stand with Shubman Gill (172*) to chase 312 and win the series 2-1.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IANS (ianslive)",
+     "url": "https://ianslive.in/3rd-odi-unbeaten-tons-from-gill-and-kohli-seal-indias-2-1-series-win-over-sri-lanka--20261219214803"
+    },
+    {
+     "title": "The Business Standard (tbsnews)",
+     "url": "https://www.tbsnews.net/sports/gill-kohli-smash-records-india-clinch-odi-series-against-sri-lanka-1637811"
+    },
+    {
+     "title": "AI Timeline",
+     "url": "https://aitimeline.in/virat-kohli-indian-cricket-records-timeline-4055/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Indian batter with the most ODI centuries. He hit an unbeaten 107 on 19th Dec as India beat Sri Lanka by nine wickets to win the series 2-1."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-19",
+     "rank": 24,
+     "views": 80654,
+     "confidence": "hi",
+     "anchor": "a21"
+    }
+   ]
+  },
+  {
    "id": "visionquest",
    "title": "VisionQuest",
    "canonical": "VisionQuest",
@@ -45911,10 +47109,6 @@
    ],
    "sources": [
     {
-     "title": "Domain Name Wire",
-     "url": "https://domainnamewire.com/2026/07/01/texas-gets-porn-site/"
-    },
-    {
      "title": "Managing IP",
      "url": "https://www.managingip.com/article/2a5d08lcu0fnaw0tn5k3k/icm-registry-expands-brand-protection-options-as-xxx-blocks-expire"
     },
@@ -45957,6 +47151,10 @@
     {
      "title": "DataHub",
      "url": "https://datahub.io/core/wikipedia-most-read-2026"
+    },
+    {
+     "title": "ParityAI",
+     "url": "https://parityai.pro/data/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -46115,6 +47313,10 @@
     {
      "date": "2026-12-18",
      "text": "a new 28-day high with no trigger found, together with five other pages whose titles are made of the letter X"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views fell to 172,127 from the 314,966 peak on 18th Dec; no trigger was found and analysts flag this page's traffic as largely automated."
     }
    ],
    "charted": [
@@ -46390,6 +47592,13 @@
      "views": 314966,
      "confidence": "lo",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 9,
+     "views": 172127,
+     "confidence": "lo",
+     "anchor": "a6"
     }
    ]
   },
@@ -46560,10 +47769,6 @@
    ],
    "sources": [
     {
-     "title": "MovieWeb",
-     "url": "https://movieweb.com/vin-diesel-triple-x-4-xander-cage-sequel-action-streaming/"
-    },
-    {
      "title": "Collider",
      "url": "https://collider.com/vin-diesel-triple-x-movie-wikipedia-chart-interest-23-years-after-release/"
     },
@@ -46606,6 +47811,10 @@
     {
      "title": "ComingSoon",
      "url": "https://www.comingsoon.net/?p=2154354"
+    },
+    {
+     "title": "ParityAI",
+     "url": "https://parityai.pro/data/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -46628,6 +47837,10 @@
     {
      "date": "2026-12-18",
      "text": "a new high, again with no trigger, alongside five other X-titled pages"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views fell to 66,719 from the 142,259 peak on 18th Dec; no announcement, release or streaming change was found."
     }
    ],
    "charted": [
@@ -46665,6 +47878,13 @@
      "views": 142259,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 35,
+     "views": 66719,
+     "confidence": "lo",
+     "anchor": "a32"
     }
    ]
   },
@@ -46916,6 +48136,10 @@
     {
      "title": "State Library of Queensland",
      "url": "https://www.slq.qld.gov.au/blog/beer-queensland-tastes-history-xxxx-and-castlemaine-perkins-brewery"
+    },
+    {
+     "title": "Food Processing",
+     "url": "https://www.foodprocessing.com.au/content/the-food-plant/news/science-behind-the-beer-lab-upgrade-at-xxxx-brewery-658135284"
     }
    ],
    "timeline": [
@@ -46934,6 +48158,10 @@
     {
      "date": "2026-12-18",
      "text": "a new high, together with five other pages whose titles are made of the letter X"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Views reached a new high of 109,111 with no brand news found for 18th-19th Dec."
     }
    ],
    "charted": [
@@ -46964,6 +48192,13 @@
      "views": 102865,
      "confidence": "lo",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-19",
+     "rank": 13,
+     "views": 109111,
+     "confidence": "lo",
+     "anchor": "a10"
     }
    ]
   },
