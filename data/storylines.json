@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -559,7 +559,9 @@
     "anya-taylor-joy",
     "dune-2021-film",
     "dune-part-two",
-    "florence-pugh"
+    "florence-pugh",
+    "timoth-e-chalamet",
+    "dune-messiah"
    ]
   },
   {
@@ -587,7 +589,9 @@
     "florence-pugh",
     "marvel-cinematic-universe",
     "marvel-cinematic-universe-phase-six",
-    "secret-wars"
+    "secret-wars",
+    "vanessa-kirby",
+    "tony-stark-marvel-cinematic-universe"
    ]
   },
   {
@@ -835,6 +839,15 @@
     "bear-bachmeier",
     "kalani-sitake",
     "kirk-ferentz"
+   ]
+  },
+  {
+   "id": "mr-irrelevant-film-2026",
+   "title": "Mr. Irrelevant film",
+   "summary": "The biopic Mr. Irrelevant, due on 25th Dec 2026, and its subject John Tuggle, the last pick of the 1983 NFL draft.",
+   "members": [
+    "john-tuggle",
+    "mr-irrelevant-film"
    ]
   }
  ],
@@ -1582,6 +1595,51 @@
      "views": 152110,
      "confidence": "hi",
      "anchor": "a9"
+    }
+   ]
+  },
+  {
+   "id": "2026-in-film",
+   "title": "2026 in film",
+   "canonical": "2026_in_film",
+   "url": "https://en.wikipedia.org/wiki/2026_in_film",
+   "type": "Film year list",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "Attention on the record box-office weekend and year totals (inference).",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "Attention on the record box-office weekend and year totals (inference).",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/20/avengers-doomsday-and-dune-part-three-combine-for-/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Wikipedia's overview of the year in cinema. Avengers: Doomsday and Dune: Part Three set a record combined box-office weekend ending 20th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 30,
+     "views": 67299,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
@@ -3123,18 +3181,6 @@
    ],
    "sources": [
     {
-     "title": "Flashscore",
-     "url": "https://www.flashscore.com/news/humphries-humbles-bates-as-barney-gets-past-hayter-at-alexandra-palace/xzDKwjee/"
-    },
-    {
-     "title": "Sporting Life",
-     "url": "https://www.sportinglife.com/darts/news/darts-results-gary-anderson-slams-crp-pundits-after-resounding-win-at-the-world-darts-championship/236030"
-    },
-    {
-     "title": "Stadium Rant",
-     "url": "https://www.stadiumrant.com/world-darts-championship-2026-day-7-live/"
-    },
-    {
      "title": "Sporting Life",
      "url": "https://www.sportinglife.com/darts/news/darts-results-gary-anderson-and-gian-van-veen-both-win-first-round-ties-without-dropping-a-leg/236030"
     },
@@ -3169,6 +3215,18 @@
     {
      "title": "SportBible",
      "url": "https://www.sportbible.com/darts/keane-barry-apology-fallon-sherrock-controversial-celebration-worlds-802685-20261219"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://espn.co.uk/darts/story/_/id/50135614/world-darts-championship-2026-2027-results-schedule"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924"
     }
    ],
    "timeline": [
@@ -3199,6 +3257,10 @@
     {
      "date": "2026-12-19",
      "text": "Round one finished: Chisnall, Ratajski, Noppert (3-2 over Hall), Pietreczko and Aspinall won and Nitin Kumar beat Mike De Decker 3-2."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Round two began; Beau Greaves's comeback over Gabriel Clemens headlined the day."
     }
    ],
    "charted": [
@@ -3250,6 +3312,13 @@
      "views": 75472,
      "confidence": "hi",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 18,
+     "views": 96574,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -4094,6 +4163,10 @@
     {
      "date": "2026-12-19",
      "text": "Views eased to 66,106, the fourth day of decline from the 16th Dec peak, with no news, edit or Talk page trigger found."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Views stayed far above normal with no trigger found."
     }
    ],
    "charted": [
@@ -4124,6 +4197,13 @@
      "views": 66106,
      "confidence": "lo",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 27,
+     "views": 70344,
+     "confidence": "lo",
+     "anchor": "a24"
     }
    ]
   },
@@ -5360,14 +5440,6 @@
    ],
    "sources": [
     {
-     "title": "Gigazine",
-     "url": "https://gigazine.net/gsc_news/en/20261210-anthropic-ceo-torrent"
-    },
-    {
-     "title": "BetaNews",
-     "url": "https://betanews.com/2026/01/05/annas-archive-has-its-main-domain-suspended/"
-    },
-    {
      "title": "heise online",
      "url": "https://heise.de/-11291713"
     },
@@ -5406,6 +5478,14 @@
     {
      "title": "Music Business Worldwide",
      "url": "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/"
+    },
+    {
+     "title": "Good e-Reader",
+     "url": "https://goodereader.com/blog/electronic-readers/what-are-the-alternatives-to-the-new-defunct-annas-archive"
+    },
+    {
+     "title": "Erkan's Field Diary",
+     "url": "https://erkansaka.net/2026/12/19/annas-archive-alternatives"
     }
    ],
    "timeline": [
@@ -5444,6 +5524,10 @@
     {
      "date": "2026-12-19",
      "text": "Views fell to 72,987, the tail of the shutdown surge, with no new development found after 17th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Follow-up and alternatives guides kept the shutdown in view; no new development found."
     }
    ],
    "charted": [
@@ -5509,6 +5593,13 @@
      "views": 72987,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 33,
+     "views": 59735,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -5684,10 +5775,6 @@
    ],
    "sources": [
     {
-     "title": "(Roughly) Daily",
-     "url": "https://roughlydaily.com/tag/ansel-adams/"
-    },
-    {
      "title": "e-flux",
      "url": "https://www.e-flux.com/notes/6783580/moonrise-cancelled"
     },
@@ -5730,6 +5817,10 @@
     {
      "title": "Rago Arts (snippet only)",
      "url": "https://www.ragoarts.com/auctions/2026/12/photographs-unlimited"
+    },
+    {
+     "title": "PetaPixel",
+     "url": "https://petapixel.com/2026/05/25/nyc-gallery-sold-an-ai-generated-ansel-adams-photo-without-permission/"
     }
    ],
    "timeline": [
@@ -5876,6 +5967,10 @@
     {
      "date": "2026-12-19",
      "text": "Views rose to 106,699 (1.5x baseline) with no explaining event; a small Rago auction with Adams prints took place on 18th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "No explaining event was found."
     }
    ],
    "charted": [
@@ -6130,6 +6225,13 @@
      "views": 106699,
      "confidence": "lo",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 17,
+     "views": 98645,
+     "confidence": "lo",
+     "anchor": "a14"
     }
    ]
   },
@@ -6385,6 +6487,59 @@
    ]
   },
   {
+   "id": "antti-niemi-ice-hockey",
+   "title": "Antti Niemi (ice hockey)",
+   "canonical": "Antti_Niemi_(ice_hockey)",
+   "url": "https://en.wikipedia.org/wiki/Antti_Niemi_(ice_hockey)",
+   "type": "Deceased ice hockey player",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "News of his death on 19th Dec, reported on 20th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "News of his death on 19th Dec, reported on 20th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NHL.com",
+     "url": "https://www.nhl.com/news/former-nhl-goalie-antti-niemi-dies-at-age-43"
+    },
+    {
+     "title": "WBAL (AP)",
+     "url": "https://www.wbaltv.com/article/antti-niemi-stanly-cup-goalie-dead-blackhawks/74754000"
+    },
+    {
+     "title": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup"
+    },
+    {
+     "title": "Yle",
+     "url": "https://yle.fi/a/74-20263366"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Finnish former NHL goaltender and 2010 Stanley Cup winner. He died aged 43 on 19th Dec, after what his wife described as an accident at home."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 9,
+     "views": 159268,
+     "confidence": "hi",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "anya-taylor-joy",
    "title": "Anya Taylor-Joy",
    "canonical": "Anya_Taylor-Joy",
@@ -6392,8 +6547,8 @@
    "type": "Actress",
    "first_charted": "2026-12-15",
    "cause": {
-    "text": "The 18th Dec US release of Dune: Part Three, with the 17th Dec talk-show appearance the evening before",
-    "confidence": "hi"
+    "text": "The 18th Dec release of Dune: Part Three, with a Saturday Night Live cameo on 19th Dec (early 20th Dec UTC) added.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -6407,21 +6562,15 @@
      "text": "The 18th Dec US release of Dune: Part Three, with the 17th Dec talk-show appearance the evening before",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "The 18th Dec release of Dune: Part Three, with a Saturday Night Live cameo on 19th Dec (early 20th Dec UTC) added.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Screen Daily",
-     "url": "https://www.screendaily.com/reviews/dune-part-three-review-final-instalment-of-denis-villeneuve-trilogy-is-rousing-occasionally-lumbering-visual-spectacle/5222978.article"
-    },
-    {
-     "title": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/entertainment/hunt-for-gollum-trailer-jamie-dornan-aragorn"
-    },
-    {
-     "title": "Rotten Tomatoes",
-     "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
-    },
     {
      "title": "Tom's Guide",
      "url": "https://tomsguide.com/entertainment/movies/dune-part-three-review-denis-villeneuves-risky-trilogy-finale-is-thrilling-and-the-exact-opposite-of-avengers-doomsday"
@@ -6457,6 +6606,18 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+    },
+    {
+     "title": "Boston.com",
+     "url": "https://www.boston.com/culture/entertainment/2026/12/20/snl-recap-timothee-chalamet-2026/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/anya-taylor-joy-pitched-dune-scene-denis-villeneuve/"
+    },
+    {
+     "title": "Reality Tea",
+     "url": "https://www.realitytea.com/2026/12/21/anya-taylor-joy-sheer-dress-schiaparelli-snl-after-party/"
     }
    ],
    "timeline": [
@@ -6479,6 +6640,10 @@
     {
      "date": "2026-12-19",
      "text": "Views eased from the 18th Dec peak on the first full day of Dune: Part Three in US cinemas."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Surprise cameo on the Chalamet episode of Saturday Night Live during the Part Three opening weekend."
     }
    ],
    "charted": [
@@ -6516,6 +6681,13 @@
      "views": 66755,
      "confidence": "hi",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 28,
+     "views": 69904,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -6915,18 +7087,6 @@
    ],
    "sources": [
     {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/avengers-doomsday-rotten-tomatoes-lowest-rated-avengers-film-1839028"
-    },
-    {
-     "title": "Den of Geek",
-     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
-    },
-    {
-     "title": "Daily Geek Report",
-     "url": "https://dailygeekreport.com/2026/12/19/box-office-doomsday-bound-for-360m-380m-all-time-opening-record/"
-    },
-    {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-cinemascore-revealed-and-it-could-spell-trouble-for-latest-mcu-movie-a231590"
     },
@@ -6961,6 +7121,18 @@
     {
      "title": "BlogMickey",
      "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
+    },
+    {
+     "title": "Disney",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    },
+    {
+     "title": "AP via CJME",
+     "url": "https://www.cjme.com/2026/12/21/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
     }
    ],
    "timeline": [
@@ -7027,6 +7199,10 @@
     {
      "date": "2026-12-19",
      "text": "Reports on 19th Dec confirmed a record $180m US opening day and about $533m worldwide, with a $380m+ opening weekend forecast."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Opening weekend ended with estimates of $365m in North America, a record, and $975m worldwide."
     }
    ],
    "charted": [
@@ -7141,6 +7317,13 @@
      "views": 1142950,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 2,
+     "views": 1010747,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -7170,18 +7353,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "ComicBook.com",
-     "url": "https://comicbook.com/movies/feature/whats-avengers-doomsdays-post-credits-scene-this-marvel-moment-teases-whats-next/"
-    },
-    {
-     "title": "Boston.com",
-     "url": "https://www.boston.com/culture/movie-reviews/2026/12/17/avengers-doomsday-review-2026/"
-    },
-    {
-     "title": "Den of Geek",
-     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
-    },
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-post-credits-scenes-spoilers-surprise-comic-book-and-secret-wars-connection-explained-a231553"
@@ -7217,6 +7388,18 @@
     {
      "title": "netzwelt",
      "url": "https://www.netzwelt.de/news/262209-avengers-so-geht-secret-wars-schockierenden-doomsday-ende.html"
+    },
+    {
+     "title": "PCWorld",
+     "url": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/what-happens-to-marvel-multiverse-after-avengers-doomsday-secret-wars-feige-reset"
+    },
+    {
+     "title": "ComicBasics",
+     "url": "https://www.comicbasics.com/check-out-the-locations-where-avengers-secret-wars-will-reportedly-film-in-spain/"
     }
    ],
    "timeline": [
@@ -7239,6 +7422,10 @@
     {
      "date": "2026-12-19",
      "text": "Explainers and rumours on 19th Dec kept tying the Doomsday ending, a Tony Stark variant and Doom's Battleworld to this film, the day after the US release."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Explainers and Feige's reported reset comments kept tying the Doomsday ending to this film."
     }
    ],
    "charted": [
@@ -7274,6 +7461,13 @@
      "date": "2026-12-19",
      "rank": 7,
      "views": 215420,
+     "confidence": "hi",
+     "anchor": "a4"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 7,
+     "views": 174732,
      "confidence": "hi",
      "anchor": "a4"
     }
@@ -7621,12 +7815,28 @@
     {
      "title": "ESPN",
      "url": "https://www.espn.com/darts/story/_/id/50764004/beau-greaves-james-wade-darts"
+    },
+    {
+     "title": "The Telegraph via Yahoo Sports",
+     "url": "https://sports.yahoo.com/general/articles/beau-greaves-third-round-phenomenal-221837076.html"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+    },
+    {
+     "title": "Sky Sports (Wayne Mardle)",
+     "url": "https://www.skysports.com/darts/news/13626449/wayne-mardle-says-world-class-beau-greaves-showing-why-shes-future-top-16-player-at-world-darts-championship"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-12",
      "text": "English darts player. She beat eighth seed James Wade 3-0 at the PDC World Championship on 12th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Came from two sets down to beat Gabriel Clemens 3-2 and reach round three."
     }
    ],
    "charted": [
@@ -7636,6 +7846,13 @@
      "views": 53459,
      "confidence": "hi",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 22,
+     "views": 89076,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -8006,8 +8223,8 @@
    "type": "TV season",
    "first_charted": "2026-12-05",
    "cause": {
-    "text": "The stored cause stands: the 12th Dec weekend episode and eviction, with finale-week build-up keeping views at the same level as the previous day.",
-    "confidence": "md"
+    "text": "A new rise with its own trigger on top of the finale-week storyline: the 20th Dec grand finale and winner announcement.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -8027,21 +8244,15 @@
      "text": "The stored cause stands: the 12th Dec weekend episode and eviction, with finale-week build-up keeping views at the same level as the previous day.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "A new rise with its own trigger on top of the finale-week storyline: the 20th Dec grand finale and winner announcement.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/amp/entertainment/television/bigg-boss-20-week-13-voting-trends-amrapali-dubey-and-mahhi-vij-in-danger-zone-2009978"
-    },
-    {
-     "title": "WION",
-     "url": "https://www.wionews.com/entertainment/bigg-boss-20-kanika-mann-evicted-days-before-grand-finale-show-moves-ahead-with-its-top-6-1797141497599"
-    },
-    {
-     "title": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/entertainment/kanika-mann-s-eviction-from-bigg-boss-20/story"
-    },
     {
      "title": "India TV",
      "url": "https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-remark-backs-public-s-verdict-2026-12-12-1061697"
@@ -8077,6 +8288,18 @@
     {
      "title": "Deccan Chronicle",
      "url": "https://www.deccanchronicle.com/amp/entertainment/television/bigg-boss-20-grand-finale-date-time-where-to-watch-2014734"
+    },
+    {
+     "title": "WION",
+     "url": "https://www.wionews.com/entertainment/bigg-boss-20-winner-announced-yung-dsa-lifts-trophy-beats-qazi-touqeer-in-grand-finale-1797781640680"
+    },
+    {
+     "title": "The Hollywood Reporter India",
+     "url": "https://www.hollywoodreporterindia.com/features/insight/rapper-yung-dsa-wins-bigg-boss-20-qazi-touqeer-finishes-runner-up"
+    },
+    {
+     "title": "LeisureByte",
+     "url": "https://leisurebyte.com/bigg-boss-20-grand-finale-yung-dsa/"
     }
    ],
    "timeline": [
@@ -8099,6 +8322,10 @@
     {
      "date": "2026-12-19",
      "text": "Final pre-finale episode aired with journey videos for the five finalists; voting stayed open until 10 am IST on 20th Dec ahead of the grand finale."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Grand finale: rapper Yung DSA won the season, with Qazi Touqeer runner-up."
     }
    ],
    "charted": [
@@ -8136,6 +8363,13 @@
      "views": 66249,
      "confidence": "md",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 4,
+     "views": 622701,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -8147,8 +8381,8 @@
    "type": "TV series",
    "first_charted": "2026-12-05",
    "cause": {
-    "text": "Unknown; finale-week coverage of the Tamil season is a possible driver, but no event dated 5th Dec was found, and the same-day Hindi season (29th) also charted",
-    "confidence": "lo"
+    "text": "Revised: the 20th Dec grand finale and result; the earlier stored cause was unknown.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -8156,6 +8390,12 @@
      "text": "Unknown; finale-week coverage of the Tamil season is a possible driver, but no event dated 5th Dec was found, and the same-day Hindi season (29th) also charted",
      "confidence": "lo",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Revised: the 20th Dec grand finale and result; the earlier stored cause was unknown.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -8178,6 +8418,18 @@
     {
      "title": "GoodReturns",
      "url": "https://www.goodreturns.in/news/bigg-boss-tamil-10-finale-date-and-time-where-to-watch-vijay-sethupathis-show-online-finalists-1554707.html"
+    },
+    {
+     "title": "India TV News",
+     "url": "https://www.indiatvnews.com/entertainment/tv/bigg-boss-tamil-season-10-winner-ttf-vasan-vijay-sethupathi-2026-12-20-1062409"
+    },
+    {
+     "title": "Filmibeat",
+     "url": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-winner-ttf-vaasan-wins-vijay-sethupathis-bb-tamil-10-heres-what-he-earned-541859.html"
+    },
+    {
+     "title": "Oneindia",
+     "url": "https://www.oneindia.com/entertainment/who-is-bigg-boss-tamil-10-winner-ttf-vasan-find-out-all-about-him-8295305.html"
     }
    ],
    "timeline": [
@@ -8188,6 +8440,10 @@
     {
      "date": "2026-12-19",
      "text": "Final day before the 20th Dec grand finale (6 PM IST) with five finalists left: TTF Vasan, Dhanya, Jason, Lakshmi Priya and Vinoth Babu."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Grand finale: wildcard entrant TTF Vasan won, ahead of Jason Kaushi."
     }
    ],
    "charted": [
@@ -8204,6 +8460,13 @@
      "views": 91555,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 11,
+     "views": 136584,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -12691,8 +12954,8 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Unknown. No single death explains the day; the stored inference of a run of prominent deaths is kept, and the page was near its usual level.",
-    "confidence": "md"
+    "text": "Unknown. No single death explains the level; routine readership of an evergreen list.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -12766,17 +13029,15 @@
      "text": "Unknown. No single death explains the day; the stored inference of a run of prominent deaths is kept, and the page was near its usual level.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Unknown. No single death explains the level; routine readership of an evergreen list.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Roya News",
-     "url": "https://en.royanews.tv/news/77112"
-    },
-    {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/categories/celebrity-death/"
-    },
     {
      "title": "Fox 5 Atlanta",
      "url": "https://www.fox5atlanta.com/news/celebrity-deaths-2026-list"
@@ -12816,6 +13077,14 @@
     {
      "title": "Music Times",
      "url": "https://www.musictimes.com/articles/113587/20261217/harvey-goldsmith-promoter-who-helped-put-live-aid-stage-dies-80.htm"
+    },
+    {
+     "title": "USA TODAY via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frankie-valli-dead-92-singer-133109872.html"
+    },
+    {
+     "title": "UPI",
+     "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/20/lance-henriksen-dies/7811797822121"
     }
    ],
    "timeline": [
@@ -12986,6 +13255,10 @@
     {
      "date": "2026-12-19",
      "text": "Views stayed at the usual level (131,531); Genevieve Bujold, who died on 18th Dec, was added to the list."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Views stayed at the usual level; the deaths of Lance Henriksen and Frankie Valli were reported."
     }
    ],
    "charted": [
@@ -13296,6 +13569,13 @@
      "views": 131531,
      "confidence": "md",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 13,
+     "views": 131993,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -13972,14 +14252,6 @@
    ],
    "sources": [
     {
-     "title": "GamesRadar+",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-the-doctor-doom-mask-is-a-great-filter-because-it-allows-him-to-speak-the-thing-that-if-they-could-read-your-face-they-wouldnt-believe/"
-    },
-    {
-     "title": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-first-reactions-no-090021796.html"
-    },
-    {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/is-avengers-doomsday-good-first-reactions-mixed-reviews-3pm-pt"
     },
@@ -14014,6 +14286,18 @@
     {
      "title": "The Sacred Timeline",
      "url": "https://thesacredtimeline.com/guides/is-doctor-doom-tony-stark-avengers-doomsday"
+    },
+    {
+     "title": "Looper",
+     "url": "https://www.looper.com/2349502/doctor-doom-origin-story-avengers-doomsday-explained/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://slashfilm.com/2349644/avengers-doomsday-doctor-doom-look-like-tony-stark-explained"
+    },
+    {
+     "title": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334"
     }
    ],
    "timeline": [
@@ -14028,6 +14312,10 @@
     {
      "date": "2026-12-18",
      "text": "a new high on the US opening of Doomsday, in which Doom is the title villain"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Spoiler coverage of the film's Doom continued through the opening weekend."
     }
    ],
    "charted": [
@@ -14051,6 +14339,13 @@
      "views": 59316,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 43,
+     "views": 52683,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -14531,14 +14826,6 @@
    ],
    "sources": [
     {
-     "title": "FandomWire",
-     "url": "https://fandomwire.com/dune-tames-spider-man-brand-new-day-hbo-max-streaming/"
-    },
-    {
-     "title": "Collider",
-     "url": "https://collider.com/dune-streaming-success-hbo-max-december-2026/"
-    },
-    {
      "title": "FlixPatrol",
      "url": "https://flixpatrol.com/top10/hbo-max/"
     },
@@ -14577,6 +14864,14 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/dune-prophecy-hbo-max-streaming-hit/"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/dune-hbo-max-denis-villeneuve-most-faithful-adaptation/"
+    },
+    {
+     "title": "FlixPatrol",
+     "url": "https://flixpatrol.com/title/dune-2021/"
     }
    ],
    "timeline": [
@@ -14599,6 +14894,10 @@
     {
      "date": "2026-12-19",
      "text": "Interest peaked on the first full day of Dune: Part Three in US cinemas, with the 2021 film still high on streaming charts."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Reported to top HBO Max's movie chart as Part Three's opening weekend ended."
     }
    ],
    "charted": [
@@ -14636,6 +14935,62 @@
      "views": 87598,
      "confidence": "md",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 23,
+     "views": 87627,
+     "confidence": "md",
+     "anchor": "a20"
+    }
+   ]
+  },
+  {
+   "id": "dune-messiah",
+   "title": "Dune Messiah",
+   "canonical": "Dune_Messiah",
+   "url": "https://en.wikipedia.org/wiki/Dune_Messiah",
+   "type": "Novel",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "Viewers of Dune: Part Three looking up the source novel (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "Viewers of Dune: Part Three looking up the source novel (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/dune-part-three-vs-the-book-what-are-the-differences/"
+    },
+    {
+     "title": "Inverse",
+     "url": "https://www.inverse.com/entertainment/dune-3-ending-explained"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/?p=42995"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Frank Herbert's 1969 sequel to Dune, the basis for Dune: Part Three. Comparisons of book and film ran around its 18th Dec opening."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 42,
+     "views": 52731,
+     "confidence": "md",
+     "anchor": "a38"
     }
    ]
   },
@@ -14678,18 +15033,6 @@
    ],
    "sources": [
     {
-     "title": "World Today News",
-     "url": "https://www.world-today-news.com/dune-part-three-opens-to-split-reviews-trails-avengers-in-pre-sales/"
-    },
-    {
-     "title": "One Mann's Movies",
-     "url": "https://onemannsmovies.com/movie-news/movie-news-17th-december-2026/"
-    },
-    {
-     "title": "The Numbers",
-     "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29/international"
-    },
-    {
      "title": "DraftKings Network",
      "url": "https://dknetwork.draftkings.com/2026/12/16/when-does-dune-part-three-come-out/"
     },
@@ -14724,6 +15067,18 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/sci_fi/dune/dune-part-threes-audience-score-revealed-as-shock-ban-in-china-looms-for-the-threequel-a231582"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/news/261980830-Weekend-projections-Avengers-Doomsday-set-for-a-record-365-million-Dune-set-for-78-million"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html"
     }
    ],
    "timeline": [
@@ -14770,6 +15125,10 @@
     {
      "date": "2026-12-19",
      "text": "Saturday of the opening weekend: early estimates put the US debut near $80-85m behind Avengers: Doomsday, with an A- CinemaScore and news that China had cancelled weekend previews."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Opening weekend estimates of $78m in North America and $181m worldwide, behind Avengers: Doomsday."
     }
    ],
    "charted": [
@@ -14849,6 +15208,13 @@
      "views": 329988,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 6,
+     "views": 327588,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -14884,10 +15250,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "FandomWire",
-     "url": "https://fandomwire.com/dune-tames-spider-man-brand-new-day-hbo-max-streaming/"
-    },
     {
      "title": "Factioz",
      "url": "https://factioz.com/news/dune-and-dune-part-two-return-to-hbo-max-top-10-in-more-than-15-countries-ahead-of-part-three"
@@ -14931,6 +15293,10 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/dune-prophecy-hbo-max-streaming-hit/"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/dune-hbo-max-denis-villeneuve-most-faithful-adaptation/"
     }
    ],
    "timeline": [
@@ -14949,6 +15315,10 @@
     {
      "date": "2026-12-19",
      "text": "Views reached a new high on the first full day of the Dune: Part Three opening weekend."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Near the top of HBO Max's movie chart as Part Three's opening weekend ended."
     }
    ],
    "charted": [
@@ -14979,6 +15349,13 @@
      "views": 73452,
      "confidence": "md",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 26,
+     "views": 74047,
+     "confidence": "md",
+     "anchor": "a23"
     }
    ]
   },
@@ -16832,14 +17209,6 @@
    ],
    "sources": [
     {
-     "title": "Men's Journal",
-     "url": "https://www.mensjournal.com/entertainment/pughsday-is-here-as-florence-pugh-stars-in-avengers-doomsday-and-dune-3"
-    },
-    {
-     "title": "SuperHeroHype (via Yahoo)",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/florence-pugh-gets-candid-chris-163322323.html"
-    },
-    {
      "title": "PinkNews",
      "url": "https://www.thepinknews.com/2026/12/15/florence-pugh-pughsday-2026/"
     },
@@ -16874,6 +17243,18 @@
     {
      "title": "Dark Horizons",
      "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/business/2026/12/20/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/18/florence-pugh-avengers-doomsday-yelena-sexuality/"
+    },
+    {
+     "title": "Extra",
+     "url": "https://extratv.com/2026/12/15/florence-pugh-reacts-to-pughsday-viral-nickname-funny-and-flattering-exclusive/"
     }
    ],
    "timeline": [
@@ -16892,6 +17273,10 @@
     {
      "date": "2026-12-19",
      "text": "Opening weekend of both her films: Avengers: Doomsday set an opening-day record and Dune: Part Three took about $40m on 18th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Her two films completed a record combined opening weekend."
     }
    ],
    "charted": [
@@ -16922,6 +17307,13 @@
      "views": 63804,
      "confidence": "hi",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 31,
+     "views": 66550,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -24924,6 +25316,55 @@
    ]
   },
   {
+   "id": "john-mcentee-political-aide",
+   "title": "John McEntee (political aide)",
+   "canonical": "John_McEntee_(political_aide)",
+   "url": "https://en.wikipedia.org/wiki/John_McEntee_(political_aide)",
+   "type": "Political aide",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "His 18th Dec AmericaFest speech and the 2028 talk that followed.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "His 18th Dec AmericaFest speech and the 2028 talk that followed.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Newsweek via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/john-mcentee-sparks-2028-buzz-083915240.html"
+    },
+    {
+     "title": "Mediaite",
+     "url": "https://www.mediaite.com/media/news/ex-trump-aide-vaults-into-bettors-top-4-of-2028-gop-contenders-after-bashing-iran-war-in-wild-tpusa-speech/"
+    },
+    {
+     "title": "The Irish Times (New York Times)",
+     "url": "https://www.irishtimes.com/world/us/2026/12/21/meet-the-maga-dark-horse-shaking-up-the-race-to-succeed-trump/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Former Trump aide. On 18th Dec he drew cheers at AmericaFest for calling the Iran war a mistake, prompting talk of a 2028 presidential run."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 35,
+     "views": 57081,
+     "confidence": "hi",
+     "anchor": "a32"
+    }
+   ]
+  },
+  {
    "id": "john-mulaney",
    "title": "John Mulaney",
    "canonical": "John_Mulaney",
@@ -25063,6 +25504,55 @@
      "views": 70543,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "john-tuggle",
+   "title": "John Tuggle",
+   "canonical": "John_Tuggle",
+   "url": "https://en.wikipedia.org/wiki/John_Tuggle",
+   "type": "NFL player",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "Publicity for the film Mr. Irrelevant ahead of its 25th Dec release (inference); the specific trigger on 20th Dec was not found.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "Publicity for the film Mr. Irrelevant ahead of its 25th Dec release (inference); the specific trigger on 20th Dec was not found.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Paramount+",
+     "url": "https://www.paramountplus.com/sneak-peak/mr-irrelevant-movie-everything-you-need-to-know/"
+    },
+    {
+     "title": "The Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/entertainment/movies/david-corenswet-mr-irrelevant-eagles-giants-20261221.html"
+    },
+    {
+     "title": "A.V. Club",
+     "url": "https://avclub.com/mr-irrelevant-review-john-tuggle-nfl-david-corenswet-football-biopic"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Giants running back picked last in the 1983 NFL draft. Publicity continued for Mr. Irrelevant, a film about him due on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 16,
+     "views": 106385,
+     "confidence": "lo",
+     "anchor": "a13"
     }
    ]
   },
@@ -27276,18 +27766,6 @@
    ],
    "sources": [
     {
-     "title": "What's on Netflix",
-     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-bad-day-opens-to-23-5m-views-as-the-murder-of-jonbenet-ramsey-starts-solidly/"
-    },
-    {
-     "title": "Collider",
-     "url": "https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/"
-    },
-    {
-     "title": "Denver Gazette",
-     "url": "https://www.denvergazette.com/2026/12/16/from-news-to-netflix-jonbenets-30-years-as-a-pop-culture-industry/"
-    },
-    {
      "title": "Yahoo News",
      "url": "https://www.yahoo.com/news/us/article/why-a-bowl-of-pineapple-still-fuels-speculation-in-the-jonbenet-ramsey-case-181743298.html"
     },
@@ -27322,6 +27800,18 @@
     {
      "title": "Epicstream",
      "url": "https://epicstream.com/article/jonbenet-ramseys-family-breaks-silence-on-new-netflix-limited-series"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/the-murder-of-jonbenet-ramsey-streaming-hit-netflix-december-2026/"
+    },
+    {
+     "title": "Tyla",
+     "url": "https://www.tyla.com/real-life/jonbenet-ramsey-ransom-note-patsy-john-787821-20261216"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
     }
    ],
    "timeline": [
@@ -27360,6 +27850,10 @@
     {
      "date": "2026-12-19",
      "text": "Views fell again to 172,326 on 19th Dec; no new case development or news event found, Netflix series coverage and family reaction remain the driver."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Netflix's dramatisation was reported as its most-watched show worldwide; no new case development was found."
     }
    ],
    "charted": [
@@ -27423,6 +27917,13 @@
      "date": "2026-12-19",
      "rank": 8,
      "views": 172326,
+     "confidence": "hi",
+     "anchor": "a5"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 8,
+     "views": 164309,
      "confidence": "hi",
      "anchor": "a5"
     }
@@ -29755,18 +30256,6 @@
    ],
    "sources": [
     {
-     "title": "VentureApp",
-     "url": "https://ventureapp.world/box-office/avengers-doomsday/china/"
-    },
-    {
-     "title": "Silver Screen Riot",
-     "url": "https://silverscreenriot.com/every-mcu-movie-ranked/"
-    },
-    {
-     "title": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/film/avengers-doomsday-cameos-deaths-full-list-803780-20261216"
-    },
-    {
      "title": "ScreenCrush",
      "url": "https://screencrush.com/avengers-doomsday-lowest-rotten-tomatoes-score/"
     },
@@ -29801,6 +30290,18 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+    },
+    {
+     "title": "Disney",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-marvel-numbers/"
+    },
+    {
+     "title": "Disney",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+    },
+    {
+     "title": "AP via CJME",
+     "url": "https://www.cjme.com/2026/12/21/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
     }
    ],
    "timeline": [
@@ -29827,6 +30328,10 @@
     {
      "date": "2026-12-19",
      "text": "Coverage of Doomsday's record $180m opening day and its lowest-of-39 critics score continued, a decay from the 18th Dec high."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Doomsday's opening weekend estimates lifted the franchise total."
     }
    ],
    "charted": [
@@ -29871,6 +30376,13 @@
      "views": 99711,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 20,
+     "views": 94420,
+     "confidence": "md",
+     "anchor": "a17"
     }
    ]
   },
@@ -31122,8 +31634,8 @@
    "type": "Singer-songwriter",
    "first_charted": "2026-12-19",
    "cause": {
-    "text": "Unknown. Seasonal Christmas-song demand: All I Want for Christmas Is You held No. 1 on the Billboard Hot 100 chart dated 19th Dec (24th week at the top) and a record run on Streaming Songs. No specific trigger explains the jump on 19th Dec itself.",
-    "confidence": "lo"
+    "text": "Revised: coverage of her part in Raising the Cannons, on top of the stored seasonal demand for All I Want for Christmas Is You; the stored cause had no specific trigger.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -31131,6 +31643,12 @@
      "text": "Unknown. Seasonal Christmas-song demand: All I Want for Christmas Is You held No. 1 on the Billboard Hot 100 chart dated 19th Dec (24th week at the top) and a record run on Streaming Songs. No specific trigger explains the jump on 19th Dec itself.",
      "confidence": "lo",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Revised: coverage of her part in Raising the Cannons, on top of the stored seasonal demand for All I Want for Christmas Is You; the stored cause had no specific trigger.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -31145,12 +31663,28 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-enters-billboard-hot-210000588.html"
+    },
+    {
+     "title": "Eastern Herald",
+     "url": "https://easternherald.com/2026/12/18/nick-cannon-mariah-carey-divorce-raising-the-cannons/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/swooon/1328317/nick-cannon-mariah-carey-marriage-split-new-details-raising-the-cannons/"
+    },
+    {
+     "title": "InStyle via AOL",
+     "url": "https://www.aol.com/articles/mariah-carey-reunites-ex-husband-174202000.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-19",
      "text": "Singer whose Christmas song returns to the charts each December. No news, edit or Talk page trigger for 19th Dec was found beyond the seasonal chart run."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Coverage of her appearance in Nick Cannon's series added to seasonal Christmas-song demand."
     }
    ],
    "charted": [
@@ -31160,6 +31694,13 @@
      "views": 60036,
      "confidence": "lo",
      "anchor": "a38"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 25,
+     "views": 78406,
+     "confidence": "md",
+     "anchor": "a22"
     }
    ]
   },
@@ -32999,6 +33540,55 @@
    ]
   },
   {
+   "id": "mr-irrelevant-film",
+   "title": "Mr. Irrelevant (film)",
+   "canonical": "Mr._Irrelevant_(film)",
+   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_(film)",
+   "type": "Film",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "Publicity for the film ahead of its 25th Dec release (inference); the specific trigger on 20th Dec was not found.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "Publicity for the film ahead of its 25th Dec release (inference); the specific trigger on 20th Dec was not found.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Paramount+",
+     "url": "https://www.paramountplus.com/sneak-peak/mr-irrelevant-movie-everything-you-need-to-know/"
+    },
+    {
+     "title": "The Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/entertainment/movies/david-corenswet-mr-irrelevant-eagles-giants-20261221.html"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/mr-irrelevant-david-corenswet-on-playing-a-real-life-superman/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Biopic of John Tuggle, the last pick of the 1983 NFL draft, with David Corenswet. Its promotion continued ahead of the 25th Dec release."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 46,
+     "views": 50359,
+     "confidence": "lo",
+     "anchor": "a42"
+    }
+   ]
+  },
+  {
    "id": "murder-of-tara-lynn-grant",
    "title": "Murder of Tara Lynn Grant",
    "canonical": "Murder_of_Tara_Lynn_Grant",
@@ -33256,8 +33846,8 @@
    "type": "TV host and comedian",
    "first_charted": "2026-12-19",
    "cause": {
-    "text": "Netflix released all eight episodes of Raising the Cannons on 18th Dec (3:01 a.m. ET); reviews and reactions from the mothers followed on 18th and 19th Dec.",
-    "confidence": "md"
+    "text": "The 18th Dec Netflix release of Raising the Cannons and the reaction to it.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -33265,6 +33855,12 @@
      "text": "Netflix released all eight episodes of Raising the Cannons on 18th Dec (3:01 a.m. ET); reviews and reactions from the mothers followed on 18th and 19th Dec.",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "The 18th Dec Netflix release of Raising the Cannons and the reaction to it.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -33283,12 +33879,24 @@
     {
      "title": "Bossip",
      "url": "https://bossip.com/4668826/nick-cannon-baby-mama-lanisha-cole-abby-de-la-rosa-raising-the-cannons-reactions/"
+    },
+    {
+     "title": "theGrio",
+     "url": "https://thegrio.com/2026/12/20/raising-the-cannons-reactions-black-voices-lanisha-cole/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/swooon/1344894/abby-de-la-rosa-relationship-status-nick-cannon-raising-the-cannons-finale/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-19",
      "text": "American rapper, TV host and Wild 'N Out creator who has 12 children with six women. Netflix released his reality series Raising the Cannons on 18th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Backlash over the portrayal of LaNisha Cole in Raising the Cannons spread."
     }
    ],
    "charted": [
@@ -33298,6 +33906,13 @@
      "views": 93551,
      "confidence": "md",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 15,
+     "views": 109456,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -34167,6 +34782,14 @@
     {
      "title": "OTTweek",
      "url": "https://ottweek.com/reviews/o-m-operation-mole-review"
+    },
+    {
+     "title": "Times Now via 1001RSS",
+     "url": "https://1001rss.com/article/4631220-om-ott-verdict-dhanush-starrer-with-mammootty-sai-pallavi-disappoints-fans-make-appeal-to-d-na"
+    },
+    {
+     "title": "123telugu",
+     "url": "https://www.123telugu.com/mnews/om-on-netflix-netizens-show-no-mercy-as-dhanushs-film-gets-brutally-trolled-prp.html"
     }
    ],
    "timeline": [
@@ -34177,6 +34800,10 @@
     {
      "date": "2026-12-19",
      "text": "Second day of the Netflix streaming run (premiered 18th Dec in five languages); views rose again from the 18th Dec jump."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Mixed reactions followed the Netflix premiere."
     }
    ],
    "charted": [
@@ -34193,6 +34820,13 @@
      "views": 58461,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 39,
+     "views": 55727,
+     "confidence": "md",
+     "anchor": "a36"
     }
    ]
   },
@@ -34925,18 +35559,6 @@
    ],
    "sources": [
     {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/2026/12/14/john-ramsey-defends-patsy-infamous-ransom-note/"
-    },
-    {
-     "title": "TV Insider",
-     "url": "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/"
-    },
-    {
-     "title": "Geo News",
-     "url": "https://www.geo.tv/latest/695090-who-killed-jobbent-ramsey-family-says-netflix-never-asked-them"
-    },
-    {
      "title": "Hello!",
      "url": "https://hellomagazine.com/celebrities/941292/why-pineapple-theory-controversial-clue-unsolved-jonbenet-case"
     },
@@ -34971,6 +35593,18 @@
     {
      "title": "PureWow",
      "url": "https://www.purewow.com/entertainment/netflix-jonbenet-ramsey-series-2026"
+    },
+    {
+     "title": "Men's Journal",
+     "url": "https://www.mensjournal.com/news/john-ramsey-patsy-jonbenet-ransom-note-118000"
+    },
+    {
+     "title": "Tyla",
+     "url": "https://www.tyla.com/real-life/jonbenet-ramsey-ransom-note-patsy-john-787821-20261216"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
     }
    ],
    "timeline": [
@@ -35001,6 +35635,10 @@
     {
      "date": "2026-12-18",
      "text": "views fell to 52,461 in a steady decay"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "John Ramsey's defence of her circulated as interest in the Netflix drama eased."
     }
    ],
    "charted": [
@@ -35052,6 +35690,13 @@
      "views": 52461,
      "confidence": "hi",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 44,
+     "views": 51557,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -36390,8 +37035,8 @@
    "type": "Film",
    "first_charted": "2026-12-01",
    "cause": {
-    "text": "A new rise with its own trigger: the extended cut began streaming as a paid rental on JioHotstar on 17th Dec, on top of the stored theatrical run",
-    "confidence": "hi"
+    "text": "Corrected: the paid extended-cut rental on JioHotstar from 17th Dec, while the film was still in cinemas; an earlier entry said the theatrical run had ended.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -36411,13 +37056,15 @@
      "text": "A new rise with its own trigger: the extended cut began streaming as a paid rental on JioHotstar on 17th Dec, on top of the stored theatrical run",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Corrected: the paid extended-cut rental on JioHotstar from 17th Dec, while the film was still in cinemas; an earlier entry said the theatrical run had ended.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/ramayana-box-office-ranbir-kapoor-and-yash-starrer-registers-bollywoods-fourth-biggest-sixth-weekend-ahead-of-ott-debut"
-    },
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/11/ramayana-part-1-jiohotstar-digital-debut.amp.html"
@@ -36461,6 +37108,10 @@
     {
      "title": "FilmiBeat",
      "url": "https://www.filmibeat.com/bollywood/box-office/2026/ramayana-worldwide-box-office-record-no-1-overseas-film-outperforms-2026-big-films-amid-hit-debate-541281.html"
+    },
+    {
+     "title": "Filmibeat",
+     "url": "https://www.filmibeat.com/bollywood/ott/2026/ramayana-ott-jiohotstar-rental-price-extended-cut-541549.html"
     }
    ],
    "timeline": [
@@ -36523,6 +37174,10 @@
     {
      "date": "2026-12-19",
      "text": "Views held level at 83,540 as the paid extended-cut rental on JioHotstar ran for a third day and the theatrical window had ended on 17th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Views held level with the paid extended-cut rental on JioHotstar; no new event found."
     }
    ],
    "charted": [
@@ -36630,6 +37285,13 @@
      "views": 83540,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 24,
+     "views": 82309,
+     "confidence": "md",
+     "anchor": "a21"
     }
    ]
   },
@@ -37092,6 +37754,14 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/scarlett-johansson-ray-gunn-netflix-dunesday/"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/ray-gunn-rotten-tomatoes-score-critics-audience-brad-bird-netflix"
     }
    ],
    "timeline": [
@@ -37102,6 +37772,10 @@
     {
      "date": "2026-12-19",
      "text": "First full day on Netflix: Ray Gunn was reported on the Netflix global Top 10 (FlixPatrol) with 91% critics and 97% audience scores on Rotten Tomatoes."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "First weekend on Netflix, with strong critic and audience scores reported."
     }
    ],
    "charted": [
@@ -37118,6 +37792,13 @@
      "views": 91332,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 19,
+     "views": 96341,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -37788,8 +38469,8 @@
    "type": "Actor",
    "first_charted": "2026-12-16",
    "cause": {
-    "text": "Continuing: release of Avengers: Doomsday with Downey as Doctor Doom, on top of premiere coverage and his Walk of Fame star on 15th Dec. On 18th Dec the US release and its ending, in which a Tony Stark variant arrives on Battleworld, kept attention on him, and audience reviews praised his Doom.",
-    "confidence": "md"
+    "text": "The release of Avengers: Doomsday with Downey as Doctor Doom and the Tony Stark ending.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -37803,17 +38484,15 @@
      "text": "Continuing: release of Avengers: Doomsday with Downey as Doctor Doom, on top of premiere coverage and his Walk of Fame star on 15th Dec. On 18th Dec the US release and its ending, in which a Tony Stark variant arrives on Battleworld, kept attention on him, and audience reviews praised his Doom.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "The release of Avengers: Doomsday with Downey as Doctor Doom and the Tony Stark ending.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Parade",
-     "url": "https://parade.com/entertainment/avengers-doomsday-ending-explained-did-doctor-doom-change-reality-is-tony-stark-still-alive"
-    },
-    {
-     "title": "The Ringer",
-     "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans"
-    },
     {
      "title": "Screen Daily",
      "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
@@ -37853,6 +38532,14 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-sets-up-secret-wars-with-a-huge-mcu-return-and-a-new-rumor-reveals-whats-next-a231575"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2248646-robert-downey-jr-avengers-doomsday-tony-stark-fan-reactions"
     }
    ],
    "timeline": [
@@ -37871,6 +38558,10 @@
     {
      "date": "2026-12-19",
      "text": "Coverage of his Doctor Doom and the Tony Stark variant ending continued after the 18th Dec US release."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Record opening estimates for Avengers: Doomsday kept attention on his two roles."
     }
    ],
    "charted": [
@@ -37901,6 +38592,13 @@
      "views": 56185,
      "confidence": "md",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 37,
+     "views": 56181,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -40108,14 +40806,6 @@
    ],
    "sources": [
     {
-     "title": "Den of Geek",
-     "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
-    },
-    {
-     "title": "ComicBook.com",
-     "url": "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/"
-    },
-    {
      "title": "Game Rant",
      "url": "https://gamerant.com/avengers-doomsday-ending-explained-how-it-sets-up-secret-wars/"
     },
@@ -40154,6 +40844,14 @@
     {
      "title": "Bleeding Cool",
      "url": "https://bleedingcool.com/comics/marvel-republish-jonathan-hickman-esad-ribic-secret-wars-as-facsimiles/"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/avengers-doomsday-battleworld-new-universe-explained/"
+    },
+    {
+     "title": "PCWorld",
+     "url": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html"
     }
    ],
    "timeline": [
@@ -40168,6 +40866,10 @@
     {
      "date": "2026-12-19",
      "text": "Explainers and reading guides on 18th-19th Dec compared the Doomsday ending with Hickman's comic, with Marvel facsimile reprints due from 20th Jan 2027."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Explainers of the Doomsday ending kept pointing readers to the comic."
     }
    ],
    "charted": [
@@ -40191,6 +40893,13 @@
      "views": 63529,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 34,
+     "views": 58162,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -40660,8 +41369,8 @@
    "type": "Film",
    "first_charted": "2026-12-03",
    "cause": {
-    "text": "The extended re-release and the spread of its new credits scenes, which lifted views from 2nd Dec",
-    "confidence": "hi"
+    "text": "Revised: Avengers: Doomsday answering this film's post-credits question, on top of the stored extended re-release, now in the background (inference).",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -40669,6 +41378,12 @@
      "text": "The extended re-release and the spread of its new credits scenes, which lifted views from 2nd Dec",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Revised: Avengers: Doomsday answering this film's post-credits question, on top of the stored extended re-release, now in the background (inference).",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -40695,12 +41410,32 @@
     {
      "title": "LaughingPlace",
      "url": "https://www.laughingplace.com/disney-entertainment/spider-man-brand-new-day-rerelease-december-4/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://www.slashfilm.com/2347774/avengers-doomsday-what-happened-tom-holland-spider-man/"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/is-spider-man-in-avengers-doomsday-heres-what-you-need-to-know-spoilers-a231529"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-03",
      "text": "Marvel and Sony film starring Tom Holland. Details of new scenes in its extended re-release, due on 4th Dec, spread on 2nd and 3rd Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Doomsday's opening weekend sent readers back to this film."
     }
    ],
    "charted": [
@@ -40710,6 +41445,13 @@
      "views": 47007,
      "confidence": "hi",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 36,
+     "views": 56433,
+     "confidence": "md",
+     "anchor": "a33"
     }
    ]
   },
@@ -42385,18 +43127,6 @@
    ],
    "sources": [
     {
-     "title": "ComingSoon.net",
-     "url": "https://www.comingsoon.net/movies/news/2245356-i-play-rocky-digital-release-date-sylvester-stallone-biopic"
-    },
-    {
-     "title": "Collider",
-     "url": "https://collider.com/i-play-rocky-digital-release-date-december-2026/"
-    },
-    {
-     "title": "Yahoo (People)",
-     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/samuel-l-jackson-says-sylvester-164358169.html"
-    },
-    {
      "title": "Fox News",
      "url": "https://www.foxnews.com/video/6409762394112"
     },
@@ -42431,6 +43161,18 @@
     {
      "title": "Volksstimme (dpa)",
      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/sylvester-stallone-erhalt-golden-globe-ehrenpreis-4368403"
+    },
+    {
+     "title": "TVLine",
+     "url": "https://www.tvline.com/2350033/tulsa-king-season-4-finale-sylvester-stallone-interview/"
+    },
+    {
+     "title": "Paramount+",
+     "url": "https://www.paramountplus.com/sneak-peak/tulsa-king-season-4-ending-explained/"
+    },
+    {
+     "title": "The TV Cave",
+     "url": "https://www.thetvcave.com/post/what-to-watch-december-18"
     }
    ],
    "timeline": [
@@ -42445,6 +43187,10 @@
     {
      "date": "2026-12-19",
      "text": "Views reached the 28-day peak, one day after the Tulsa King season 4 finale and Frisco King premiere (with a Stallone appearance) streamed on Paramount+; no new 19th Dec event found."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Views eased after the 18th Dec Tulsa King finale and Frisco King premiere; no new event found."
     }
    ],
    "charted": [
@@ -42468,6 +43214,13 @@
      "views": 74586,
      "confidence": "md",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 32,
+     "views": 64206,
+     "confidence": "md",
+     "anchor": "a29"
     }
    ]
   },
@@ -42538,12 +43291,28 @@
     {
      "title": "PinkNews",
      "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/20/tabby-stoecker-judges-fuming-2026/"
+    },
+    {
+     "title": "Memorable TV",
+     "url": "https://www.memorabletv.com/news/tabby-stoecker-wins-strictly-come-dancing-2026-after-three-way/"
+    },
+    {
+     "title": "Press Association via Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/strictly-champion-tabby-stoecker-excited-144838315.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-19",
      "text": "Article on the British skeleton racer who won mixed team Olympic gold in 2026. She and Mark Karmalita won Strictly Come Dancing on 19th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Follow-up coverage of her Strictly win; views fell from the finale-night level."
     }
    ],
    "charted": [
@@ -42553,6 +43322,13 @@
      "views": 114911,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 45,
+     "views": 51454,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -44317,6 +45093,55 @@
    ]
   },
   {
+   "id": "timoth-e-chalamet",
+   "title": "Timothée Chalamet",
+   "canonical": "Timothée_Chalamet",
+   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+   "type": "Actor",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "Hosting Saturday Night Live on 19th Dec (early 20th Dec UTC) and the widely reported AI remark, during the opening weekend of Dune: Part Three.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "Hosting Saturday Night Live on 19th Dec (early 20th Dec UTC) and the widely reported AI remark, during the opening weekend of Dune: Part Three.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/jadegomez510/timothee-chalamet-snl-f-bomb-ai-guardrails"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/20/timothee-chalamet-addresses-opera-ballet-controversy-gets-roasted-by-michael-b-jordan-apologizes-to-tina-fey-for-manspreading-at-knicks-game-in-snl-monologue-video/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "American and French actor who stars in Dune: Part Three. He hosted Saturday Night Live on 19th Dec and closed it with a profane plea for AI safeguards."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 21,
+     "views": 91047,
+     "confidence": "hi",
+     "anchor": "a18"
+    }
+   ]
+  },
+  {
    "id": "tom-skerritt",
    "title": "Tom Skerritt",
    "canonical": "Tom_Skerritt",
@@ -44603,6 +45428,55 @@
      "views": 134173,
      "confidence": "hi",
      "anchor": "a10"
+    }
+   ]
+  },
+  {
+   "id": "tony-stark-marvel-cinematic-universe",
+   "title": "Tony Stark (Marvel Cinematic Universe)",
+   "canonical": "Tony_Stark_(Marvel_Cinematic_Universe)",
+   "url": "https://en.wikipedia.org/wiki/Tony_Stark_(Marvel_Cinematic_Universe)",
+   "type": "Film character",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "The closing reveal of a new Tony Stark in Avengers: Doomsday.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "The closing reveal of a new Tony Stark in Avengers: Doomsday.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nerdist",
+     "url": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/avengers-doomsday-reveals-iron-mans-shock-return-setting-possible-showdown-doctor-doom-1839537"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2248646-robert-downey-jr-avengers-doomsday-tony-stark-fan-reactions"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Marvel films' Iron Man, who died in Avengers: Endgame. Avengers: Doomsday, released on 18th Dec, ends with an alternate Tony Stark arriving."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 40,
+     "views": 54524,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -45526,6 +46400,55 @@
      "views": 83175,
      "confidence": "hi",
      "anchor": "a31"
+    }
+   ]
+  },
+  {
+   "id": "vanessa-kirby",
+   "title": "Vanessa Kirby",
+   "canonical": "Vanessa_Kirby",
+   "url": "https://en.wikipedia.org/wiki/Vanessa_Kirby",
+   "type": "Actress",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "Her role in Avengers: Doomsday during its opening weekend (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "Her role in Avengers: Doomsday during its opening weekend (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CinemaBlend",
+     "url": "https://www.cinemablend.com/movies/who-mvp-avengers-doomsday-fans-pick-i-agree-sue-storm"
+    },
+    {
+     "title": "SuperHeroHype",
+     "url": "https://www.superherohype.com/movies/717745-vanessa-kirby-avengers-doomsday-pregnancy-filming"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/marvel-fans-react-vanessa-kirby-wanda-avengers-doomsday-spoiler/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "British actress who plays Sue Storm in Avengers: Doomsday. Coverage on 19th Dec reported fans calling her character a standout."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 38,
+     "views": 55909,
+     "confidence": "md",
+     "anchor": "a35"
     }
    ]
   },
@@ -46811,6 +47734,51 @@
    ]
   },
   {
+   "id": "worlds-end-2026",
+   "title": "Worlds End (2026)",
+   "canonical": "Worlds_End_(2026)",
+   "url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
+   "type": "Wrestling event",
+   "first_charted": "2026-12-20",
+   "cause": {
+    "text": "The event itself, held on the evening of 19th Dec in the US (early 20th Dec UTC), and its results.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-20",
+     "text": "The event itself, held on the evening of 19th Dec in the US (early 20th Dec UTC), and its results.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sports Illustrated",
+     "url": "https://www.si.com/fannation/wrestling/aew/aew-worlds-end-2026-results-highlights-and-live-blog"
+    },
+    {
+     "title": "Wrestling Inc.",
+     "url": "https://www.wrestlinginc.com/2351324/aew-worlds-end-december-19-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "AEW's year-end pay-per-view, held in Minneapolis on 19th Dec. MJF beat Kyle Fletcher in a ladder match to win the vacant World Championship."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-20",
+     "rank": 12,
+     "views": 133383,
+     "confidence": "hi",
+     "anchor": "a9"
+    }
+   ]
+  },
+  {
    "id": "wrestlepalooza-2026",
    "title": "Wrestlepalooza (2026)",
    "canonical": "Wrestlepalooza_(2026)",
@@ -47109,14 +48077,6 @@
    ],
    "sources": [
     {
-     "title": "Managing IP",
-     "url": "https://www.managingip.com/article/2a5d08lcu0fnaw0tn5k3k/icm-registry-expands-brand-protection-options-as-xxx-blocks-expire"
-    },
-    {
-     "title": "Domain Name Wire, .xxx tag page",
-     "url": "https://domainnamewire.com/tag/xxx/"
-    },
-    {
      "title": "ABTdomain",
      "url": "https://abtdomain.com/tlds-reports/2026-11/statistics-2026-11-24/"
     },
@@ -47155,6 +48115,14 @@
     {
      "title": "ParityAI",
      "url": "https://parityai.pro/data/wikipedia-most-read-2026"
+    },
+    {
+     "title": "Hurricane Electric",
+     "url": "https://bgp.he.net/report/dns/xxx"
+    },
+    {
+     "title": "Gandi",
+     "url": "https://www.gandi.net/en-US/domain/tld/xxx"
     }
    ],
    "timeline": [
@@ -47317,6 +48285,10 @@
     {
      "date": "2026-12-19",
      "text": "Views fell to 172,127 from the 314,966 peak on 18th Dec; no trigger was found and analysts flag this page's traffic as largely automated."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "No trigger found; views fell back from the 18th Dec peak."
     }
    ],
    "charted": [
@@ -47599,6 +48571,13 @@
      "views": 172127,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 10,
+     "views": 156649,
+     "confidence": "lo",
+     "anchor": "a7"
     }
    ]
   },
@@ -47841,6 +48820,10 @@
     {
      "date": "2026-12-19",
      "text": "Views fell to 66,719 from the 142,259 peak on 18th Dec; no announcement, release or streaming change was found."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "No trigger found; views stayed well above baseline."
     }
    ],
    "charted": [
@@ -47885,6 +48868,13 @@
      "views": 66719,
      "confidence": "lo",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 29,
+     "views": 69002,
+     "confidence": "lo",
+     "anchor": "a26"
     }
    ]
   },
@@ -48162,6 +49152,10 @@
     {
      "date": "2026-12-19",
      "text": "Views reached a new high of 109,111 with no brand news found for 18th-19th Dec."
+    },
+    {
+     "date": "2026-12-20",
+     "text": "No brand news explains the new high; several X-titled pages were again elevated."
     }
    ],
    "charted": [
@@ -48199,6 +49193,13 @@
      "views": 109111,
      "confidence": "lo",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 14,
+     "views": 110219,
+     "confidence": "lo",
+     "anchor": "a11"
     }
    ]
   },
