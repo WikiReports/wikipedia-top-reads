@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -591,7 +591,8 @@
     "marvel-cinematic-universe-phase-six",
     "secret-wars",
     "vanessa-kirby",
-    "tony-stark-marvel-cinematic-universe"
+    "tony-stark-marvel-cinematic-universe",
+    "list-of-highest-grossing-films"
    ]
   },
   {
@@ -848,6 +849,17 @@
    "members": [
     "john-tuggle",
     "mr-irrelevant-film"
+   ]
+  },
+  {
+   "id": "frankie-valli-death",
+   "title": "Death of Frankie Valli",
+   "summary": "Frankie Valli's death on 20th Dec 2026 (US time) and readers looking up the Four Seasons and its founding members.",
+   "members": [
+    "frankie-valli",
+    "the-four-seasons-band",
+    "bob-gaudio",
+    "tommy-devito-musician"
    ]
   }
  ],
@@ -1625,12 +1637,24 @@
     {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/film/news/avengers-doomsday-dune-3-record-biggest-weekend-box-office-43877/"
+    },
+    {
+     "title": "Briefs",
+     "url": "https://www.briefs.co/news/weekend-box-office-smashes-records-thanks-to-avengers-and-du/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-20",
      "text": "Wikipedia's overview of the year in cinema. Avengers: Doomsday and Dune: Part Three set a record combined box-office weekend ending 20th Dec."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Record weekend coverage continued; views eased to 63,172."
     }
    ],
    "charted": [
@@ -1640,6 +1664,13 @@
      "views": 67299,
      "confidence": "lo",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 33,
+     "views": 63172,
+     "confidence": "lo",
+     "anchor": "a29"
     }
    ]
   },
@@ -3181,18 +3212,6 @@
    ],
    "sources": [
     {
-     "title": "Sporting Life",
-     "url": "https://www.sportinglife.com/darts/news/darts-results-gary-anderson-and-gian-van-veen-both-win-first-round-ties-without-dropping-a-leg/236030"
-    },
-    {
-     "title": "Sporting Life",
-     "url": "https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-draw-schedule-betting-odds-results-and-live-sky-sports-tv-coverage-for-the-ally-pally-showpiece/235778"
-    },
-    {
-     "title": "Darts News",
-     "url": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night"
-    },
-    {
      "title": "Sky Sports",
      "url": "https://skysports.com/darts/news/13625283/world-darts-championship-henry-coates-20-knocks-out-two-time-world-champion-peter-wright-with-sensational-display"
     },
@@ -3227,6 +3246,18 @@
     {
      "title": "ABC News (Australia)",
      "url": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924"
+    },
+    {
+     "title": "The Star",
+     "url": "https://www.thestar.com.my/sport/others/2026/12/21/darts-greaves-pulls-off-stunning-comeback-to-advance-to-third-round-of-world-darts-championship"
+    },
+    {
+     "title": "ESPN Australia",
+     "url": "https://www.espn.com.au/darts/story/_/id/50851191/world-darts-championship-archie-self-luke-humphries"
+    },
+    {
+     "title": "Flashscore",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-darts-championship-day-11-live-scores-highlights-updates/dQdro9s1/"
     }
    ],
    "timeline": [
@@ -3261,6 +3292,10 @@
     {
      "date": "2026-12-20",
      "text": "Round two began; Beau Greaves's comeback over Gabriel Clemens headlined the day."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Round two continued: Archie Self, 17, beat Joe Hunt 3-2, Rydz beat Aspinall and Humphries beat Brooks; views rose to 97,065."
     }
    ],
    "charted": [
@@ -3319,6 +3354,13 @@
      "views": 96574,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 15,
+     "views": 97065,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -4167,6 +4209,10 @@
     {
      "date": "2026-12-20",
      "text": "Views stayed far above normal with no trigger found."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No trigger was found; views stayed on a plateau at 66,764."
     }
    ],
    "charted": [
@@ -4204,6 +4250,13 @@
      "views": 70344,
      "confidence": "lo",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 30,
+     "views": 66764,
+     "confidence": "lo",
+     "anchor": "a26"
     }
    ]
   },
@@ -5440,10 +5493,6 @@
    ],
    "sources": [
     {
-     "title": "heise online",
-     "url": "https://heise.de/-11291713"
-    },
-    {
      "title": "CyberInsider",
      "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
     },
@@ -5486,6 +5535,10 @@
     {
      "title": "Erkan's Field Diary",
      "url": "https://erkansaka.net/2026/12/19/annas-archive-alternatives"
+    },
+    {
+     "title": "Around Prague",
+     "url": "https://aroundprague.cz/en/news/us/anna-s-archive-shutdown-wikipedia-edit-fight-and-the-data-s-fate"
     }
    ],
    "timeline": [
@@ -5528,6 +5581,10 @@
     {
      "date": "2026-12-20",
      "text": "Follow-up and alternatives guides kept the shutdown in view; no new development found."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Protection was extended to 27th Dec; views eased to 56,452."
     }
    ],
    "charted": [
@@ -5600,6 +5657,13 @@
      "views": 59735,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 39,
+     "views": 56452,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -5775,10 +5839,6 @@
    ],
    "sources": [
     {
-     "title": "e-flux",
-     "url": "https://www.e-flux.com/notes/6783580/moonrise-cancelled"
-    },
-    {
      "title": "YouTube - Skyleryaps",
      "url": "https://www.youtube.com/watch?v=o4AEXc-RKp0"
     },
@@ -5821,6 +5881,10 @@
     {
      "title": "PetaPixel",
      "url": "https://petapixel.com/2026/05/25/nyc-gallery-sold-an-ai-generated-ansel-adams-photo-without-permission/"
+    },
+    {
+     "title": "Substack",
+     "url": "https://artcollecting101.substack.com/p/the-only-ansel-adams-coloring-book"
     }
    ],
    "timeline": [
@@ -5971,6 +6035,10 @@
     {
      "date": "2026-12-20",
      "text": "No explaining event was found."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No trigger was found; views stayed at 80,250, level with the baseline."
     }
    ],
    "charted": [
@@ -6232,6 +6300,13 @@
      "views": 98645,
      "confidence": "lo",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 21,
+     "views": 80250,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
@@ -6521,12 +6596,28 @@
     {
      "title": "Yle",
      "url": "https://yle.fi/a/74-20263366"
+    },
+    {
+     "title": "NHL.com",
+     "url": "https://www.nhl.com/news/antti-niemi-death-blackhawks-global-series-moment-silence"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/antti-niemi-former-sharks-goaltender-dies-1839836"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/sports/a/treyalston/antti-niemi-dead-43-blackhawks-stanley-cup-goalie"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-20",
      "text": "Finnish former NHL goaltender and 2010 Stanley Cup winner. He died aged 43 on 19th Dec, after what his wife described as an accident at home."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "The news of his death continued to circulate; views eased to 65,759 from the 20th Dec peak."
     }
    ],
    "charted": [
@@ -6536,6 +6627,13 @@
      "views": 159268,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 31,
+     "views": 65759,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -6571,14 +6669,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Tom's Guide",
-     "url": "https://tomsguide.com/entertainment/movies/dune-part-three-review-denis-villeneuves-risky-trilogy-finale-is-thrilling-and-the-exact-opposite-of-avengers-doomsday"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/anya-taylor-joy-playing-alia-in-dune-3-was-healing/"
-    },
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29/international"
@@ -6618,6 +6708,14 @@
     {
      "title": "Reality Tea",
      "url": "https://www.realitytea.com/2026/12/21/anya-taylor-joy-sheer-dress-schiaparelli-snl-after-party/"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1344757/saturday-night-live-timothee-chalamet-f-bomb-artificial-intelligence/"
+    },
+    {
+     "title": "Twisted Voxel",
+     "url": "https://twistedvoxel.com/dune-part-three-box-office-opening/"
     }
    ],
    "timeline": [
@@ -6644,6 +6742,10 @@
     {
      "date": "2026-12-20",
      "text": "Surprise cameo on the Chalamet episode of Saturday Night Live during the Part Three opening weekend."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Views eased to 64,796 after the SNL and opening-weekend coverage; the stored ‘cameo’ wording is corrected to introducing the musical guest."
     }
    ],
    "charted": [
@@ -6688,6 +6790,13 @@
      "views": 69904,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 32,
+     "views": 64796,
+     "confidence": "md",
+     "anchor": "a28"
     }
    ]
   },
@@ -7087,14 +7196,6 @@
    ],
    "sources": [
     {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-cinemascore-revealed-and-it-could-spell-trouble-for-latest-mcu-movie-a231590"
-    },
-    {
-     "title": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/avengers-doomsday-box-office-silences-the-fatigue-talk-1.500788165"
-    },
-    {
      "title": "NBC News",
      "url": "https://www.nbcnewyork.com/entertainment/entertainment-news/disney-marvel-doomsday-critics-pan-avengers/6585617/"
     },
@@ -7133,6 +7234,14 @@
     {
      "title": "AP via CJME",
      "url": "https://www.cjme.com/2026/12/21/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/film/news/avengers-doomsday-global-box-office-opening-second-biggest-43880/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     }
    ],
    "timeline": [
@@ -7203,6 +7312,10 @@
     {
      "date": "2026-12-20",
      "text": "Opening weekend ended with estimates of $365m in North America, a record, and $975m worldwide."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Disney confirmed on 20th Dec the record opening, $365m domestic and $977.2m worldwide; views eased to 879,746 from the 16th Dec peak."
     }
    ],
    "charted": [
@@ -7324,6 +7437,13 @@
      "views": 1010747,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 2,
+     "views": 879746,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -7335,8 +7455,8 @@
    "type": "Film",
    "first_charted": "2026-12-15",
    "cause": {
-    "text": "Continuing: spillover from Avengers: Doomsday. After its 18th Dec US release, outlets on 18th Dec explained how the ending (Doom's Battleworld, Steve Rogers as gladiator Nomad, a Tony Stark variant in a Stark Solutions pod, a post-credits Red Hulk scene) sets up this film.",
-    "confidence": "hi"
+    "text": "Continued spillover from the Doomsday ending, plus the Russos’ comments on 21st Dec that the film will not change after fan reactions (inference for the page views).",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -7350,21 +7470,15 @@
      "text": "Continuing: spillover from Avengers: Doomsday. After its 18th Dec US release, outlets on 18th Dec explained how the ending (Doom's Battleworld, Steve Rogers as gladiator Nomad, a Tony Stark variant in a Stark Solutions pod, a post-credits Red Hulk scene) sets up this film.",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Continued spillover from the Doomsday ending, plus the Russos’ comments on 21st Dec that the film will not change after fan reactions (inference for the page views).",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-post-credits-scenes-spoilers-surprise-comic-book-and-secret-wars-connection-explained-a231553"
-    },
-    {
-     "title": "Inverse",
-     "url": "https://www.inverse.com/entertainment/avengers-doomsday-ending-explained-secret-wars"
-    },
-    {
-     "title": "The Direct",
-     "url": "https://thedirect.com/article/avengers-doomsday-ending-explained-secret-wars-battleworld-savage-land-reed-richards"
-    },
     {
      "title": "India TV",
      "url": "https://www.indiatvnews.com/entertainment/news/avengers-secret-wars-cast-confirmed-stars-possible-returns-after-doomsday-and-what-we-know-so-far-2026-12-17-1062169"
@@ -7400,6 +7514,18 @@
     {
      "title": "ComicBasics",
      "url": "https://www.comicbasics.com/check-out-the-locations-where-avengers-secret-wars-will-reportedly-film-in-spain/"
+    },
+    {
+     "title": "Dexerto",
+     "url": "https://www.dexerto.com/tv-movies/avengers-directors-wont-change-secret-wars-based-on-fan-reactions-to-doomsday-3436842/"
+    },
+    {
+     "title": "CinemaBlend",
+     "url": "https://www.cinemablend.com/movies/russos-predict-avengers-controversy-secret-wars"
+    },
+    {
+     "title": "Syfy Wire",
+     "url": "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars"
     }
    ],
    "timeline": [
@@ -7426,6 +7552,10 @@
     {
      "date": "2026-12-20",
      "text": "Explainers and Feige's reported reset comments kept tying the Doomsday ending to this film."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "The Russos’ comments on companion films kept the page in the news; views eased to 146,937."
     }
    ],
    "charted": [
@@ -7470,6 +7600,13 @@
      "views": 174732,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 9,
+     "views": 146937,
+     "confidence": "md",
+     "anchor": "a6"
     }
    ]
   },
@@ -8254,22 +8391,6 @@
    ],
    "sources": [
     {
-     "title": "India TV",
-     "url": "https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-remark-backs-public-s-verdict-2026-12-12-1061697"
-    },
-    {
-     "title": "Filmibeat",
-     "url": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-elimination-is-kanika-mann-eliminated-from-bb20-ahead-of-finale-week-heres-what-we-know-540985.html"
-    },
-    {
-     "title": "Bollywood Shaadis",
-     "url": "https://www.bollywoodshaadis.com/articles/bigg-boss-20-final-week-eviction-87598"
-    },
-    {
-     "title": "Filmibeat (earnings)",
-     "url": "https://filmibeat.com/television/news/2026/bigg-boss-20-eviction-kanika-mann-eliminated-ahead-of-finale-week-here-s-how-much-she-earned-541071.html"
-    },
-    {
      "title": "Business Standard",
      "url": "https://www.business-standard.com/entertainment/bigg-boss-20-update-aamrapali-dubey-eliminated-in-midweek-eviction-nc-126121500911_1.html"
     },
@@ -8300,6 +8421,22 @@
     {
      "title": "LeisureByte",
      "url": "https://leisurebyte.com/bigg-boss-20-grand-finale-yung-dsa/"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-grand-finale-yung-dsa-lifts-the-trophy-beating-qazi-touqeer-finishes-a-massive-season-with-12-25-billion-votes/"
+    },
+    {
+     "title": "Bollywood Shaadis",
+     "url": "https://www.bollywoodshaadis.com/articles/bigg-boss-20-winner-yung-dsa-lifts-trophy-87847"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/bollywood/bigg-boss-20-yung-dsa-beats-qazi-touqeer-salman-faces-backlash-over-remark-1.500790840"
+    },
+    {
+     "title": "Bollywood Shaadis",
+     "url": "https://www.bollywoodshaadis.com/articles/scoutop-clashes-with-mother-on-bb-20-87851"
     }
    ],
    "timeline": [
@@ -8326,6 +8463,10 @@
     {
      "date": "2026-12-20",
      "text": "Grand finale: rapper Yung DSA won the season, with Qazi Touqeer runner-up."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Backlash over the win and the ScoutOP family argument kept the page in the news; views fell to 59,257 from the 20th Dec peak of 622,701."
     }
    ],
    "charted": [
@@ -8370,6 +8511,13 @@
      "views": 622701,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 36,
+     "views": 59257,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -8876,6 +9024,55 @@
      "views": 101764,
      "confidence": "hi",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "bob-gaudio",
+   "title": "Bob Gaudio",
+   "canonical": "Bob_Gaudio",
+   "url": "https://en.wikipedia.org/wiki/Bob_Gaudio",
+   "type": "Musician",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Frankie Valli’s death, which made Gaudio the last living original Four Seasons member, and his public tribute.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Frankie Valli’s death, which made Gaudio the last living original Four Seasons member, and his public tribute.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Parade",
+     "url": "https://parade.com/news/bob-gaudio-frankie-valli-tribute-death-four-seasons"
+    },
+    {
+     "title": "Contact Music",
+     "url": "https://www.contactmusic.com/story/467/3665310/bob-gaudio-mourns-loss-of-irreplaceable-friend-frankie-valli"
+    },
+    {
+     "title": "Yahoo News NZ",
+     "url": "https://nz.news.yahoo.com/last-surviving-original-four-seasons-184010168.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "American songwriter, producer and keyboardist of the Four Seasons. He is the last living original member after Frankie Valli’s death."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 17,
+     "views": 84558,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -9573,6 +9770,100 @@
      "views": 69177,
      "confidence": "hi",
      "anchor": "a31"
+    }
+   ]
+  },
+  {
+   "id": "carlos-tevez",
+   "title": "Carlos Tevez",
+   "canonical": "Carlos_Tevez",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Tevez",
+   "type": "Footballer",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "The ‘Adiós Apache’ farewell match at La Bombonera on 20th Dec (about 22:00 UTC), won 7-5 by the friends’ side.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "The ‘Adiós Apache’ farewell match at La Bombonera on 20th Dec (about 22:00 UTC), won 7-5 by the friends’ side.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Latin Times",
+     "url": "https://www.latintimes.com/carlos-tevez-retires-la-bombonera-farewell-match-603163"
+    },
+    {
+     "title": "Particle News",
+     "url": "https://particle.news/story/carlos-tevez-holds-star-studded-farewell-at-la-bombonera"
+    },
+    {
+     "title": "Time.news",
+     "url": "https://time.news/carlos-tevez-returns-bombonera-farewell-match-espn/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Argentine former footballer. His farewell match ‘Adiós Apache’ was played at La Bombonera on the evening of 20th Dec US time."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 19,
+     "views": 80721,
+     "confidence": "hi",
+     "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "carol-kirkwood",
+   "title": "Carol Kirkwood",
+   "canonical": "Carol_Kirkwood",
+   "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood",
+   "type": "Weather presenter",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Her Celebrity Escape to the Country episode, broadcast on BBC One at 18:30 UTC on 21st Dec (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Her Celebrity Escape to the Country episode, broadcast on BBC One at 18:30 UTC on 21st Dec (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Viewers Guide",
+     "url": "https://www.theviewersguide.com/tvbuzzdaily/upcoming/celebrity-escape-to-the-country/s4e1"
+    },
+    {
+     "title": "Memorable TV",
+     "url": "https://www.memorabletv.com/news/celebrity-escape-country-carol-kirkwood/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Scottish weather presenter, formerly of BBC Breakfast. Her own Celebrity Escape to the Country episode aired on BBC One on 21st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 20,
+     "views": 80269,
+     "confidence": "md",
+     "anchor": "a17"
     }
    ]
   },
@@ -12954,8 +13245,8 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Unknown. No single death explains the level; routine readership of an evergreen list.",
-    "confidence": "hi"
+    "text": "Reports of the deaths of Frankie Valli and Lance Henriksen on 21st Dec UTC, on top of a high routine readership (inference).",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -13035,21 +13326,15 @@
      "text": "Unknown. No single death explains the level; routine readership of an evergreen list.",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Reports of the deaths of Frankie Valli and Lance Henriksen on 21st Dec UTC, on top of a high routine readership (inference).",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Fox 5 Atlanta",
-     "url": "https://www.fox5atlanta.com/news/celebrity-deaths-2026-list"
-    },
-    {
-     "title": "WCAX (AP)",
-     "url": "https://www.wcax.com/2026/12/13/lee-majors-star-six-million-dollar-man-fall-guy-dies-87-reports-say/?outputType=amp"
-    },
-    {
-     "title": "Fox 5 New York",
-     "url": "https://www.fox5ny.com/news/lee-majors-dies"
-    },
     {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/?ftag=YHF4eb9d17"
@@ -13085,6 +13370,18 @@
     {
      "title": "UPI",
      "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/20/lance-henriksen-dies/7811797822121"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/music/frankie-valli-dead-four-seasons-singer-tributes/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/"
+    },
+    {
+     "title": "Fox 10 Phoenix",
+     "url": "https://fox10phoenix.com/news/genevieve-bujold-french-canadian-actress-dies"
     }
    ],
    "timeline": [
@@ -13259,6 +13556,10 @@
     {
      "date": "2026-12-20",
      "text": "Views stayed at the usual level; the deaths of Lance Henriksen and Frankie Valli were reported."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Valli’s and Henriksen’s deaths were reported and views rose to 161,807 from 131,993."
     }
    ],
    "charted": [
@@ -13576,6 +13877,13 @@
      "views": 131993,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 8,
+     "views": 161807,
+     "confidence": "md",
+     "anchor": "a5"
     }
    ]
   },
@@ -14826,10 +15134,6 @@
    ],
    "sources": [
     {
-     "title": "FlixPatrol",
-     "url": "https://flixpatrol.com/top10/hbo-max/"
-    },
-    {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/where-to-watch-dune-1-part-one-streaming-before-dune-part-three"
     },
@@ -14872,6 +15176,10 @@
     {
      "title": "FlixPatrol",
      "url": "https://flixpatrol.com/title/dune-2021/"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/dune-tames-spider-man-brand-new-day-hbo-max-streaming/"
     }
    ],
    "timeline": [
@@ -14898,6 +15206,10 @@
     {
      "date": "2026-12-20",
      "text": "Reported to top HBO Max's movie chart as Part Three's opening weekend ended."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "HBO Max chart placement and the third film’s opening kept interest up; views eased to 78,469."
     }
    ],
    "charted": [
@@ -14942,6 +15254,13 @@
      "views": 87627,
      "confidence": "md",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 23,
+     "views": 78469,
+     "confidence": "md",
+     "anchor": "a19"
     }
    ]
   },
@@ -15033,18 +15352,6 @@
    ],
    "sources": [
     {
-     "title": "DraftKings Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/16/when-does-dune-part-three-come-out/"
-    },
-    {
-     "title": "Box Office Pro",
-     "url": "https://www.boxofficepro.com/long-range-forecast-dune-part-3-aims-for-a-series-high-debut-as-it-opens-against-avengers-doomsday/"
-    },
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/dune-3-box-office-how-much-did-dune-part-three-make-opening-day-previews"
-    },
-    {
      "title": "Dark Horizons",
      "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
     },
@@ -15079,6 +15386,18 @@
     {
      "title": "The Week",
      "url": "https://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html"
+    },
+    {
+     "title": "Slashfilm",
+     "url": "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/"
+    },
+    {
+     "title": "Bastille Post",
+     "url": "https://www.bastillepost.com/global/article/6474950-doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/film/news/avengers-doomsday-dune-3-record-biggest-weekend-box-office-43877/"
     }
    ],
    "timeline": [
@@ -15129,6 +15448,10 @@
     {
      "date": "2026-12-20",
      "text": "Opening weekend estimates of $78m in North America and $181m worldwide, behind Avengers: Doomsday."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "The weekend settled at $78m domestic and $181m worldwide, below the earlier $85m estimate; views eased to 299,921."
     }
    ],
    "charted": [
@@ -15215,6 +15538,13 @@
      "views": 327588,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 7,
+     "views": 299921,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -15250,10 +15580,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Factioz",
-     "url": "https://factioz.com/news/dune-and-dune-part-two-return-to-hbo-max-top-10-in-more-than-15-countries-ahead-of-part-three"
-    },
     {
      "title": "A Digital Boom",
      "url": "https://adigitalboom.com/culture/where-to-watch-dune/"
@@ -15297,6 +15623,10 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/dune-hbo-max-denis-villeneuve-most-faithful-adaptation/"
+    },
+    {
+     "title": "FlixPatrol",
+     "url": "https://flixpatrol.com/top10/hbo-max/"
     }
    ],
    "timeline": [
@@ -15319,6 +15649,10 @@
     {
      "date": "2026-12-20",
      "text": "Near the top of HBO Max's movie chart as Part Three's opening weekend ended."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Streaming and release coverage continued; views eased to 67,618."
     }
    ],
    "charted": [
@@ -15356,6 +15690,13 @@
      "views": 74047,
      "confidence": "md",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 29,
+     "views": 67618,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -17277,6 +17618,10 @@
     {
      "date": "2026-12-20",
      "text": "Her two films completed a record combined opening weekend."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Her page reached a new peak of 69,664 views as the record weekend was confirmed."
     }
    ],
    "charted": [
@@ -17314,6 +17659,13 @@
      "views": 66550,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 26,
+     "views": 69664,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -17390,6 +17742,55 @@
      "views": 65607,
      "confidence": "hi",
      "anchor": "a24"
+    }
+   ]
+  },
+  {
+   "id": "frankie-valli",
+   "title": "Frankie Valli",
+   "canonical": "Frankie_Valli",
+   "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
+   "type": "Singer",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Frankie Valli’s death on 20th Dec, announced by his family and the Four Seasons Organization on the evening of 20th Dec US time (21st Dec UTC).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Frankie Valli’s death on 20th Dec, announced by his family and the Four Seasons Organization on the evening of 20th Dec US time (21st Dec UTC).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/music/frankie-valli-dead-four-seasons-singer-tributes/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-082240101.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "American singer and lead voice of the Four Seasons. His death at 92 was announced on the evening of 20th Dec US time, which was 21st Dec UTC."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 4,
+     "views": 633832,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -25346,12 +25747,24 @@
     {
      "title": "The Irish Times (New York Times)",
      "url": "https://www.irishtimes.com/world/us/2026/12/21/meet-the-maga-dark-horse-shaking-up-the-race-to-succeed-trump/"
+    },
+    {
+     "title": "Newsweek",
+     "url": "https://newsweek.com/john-mcentee-sparks-2028-buzz-as-he-criticizes-iran-war-at-americafest-12842369"
+    },
+    {
+     "title": "TheGrio",
+     "url": "https://thegrio.com/2026/12/20/jd-vance-booed-turning-point-americafest/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-20",
      "text": "Former Trump aide. On 18th Dec he drew cheers at AmericaFest for calling the Iran war a mistake, prompting talk of a 2028 presidential run."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Coverage of his 2028 prospects continued; views held at 54,198, a plateau."
     }
    ],
    "charted": [
@@ -25361,6 +25774,13 @@
      "views": 57081,
      "confidence": "hi",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 40,
+     "views": 54198,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -27249,6 +27669,55 @@
    ]
   },
   {
+   "id": "kelly-morrison",
+   "title": "Kelly Morrison",
+   "canonical": "Kelly_Morrison",
+   "url": "https://en.wikipedia.org/wiki/Kelly_Morrison",
+   "type": "Politician",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Her appointment to Amy Klobuchar’s Senate seat, announced on 21st Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Her appointment to Amy Klobuchar’s Senate seat, announced on 21st Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate"
+    },
+    {
+     "title": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/21/who-is-kelly-morrison-the-us-house-member-now-in-line-to-join-the-us-senate"
+    },
+    {
+     "title": "Time",
+     "url": "https://time.com/article/2026/12/21/kelly-morrison-amy-klobuchar-minnesota-senate/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "US Representative from Minnesota. Governor-elect Amy Klobuchar named her on 21st Dec to fill her Senate seat."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 43,
+     "views": 52933,
+     "confidence": "hi",
+     "anchor": "a39"
+    }
+   ]
+  },
+  {
    "id": "kelsey-grammer",
    "title": "Kelsey Grammer",
    "canonical": "Kelsey_Grammer",
@@ -27753,8 +28222,8 @@
    "type": "Murder case",
    "first_charted": "2026-12-10",
    "cause": {
-    "text": "The 10th Dec release of Netflix's series The Murder of JonBenét Ramsey",
-    "confidence": "hi"
+    "text": "The Netflix series released on 10th Dec, with the 30th anniversary of the killing approaching on 26th Dec (inference); no new case development was found.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -27762,17 +28231,15 @@
      "text": "The 10th Dec release of Netflix's series The Murder of JonBenét Ramsey",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "The Netflix series released on 10th Dec, with the 30th anniversary of the killing approaching on 26th Dec (inference); no new case development was found.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Yahoo News",
-     "url": "https://www.yahoo.com/news/us/article/why-a-bowl-of-pineapple-still-fuels-speculation-in-the-jonbenet-ramsey-case-181743298.html"
-    },
-    {
-     "title": "RadarOnline via AOL",
-     "url": "https://www.aol.com/articles/john-ramsey-blames-boulder-police-231000000.html"
-    },
     {
      "title": "Selectra",
      "url": "https://selectra.co.uk/tv-broadband/news/netflix-uk-top-10-week-pride-and-prejudice-number-one-seven-christmas-films-love-actually-bad-day"
@@ -27812,6 +28279,14 @@
     {
      "title": "ABC News",
      "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
+    },
+    {
+     "title": "The National",
+     "url": "https://www.thenationalnews.com/magazine/2026/12/08/the-murder-of-jonbenet-ramsey-netflix/"
+    },
+    {
+     "title": "What’s on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-bad-day-opens-to-23-5m-views-as-the-murder-of-jonbenet-ramsey-starts-solidly/"
     }
    ],
    "timeline": [
@@ -27854,6 +28329,10 @@
     {
      "date": "2026-12-20",
      "text": "Netflix's dramatisation was reported as its most-watched show worldwide; no new case development was found."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Views eased to 132,081; no new case development was found."
     }
    ],
    "charted": [
@@ -27926,6 +28405,13 @@
      "views": 164309,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 10,
+     "views": 132081,
+     "confidence": "md",
+     "anchor": "a7"
     }
    ]
   },
@@ -28651,6 +29137,59 @@
      "views": 79751,
      "confidence": "hi",
      "anchor": "a20"
+    }
+   ]
+  },
+  {
+   "id": "lance-henriksen",
+   "title": "Lance Henriksen",
+   "canonical": "Lance_Henriksen",
+   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+   "type": "Actor",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Lance Henriksen’s death, announced by his family on the evening of 20th Dec US time (21st Dec UTC) after he died on 17th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Lance Henriksen’s death, announced by his family on the evening of 20th Dec US time (21st Dec UTC) after he died on 17th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/lance-henriksen-dead-aliens-millennium-actor/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/21/lance-henriksen-death-2026/"
+    },
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/lance-henriksen-actor-and-sci-fi-staple-dies-at-86-2000854620"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "American actor known for Aliens and Millennium. His death at 86 on 17th Dec was announced by his family on the evening of 20th Dec US time."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 6,
+     "views": 323468,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -29780,6 +30319,51 @@
    ]
   },
   {
+   "id": "list-of-highest-grossing-films",
+   "title": "List of highest-grossing films",
+   "canonical": "List_of_highest-grossing_films",
+   "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+   "type": "List article",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Interest in where Avengers: Doomsday will rank after its record opening (inference).",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Interest in where Avengers: Doomsday will rank after its record opening (inference).",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-endgame-avatar-box-office/"
+    },
+    {
+     "title": "Comic Basics",
+     "url": "https://www.comicbasics.com/avengers-doomsday-box-office-is-so-huge-that-only-endgame-stands-above-it/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Wikipedia’s ranked list of the highest-grossing films. Avengers: Doomsday’s record opening raised the question of where it will rank."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 44,
+     "views": 52429,
+     "confidence": "lo",
+     "anchor": "a40"
+    }
+   ]
+  },
+  {
    "id": "list-of-highest-grossing-indian-films",
    "title": "List of highest-grossing Indian films",
    "canonical": "List_of_highest-grossing_Indian_films",
@@ -30256,10 +30840,6 @@
    ],
    "sources": [
     {
-     "title": "ScreenCrush",
-     "url": "https://screencrush.com/avengers-doomsday-lowest-rotten-tomatoes-score/"
-    },
-    {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/carolinereid/2026/12/16/avengers-doomsday-becomes-lowest-rated-marvel-mcu-movie-on-rotten-tomatoes/"
     },
@@ -30302,6 +30882,10 @@
     {
      "title": "AP via CJME",
      "url": "https://www.cjme.com/2026/12/21/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
+    },
+    {
+     "title": "Blog Mickey",
+     "url": "https://blogmickey.com/2026/12/avengers-doomsday-has-the-mcus-biggest-critic-audience-gap/"
     }
    ],
    "timeline": [
@@ -30332,6 +30916,10 @@
     {
      "date": "2026-12-20",
      "text": "Doomsday's opening weekend estimates lifted the franchise total."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Disney put the franchise total at $36.15bn; views eased to 85,995."
     }
    ],
    "charted": [
@@ -30383,6 +30971,13 @@
      "views": 94420,
      "confidence": "md",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 16,
+     "views": 85995,
+     "confidence": "md",
+     "anchor": "a13"
     }
    ]
   },
@@ -31675,6 +32270,14 @@
     {
      "title": "InStyle via AOL",
      "url": "https://www.aol.com/articles/mariah-carey-reunites-ex-husband-174202000.html"
+    },
+    {
+     "title": "The Source",
+     "url": "https://thesource.com/2026/12/15/mariah-carey-all-i-want-for-christmas-billboard-hot-100/"
+    },
+    {
+     "title": "WSMV",
+     "url": "https://www.wsmv.com/2026/12/08/mariah-carey-will-sing-national-anthem-super-bowl-lxi/?outputType=amp"
     }
    ],
    "timeline": [
@@ -31685,6 +32288,10 @@
     {
      "date": "2026-12-20",
      "text": "Coverage of her appearance in Nick Cannon's series added to seasonal Christmas-song demand."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Christmas chart demand and the Raising the Cannons coverage continued; views eased to 78,038."
     }
    ],
    "charted": [
@@ -31701,6 +32308,13 @@
      "views": 78406,
      "confidence": "md",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 24,
+     "views": 78038,
+     "confidence": "md",
+     "anchor": "a20"
     }
    ]
   },
@@ -33887,6 +34501,14 @@
     {
      "title": "TV Insider",
      "url": "https://www.tvinsider.com/swooon/1344894/abby-de-la-rosa-relationship-status-nick-cannon-raising-the-cannons-finale/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/nick-cannon-netflix-series-family-co-parenting-1839750"
+    },
+    {
+     "title": "XXL",
+     "url": "https://www.xxlmag.com/nick-cannon-raising-the-cannons-recap/"
     }
    ],
    "timeline": [
@@ -33897,6 +34519,10 @@
     {
      "date": "2026-12-20",
      "text": "Backlash over the portrayal of LaNisha Cole in Raising the Cannons spread."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Views held level at 109,476 as coverage of the series continued."
     }
    ],
    "charted": [
@@ -33913,6 +34539,13 @@
      "views": 109456,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 12,
+     "views": 109476,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -34946,6 +35579,51 @@
      "views": 171394,
      "confidence": "hi",
      "anchor": "a7"
+    }
+   ]
+  },
+  {
+   "id": "olivia-rodrigo",
+   "title": "Olivia Rodrigo",
+   "canonical": "Olivia_Rodrigo",
+   "url": "https://en.wikipedia.org/wiki/Olivia_Rodrigo",
+   "type": "Singer-songwriter",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Her 60 Minutes interview on 20th Dec (US evening) and the backlash coverage on 21st Dec.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Her 60 Minutes interview on 20th Dec (US evening) and the backlash coverage on 21st Dec.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mediaite",
+     "url": "https://www.mediaite.com/media/news/maga-influencers-erupt-at-pop-star-olivia-rodrigo-telling-60-minutes-that-her-mother-had-more-rights-than-she-does/"
+    },
+    {
+     "title": "Townhall",
+     "url": "https://townhall.com/news/amy-curtis/2026/12/21/olivia-rodrigo-interview-n2688430"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "American singer-songwriter. Her 60 Minutes interview aired on the evening of 20th Dec US time and drew right-leaning backlash coverage on 21st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 34,
+     "views": 60689,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },
@@ -37066,14 +37744,6 @@
    ],
    "sources": [
     {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/11/ramayana-part-1-jiohotstar-digital-debut.amp.html"
-    },
-    {
-     "title": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/entertainment/ramayana-ott-release-extended-version-now-streaming/story"
-    },
-    {
      "title": "Eastern Eye",
      "url": "https://www.easterneye.biz/ramayana-extended-cut-arrives-on-jiohotstar-but-subscribers-face-an-unexpected-catch/"
     },
@@ -37112,6 +37782,14 @@
     {
      "title": "Filmibeat",
      "url": "https://www.filmibeat.com/bollywood/ott/2026/ramayana-ott-jiohotstar-rental-price-extended-cut-541549.html"
+    },
+    {
+     "title": "The Week",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/21/ramayana-part-1-box-office-1100-crore-day-46-collection.html"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/ramayanas-extended-cut-on-jiohotstar-what-audiences-missed-in-theatres"
     }
    ],
    "timeline": [
@@ -37178,6 +37856,10 @@
     {
      "date": "2026-12-20",
      "text": "Views held level with the paid extended-cut rental on JioHotstar; no new event found."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "The film crossed 1,100 crore rupees net in India on day 46; views eased to 68,028."
     }
    ],
    "charted": [
@@ -37292,6 +37974,13 @@
      "views": 82309,
      "confidence": "md",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 28,
+     "views": 68028,
+     "confidence": "md",
+     "anchor": "a24"
     }
    ]
   },
@@ -37762,6 +38451,14 @@
     {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/ray-gunn-rotten-tomatoes-score-critics-audience-brad-bird-netflix"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/brad-bird-ray-gunn-netflix-reception-1839870"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/scarlett-johansson-ray-gunn-beats-brad-bird-the-iron-giant-rotten-tomatoes/"
     }
    ],
    "timeline": [
@@ -37776,6 +38473,10 @@
     {
      "date": "2026-12-20",
      "text": "First weekend on Netflix, with strong critic and audience scores reported."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "The film kept its place in the Netflix top 10 and its audience score drew coverage; views eased to 82,501."
     }
    ],
    "charted": [
@@ -37799,6 +38500,13 @@
      "views": 96341,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 18,
+     "views": 82501,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -43127,18 +43835,6 @@
    ],
    "sources": [
     {
-     "title": "Fox News",
-     "url": "https://www.foxnews.com/video/6409762394112"
-    },
-    {
-     "title": "Golden Globes",
-     "url": "https://goldenglobes.com/articles/golden-globes-to-honor-sylvester-stallone-with-the-2027-cecil-b-demille-award/"
-    },
-    {
-     "title": "The Daily Beast",
-     "url": "https://www.thedailybeast.com/obsessed/frisco-king-taylor-sheridan-and-samuel-l-jacksons-crime-comedy-is-a-cheap-knockoff"
-    },
-    {
      "title": "FandomWire",
      "url": "https://fandomwire.com/tulsa-king-season-4-finale-release-date-streaming-schedule/"
     },
@@ -43173,6 +43869,18 @@
     {
      "title": "The TV Cave",
      "url": "https://www.thetvcave.com/post/what-to-watch-december-18"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/taylor-sheridan-tulsa-king-frisco-king-beats-yellowstone-paramount-plus/"
+    },
+    {
+     "title": "Hola",
+     "url": "https://www.hola.com/us/entertainment/20261215941132/golden-globes-golden-eve-presenters-melissa-mccarthy-sylvester-stallone/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://complex.com/pop-culture/a/bernadette-giacomazzo/sylvester-stallone-cecil-demille-award"
     }
    ],
    "timeline": [
@@ -43191,6 +43899,10 @@
     {
      "date": "2026-12-20",
      "text": "Views eased after the 18th Dec Tulsa King finale and Frisco King premiere; no new event found."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Views eased to 51,597; no new event was found."
     }
    ],
    "charted": [
@@ -43221,6 +43933,13 @@
      "views": 64206,
      "confidence": "md",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 46,
+     "views": 51597,
+     "confidence": "md",
+     "anchor": "a42"
     }
    ]
   },
@@ -44047,6 +44766,55 @@
    ]
   },
   {
+   "id": "the-four-seasons-band",
+   "title": "The Four Seasons (band)",
+   "canonical": "The_Four_Seasons_(band)",
+   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_%28band%29",
+   "type": "Band",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Frankie Valli’s death, announced on the evening of 20th Dec US time (21st Dec UTC), which left Bob Gaudio as the last living original member.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Frankie Valli’s death, announced on the evening of 20th Dec US time (21st Dec UTC), which left Bob Gaudio as the last living original member.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo News NZ",
+     "url": "https://nz.news.yahoo.com/last-surviving-original-four-seasons-184010168.html"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/music/frankie-valli-dead-four-seasons-singer-tributes/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "American pop vocal group fronted by Frankie Valli. Valli’s death was announced on the evening of 20th Dec US time, which was 21st Dec UTC."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 14,
+     "views": 97393,
+     "confidence": "hi",
+     "anchor": "a11"
+    }
+   ]
+  },
+  {
    "id": "the-game-awards",
    "title": "The Game Awards",
    "canonical": "The_Game_Awards",
@@ -44195,6 +44963,55 @@
      "views": 62376,
      "confidence": "hi",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "the-gilded-age-tv-series",
+   "title": "The Gilded Age (TV series)",
+   "canonical": "The_Gilded_Age_(TV_series)",
+   "url": "https://en.wikipedia.org/wiki/The_Gilded_Age_%28TV_series%29",
+   "type": "TV series",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "The Season 4 finale, ‘Break the Glass’, which aired at 02:00 UTC on 21st Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "The Season 4 finale, ‘Break the Glass’, which aired at 02:00 UTC on 21st Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Brit + Co",
+     "url": "https://brit.co/the-gilded-age-season-4-finale/"
+    },
+    {
+     "title": "Memoria Film",
+     "url": "https://memoria.film/the-gilded-age-season-4-ending-explained/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-renewed-season-5-hbo"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "HBO period drama set in 1880s New York. Its Season 4 finale, ‘Break the Glass’, aired on 20th Dec at 9 pm US Eastern."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 37,
+     "views": 58471,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -45123,12 +45940,28 @@
     {
      "title": "Just Jared",
      "url": "https://www.justjared.com/2026/12/20/timothee-chalamet-addresses-opera-ballet-controversy-gets-roasted-by-michael-b-jordan-apologizes-to-tina-fey-for-manspreading-at-knicks-game-in-snl-monologue-video/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-43889/"
+    },
+    {
+     "title": "NBC Insider",
+     "url": "https://www.nbc.com/nbc-insider/timothee-chalamet-ai-guardrails-snl-closing-speech"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-20",
      "text": "American and French actor who stars in Dune: Part Three. He hosted Saturday Night Live on 19th Dec and closed it with a profane plea for AI safeguards."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Politicians praised his AI speech; views eased to 76,022 from the 20th Dec peak."
     }
    ],
    "charted": [
@@ -45138,6 +45971,13 @@
      "views": 91047,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 25,
+     "views": 76022,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -45307,6 +46147,51 @@
      "views": 57095,
      "confidence": "hi",
      "anchor": "a36"
+    }
+   ]
+  },
+  {
+   "id": "tommy-devito-musician",
+   "title": "Tommy DeVito (musician)",
+   "canonical": "Tommy_DeVito_(musician)",
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28musician%29",
+   "type": "Musician",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "Frankie Valli’s death on 20th Dec, which sent readers to the band’s founding members (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "Frankie Valli’s death on 20th Dec, which sent readers to the band’s founding members (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762"
+    },
+    {
+     "title": "Yahoo News NZ",
+     "url": "https://nz.news.yahoo.com/last-surviving-original-four-seasons-184010168.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "American guitarist and co-founder of the Four Seasons who died in 2020. Frankie Valli’s death on 20th Dec brought readers to the band’s history."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 35,
+     "views": 59748,
+     "confidence": "md",
+     "anchor": "a31"
     }
    ]
   },
@@ -46440,6 +47325,10 @@
     {
      "date": "2026-12-20",
      "text": "British actress who plays Sue Storm in Avengers: Doomsday. Coverage on 19th Dec reported fans calling her character a standout."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Praise for Sue Storm continued; views eased to 53,386."
     }
    ],
    "charted": [
@@ -46449,6 +47338,13 @@
      "views": 55909,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 42,
+     "views": 53386,
+     "confidence": "md",
+     "anchor": "a38"
     }
    ]
   },
@@ -47689,6 +48585,59 @@
    ]
   },
   {
+   "id": "winter-solstice",
+   "title": "Winter solstice",
+   "canonical": "Winter_solstice",
+   "url": "https://en.wikipedia.org/wiki/Winter_solstice",
+   "type": "Astronomical event",
+   "first_charted": "2026-12-21",
+   "cause": {
+    "text": "The December solstice on 21st Dec at 20:50 UTC, an annual seasonal peak in interest.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-21",
+     "text": "The December solstice on 21st Dec at 20:50 UTC, an annual seasonal peak in interest.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fox 4",
+     "url": "https://www.fox4news.com/news/winter-solstice-2026-what-know-about-shortest-day-year"
+    },
+    {
+     "title": "Northeastern Global News",
+     "url": "https://news.northeastern.edu/2026/12/21/winter-solstice-2026/"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/winter-solstice-2026-shortest-day-222543069.html"
+    },
+    {
+     "title": "EarthSky",
+     "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "The day of the year with the fewest hours of daylight in one hemisphere. The December solstice fell on 21st Dec at 20:50 UTC."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-21",
+     "rank": 27,
+     "views": 69518,
+     "confidence": "md",
+     "anchor": "a23"
+    }
+   ]
+  },
+  {
    "id": "woman-of-peiting",
    "title": "Woman of Peiting",
    "canonical": "Woman_of_Peiting",
@@ -47939,6 +48888,10 @@
     {
      "title": "European Commission",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_722"
+    },
+    {
+     "title": "Digital Policy Alert",
+     "url": "https://digitalpolicyalert.org/change/14801-commission-investigation-into-xnxx-over-alleged-failure-to-protect-minors-and-implement-age-verification-mechanisms-under-the-digital-services-act"
     }
    ],
    "timeline": [
@@ -47981,6 +48934,10 @@
     {
      "date": "2026-11-13",
      "text": "88,074 views, 1.9 times baseline; no event found, with no edits or new Talk threads."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No trigger was found; views rose to 52,332."
     }
    ],
    "charted": [
@@ -48053,6 +49010,13 @@
      "views": 88074,
      "confidence": "lo",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 45,
+     "views": 52332,
+     "confidence": "lo",
+     "anchor": "a41"
     }
    ]
   },
@@ -48076,10 +49040,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "ABTdomain",
-     "url": "https://abtdomain.com/tlds-reports/2026-11/statistics-2026-11-24/"
-    },
     {
      "title": "IANA root database",
      "url": "https://www.iana.org/domains/root/db/xxx.html"
@@ -48123,6 +49083,10 @@
     {
      "title": "Gandi",
      "url": "https://www.gandi.net/en-US/domain/tld/xxx"
+    },
+    {
+     "title": "PPC Land",
+     "url": "https://ppc.land/wikipedias-most-read-articles-of-2025-reach-2-4-billion-hours/"
     }
    ],
    "timeline": [
@@ -48289,6 +49253,10 @@
     {
      "date": "2026-12-20",
      "text": "No trigger found; views fell back from the 18th Dec peak."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No trigger was found; views fell to 109,080 from the 18th Dec peak."
     }
    ],
    "charted": [
@@ -48578,6 +49546,13 @@
      "views": 156649,
      "confidence": "lo",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 13,
+     "views": 109080,
+     "confidence": "lo",
+     "anchor": "a10"
     }
    ]
   },
@@ -48701,6 +49676,10 @@
     {
      "date": "2026-12-18",
      "text": "views rose to 72,640 together with five other X-titled pages, with no trigger"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No trigger was found; views eased to 54,101."
     }
    ],
    "charted": [
@@ -48724,6 +49703,13 @@
      "views": 72640,
      "confidence": "lo",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 41,
+     "views": 54101,
+     "confidence": "lo",
+     "anchor": "a37"
     }
    ]
   },
@@ -48824,6 +49810,10 @@
     {
      "date": "2026-12-20",
      "text": "No trigger found; views stayed well above baseline."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No trigger was found; views eased to 56,757."
     }
    ],
    "charted": [
@@ -48875,6 +49865,13 @@
      "views": 69002,
      "confidence": "lo",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 38,
+     "views": 56757,
+     "confidence": "lo",
+     "anchor": "a34"
     }
    ]
   },
@@ -49156,6 +50153,10 @@
     {
      "date": "2026-12-20",
      "text": "No brand news explains the new high; several X-titled pages were again elevated."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "No brand news was found; views reached a new high of 111,495."
     }
    ],
    "charted": [
@@ -49200,6 +50201,13 @@
      "views": 110219,
      "confidence": "lo",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-21",
+     "rank": 11,
+     "views": 111495,
+     "confidence": "lo",
+     "anchor": "a8"
     }
    ]
   },
