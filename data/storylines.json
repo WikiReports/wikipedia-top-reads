@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -483,7 +483,8 @@
     "xxx-kendrick-lamar-song",
     "xxx-soundtrack",
     "xxx-film-series",
-    "xxx-return-of-xander-cage"
+    "xxx-return-of-xander-cage",
+    "xxx-state-of-the-union"
    ]
   },
   {
@@ -860,6 +861,27 @@
     "the-four-seasons-band",
     "bob-gaudio",
     "tommy-devito-musician"
+   ]
+  },
+  {
+   "id": "zelda-film-trailer-2026",
+   "title": "The Legend of Zelda film trailer",
+   "summary": "The first official trailer for the live-action Legend of Zelda film, released in a Nintendo Direct on 22nd Dec 2026, and the cast members shown in it.",
+   "members": [
+    "the-legend-of-zelda-film",
+    "bo-bragason",
+    "benjamin-evan-ainsworth",
+    "sam-neill",
+    "uli-latukefu"
+   ]
+  },
+  {
+   "id": "devito-patriots-chiefs-2026",
+   "title": "Tommy DeVito's Monday Night Football win",
+   "summary": "Tommy DeVito's late winning touchdown drive for the Patriots at Kansas City on Monday Night Football, and his agent Sean Stellato, shown celebrating in the stands.",
+   "members": [
+    "tommy-devito-american-football",
+    "sean-p-stellato"
    ]
   }
  ],
@@ -1615,7 +1637,7 @@
    "title": "2026 in film",
    "canonical": "2026_in_film",
    "url": "https://en.wikipedia.org/wiki/2026_in_film",
-   "type": "Film year list",
+   "type": "Film list",
    "first_charted": "2026-12-20",
    "cause": {
     "text": "Attention on the record box-office weekend and year totals (inference).",
@@ -1645,6 +1667,10 @@
     {
      "title": "Briefs",
      "url": "https://www.briefs.co/news/weekend-box-office-smashes-records-thanks-to-avengers-and-du/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     }
    ],
    "timeline": [
@@ -1655,6 +1681,10 @@
     {
      "date": "2026-12-21",
      "text": "Record weekend coverage continued; views eased to 63,172."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 50,302 from 63,172 in a decay from the 20th Dec peak."
     }
    ],
    "charted": [
@@ -1671,6 +1701,13 @@
      "views": 63172,
      "confidence": "lo",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 46,
+     "views": 50302,
+     "confidence": "lo",
+     "anchor": "a42"
     }
    ]
   },
@@ -3213,18 +3250,6 @@
    "sources": [
     {
      "title": "Sky Sports",
-     "url": "https://skysports.com/darts/news/13625283/world-darts-championship-henry-coates-20-knocks-out-two-time-world-champion-peter-wright-with-sensational-display"
-    },
-    {
-     "title": "Dave",
-     "url": "https://dave.sport/news/darts-news-today-18-december-2026/"
-    },
-    {
-     "title": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
-    },
-    {
-     "title": "Sky Sports",
      "url": "https://www.skysports.com/darts/news/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry"
     },
     {
@@ -3258,6 +3283,18 @@
     {
      "title": "Flashscore",
      "url": "https://www.flashscore.co.uk/news/darts-pdc-world-darts-championship-day-11-live-scores-highlights-updates/dQdro9s1/"
+    },
+    {
+     "title": "Darts Planet",
+     "url": "https://dartsplanet.tv/2027-world-darts-championship-day-12-gary-anderson/"
+    },
+    {
+     "title": "Oddschecker",
+     "url": "https://www.oddschecker.com/insight/darts/20261220-world-darts-championship-2027-odds-draw-second-round-schedule"
+    },
+    {
+     "title": "Sporting Life",
+     "url": "https://www.sportinglife.com/darts/news/i-am-archie-archie-self/236071"
     }
    ],
    "timeline": [
@@ -3296,6 +3333,10 @@
     {
      "date": "2026-12-21",
      "text": "Round two continued: Archie Self, 17, beat Joe Hunt 3-2, Rydz beat Aspinall and Humphries beat Brooks; views rose to 97,065."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views held at 96,379, level with 97,065, with two sessions of second-round play."
     }
    ],
    "charted": [
@@ -3361,6 +3402,13 @@
      "views": 97065,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 20,
+     "views": 96379,
+     "confidence": "hi",
+     "anchor": "a17"
     }
    ]
   },
@@ -4841,6 +4889,59 @@
    ]
   },
   {
+   "id": "amanda-bynes",
+   "title": "Amanda Bynes",
+   "canonical": "Amanda_Bynes",
+   "url": "https://en.wikipedia.org/wiki/Amanda_Bynes",
+   "type": "Actress",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "The TMZ report and video, published on 21st to 22nd Dec and picked up by other outlets on 22nd Dec. The claim is reported as appearing to show nitrous oxide use; it is unconfirmed.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "The TMZ report and video, published on 21st to 22nd Dec and picked up by other outlets on 22nd Dec. The claim is reported as appearing to show nitrous oxide use; it is unconfirmed.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/21/amanda-bynes-seen-with-nitrous-oxide-canister/"
+    },
+    {
+     "title": "Page Six via AOL",
+     "url": "https://www.aol.com/articles/happened-amanda-bynes-timeline-her-152551000.html"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/amanda-bynes-tense-boyfriend-exchange-nitrous-huffing"
+    },
+    {
+     "title": "Parade via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-bynes-caught-video-nitrous-231342906.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "American former child actress. TMZ published photos and video on 21st to 22nd Dec that appear to show her inhaling from a canister believed to hold nitrous oxide."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 32,
+     "views": 75144,
+     "confidence": "md",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "amanda-nunes",
    "title": "Amanda Nunes",
    "canonical": "Amanda_Nunes",
@@ -5471,7 +5572,7 @@
    "title": "Anna's Archive",
    "canonical": "Anna's_Archive",
    "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-   "type": "Website",
+   "type": "Shadow library",
    "first_charted": "2026-12-01",
    "cause": {
     "text": "Revised: the site announced on 16th Dec that it was shutting down after what it called an apparent enforcement action locked it out of its servers",
@@ -5492,10 +5593,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "CyberInsider",
-     "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
-    },
     {
      "title": "Digital Music News",
      "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/"
@@ -5539,6 +5636,10 @@
     {
      "title": "Around Prague",
      "url": "https://aroundprague.cz/en/news/us/anna-s-archive-shutdown-wikipedia-edit-fight-and-the-data-s-fate"
+    },
+    {
+     "title": "Urgent Matter",
+     "url": "https://www.urgentmatter.press/annas-archive-says-its-likely-finished-after-losing-its-servers/"
     }
    ],
    "timeline": [
@@ -5585,6 +5686,10 @@
     {
      "date": "2026-12-21",
      "text": "Protection was extended to 27th Dec; views eased to 56,452."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views eased to 51,456 from 56,452, a continued decay from the 17th Dec peak."
     }
    ],
    "charted": [
@@ -5664,6 +5769,13 @@
      "views": 56452,
      "confidence": "hi",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 41,
+     "views": 51456,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -5839,10 +5951,6 @@
    ],
    "sources": [
     {
-     "title": "YouTube - Skyleryaps",
-     "url": "https://www.youtube.com/watch?v=o4AEXc-RKp0"
-    },
-    {
      "title": "Pro Photo Daily",
      "url": "https://www.ai-ap.com/publications/article/37153/see-it-now-226-ansel-adams-photographs-of-great-a.html"
     },
@@ -5885,6 +5993,10 @@
     {
      "title": "Substack",
      "url": "https://artcollecting101.substack.com/p/the-only-ansel-adams-coloring-book"
+    },
+    {
+     "title": "Visit Pittsburgh",
+     "url": "https://www.visitpittsburgh.com/events/ansel-adams-majestic-lands/"
     }
    ],
    "timeline": [
@@ -6039,6 +6151,10 @@
     {
      "date": "2026-12-21",
      "text": "No trigger was found; views stayed at 80,250, level with the baseline."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views level at 83,289, 1.2 times baseline; no event found."
     }
    ],
    "charted": [
@@ -6307,6 +6423,13 @@
      "views": 80250,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 24,
+     "views": 83289,
+     "confidence": "lo",
+     "anchor": "a21"
     }
    ]
   },
@@ -6670,18 +6793,6 @@
    ],
    "sources": [
     {
-     "title": "The Numbers",
-     "url": "https://www.the-numbers.com/movie/Dune-Part-Three-%282026%29/international"
-    },
-    {
-     "title": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/bwwtv/article/Anya-Taylor-Joy-Recalls-Begging-Her-Way-Into-DUNE-20261218"
-    },
-    {
-     "title": "Yahoo",
-     "url": "https://sg.news.yahoo.com/anya-taylor-joy-brings-her-174602869.html"
-    },
-    {
      "title": "CinemaBlend",
      "url": "https://www.cinemablend.com/movies/anya-taylor-joy-rainbow-dress-giving-super-mario-than-dune"
     },
@@ -6716,6 +6827,18 @@
     {
      "title": "Twisted Voxel",
      "url": "https://twistedvoxel.com/dune-part-three-box-office-opening/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/anya-taylor-joy-playing-alia-in-dune-3-was-healing/"
+    },
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     }
    ],
    "timeline": [
@@ -6746,6 +6869,10 @@
     {
      "date": "2026-12-21",
      "text": "Views eased to 64,796 after the SNL and opening-weekend coverage; the stored ‘cameo’ wording is corrected to introducing the musical guest."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 63,347 from 64,796 in a decay from the 18th Dec peak."
     }
    ],
    "charted": [
@@ -6797,6 +6924,13 @@
      "views": 64796,
      "confidence": "md",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 37,
+     "views": 63347,
+     "confidence": "md",
+     "anchor": "a33"
     }
    ]
   },
@@ -7196,10 +7330,6 @@
    ],
    "sources": [
     {
-     "title": "NBC News",
-     "url": "https://www.nbcnewyork.com/entertainment/entertainment-news/disney-marvel-doomsday-critics-pan-avengers/6585617/"
-    },
-    {
      "title": "ScreenCrush",
      "url": "https://screencrush.com/avengers-doomsday-lowest-rotten-tomatoes-score/"
     },
@@ -7242,6 +7372,10 @@
     {
      "title": "Box Office Pro",
      "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "title": "ABC News / Good Morning America",
+     "url": "https://www.goodmorningamerica.com/culture/story/avengers-doomsday-breaks-box-office-records-139078702"
     }
    ],
    "timeline": [
@@ -7316,6 +7450,10 @@
     {
      "date": "2026-12-21",
      "text": "Disney confirmed on 20th Dec the record opening, $365m domestic and $977.2m worldwide; views eased to 879,746 from the 16th Dec peak."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 723,906 from 879,746 as coverage moved to the record first Monday of $47.1m and the $1bn worldwide milestone reached in six days."
     }
    ],
    "charted": [
@@ -7444,6 +7582,13 @@
      "views": 879746,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 2,
+     "views": 723906,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -7455,7 +7600,7 @@
    "type": "Film",
    "first_charted": "2026-12-15",
    "cause": {
-    "text": "Continued spillover from the Doomsday ending, plus the Russos’ comments on 21st Dec that the film will not change after fan reactions (inference for the page views).",
+    "text": "Spillover from Doomsday's record opening and ending-explainer coverage, with Secret Wars filming due on 6th Jan 2027 in the background. The stored cause is supported (the Russo comments are revised to 13th to 17th Dec).",
     "confidence": "md"
    },
    "cause_history": [
@@ -7476,25 +7621,15 @@
      "text": "Continued spillover from the Doomsday ending, plus the Russos’ comments on 21st Dec that the film will not change after fan reactions (inference for the page views).",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Spillover from Doomsday's record opening and ending-explainer coverage, with Secret Wars filming due on 6th Jan 2027 in the background. The stored cause is supported (the Russo comments are revised to 13th to 17th Dec).",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "India TV",
-     "url": "https://www.indiatvnews.com/entertainment/news/avengers-secret-wars-cast-confirmed-stars-possible-returns-after-doomsday-and-what-we-know-so-far-2026-12-17-1062169"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-sets-up-secret-wars-with-a-huge-mcu-return-and-a-new-rumor-reveals-whats-next-a231575"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
-    },
-    {
-     "title": "SlashFilm",
-     "url": "https://www.slashfilm.com/2347883/avengers-doomsday-secret-wars-setup-explained/"
-    },
     {
      "title": "IBTimes UK",
      "url": "https://www.ibtimes.co.uk/avengers-doomsday-reveals-iron-mans-shock-return-setting-possible-showdown-doctor-doom-1839537"
@@ -7526,6 +7661,22 @@
     {
      "title": "Syfy Wire",
      "url": "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars"
+    },
+    {
+     "title": "9to5Mac Marvel (9to5marvel)",
+     "url": "https://www.9to5marvel.com/joe-russo-avengers-doomsday-controversy-premeditated-secret-wars/"
+    },
+    {
+     "title": "Kotaku",
+     "url": "https://kotaku.com/avengers-doomsday-secret-wars-russo-changes-rewrites-reshoots-2001010033"
+    },
+    {
+     "title": "Epicstream",
+     "url": "https://epicstream.com/article/avengers-doomsday-sets-up-a-difficult-question-for-secret-wars-russo-brothers-tease"
+    },
+    {
+     "title": "The Walt Disney Company",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
     }
    ],
    "timeline": [
@@ -7556,6 +7707,10 @@
     {
      "date": "2026-12-21",
      "text": "The Russos’ comments on companion films kept the page in the news; views eased to 146,937."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 121,020 from 146,937; no dated Secret Wars news was found for 21st or 22nd Dec."
     }
    ],
    "charted": [
@@ -7607,6 +7762,13 @@
      "views": 146937,
      "confidence": "md",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 15,
+     "views": 121020,
+     "confidence": "md",
+     "anchor": "a12"
     }
    ]
   },
@@ -8039,6 +8201,55 @@
      "views": 78533,
      "confidence": "hi",
      "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "benjamin-evan-ainsworth",
+   "title": "Benjamin Evan Ainsworth",
+   "canonical": "Benjamin_Evan_Ainsworth",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Evan_Ainsworth",
+   "type": "Actor",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "The first Legend of Zelda trailer and cast reveal at the Nintendo Direct on 22nd Dec, 14:00 UTC, in which he is the lead as Link. Spillover from The Legend of Zelda (film).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "The first Legend of Zelda trailer and cast reveal at the Nintendo Direct on 22nd Dec, 14:00 UTC, in which he is the lead as Link. Spillover from The Legend of Zelda (film).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/the-first-legend-of-zelda-trailer-is-finally-here-2000745752"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/article/nintendos-epic-1st-legend-of-zelda-trailer-showcases-sam-neills-final-movie-role-143537620.html"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/who-is-benjamin-evan-ainsworth-legend-of-zelda-5591897/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "British actor who plays Link in the live-action Legend of Zelda film. The first trailer showing him in the role was released on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 25,
+     "views": 82425,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -9024,6 +9235,55 @@
      "views": 101764,
      "confidence": "hi",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "bo-bragason",
+   "title": "Bo Bragason",
+   "canonical": "Bo_Bragason",
+   "url": "https://en.wikipedia.org/wiki/Bo_Bragason",
+   "type": "Actress",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "Her debut as Zelda in the first trailer on 22nd Dec, released in a Nintendo Direct at 14:00 UTC. Spillover from The Legend of Zelda (film).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "Her debut as Zelda in the first trailer on 22nd Dec, released in a Nintendo Direct at 14:00 UTC. Spillover from The Legend of Zelda (film).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "A Digital Boom",
+     "url": "https://adigitalboom.com/culture/bo-bragason/"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/princess-zelda-actress-bo-bragason-legend-of-zelda-movie-5591853/"
+    },
+    {
+     "title": "MartinCid",
+     "url": "https://www.martincid.com/people/bo-bragason/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "British actress who plays Princess Zelda in the live-action Legend of Zelda film. The first trailer showing her in the role was released on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 22,
+     "views": 94089,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -13560,6 +13820,10 @@
     {
      "date": "2026-12-21",
      "text": "Valli’s and Henriksen’s deaths were reported and views rose to 161,807 from 131,993."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views eased to 146,975 from 161,807; no separate event was found."
     }
    ],
    "charted": [
@@ -13884,6 +14148,13 @@
      "views": 161807,
      "confidence": "md",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 11,
+     "views": 146975,
+     "confidence": "md",
+     "anchor": "a8"
     }
    ]
   },
@@ -15134,14 +15405,6 @@
    ],
    "sources": [
     {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/where-to-watch-dune-1-part-one-streaming-before-dune-part-three"
-    },
-    {
-     "title": "A Digital Boom",
-     "url": "https://adigitalboom.com/culture/where-to-watch-dune/"
-    },
-    {
      "title": "CBR",
      "url": "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/"
     },
@@ -15180,6 +15443,14 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/dune-tames-spider-man-brand-new-day-hbo-max-streaming/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "title": "TBreak",
+     "url": "https://tbreak.com/dune-part-three-opening-weekend-box-office/"
     }
    ],
    "timeline": [
@@ -15210,6 +15481,10 @@
     {
      "date": "2026-12-21",
      "text": "HBO Max chart placement and the third film’s opening kept interest up; views eased to 78,469."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 67,964 from 78,469 in a decay from the 20th Dec peak."
     }
    ],
    "charted": [
@@ -15261,6 +15536,13 @@
      "views": 78469,
      "confidence": "md",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 34,
+     "views": 67964,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },
@@ -15352,18 +15634,6 @@
    ],
    "sources": [
     {
-     "title": "Dark Horizons",
-     "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/timlammers/2026/12/18/avengers-doomsday-eyes-as-much-as-380-million-in-opening-weekend/"
-    },
-    {
-     "title": "SlashFilm",
-     "url": "https://slashfilm.com/2342286/dune-part-three-rotten-tomatoes-score-lowest-series/"
-    },
-    {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
     },
@@ -15398,6 +15668,18 @@
     {
      "title": "Variety Australia",
      "url": "https://au.variety.com/2026/film/news/avengers-doomsday-dune-3-record-biggest-weekend-box-office-43877/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "title": "JoBlo",
+     "url": "https://www.joblo.com/avengers-doomsday-dune-3-box-office-record/"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/dune-part-three-box-office-collections-fall-63-on-monday-to-rs-2-39-crores/"
     }
    ],
    "timeline": [
@@ -15452,6 +15734,10 @@
     {
      "date": "2026-12-21",
      "text": "The weekend settled at $78m domestic and $181m worldwide, below the earlier $85m estimate; views eased to 299,921."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views eased to 230,553 from 299,921 in the first Monday after the opening weekend."
     }
    ],
    "charted": [
@@ -15545,6 +15831,13 @@
      "views": 299921,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 6,
+     "views": 230553,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -15580,10 +15873,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "A Digital Boom",
-     "url": "https://adigitalboom.com/culture/where-to-watch-dune/"
-    },
     {
      "title": "CBR",
      "url": "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/"
@@ -15627,6 +15916,10 @@
     {
      "title": "FlixPatrol",
      "url": "https://flixpatrol.com/top10/hbo-max/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     }
    ],
    "timeline": [
@@ -15653,6 +15946,10 @@
     {
      "date": "2026-12-21",
      "text": "Streaming and release coverage continued; views eased to 67,618."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 56,139 from 67,618 in a decay from the 20th Dec peak."
     }
    ],
    "charted": [
@@ -15697,6 +15994,13 @@
      "views": 67618,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 40,
+     "views": 56139,
+     "confidence": "md",
+     "anchor": "a36"
     }
    ]
   },
@@ -17531,8 +17835,8 @@
    "type": "Actress",
    "first_charted": "2026-12-16",
    "cause": {
-    "text": "The 18th Dec US opening of both Avengers: Doomsday and Dune: Part Three, in which she appears",
-    "confidence": "hi"
+    "text": "Continuing interest after her two film openings. The stored cause is supported.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -17546,17 +17850,15 @@
      "text": "The 18th Dec US opening of both Avengers: Doomsday and Dune: Part Three, in which she appears",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Continuing interest after her two film openings. The stored cause is supported.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/15/florence-pugh-pughsday-2026/"
-    },
-    {
-     "title": "The Daily Beast",
-     "url": "https://www.thedailybeast.com/florence-pugh-makes-first-public-appearance-after-new-face-rumors"
-    },
     {
      "title": "Khaleej Times",
      "url": "https://www.khaleejtimes.com/entertainment/florence-pugh-makes-dunesday-her-own-with-roles-in-avengers-doomsday-dune-part-three"
@@ -17596,6 +17898,14 @@
     {
      "title": "Extra",
      "url": "https://extratv.com/2026/12/15/florence-pugh-reacts-to-pughsday-viral-nickname-funny-and-flattering-exclusive/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "title": "Netflix Junkie",
+     "url": "https://www.netflixjunkie.com/hollywood-news-florence-pughs-scores-record-breaking-four-forty-three-million-dollars-box-office-mark-thanks-to-dunesday/"
     }
    ],
    "timeline": [
@@ -17622,6 +17932,10 @@
     {
      "date": "2026-12-21",
      "text": "Her page reached a new peak of 69,664 views as the record weekend was confirmed."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 62,452 from 69,664 in a decay from the 21st Dec peak."
     }
    ],
    "charted": [
@@ -17666,6 +17980,13 @@
      "views": 69664,
      "confidence": "hi",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 38,
+     "views": 62452,
+     "confidence": "md",
+     "anchor": "a34"
     }
    ]
   },
@@ -17750,7 +18071,7 @@
    "title": "Frankie Valli",
    "canonical": "Frankie_Valli",
    "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-   "type": "Singer",
+   "type": "Deceased singer",
    "first_charted": "2026-12-21",
    "cause": {
     "text": "Frankie Valli’s death on 20th Dec, announced by his family and the Four Seasons Organization on the evening of 20th Dec US time (21st Dec UTC).",
@@ -17782,6 +18103,10 @@
     {
      "date": "2026-12-21",
      "text": "American singer and lead voice of the Four Seasons. His death at 92 was announced on the evening of 20th Dec US time, which was 21st Dec UTC."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 186,284 from the 633,832 peak; coverage moved on to tributes and the cause of death given by a representative."
     }
    ],
    "charted": [
@@ -17791,6 +18116,13 @@
      "views": 633832,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 8,
+     "views": 186284,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -25755,6 +26087,18 @@
     {
      "title": "TheGrio",
      "url": "https://thegrio.com/2026/12/20/jd-vance-booed-turning-point-americafest/"
+    },
+    {
+     "title": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/22/john-mcentee-what-to-know"
+    },
+    {
+     "title": "Mediaite",
+     "url": "https://www.mediaite.com/politics/fake-news-white-house-denies-trump-had-friendly-call-with-former-aide-john-mcentee-despite-multiple-reports/"
+    },
+    {
+     "title": "Newsweek via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/nick-fuentes-backs-john-mcentee-130008807.html"
     }
    ],
    "timeline": [
@@ -25765,6 +26109,10 @@
     {
      "date": "2026-12-21",
      "text": "Coverage of his 2028 prospects continued; views held at 54,198, a plateau."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views reached a 28-day high of 76,372, up from 54,198, as reports of a Trump call, its denial and Fuentes' backing spread."
     }
    ],
    "charted": [
@@ -25781,6 +26129,13 @@
      "views": 54198,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 29,
+     "views": 76372,
+     "confidence": "hi",
+     "anchor": "a26"
     }
    ]
   },
@@ -28219,7 +28574,7 @@
    "title": "Killing of JonBenét Ramsey",
    "canonical": "Killing_of_JonBenét_Ramsey",
    "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-   "type": "Murder case",
+   "type": "Unsolved murder",
    "first_charted": "2026-12-10",
    "cause": {
     "text": "The Netflix series released on 10th Dec, with the 30th anniversary of the killing approaching on 26th Dec (inference); no new case development was found.",
@@ -28240,10 +28595,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Selectra",
-     "url": "https://selectra.co.uk/tv-broadband/news/netflix-uk-top-10-week-pride-and-prejudice-number-one-seven-christmas-films-love-actually-bad-day"
-    },
     {
      "title": "Tom's Guide",
      "url": "https://tomsguide.com/entertainment/netflix/netflix-top-10-shows-heres-the-3-to-watch-this-week-including-the-no-1-crime-drama-based-on-a-shocking-true-story-december-15-21"
@@ -28287,6 +28638,10 @@
     {
      "title": "What’s on Netflix",
      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-bad-day-opens-to-23-5m-views-as-the-murder-of-jonbenet-ramsey-starts-solidly/"
+    },
+    {
+     "title": "City of Boulder",
+     "url": "https://bouldercolorado.gov/jonbenet-ramsey-homicide"
     }
    ],
    "timeline": [
@@ -28333,6 +28688,10 @@
     {
      "date": "2026-12-21",
      "text": "Views eased to 132,081; no new case development was found."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 108,367 from 132,081; no new case development was found."
     }
    ],
    "charted": [
@@ -28412,6 +28771,13 @@
      "views": 132081,
      "confidence": "md",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 16,
+     "views": 108367,
+     "confidence": "md",
+     "anchor": "a13"
     }
    ]
   },
@@ -29145,7 +29511,7 @@
    "title": "Lance Henriksen",
    "canonical": "Lance_Henriksen",
    "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
-   "type": "Actor",
+   "type": "Deceased actor",
    "first_charted": "2026-12-21",
    "cause": {
     "text": "Lance Henriksen’s death, announced by his family on the evening of 20th Dec US time (21st Dec UTC) after he died on 17th Dec.",
@@ -29175,12 +29541,28 @@
     {
      "title": "Gizmodo",
      "url": "https://gizmodo.com/lance-henriksen-actor-and-sci-fi-staple-dies-at-86-2000854620"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494"
+    },
+    {
+     "title": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/arts/actor-lance-henriksen-star-of-millennium-and-aliens-dies-at-86"
+    },
+    {
+     "title": "Bleeding Cool",
+     "url": "https://bleedingcool.com/tv/remembrances-of-millennium-aliens-star-lance-henriksen-continue/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-21",
      "text": "American actor known for Aliens and Millennium. His death at 86 on 17th Dec was announced by his family on the evening of 20th Dec US time."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 81,652 from the 323,468 peak as tributes and obituaries continued."
     }
    ],
    "charted": [
@@ -29190,6 +29572,13 @@
      "views": 323468,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 26,
+     "views": 81652,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -29324,7 +29713,7 @@
    "type": "Politician",
    "first_charted": "2026-11-10",
    "cause": {
-    "text": "Her projected loss of re-election on 9th Nov, then her refusal to concede and the disputed count on 10th Nov",
+    "text": "Revised: her resignation from Congress announced on the House floor on 21st Dec, with the Cameo account and a water-pipeline bill adding coverage on 22nd Dec. This replaces the stored cause (her loss of re-election and refusal to concede, 9th to 10th Nov), which is superseded.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -29333,6 +29722,12 @@
      "text": "Her projected loss of re-election on 9th Nov, then her refusal to concede and the disputed count on 10th Nov",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Revised: her resignation from Congress announced on the House floor on 21st Dec, with the Cameo account and a water-pipeline bill adding coverage on 22nd Dec. This replaces the stored cause (her loss of re-election and refusal to concede, 9th to 10th Nov), which is superseded.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -29351,12 +29746,28 @@
     {
      "title": "LGBTQ Nation",
      "url": "https://www.lgbtqnation.com/2026/11/lauren-boebert-refuses-to-concede-while-claiming-she-doesnt-care-about-losing-reelection/"
+    },
+    {
+     "title": "Colorado Newsline",
+     "url": "https://coloradonewsline.com/2026/12/21/lauren-boebert-resigns-from-congress-early/"
+    },
+    {
+     "title": "Roll Call",
+     "url": "https://rollcall.com/2026/12/21/with-curtain-already-closing-rep-lauren-boebert-exits-stage-right"
+    },
+    {
+     "title": "The National News Desk (WBMA)",
+     "url": "https://abc3340.com/news/nation-world/rep-lauren-boebert-republican-colorado-debuts-cameo-account-after-resigning-from-congress-house-floor-capitol-remarks-president-trump"
     }
    ],
    "timeline": [
     {
      "date": "2026-11-10",
      "text": "Colorado congresswoman. CNN projected on 9th Nov that she lost her seat to Eileen Laubacher, and she did not concede on 10th Nov."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views reached 81,547, up from 16,878, a day after her resignation from the House."
     }
    ],
    "charted": [
@@ -29364,6 +29775,13 @@
      "date": "2026-11-10",
      "rank": 27,
      "views": 78977,
+     "confidence": "hi",
+     "anchor": "a24"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 27,
+     "views": 81547,
      "confidence": "hi",
      "anchor": "a24"
     }
@@ -30824,7 +31242,7 @@
    "title": "List of Marvel Cinematic Universe films",
    "canonical": "List_of_Marvel_Cinematic_Universe_films",
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "type": "List article",
+   "type": "Film list",
    "first_charted": "2026-12-14",
    "cause": {
     "text": "Spillover from Avengers: Doomsday's world premiere and presale coverage (inference), with the 8th Dec Nova and X-Men news as a smaller factor. 14th Dec is a new 28-day peak, 1.4 times baseline.",
@@ -30839,14 +31257,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/carolinereid/2026/12/16/avengers-doomsday-becomes-lowest-rated-marvel-mcu-movie-on-rotten-tomatoes/"
-    },
-    {
-     "title": "Complex",
-     "url": "https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores"
-    },
     {
      "title": "Puck",
      "url": "https://puck.news/hollywood/2026/12/disney-s-marvel-problem-too-much-too-fast"
@@ -30886,6 +31296,14 @@
     {
      "title": "Blog Mickey",
      "url": "https://blogmickey.com/2026/12/avengers-doomsday-has-the-mcus-biggest-critic-audience-gap/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "title": "JoBlo",
+     "url": "https://www.joblo.com/avengers-doomsday-dune-3-box-office-record/"
     }
    ],
    "timeline": [
@@ -30920,6 +31338,10 @@
     {
      "date": "2026-12-21",
      "text": "Disney put the franchise total at $36.15bn; views eased to 85,995."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 78,080 from 85,995 in a continued decay."
     }
    ],
    "charted": [
@@ -30978,6 +31400,13 @@
      "views": 85995,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 28,
+     "views": 78080,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -32229,7 +32658,7 @@
    "type": "Singer-songwriter",
    "first_charted": "2026-12-19",
    "cause": {
-    "text": "Revised: coverage of her part in Raising the Cannons, on top of the stored seasonal demand for All I Want for Christmas Is You; the stored cause had no specific trigger.",
+    "text": "Revised stored cause supported: seasonal Christmas demand plus coverage of her part in Raising the Cannons (released 18th Dec). No new 22nd Dec event.",
     "confidence": "md"
    },
    "cause_history": [
@@ -32244,6 +32673,12 @@
      "text": "Revised: coverage of her part in Raising the Cannons, on top of the stored seasonal demand for All I Want for Christmas Is You; the stored cause had no specific trigger.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Revised stored cause supported: seasonal Christmas demand plus coverage of her part in Raising the Cannons (released 18th Dec). No new 22nd Dec event.",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -32278,6 +32713,14 @@
     {
      "title": "WSMV",
      "url": "https://www.wsmv.com/2026/12/08/mariah-carey-will-sing-national-anthem-super-bowl-lxi/?outputType=amp"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/902088/nick-cannon-christmas-after-mariah-carey-divorce/"
+    },
+    {
+     "title": "Billboard via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-want-christmas-no-175733444.html"
     }
    ],
    "timeline": [
@@ -32292,6 +32735,10 @@
     {
      "date": "2026-12-21",
      "text": "Christmas chart demand and the Raising the Cannons coverage continued; views eased to 78,038."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views eased to 67,438 from 78,038 in the tail of the Christmas chart and Raising the Cannons coverage."
     }
    ],
    "charted": [
@@ -32315,6 +32762,13 @@
      "views": 78038,
      "confidence": "md",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 35,
+     "views": 67438,
+     "confidence": "md",
+     "anchor": "a31"
     }
    ]
   },
@@ -34509,6 +34963,14 @@
     {
      "title": "XXL",
      "url": "https://www.xxlmag.com/nick-cannon-raising-the-cannons-recap/"
+    },
+    {
+     "title": "In Touch Weekly via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-therapist-featured-raising-213017985.html"
+    },
+    {
+     "title": "InStyle via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-reveals-shocking-six-230557334.html"
     }
    ],
    "timeline": [
@@ -34523,6 +34985,10 @@
     {
      "date": "2026-12-21",
      "text": "Views held level at 109,476 as coverage of the series continued."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views held near the peak at 99,390 as coverage added the therapist-licence report and Cannon's podcast remarks on spending."
     }
    ],
    "charted": [
@@ -34546,6 +35012,13 @@
      "views": 109476,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 17,
+     "views": 99390,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -37130,6 +37603,47 @@
    ]
   },
   {
+   "id": "pmsf",
+   "title": "PMSF",
+   "canonical": "PMSF",
+   "url": "https://en.wikipedia.org/wiki/PMSF",
+   "type": "Chemical compound",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "Unknown. A jump from 1,121 to 98,887 views with no edit, news or Talk page activity is unexplained.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "Unknown. A jump from 1,121 to 98,887 views with no edit, news or Talk page activity is unexplained.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Phelan-McDermid Syndrome Foundation",
+     "url": "https://pmsf.org/document-tag/phelan-mcdermid-syndrome/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "Laboratory chemical used to block protein-cutting enzymes. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 18,
+     "views": 98887,
+     "confidence": "lo",
+     "anchor": "a15"
+    }
+   ]
+  },
+  {
    "id": "portrayal-of-james-bond-in-film",
    "title": "Portrayal of James Bond in film",
    "canonical": "Portrayal_of_James_Bond_in_film",
@@ -37744,10 +38258,6 @@
    ],
    "sources": [
     {
-     "title": "Eastern Eye",
-     "url": "https://www.easterneye.biz/ramayana-extended-cut-arrives-on-jiohotstar-but-subscribers-face-an-unexpected-catch/"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/quicknews/Ramayana_part_1_2026_Box_Office_Collection_Day_41"
     },
@@ -37790,6 +38300,10 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/ramayanas-extended-cut-on-jiohotstar-what-audiences-missed-in-theatres"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_46"
     }
    ],
    "timeline": [
@@ -37860,6 +38374,10 @@
     {
      "date": "2026-12-21",
      "text": "The film crossed 1,100 crore rupees net in India on day 46; views eased to 68,028."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views eased to 57,539 from 68,028 in a continued decay; no new event found."
     }
    ],
    "charted": [
@@ -37981,6 +38499,13 @@
      "views": 68028,
      "confidence": "md",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 39,
+     "views": 57539,
+     "confidence": "md",
+     "anchor": "a35"
     }
    ]
   },
@@ -38397,6 +38922,55 @@
    ]
   },
   {
+   "id": "rav-wilding",
+   "title": "Rav Wilding",
+   "canonical": "Rav_Wilding",
+   "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
+   "type": "TV presenter",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "He was the featured celebrity in Celebrity Escape to the Country on BBC One, 22nd Dec at 18:30 UTC; a one-day broadcast spike.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "He was the featured celebrity in Celebrity Escape to the Country on BBC One, 22nd Dec at 18:30 UTC; a one-day broadcast spike.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TV Radar",
+     "url": "https://tvradar.uk/celebrity-escape-to-the-country"
+    },
+    {
+     "title": "MemorableTV",
+     "url": "https://www.memorabletv.com/news/celebrity-escape-country-rav-wilding/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-rav-wilding-celebrity-escape-to-the-country-kent"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "British television presenter and former police detective. He was the guest house-hunter on BBC One's Celebrity Escape to the Country, broadcast at 18:30 UTC on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 14,
+     "views": 121790,
+     "confidence": "hi",
+     "anchor": "a11"
+    }
+   ]
+  },
+  {
    "id": "ray-gunn",
    "title": "Ray Gunn",
    "canonical": "Ray_Gunn",
@@ -38477,6 +39051,10 @@
     {
      "date": "2026-12-21",
      "text": "The film kept its place in the Netflix top 10 and its audience score drew coverage; views eased to 82,501."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 75,879 from 82,501 in a decay from the 20th Dec peak; no new event found."
     }
    ],
    "charted": [
@@ -38507,6 +39085,13 @@
      "views": 82501,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 30,
+     "views": 75879,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -38800,6 +39385,55 @@
      "views": 51017,
      "confidence": "hi",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "richard-portnow",
+   "title": "Richard Portnow",
+   "canonical": "Richard_Portnow",
+   "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "News of his death: died on 20th Dec, first reported by TMZ late on 21st Dec UTC and carried widely on 22nd Dec. 22nd Dec is the peak day of the story.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "News of his death: died on 20th Dec, first reported by TMZ late on 21st Dec UTC and carried widely on 22nd Dec. 22nd Dec is the peak day of the story.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News / Good Morning America",
+     "url": "https://abcnews.com/GMA/Culture/sopranos-actor-richard-portnow-dies-suicide-79/story?id=139108634"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/21/richard-portnow-dead/"
+    },
+    {
+     "title": "Entertainment Weekly via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/sopranos-actor-richard-portnow-cause-143043451.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "American character actor known as Harold Melvoin, the lawyer in The Sopranos. His death at 79 on 20th Dec was reported by TMZ late on 21st Dec UTC."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 10,
+     "views": 158334,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -39202,14 +39836,6 @@
    ],
    "sources": [
     {
-     "title": "Screen Daily",
-     "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article"
-    },
-    {
-     "title": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/entertainment/florence-pugh-makes-dunesday-her-own-with-roles-in-avengers-doomsday-dune-part-three"
-    },
-    {
      "title": "Latin Times",
      "url": "https://www.latintimes.com/robert-downey-jr-hollywood-walk-fame-star-602835"
     },
@@ -39248,6 +39874,14 @@
     {
      "title": "ComingSoon",
      "url": "https://www.comingsoon.net/movies/news/2248646-robert-downey-jr-avengers-doomsday-tony-stark-fan-reactions"
+    },
+    {
+     "title": "Variety Australia",
+     "url": "https://au.variety.com/2026/film/news/avengers-doomsday-global-box-office-opening-second-biggest-43880/"
+    },
+    {
+     "title": "Inside the Magic",
+     "url": "https://insidethemagic.net/2026/12/avengers-doomsday-divisive-ending-cj1/"
     }
    ],
    "timeline": [
@@ -39270,6 +39904,10 @@
     {
      "date": "2026-12-20",
      "text": "Record opening estimates for Avengers: Doomsday kept attention on his two roles."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views rose to 51,269 from 44,564 on a decaying trend; Doomsday coverage continued."
     }
    ],
    "charted": [
@@ -39307,6 +39945,13 @@
      "views": 56181,
      "confidence": "hi",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 44,
+     "views": 51269,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -40421,6 +41066,55 @@
    ]
   },
   {
+   "id": "sam-neill",
+   "title": "Sam Neill",
+   "canonical": "Sam_Neill",
+   "url": "https://en.wikipedia.org/wiki/Sam_Neill",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "The Zelda trailer and Nintendo Direct of 22nd Dec confirming Sam Neill as King Rhoam, one of his last roles. Related to The Legend of Zelda (film).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "The Zelda trailer and Nintendo Direct of 22nd Dec confirming Sam Neill as King Rhoam, one of his last roles. Related to The Legend of Zelda (film).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rolling Stone Australia",
+     "url": "https://au.rollingstone.com/movies/movie-news/sam-neill-legend-of-zelda-trailer"
+    },
+    {
+     "title": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/first-look-sam-neill-final-165441267.html"
+    },
+    {
+     "title": "GameFront",
+     "url": "https://www.gamefront.com/news/the-legend-of-zelda-movie-trailer-just-dropped-and-sam-neill-is-confirmed-as-zeldas-father"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "New Zealand actor best known for Jurassic Park, who died on 13th Jul 2026. Nintendo confirmed him as King Rhoam in the Zelda film trailer on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 23,
+     "views": 84979,
+     "confidence": "hi",
+     "anchor": "a20"
+    }
+   ]
+  },
+  {
    "id": "samhain",
    "title": "Samhain",
    "canonical": "Samhain",
@@ -41354,6 +42048,59 @@
      "views": 93887,
      "confidence": "hi",
      "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "sean-p-stellato",
+   "title": "Sean P. Stellato",
+   "canonical": "Sean_P._Stellato",
+   "url": "https://en.wikipedia.org/wiki/Sean_P._Stellato",
+   "type": "Sports agent",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "The Monday Night Football comeback win with his viral reaction, plus Mike Vrabel's 22nd Dec comments about the \"tone it down\" report, with the series announcement as background. Linked to Tommy DeVito (American football).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "The Monday Night Football comeback win with his viral reaction, plus Mike Vrabel's 22nd Dec comments about the \"tone it down\" report, with the series announcement as background. Linked to Tommy DeVito (American football).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato"
+    },
+    {
+     "title": "NBC Sports ProFootballTalk",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-suggests-tommy-devito-sean-stellato-werent-told-to-tone-it-down"
+    },
+    {
+     "title": "The Big Lead",
+     "url": "https://www.thebiglead.com/tommy-devito-agent-sean-stellato-electric-reaction-epic-comeback/"
+    },
+    {
+     "title": "Boston.com",
+     "url": "https://www.boston.com/sports/new-england-patriots/2026/12/10/tommy-devitos-agent-salem-native-sean-stellato/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "American sports agent for Patriots quarterback Tommy DeVito. He was shown celebrating DeVito's winning touchdown on Monday Night Football, and the coach discussed him on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 45,
+     "views": 51189,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -45376,6 +46123,55 @@
    ]
   },
   {
+   "id": "the-legend-of-zelda-film",
+   "title": "The Legend of Zelda (film)",
+   "canonical": "The_Legend_of_Zelda_(film)",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28film%29",
+   "type": "Film",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "First official trailer plus new cast reveal, in a dedicated Nintendo Direct that began at 14:00 UTC on 22nd Dec. Linked articles Bo Bragason, Sam Neill, Benjamin Evan Ainsworth and Uli Latukefu also charted.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "First official trailer plus new cast reveal, in a dedicated Nintendo Direct that began at 14:00 UTC on 22nd Dec. Linked articles Bo Bragason, Sam Neill, Benjamin Evan Ainsworth and Uli Latukefu also charted.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nintendo (corporate release)",
+     "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261222.html"
+    },
+    {
+     "title": "ABC News / Good Morning America",
+     "url": "https://abcnews.com/GMA/Culture/legend-zelda-life-1st-trailer-highly-anticipated-film/story?id=139122385"
+    },
+    {
+     "title": "Gizmodo",
+     "url": "https://gizmodo.com/everything-we-noticed-in-the-legend-of-zelda-trailer-2000855441"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "Live-action film based on the Nintendo game series. Nintendo released its first official trailer and more cast names on 22nd Dec in a dedicated Direct."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 9,
+     "views": 183252,
+     "confidence": "hi",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "the-lord-of-the-rings-the-hunt-for-gollum",
    "title": "The Lord of the Rings: The Hunt for Gollum",
    "canonical": "The_Lord_of_the_Rings:_The_Hunt_for_Gollum",
@@ -45952,6 +46748,18 @@
     {
      "title": "NBC Insider",
      "url": "https://www.nbc.com/nbc-insider/timothee-chalamet-ai-guardrails-snl-closing-speech"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/dune-part-three-china-premiere-canceled-dalai-lama-wardrobe/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/he-looks-like-girl-elon-musk-mocks-timothee-chalamet-reply-resurfaced-2021-dune-video-1840401"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     }
    ],
    "timeline": [
@@ -45962,6 +46770,10 @@
     {
      "date": "2026-12-21",
      "text": "Politicians praised his AI speech; views eased to 76,022 from the 20th Dec peak."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views fell to 51,353 from 76,022 as the SNL and Dune coverage tailed off; the China premiere row and a Musk comment were secondary stories."
     }
    ],
    "charted": [
@@ -45978,6 +46790,13 @@
      "views": 76022,
      "confidence": "hi",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 42,
+     "views": 51353,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -46132,12 +46951,28 @@
     {
      "title": "Boston.com",
      "url": "https://boston.com/sports/new-england-patriots/2026/12/07/tommy-devito-nfl-football-new-england-patriots-minnesota-vikings"
+    },
+    {
+     "title": "NBC Sports ProFootballTalk",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs"
+    },
+    {
+     "title": "NBC Sports Boston",
+     "url": "https://nbcsportsboston.com/nfl/new-england-patriots/live-updates-chiefs-patrick-mahomes-monday-night-football/821009"
+    },
+    {
+     "title": "People via Yahoo Sports UK",
+     "url": "https://uk.sports.yahoo.com/news/tommy-devito-agent-family-wild-163317226.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-11",
      "text": "New England Patriots stand-in quarterback. On 10th Dec (US time) he threw two interceptions in a 10-9 televised loss to Minnesota."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Views reached 241,253, up from 3,219, after the Monday Night Football win in Kansas City that ended around 04:30 UTC on 22nd Dec."
     }
    ],
    "charted": [
@@ -46147,6 +46982,13 @@
      "views": 57095,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 5,
+     "views": 241253,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -46891,6 +47733,51 @@
      "views": 107621,
      "confidence": "hi",
      "anchor": "a12"
+    }
+   ]
+  },
+  {
+   "id": "uli-latukefu",
+   "title": "Uli Latukefu",
+   "canonical": "Uli_Latukefu",
+   "url": "https://en.wikipedia.org/wiki/Uli_Latukefu",
+   "type": "Actor",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "The first official trailer and cast confirmation, with a first look at him as Ganondorf, on 22nd Dec. Spillover from The Legend of Zelda (film).",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "The first official trailer and cast confirmation, with a first look at him as Ganondorf, on 22nd Dec. Spillover from The Legend of Zelda (film).",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fantasy Land News",
+     "url": "https://www.fantasylandnews.com/2026/12/22/legend-of-zelda-movie-trailer-cast-ganondorf-impa-king-rhoam-beedle/"
+    },
+    {
+     "title": "Men's Journal",
+     "url": "https://www.mensjournal.com/entertainment/the-legend-of-zelda-movie-reveals-ganondorfs-new-look-and-one-of-sam-neills-final-roles"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "Australian actor who plays Ganondorf in the live-action Legend of Zelda film. He was officially confirmed in the role in the 22nd Dec trailer."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 31,
+     "views": 75873,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -48892,6 +49779,10 @@
     {
      "title": "Digital Policy Alert",
      "url": "https://digitalpolicyalert.org/change/14801-commission-investigation-into-xnxx-over-alleged-failure-to-protect-minors-and-implement-age-verification-mechanisms-under-the-digital-services-act"
+    },
+    {
+     "title": "Tech Policy Press",
+     "url": "https://www.techpolicy.press/pornhub-questions-the-eus-push-for-age-verification-in-dsa-risk-reports/"
     }
    ],
    "timeline": [
@@ -48938,6 +49829,10 @@
     {
      "date": "2026-12-21",
      "text": "No trigger was found; views rose to 52,332."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "No trigger was found; views reached 67,011, a 28-day high, up from 52,332."
     }
    ],
    "charted": [
@@ -49017,6 +49912,13 @@
      "views": 52332,
      "confidence": "lo",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 36,
+     "views": 67011,
+     "confidence": "lo",
+     "anchor": "a32"
     }
    ]
   },
@@ -49257,6 +50159,10 @@
     {
      "date": "2026-12-21",
      "text": "No trigger was found; views fell to 109,080 from the 18th Dec peak."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "No trigger was found; views rose to 203,577 from 109,080 with only one edit in the window."
     }
    ],
    "charted": [
@@ -49553,6 +50459,13 @@
      "views": 109080,
      "confidence": "lo",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 7,
+     "views": 203577,
+     "confidence": "lo",
+     "anchor": "a4"
     }
    ]
   },
@@ -49662,6 +50575,14 @@
     {
      "title": "Northeast Times",
      "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
+    },
+    {
+     "title": "Movie Insider (film page)",
+     "url": "https://www.movieinsider.com/m26344/xxx-vin-diesel"
+    },
+    {
+     "title": "Movie Insider (December 2026 movies)",
+     "url": "https://www.movieinsider.com/movies/december/2026"
     }
    ],
    "timeline": [
@@ -49680,6 +50601,10 @@
     {
      "date": "2026-12-21",
      "text": "No trigger was found; views eased to 54,101."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "No trigger was found; views reached 96,086, a 28-day high, up from 54,101."
     }
    ],
    "charted": [
@@ -49710,6 +50635,13 @@
      "views": 54101,
      "confidence": "lo",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 21,
+     "views": 96086,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
@@ -49970,6 +50902,10 @@
     {
      "title": "JustWatch",
      "url": "https://www.justwatch.com/us/movie/xxx-return-of-xander-cage"
+    },
+    {
+     "title": "Movie Insider",
+     "url": "https://www.movieinsider.com/m26344/xxx-xander-cage-vin-diesel"
     }
    ],
    "timeline": [
@@ -49980,6 +50916,10 @@
     {
      "date": "2026-11-20",
      "text": "Returned to the ranking alongside three other XXX pages"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "No trigger was found; views reached 138,081, a 28-day high, up from 26,201."
     }
    ],
    "charted": [
@@ -49996,6 +50936,13 @@
      "views": 54947,
      "confidence": "lo",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 12,
+     "views": 138081,
+     "confidence": "lo",
+     "anchor": "a9"
     }
    ]
   },
@@ -50045,6 +50992,51 @@
      "views": 60318,
      "confidence": "lo",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "xxx-state-of-the-union",
+   "title": "XXX: State of the Union",
+   "canonical": "XXX:_State_of_the_Union",
+   "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
+   "type": "Film",
+   "first_charted": "2026-12-22",
+   "cause": {
+    "text": "Unknown. Same pattern as the other pages with an XXX title that rose on the same day; no news, edit or Talk page trigger.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-22",
+     "text": "Unknown. Same pattern as the other pages with an XXX title that rose on the same day; no news, edit or Talk page trigger.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FlixPatrol",
+     "url": "https://flixpatrol.com/title/xxx-state-of-the-union/"
+    },
+    {
+     "title": "JustWatch",
+     "url": "https://www.justwatch.com/us/movie/xxx-state-of-the-union"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "2005 action film and sequel to xXx. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-22",
+     "rank": 19,
+     "views": 96493,
+     "confidence": "lo",
+     "anchor": "a16"
     }
    ]
   },
@@ -50157,6 +51149,10 @@
     {
      "date": "2026-12-21",
      "text": "No brand news was found; views reached a new high of 111,495."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "No trigger was found; views reached 121,973, a 28-day high, in a steady climb since 16th Dec."
     }
    ],
    "charted": [
@@ -50208,6 +51204,13 @@
      "views": 111495,
      "confidence": "lo",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 13,
+     "views": 121973,
+     "confidence": "lo",
+     "anchor": "a10"
     }
    ]
   },
@@ -50257,7 +51260,7 @@
    "title": ".xyz",
    "canonical": ".xyz",
    "url": "https://en.wikipedia.org/wiki/.xyz",
-   "type": "Domain",
+   "type": "Web domain",
    "first_charted": "2026-11-02",
    "cause": {
     "text": "Unknown; the daily count moved between 17,765 and 70,046 during the window, and 2nd Nov is a return to the early-October level with no news or edit trigger",
@@ -50365,6 +51368,10 @@
     {
      "date": "2026-12-17",
      "text": "Views fell from the 28-day high with no trigger found."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "No trigger was found; views were 51,337, up from 37,865 and below the 16th Dec peak."
     }
    ],
    "charted": [
@@ -50444,6 +51451,13 @@
      "views": 70721,
      "confidence": "lo",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-22",
+     "rank": 43,
+     "views": 51337,
+     "confidence": "lo",
+     "anchor": "a39"
     }
    ]
   },
