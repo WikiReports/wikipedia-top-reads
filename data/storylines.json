@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -883,11 +883,39 @@
     "tommy-devito-american-football",
     "sean-p-stellato"
    ]
+  },
+  {
+   "id": "clint-eastwood-death",
+   "title": "Death of Clint Eastwood",
+   "summary": "Clint Eastwood's death on 22nd Dec 2026 (US time) at his Carmel ranch, and the family members, former partners, films and lists readers looked up afterwards.",
+   "members": [
+    "clint-eastwood",
+    "alison-eastwood",
+    "carmel-by-the-sea-california",
+    "clint-eastwood-filmography",
+    "cry-macho-film",
+    "dina-eastwood",
+    "dina-ruiz",
+    "frances-fisher",
+    "francesca-eastwood",
+    "gordon-anderson-sculptor",
+    "gran-torino",
+    "juror-no-2",
+    "kyle-eastwood",
+    "list-of-awards-and-nominations-received-by-clint-eastwood",
+    "million-dollar-baby",
+    "personal-life-of-clint-eastwood",
+    "scott-eastwood",
+    "sondra-locke",
+    "the-good-the-bad-and-the-ugly",
+    "unforgiven"
+   ]
   }
  ],
  "aliases": {
   "2026_Milwaukee_Islamic_Dawa_Center_shooting": "2026-milwaukee-mosque-shooting",
-  "Killing_of_Jacky_Liang": "killing-of-jacky-jie-cai-liang"
+  "Killing_of_Jacky_Liang": "killing-of-jacky-jie-cai-liang",
+  "Dina_Ruiz": "dina-eastwood"
  },
  "storylines": [
   {
@@ -3250,18 +3278,6 @@
    "sources": [
     {
      "title": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry"
-    },
-    {
-     "title": "The Irish Times",
-     "url": "https://www.irishtimes.com/sport/2026/12/18/world-darts-championship-brendan-dolan-loses-sudden-death-thriller-to-ryuta-arihara/"
-    },
-    {
-     "title": "SportBible",
-     "url": "https://www.sportbible.com/darts/keane-barry-apology-fallon-sherrock-controversial-celebration-worlds-802685-20261219"
-    },
-    {
-     "title": "Sky Sports",
      "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
     },
     {
@@ -3295,6 +3311,18 @@
     {
      "title": "Sporting Life",
      "url": "https://www.sportinglife.com/darts/news/i-am-archie-archie-self/236071"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
+    },
+    {
+     "title": "Sporting Life",
+     "url": "https://www.sportinglife.com/darts/news/darts-results-archie-self-produces-stunning-finish-to-reach-the-third-round-of-the-pdc-world-championship/236183"
+    },
+    {
+     "title": "Sporting Life",
+     "url": "https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-predictions-betting-tips-acca-order-of-play-and-tv-time-for-wednesday-december-23/236204"
     }
    ],
    "timeline": [
@@ -3337,6 +3365,10 @@
     {
      "date": "2026-12-22",
      "text": "Views held at 96,379, level with 97,065, with two sessions of second-round play."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Highest day of the 28, with two sessions of second-round matches on 23rd Dec."
     }
    ],
    "charted": [
@@ -3409,6 +3441,13 @@
      "views": 96379,
      "confidence": "hi",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 32,
+     "views": 98623,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -4889,6 +4928,55 @@
    ]
   },
   {
+   "id": "alison-eastwood",
+   "title": "Alison Eastwood",
+   "canonical": "Alison_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Alison_Eastwood",
+   "type": "Director",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec, with her own tributes reported on 23rd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec, with her own tributes reported on 23rd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Parade",
+     "url": "https://parade.com/news/alison-eastwood-shares-photo-with-her-beloved-father-clint-eastwood-after-his-death-at-96"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-daughter-says-she-215621737.html"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1306406/clint-eastwood-daughter-alison-rare-health-update-dad-retirement-status/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Actress, director and daughter of Clint Eastwood. She posted tributes to her father on 22nd and 23rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 17,
+     "views": 188980,
+     "confidence": "hi",
+     "anchor": "a14"
+    }
+   ]
+  },
+  {
    "id": "amanda-bynes",
    "title": "Amanda Bynes",
    "canonical": "Amanda_Bynes",
@@ -6155,6 +6243,10 @@
     {
      "date": "2026-12-22",
      "text": "Views level at 83,289, 1.2 times baseline; no event found."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "No confirmed trigger; the page keeps charting at a steady level."
     }
    ],
    "charted": [
@@ -6430,6 +6522,13 @@
      "views": 83289,
      "confidence": "lo",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 36,
+     "views": 87800,
+     "confidence": "lo",
+     "anchor": "a33"
     }
    ]
   },
@@ -7330,22 +7429,6 @@
    ],
    "sources": [
     {
-     "title": "ScreenCrush",
-     "url": "https://screencrush.com/avengers-doomsday-lowest-rotten-tomatoes-score/"
-    },
-    {
-     "title": "The Numbers",
-     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-passes-300m-after-record-breaking-thursday-as-fans-shrug-off-rotten-tomatoes-score-a231581"
-    },
-    {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/avengers-doomsday-critics-audience-refund-searches-1839552"
-    },
-    {
      "title": "Fiction Horizon",
      "url": "https://fictionhorizon.com/fans-are-overruling-the-critics-on-avengers-doomsday-and-the-rotten-tomatoes-gap-is-huge/"
     },
@@ -7376,6 +7459,22 @@
     {
      "title": "ABC News / Good Morning America",
      "url": "https://www.goodmorningamerica.com/culture/story/avengers-doomsday-breaks-box-office-records-139078702"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-officially-passes-1-billion-at-the-worldwide-box-office-after-6-days-in-theaters-a231658"
+    },
+    {
+     "title": "The Walt Disney Company",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/"
+    },
+    {
+     "title": "Fiction Horizon",
+     "url": "https://fictionhorizon.com/avengers-doomsday-ties-spider-man-brand-new-day-for-the-biggest-monday-in-box-office-history/"
+    },
+    {
+     "title": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/avengers-movies-ranked-rotten-tomatoes"
     }
    ],
    "timeline": [
@@ -7454,6 +7553,10 @@
     {
      "date": "2026-12-22",
      "text": "Views fell to 723,906 from 879,746 as coverage moved to the record first Monday of $47.1m and the $1bn worldwide milestone reached in six days."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Views stayed above 500,000 with the film past 1 billion dollars worldwide; the 14th Dec premiere and 18th Dec release remain the cause."
     }
    ],
    "charted": [
@@ -7589,6 +7692,13 @@
      "views": 723906,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 5,
+     "views": 597796,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -7631,14 +7741,6 @@
    ],
    "sources": [
     {
-     "title": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/avengers-doomsday-reveals-iron-mans-shock-return-setting-possible-showdown-doctor-doom-1839537"
-    },
-    {
-     "title": "netzwelt",
-     "url": "https://www.netzwelt.de/news/262209-avengers-so-geht-secret-wars-schockierenden-doomsday-ende.html"
-    },
-    {
      "title": "PCWorld",
      "url": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html"
     },
@@ -7677,6 +7779,14 @@
     {
      "title": "The Walt Disney Company",
      "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+    },
+    {
+     "title": "GamesRadar",
+     "url": "https://www.gamesradar.com/entertainment/marvel-movies/after-avengers-doomsday-marvel-seemingly-reveals-which-heroes-will-return-in-avengers-secret-wars/"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542"
     }
    ],
    "timeline": [
@@ -7711,6 +7821,10 @@
     {
      "date": "2026-12-22",
      "text": "Views fell to 121,020 from 146,937; no dated Secret Wars news was found for 21st or 22nd Dec."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Interest followed the Doomsday ending and Marvel’s account changes on 21st Dec; two Talk threads opened on 23rd Dec."
     }
    ],
    "charted": [
@@ -7769,6 +7883,13 @@
      "views": 121020,
      "confidence": "md",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 30,
+     "views": 104632,
+     "confidence": "md",
+     "anchor": "a27"
     }
    ]
   },
@@ -9269,12 +9390,24 @@
     {
      "title": "MartinCid",
      "url": "https://www.martincid.com/people/bo-bragason/"
+    },
+    {
+     "title": "Engadget",
+     "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/"
+    },
+    {
+     "title": "GMA",
+     "url": "https://www.goodmorningamerica.com/culture/story/legend-zelda-life-1st-trailer-highly-anticipated-film-139122385"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-22",
      "text": "British actress who plays Princess Zelda in the live-action Legend of Zelda film. The first trailer showing her in the role was released on 22nd Dec."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Follow-on interest after the 22nd Dec trailer; six edits on this date."
     }
    ],
    "charted": [
@@ -9284,6 +9417,13 @@
      "views": 94089,
      "confidence": "hi",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 44,
+     "views": 71824,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -10079,6 +10219,55 @@
      "views": 80721,
      "confidence": "hi",
      "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "carmel-by-the-sea-california",
+   "title": "Carmel-by-the-Sea, California",
+   "canonical": "Carmel-by-the-Sea,_California",
+   "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California",
+   "type": "California city",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Clint Eastwood died at his ranch in Carmel on 22nd Dec, and he was the city’s mayor in the 1980s.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Clint Eastwood died at his ranch in Carmel on 22nd Dec, and he was the city’s mayor in the 1980s.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lynnwood Times",
+     "url": "https://lynnwoodtimes.com/2026/12/22/eastwood/"
+    },
+    {
+     "title": "Outlook Luxe",
+     "url": "https://luxe.outlookindia.com/art-design/real-estate/clint-eastwood-dies-at-96-a-look-at-the-california-ranch-he-called-home"
+    },
+    {
+     "title": "Realtor.com via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-beloved-044904491.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Coastal city on the Monterey Peninsula where Clint Eastwood was mayor from 1986 to 1988. He died at his ranch in Carmel on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 20,
+     "views": 152361,
+     "confidence": "hi",
+     "anchor": "a17"
     }
    ]
   },
@@ -11959,6 +12148,112 @@
    ]
   },
   {
+   "id": "clint-eastwood",
+   "title": "Clint Eastwood",
+   "canonical": "Clint_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "His death on 22nd Dec (about 01:56 UTC on 23rd Dec) at 96, reported by CBS and Fox News with a family statement.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "His death on 22nd Dec (about 01:56 UTC on 23rd Dec) at 96, reported by CBS and Fox News with a family statement.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/942633/clint-eastwood-dies-at-96-as-family-shares-poignant-statement/"
+    },
+    {
+     "title": "AP via News4JAX",
+     "url": "https://www.news4jax.com/entertainment/2026/12/23/a-list-of-notable-films-directed-by-and-starring-clint-eastwood/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Actor and director who made Dirty Harry and Unforgiven. He died aged 96 at his home in Carmel, California, on 22nd Dec (US time)."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 1,
+     "views": 4144898,
+     "confidence": "hi",
+     "anchor": "a1"
+    }
+   ]
+  },
+  {
+   "id": "clint-eastwood-filmography",
+   "title": "Clint Eastwood filmography",
+   "canonical": "Clint_Eastwood_filmography",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+   "type": "Filmography",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Readers looked up his film credits after the news of his death on 22nd Dec; the AP and Awards Radar lists of his films were published on 23rd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Readers looked up his film credits after the news of his death on 22nd Dec; the AP and Awards Radar lists of his films were published on 23rd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AP via News4JAX",
+     "url": "https://www.news4jax.com/entertainment/2026/12/23/a-list-of-notable-films-directed-by-and-starring-clint-eastwood/"
+    },
+    {
+     "title": "Awards Radar",
+     "url": "https://awardsradar.com/2026/12/23/ranking-the-40-films-directed-by-clint-eastwood-revisited/"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "List of every film and television role and directing credit of Clint Eastwood. He died on 22nd Dec (US time), and obituaries listed his films."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 3,
+     "views": 643320,
+     "confidence": "hi",
+     "anchor": "a2"
+    }
+   ]
+  },
+  {
    "id": "colette-kress",
    "title": "Colette Kress",
    "canonical": "Colette_Kress",
@@ -12322,6 +12617,51 @@
      "views": 56296,
      "confidence": "hi",
      "anchor": "a42"
+    }
+   ]
+  },
+  {
+   "id": "cry-macho-film",
+   "title": "Cry Macho (film)",
+   "canonical": "Cry_Macho_(film)",
+   "url": "https://en.wikipedia.org/wiki/Cry_Macho_(film)",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec; coverage named it as his last acting role.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec; coverage named it as his last acting role.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Slashfilm",
+     "url": "https://www.slashfilm.com/2314348/clint-eastwood-neo-western-movie-cry-macho-streaming-netflix/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/last-movie-clint-eastwood-starred-142957771.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "2021 neo-western directed by and starring Clint Eastwood, streaming on Netflix. His death on 22nd Dec (US time) renewed interest."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 35,
+     "views": 88067,
+     "confidence": "md",
+     "anchor": "a32"
     }
    ]
   },
@@ -13505,8 +13845,8 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Reports of the deaths of Frankie Valli and Lance Henriksen on 21st Dec UTC, on top of a high routine readership (inference).",
-    "confidence": "md"
+    "text": "Clint Eastwood’s death on 22nd Dec, on top of the page’s usual role as the list of the year’s deaths.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -13592,21 +13932,15 @@
      "text": "Reports of the deaths of Frankie Valli and Lance Henriksen on 21st Dec UTC, on top of a high routine readership (inference).",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Clint Eastwood’s death on 22nd Dec, on top of the page’s usual role as the list of the year’s deaths.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/?ftag=YHF4eb9d17"
-    },
-    {
-     "title": "Dead-People.com",
-     "url": "https://www.dead-people.com/last-30-days"
-    },
-    {
-     "title": "Fox 10 Phoenix",
-     "url": "https://www.fox10phoenix.com/news/celebrity-deaths-2026-list"
-    },
     {
      "title": "Deseret News",
      "url": "https://www.deseret.com/entertainment/2026/12/16/remembering-entertainment-and-celebrity-figures-who-died-in-2026/"
@@ -13642,6 +13976,18 @@
     {
      "title": "Fox 10 Phoenix",
      "url": "https://fox10phoenix.com/news/genevieve-bujold-french-canadian-actress-dies"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/clint-eastwood-cause-of-death-updates-5591944/"
     }
    ],
    "timeline": [
@@ -13824,6 +14170,10 @@
     {
      "date": "2026-12-22",
      "text": "Views eased to 146,975 from 161,807; no separate event was found."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Highest day of the 28 as Clint Eastwood’s death was added to the list; a Talk thread about him was opened at 02:17 UTC."
     }
    ],
    "charted": [
@@ -14155,6 +14505,13 @@
      "views": 146975,
      "confidence": "md",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 15,
+     "views": 199252,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -14661,6 +15018,100 @@
      "views": 51029,
      "confidence": "hi",
      "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "dina-eastwood",
+   "title": "Dina Eastwood",
+   "canonical": "Dina_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Dina_Eastwood",
+   "type": "Television personality",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage recapped his marriages.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage recapped his marriages.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/inside-clint-eastwood-family-know-035658206.html"
+    },
+    {
+     "title": "PopTV",
+     "url": "https://poptvculture.com/clint-eastwood-wife-dina-ruiz/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Former TV news anchor and reality star, Clint Eastwood’s second wife (married 1996, divorced 2014). Coverage of his death on 22nd Dec recapped his marriages."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 19,
+     "views": 173560,
+     "confidence": "hi",
+     "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "dina-ruiz",
+   "title": "Dina Ruiz",
+   "canonical": "Dina_Ruiz",
+   "url": "https://en.wikipedia.org/wiki/Dina_Ruiz",
+   "type": "Redirect",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec; the redirect is reached by readers using her former name.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec; the redirect is reached by readers using her former name.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PopTV",
+     "url": "https://poptvculture.com/clint-eastwood-wife-dina-ruiz/"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Redirect to Dina Eastwood, Clint Eastwood’s second wife. Coverage of his death on 22nd Dec mentioned her."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 27,
+     "views": 111431,
+     "confidence": "md",
+     "anchor": "a24"
     }
    ]
   },
@@ -15634,10 +16085,6 @@
    ],
    "sources": [
     {
-     "title": "The Numbers",
-     "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
-    },
-    {
      "title": "Netflix Junkie",
      "url": "https://www.netflixjunkie.com/hollywood-news-dune-part-three-tops-out-at-ninety-percent-with-audiences-on-rotten-tomatoes/"
     },
@@ -15680,6 +16127,10 @@
     {
      "title": "Bollywood Hungama",
      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/dune-part-three-box-office-collections-fall-63-on-monday-to-rs-2-39-crores/"
+    },
+    {
+     "title": "Fortune",
+     "url": "https://fortune.com/2026/12/21/dunesday-box-office-record-avengers-doomsday-dune-part-three/"
     }
    ],
    "timeline": [
@@ -15738,6 +16189,10 @@
     {
      "date": "2026-12-22",
      "text": "Views eased to 230,553 from 299,921 in the first Monday after the opening weekend."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Views stayed above 200,000 as the box-office run and the China premiere story continued; no new trigger on this date."
     }
    ],
    "charted": [
@@ -15838,6 +16293,13 @@
      "views": 230553,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 14,
+     "views": 201305,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -17991,6 +18453,104 @@
    ]
   },
   {
+   "id": "frances-fisher",
+   "title": "Frances Fisher",
+   "canonical": "Frances_Fisher",
+   "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+   "type": "Actress",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec, plus her own Instagram tribute on 23rd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec, plus her own Instagram tribute on 23rd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/942795/clint-eastwood-ex-frances-fisher-moving-tribute-incredibly-personal-picture/"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.com/articles/clint-eastwoods-ex-lover-frances-211309000.html"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-ex-frances-fisher-185457839.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Actress and Clint Eastwood’s former partner, mother of Francesca. She posted a tribute to him on 23rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 12,
+     "views": 225857,
+     "confidence": "hi",
+     "anchor": "a9"
+    }
+   ]
+  },
+  {
+   "id": "francesca-eastwood",
+   "title": "Francesca Eastwood",
+   "canonical": "Francesca_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood",
+   "type": "Actress",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage of his eight children.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage of his eight children.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "People via AOL",
+     "url": "https://www.aol.com/articles/clint-eastwood-8-children-tributes-173719000.html"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/938318/clint-eastwood-8-kids-issue-loving-plea-to-96-year-old-dad/"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/942633/clint-eastwood-dies-at-96-as-family-shares-poignant-statement/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Actress and daughter of Clint Eastwood. Her father’s death on 22nd Dec (US time) put his children in the news."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 11,
+     "views": 228492,
+     "confidence": "hi",
+     "anchor": "a8"
+    }
+   ]
+  },
+  {
    "id": "frank-miller",
    "title": "Frank Miller",
    "canonical": "Frank_Miller",
@@ -18097,6 +18657,22 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-082240101.html"
+    },
+    {
+     "title": "Official Charts",
+     "url": "https://www.officialcharts.com/chart-news/frankie-valli-four-seasons-dies/"
+    },
+    {
+     "title": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/frankie-vallis-cause-death-disclosed/"
+    },
+    {
+     "title": "ABC7NY",
+     "url": "https://abc7ny.com/post/frankie-valli-remembered-hometown-newark-nj/20185809/"
+    },
+    {
+     "title": "rova.nz",
+     "url": "https://www.rova.nz/articles/jonas-brothers-pay-tribute-to-frankie-valli-during-new-jersey-concert"
     }
    ],
    "timeline": [
@@ -18107,6 +18683,10 @@
     {
      "date": "2026-12-22",
      "text": "Views fell to 186,284 from the 633,832 peak; coverage moved on to tributes and the cause of death given by a representative."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Tributes and later coverage kept the page up, three days after the death announcement."
     }
    ],
    "charted": [
@@ -18123,6 +18703,13 @@
      "views": 186284,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 39,
+     "views": 78605,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -19177,6 +19764,100 @@
      "views": 78369,
      "confidence": "hi",
      "anchor": "a27"
+    }
+   ]
+  },
+  {
+   "id": "gordon-anderson-sculptor",
+   "title": "Gordon Anderson (sculptor)",
+   "canonical": "Gordon_Anderson_(sculptor)",
+   "url": "https://en.wikipedia.org/wiki/Gordon_Anderson_(sculptor)",
+   "type": "Sculptor",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec through Sondra Locke and her husband.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec through Sondra Locke and her husband.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-gordon-anderson-sondra-locke-husband-married-while-with-clint-eastwood"
+    },
+    {
+     "title": "Soap Central",
+     "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "American sculptor who was married to Sondra Locke from 1967. Coverage of Locke and Clint Eastwood on 23rd Dec named him."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 42,
+     "views": 75699,
+     "confidence": "md",
+     "anchor": "a38"
+    }
+   ]
+  },
+  {
+   "id": "gran-torino",
+   "title": "Gran Torino",
+   "canonical": "Gran_Torino",
+   "url": "https://en.wikipedia.org/wiki/Gran_Torino",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Detroit Free Press via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dies-96-michigan-150836820.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/where-to-watch-clint-eastwood-movies-streaming-netflix-hbo-max-tubi"
+    },
+    {
+     "title": "Within Nigeria",
+     "url": "https://www.withinnigeria.com/2026/12/23/clint-eastwood-movies-20-best-films-to-watch-and-stream-after-his-death-at-96/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "2008 drama directed by and starring Clint Eastwood. Streaming guides after his death on 22nd Dec listed it among his best films."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 33,
+     "views": 92948,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -21462,6 +22143,51 @@
      "views": 93476,
      "confidence": "md",
      "anchor": "a16"
+    }
+   ]
+  },
+  {
+   "id": "http",
+   "title": "HTTP",
+   "canonical": "HTTP",
+   "url": "https://en.wikipedia.org/wiki/HTTP",
+   "type": "Internet protocol",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Unknown. The page had no edits and no event was found; automated traffic is possible but untested.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Unknown. The page had no edits and no event was found; automated traffic is possible but untested.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "isinternetup",
+     "url": "https://www.isinternetup.com/outages"
+    },
+    {
+     "title": "InfoQ",
+     "url": "https://infoq.com/news/2026/09/http-query-method"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Application protocol for the web. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 23,
+     "views": 119830,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -27266,6 +27992,55 @@
    ]
   },
   {
+   "id": "juror-no-2",
+   "title": "Juror No. 2",
+   "canonical": "Juror_No._2",
+   "url": "https://en.wikipedia.org/wiki/Juror_No._2",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage named it as his last film as director.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage named it as his last film as director.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/clint-eastwood-last-movie-before-death-juror-2-hbo-max/"
+    },
+    {
+     "title": "Yahoo Entertainment (Parade)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-final-directorial-film-173415689.html"
+    },
+    {
+     "title": "Irish Times",
+     "url": "https://irishtimes.com/culture/film/2026/12/23/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Legal drama that was Clint Eastwood’s last film as director. It drew readers after his death on 22nd Dec (US time)."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 26,
+     "views": 114437,
+     "confidence": "hi",
+     "anchor": "a23"
+    }
+   ]
+  },
+  {
    "id": "justin-timberlake",
    "title": "Justin Timberlake",
    "canonical": "Justin_Timberlake",
@@ -28577,8 +29352,8 @@
    "type": "Unsolved murder",
    "first_charted": "2026-12-10",
    "cause": {
-    "text": "The Netflix series released on 10th Dec, with the 30th anniversary of the killing approaching on 26th Dec (inference); no new case development was found.",
-    "confidence": "md"
+    "text": "Netflix series coverage and the approaching 30th anniversary on 26th Dec; the stored cause holds.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -28592,21 +29367,15 @@
      "text": "The Netflix series released on 10th Dec, with the 30th anniversary of the killing approaching on 26th Dec (inference); no new case development was found.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Netflix series coverage and the approaching 30th anniversary on 26th Dec; the stored cause holds.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Tom's Guide",
-     "url": "https://tomsguide.com/entertainment/netflix/netflix-top-10-shows-heres-the-3-to-watch-this-week-including-the-no-1-crime-drama-based-on-a-shocking-true-story-december-15-21"
-    },
-    {
-     "title": "Oxygen",
-     "url": "https://www.oxygen.com/crime-news/jonbenet-ramsey-case-john-ramsey-says-suspicion-destroyed-family"
-    },
-    {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/"
-    },
     {
      "title": "Hello! magazine",
      "url": "https://www.hellomagazine.com/film/940301/netflix-viewers-binge-watch-crime-drama-the-murder-of-jonbenet-ramsey/"
@@ -28642,6 +29411,18 @@
     {
      "title": "City of Boulder",
      "url": "https://bouldercolorado.gov/jonbenet-ramsey-homicide"
+    },
+    {
+     "title": "Oxygen",
+     "url": "https://www.oxygen.com/crime-news/jonbenet-ramseys-family-speaks-on-30th-anniversary-of-her-murder"
+    },
+    {
+     "title": "What’s on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+    },
+    {
+     "title": "City of Boulder",
+     "url": "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
     }
    ],
    "timeline": [
@@ -28692,6 +29473,10 @@
     {
      "date": "2026-12-22",
      "text": "Views fell to 108,367 from 132,081; no new case development was found."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Stayed on the chart with the Netflix series and anniversary coverage; page protection expired at 22:44 UTC."
     }
    ],
    "charted": [
@@ -28778,6 +29563,13 @@
      "views": 108367,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 34,
+     "views": 91041,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -29348,6 +30140,55 @@
      "views": 62210,
      "confidence": "md",
      "anchor": "a32"
+    }
+   ]
+  },
+  {
+   "id": "kyle-eastwood",
+   "title": "Kyle Eastwood",
+   "canonical": "Kyle_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood",
+   "type": "Musician",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec, with his own tribute reported on 23rd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec, with his own tribute reported on 23rd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-kyle-eastwood-clint-eastwood-son-jazz-bassist-film-scores"
+    },
+    {
+     "title": "Reality Tea",
+     "url": "https://www.realitytea.com/2026/12/23/clint-eastwood-son-kyle-eastwood-death-tribute/"
+    },
+    {
+     "title": "People via AOL",
+     "url": "https://www.aol.com/articles/clint-eastwood-8-children-tributes-173719000.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Jazz bassist, film composer and son of Clint Eastwood. He paid tribute to his father after the death on 22nd Dec (US time)."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 13,
+     "views": 203809,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -30627,6 +31468,55 @@
    ]
   },
   {
+   "id": "list-of-awards-and-nominations-received-by-clint-eastwood",
+   "title": "List of awards and nominations received by Clint Eastwood",
+   "canonical": "List_of_awards_and_nominations_received_by_Clint_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Clint_Eastwood",
+   "type": "Awards list",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec; obituaries listed his awards.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec; obituaries listed his awards.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/how-many-oscars-did-clint-eastwood-win-unforgiven-million-dollar-baby-nominations"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "List of the Oscars, Golden Globes and other honours won by Clint Eastwood. Obituaries on 23rd Dec counted his Academy Awards."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 45,
+     "views": 70344,
+     "confidence": "hi",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "list-of-best-selling-video-games",
    "title": "List of best-selling video games",
    "canonical": "List_of_best-selling_video_games",
@@ -31258,18 +32148,6 @@
    ],
    "sources": [
     {
-     "title": "Puck",
-     "url": "https://puck.news/hollywood/2026/12/disney-s-marvel-problem-too-much-too-fast"
-    },
-    {
-     "title": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/upcoming-marvel-movies-mcu-phase-153104516.html"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/kevin-feige-talks-avengers-secret-wars-release-date-some-new-some-different-mcu-reboot-and-kangs-future-a231517?rc=nm"
-    },
-    {
      "title": "BlogMickey",
      "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
     },
@@ -31304,6 +32182,18 @@
     {
      "title": "JoBlo",
      "url": "https://www.joblo.com/avengers-doomsday-dune-3-box-office-record/"
+    },
+    {
+     "title": "The Walt Disney Company",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/"
+    },
+    {
+     "title": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/avengers-movies-ranked-rotten-tomatoes"
+    },
+    {
+     "title": "Fiction Horizon",
+     "url": "https://fictionhorizon.com/the-mcu-hits-a-historic-box-office-milestone-ahead-of-avengers-doomsday/"
     }
    ],
    "timeline": [
@@ -31342,6 +32232,10 @@
     {
      "date": "2026-12-22",
      "text": "Views fell to 78,080 from 85,995 in a continued decay."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Held on the chart as Doomsday passed 1 billion dollars."
     }
    ],
    "charted": [
@@ -31407,6 +32301,13 @@
      "views": 78080,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 43,
+     "views": 73516,
+     "confidence": "md",
+     "anchor": "a39"
     }
    ]
   },
@@ -34314,6 +35215,55 @@
    ]
   },
   {
+   "id": "million-dollar-baby",
+   "title": "Million Dollar Baby",
+   "canonical": "Million_Dollar_Baby",
+   "url": "https://en.wikipedia.org/wiki/Million_Dollar_Baby",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec, with Swank’s tribute on 23rd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec, with Swank’s tribute on 23rd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Parade",
+     "url": "https://parade.com/news/hilary-swank-honors-million-dollar-baby-director-clint-eastwood-following-his-death-at-96-nothing-short-of-magic"
+    },
+    {
+     "title": "Express Gazette",
+     "url": "https://www.express-gazette.com/culture-entertainment/hilary-swank-pays-tribute-to-clint-eastwood-after-actor-s-death-at-96-316649"
+    },
+    {
+     "title": "Irish Times",
+     "url": "https://irishtimes.com/culture/film/2026/12/23/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "2004 boxing drama directed by Clint Eastwood that won Best Picture. Hilary Swank paid tribute to him after his death on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 37,
+     "views": 86021,
+     "confidence": "hi",
+     "anchor": "a34"
+    }
+   ]
+  },
+  {
    "id": "milwaukee-brewers",
    "title": "Milwaukee Brewers",
    "canonical": "Milwaukee_Brewers",
@@ -34971,6 +35921,10 @@
     {
      "title": "InStyle via Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-reveals-shocking-six-230557334.html"
+    },
+    {
+     "title": "HOLA!",
+     "url": "https://www.hola.com/us/celebrities/20261222942550/nick-cannon-baby-mamas-feud-mariah-carey-unbothered/"
     }
    ],
    "timeline": [
@@ -34989,6 +35943,10 @@
     {
      "date": "2026-12-22",
      "text": "Views held near the peak at 99,390 as coverage added the therapist-licence report and Cannon's podcast remarks on spending."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Stayed on the chart with the Netflix series and family coverage; no new trigger on this date."
     }
    ],
    "charted": [
@@ -35019,6 +35977,13 @@
      "views": 99390,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 31,
+     "views": 102733,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -37056,6 +38021,55 @@
    ]
   },
   {
+   "id": "personal-life-of-clint-eastwood",
+   "title": "Personal life of Clint Eastwood",
+   "canonical": "Personal_life_of_Clint_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
+   "type": "Biography page",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: family-focused coverage.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: family-focused coverage.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/inside-clint-eastwood-family-know-035658206.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-will-inherit-clint-eastwood-estate-fortune-eight-children-will-trust"
+    },
+    {
+     "title": "HELLO!",
+     "url": "https://www.hellomagazine.com/us/942633/clint-eastwood-dies-at-96-as-family-shares-poignant-statement/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Article on Clint Eastwood’s marriages, relationships and eight children. Obituaries of him on 22nd and 23rd Dec covered his family."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 10,
+     "views": 286401,
+     "confidence": "hi",
+     "anchor": "a7"
+    }
+   ]
+  },
+  {
    "id": "pete-hegseth",
    "title": "Pete Hegseth",
    "canonical": "Pete_Hegseth",
@@ -37625,12 +38639,20 @@
     {
      "title": "Phelan-McDermid Syndrome Foundation",
      "url": "https://pmsf.org/document-tag/phelan-mcdermid-syndrome/"
+    },
+    {
+     "title": "MIT News",
+     "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-22",
      "text": "Laboratory chemical used to block protein-cutting enzymes. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Second day on the chart; no trigger found."
     }
    ],
    "charted": [
@@ -37640,6 +38662,13 @@
      "views": 98887,
      "confidence": "lo",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 40,
+     "views": 77762,
+     "confidence": "lo",
+     "anchor": "a37"
     }
    ]
   },
@@ -41803,6 +42832,55 @@
    ]
   },
   {
+   "id": "scott-eastwood",
+   "title": "Scott Eastwood",
+   "canonical": "Scott_Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+   "type": "Actor",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage profiled his children, including Scott.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage profiled his children, including Scott.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-scott-eastwood-clint-eastwood-son-actor-movies-mother-jacelyn-reeves"
+    },
+    {
+     "title": "People via AOL",
+     "url": "https://www.aol.com/articles/clint-eastwood-8-children-tributes-173719000.html"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/article/clint-eastwood-didnt-care-about-being-famous-son-scott-said-months-before-his-fathers-death-181021900.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Actor and son of Clint Eastwood. News of his father’s death on 22nd Dec (US time) sent readers to his page."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 8,
+     "views": 350912,
+     "confidence": "hi",
+     "anchor": "a5"
+    }
+   ]
+  },
+  {
    "id": "scott-parker",
    "title": "Scott Parker",
    "canonical": "Scott_Parker",
@@ -42711,6 +43789,55 @@
      "views": 53453,
      "confidence": "md",
      "anchor": "a29"
+    }
+   ]
+  },
+  {
+   "id": "sondra-locke",
+   "title": "Sondra Locke",
+   "canonical": "Sondra_Locke",
+   "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+   "type": "Actress",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage revisited his relationship with Locke.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage revisited his relationship with Locke.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-was-sondra-locke-clint-eastwood-partner-lawsuit-movies-together"
+    },
+    {
+     "title": "Soap Central",
+     "url": "https://www.soapcentral.com/entertainment/what-happened-sondra-locke-clint-eastwood-fan-recalls-feud-actor-passes-away"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/22/who-were-clint-eastwoods-wives-partners-his-most-recent-girlfriend-passed-away-two-years-before-his-death/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Actress and director who was Clint Eastwood’s partner in the 1970s and 1980s. She died in 2018; coverage of his death revisited their lawsuit."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 9,
+     "views": 349810,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -45562,6 +46689,55 @@
    ]
   },
   {
+   "id": "the-further-mis-adventures-of-cliff-booth",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "canonical": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "The film’s Netflix release on 23rd Dec; it had run in IMAX only from 25th Nov. It is unrelated to Eastwood.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "The film’s Netflix release on 23rd Dec; it had run in IMAX only from 25th Nov. It is unrelated to Eastwood.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Collider",
+     "url": "https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026/"
+    },
+    {
+     "title": "What’s on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-is-now-on-netflix-fincher-and-tarantinos-team-up-is-undeniably-cool/"
+    },
+    {
+     "title": "What’s on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ending-explained/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Netflix film directed by David Fincher with Brad Pitt. It began streaming on Netflix on 23rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 24,
+     "views": 117022,
+     "confidence": "hi",
+     "anchor": "a21"
+    }
+   ]
+  },
+  {
    "id": "the-game-awards",
    "title": "The Game Awards",
    "canonical": "The_Game_Awards",
@@ -45759,6 +46935,55 @@
      "views": 58471,
      "confidence": "hi",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly",
+   "title": "The Good, the Bad and the Ugly",
+   "canonical": "The_Good,_the_Bad_and_the_Ugly",
+   "url": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec; BBC scheduling and streaming guides followed.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec; BBC scheduling and streaming guides followed.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Parade",
+     "url": "https://parade.com/movies/stream-clint-eastwoods-the-good-the-bad-and-the-ugly-following-his-death-at-96"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/bbc-airs-clint-eastwood-films-after-death-aged-96.html"
+    },
+    {
+     "title": "kino.de",
+     "url": "https://www.kino.de/news/ein-absolutes-meisterwerk-der-letzte-film-der-groessten-western-legende-unserer-zeit-erobert-jetzt-netflix--01KZ5ZVD2BH614KBGZE70S9F1N"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "1966 Sergio Leone western starring Clint Eastwood. BBC will air it on 27th Dec; its Italian release was on 23rd Dec 1966."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 38,
+     "views": 81255,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -46153,12 +47378,28 @@
     {
      "title": "Gizmodo",
      "url": "https://gizmodo.com/everything-we-noticed-in-the-legend-of-zelda-trailer-2000855441"
+    },
+    {
+     "title": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+    },
+    {
+     "title": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Nintendo-drops-first-The-Legend-of-Zelda-movie-trailer-and-cast.1486529.0.html"
+    },
+    {
+     "title": "GamesBeat",
+     "url": "https://gamesbeat.com/nintendo-reveals-legend-of-zelda-movie-trailer-and-announces-new-cast-members-in-direct-livestream/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-22",
      "text": "Live-action film based on the Nintendo game series. Nintendo released its first official trailer and more cast names on 22nd Dec in a dedicated Direct."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Follow-on interest after the 22nd Dec trailer and cast reveal; 18 edits on the page on this date."
     }
    ],
    "charted": [
@@ -46168,6 +47409,13 @@
      "views": 183252,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 25,
+     "views": 115088,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -47782,6 +49030,55 @@
    ]
   },
   {
+   "id": "unforgiven",
+   "title": "Unforgiven",
+   "canonical": "Unforgiven",
+   "url": "https://en.wikipedia.org/wiki/Unforgiven",
+   "type": "Film",
+   "first_charted": "2026-12-23",
+   "cause": {
+    "text": "Linked to Clint Eastwood’s death on 22nd Dec: tributes and streaming guides named the film.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-23",
+     "text": "Linked to Clint Eastwood’s death on 22nd Dec: tributes and streaming guides named the film.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Time",
+     "url": "https://time.com/article/2026/12/23/clint-eastwood-death-hollywood-politics-tributes/"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/bbc-airs-clint-eastwood-films-after-death-aged-96.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/where-to-watch-clint-eastwood-movies-streaming-netflix-hbo-max-tubi"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "1992 western directed by and starring Clint Eastwood, which won Best Picture. BBC will air it on 28th Dec after his death."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-23",
+     "rank": 28,
+     "views": 108838,
+     "confidence": "hi",
+     "anchor": "a25"
+    }
+   ]
+  },
+  {
    "id": "united-states",
    "title": "United States",
    "canonical": "United_States",
@@ -49087,7 +50384,7 @@
    "type": "Film",
    "first_charted": "2026-12-10",
    "cause": {
-    "text": "The premiere and the wave of first reactions",
+    "text": "The review embargo lifting on 23rd Dec at 10:00 ET (15:00 UTC). This revised the stored cause (premiere reactions on 10th to 11th Dec), which explains the earlier peak but not this date.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -49096,6 +50393,12 @@
      "text": "The premiere and the wave of first reactions",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The review embargo lifting on 23rd Dec at 10:00 ET (15:00 UTC). This revised the stored cause (premiere reactions on 10th to 11th Dec), which explains the earlier peak but not this date.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -49118,6 +50421,22 @@
     {
      "title": "Dread Central",
      "url": "https://www.dreadcentral.com/interviews/600213/heres-why-robert-eggers-is-hiding-the-big-werwulf-reveal/"
+    },
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/23/werwulf-impresses-most-critics-in-rotten-tomatoes-reviews/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/werwulf-reviews-is-it-good-rotten-tomatoes-robert-eggers"
+    },
+    {
+     "title": "ComingSoon",
+     "url": "https://www.comingsoon.net/movies/news/2251462-aaron-taylor-johnson-lily-rose-depp-werwulf-rotten-tomatoes"
+    },
+    {
+     "title": "Kalshi News",
+     "url": "https://news.kalshi.com/p/werwulf-rotten-tomatoes-odds"
     }
    ],
    "timeline": [
@@ -49128,6 +50447,10 @@
     {
      "date": "2026-12-11",
      "text": "Second day of first-reaction coverage; views reached a new high."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Review embargo lifted at 15:00 UTC with Rotten Tomatoes at 77 to 83 percent; this revised the stored premiere-reactions cause for this date."
     }
    ],
    "charted": [
@@ -49144,6 +50467,13 @@
      "views": 56156,
      "confidence": "hi",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 29,
+     "views": 108208,
+     "confidence": "hi",
+     "anchor": "a26"
     }
    ]
   },
@@ -49833,6 +51163,10 @@
     {
      "date": "2026-12-22",
      "text": "No trigger was found; views reached 67,011, a 28-day high, up from 52,332."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Highest day of the 28 with no confirmed trigger; the EU Digital Services Act case is background only."
     }
    ],
    "charted": [
@@ -49919,6 +51253,13 @@
      "views": 67011,
      "confidence": "lo",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 46,
+     "views": 69598,
+     "confidence": "lo",
+     "anchor": "a42"
     }
    ]
   },
@@ -49942,14 +51283,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "IANA root database",
-     "url": "https://www.iana.org/domains/root/db/xxx.html"
-    },
-    {
-     "title": "ICANN registry agreement page",
-     "url": "https://www.icann.org/en/about/agreements/registries/xxx"
-    },
     {
      "title": "Ofcom",
      "url": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-programme-to-protect-children-from-encountering-pornographic-content-through-the-use-of-age-assurance"
@@ -49989,6 +51322,14 @@
     {
      "title": "PPC Land",
      "url": "https://ppc.land/wikipedias-most-read-articles-of-2025-reach-2-4-billion-hours/"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/vin-diesel-xxx-streaming-paramount-plus-july-2026/"
+    },
+    {
+     "title": "Ofcom",
+     "url": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-programme-to-protect-children-from-encountering-pornographic-content-through-the-use-of-age-assurance/"
     }
    ],
    "timeline": [
@@ -50163,6 +51504,10 @@
     {
      "date": "2026-12-22",
      "text": "No trigger was found; views rose to 203,577 from 109,080 with only one edit in the window."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "One of several pages with XXX in the title that charted together, with no news trigger found."
     }
    ],
    "charted": [
@@ -50466,6 +51811,13 @@
      "views": 203577,
      "confidence": "lo",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 7,
+     "views": 399988,
+     "confidence": "lo",
+     "anchor": "a4"
     }
    ]
   },
@@ -50605,6 +51957,10 @@
     {
      "date": "2026-12-22",
      "text": "No trigger was found; views reached 96,086, a 28-day high, up from 54,101."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Charted again with the other XXX-titled pages; no trigger found."
     }
    ],
    "charted": [
@@ -50642,6 +51998,13 @@
      "views": 96086,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 22,
+     "views": 122054,
+     "confidence": "lo",
+     "anchor": "a19"
     }
    ]
   },
@@ -50906,6 +52269,10 @@
     {
      "title": "Movie Insider",
      "url": "https://www.movieinsider.com/m26344/xxx-xander-cage-vin-diesel"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026"
     }
    ],
    "timeline": [
@@ -50920,6 +52287,10 @@
     {
      "date": "2026-12-22",
      "text": "No trigger was found; views reached 138,081, a 28-day high, up from 26,201."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Charted again with the other XXX-titled pages; no news, edit or Talk page trigger was found."
     }
    ],
    "charted": [
@@ -50943,6 +52314,13 @@
      "views": 138081,
      "confidence": "lo",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 16,
+     "views": 190545,
+     "confidence": "lo",
+     "anchor": "a13"
     }
    ]
   },
@@ -51022,12 +52400,20 @@
     {
      "title": "JustWatch",
      "url": "https://www.justwatch.com/us/movie/xxx-state-of-the-union"
+    },
+    {
+     "title": "What’s on Netflix",
+     "url": "https://www.whats-on-netflix.com/whats-new/new-movies-series-top-10s-netflix-dec-19-2026/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-22",
      "text": "2005 action film and sequel to xXx. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Second day on the chart, again alongside other XXX-titled pages; no trigger found."
     }
    ],
    "charted": [
@@ -51037,6 +52423,13 @@
      "views": 96493,
      "confidence": "lo",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 18,
+     "views": 188332,
+     "confidence": "lo",
+     "anchor": "a15"
     }
    ]
   },
@@ -51153,6 +52546,10 @@
     {
      "date": "2026-12-22",
      "text": "No trigger was found; views reached 121,973, a 28-day high, in a steady climb since 16th Dec."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Continued on the chart with no confirmed trigger; a social series launched on 14th Dec is a weak possible link."
     }
    ],
    "charted": [
@@ -51211,6 +52608,13 @@
      "views": 121973,
      "confidence": "lo",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-23",
+     "rank": 21,
+     "views": 132875,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
