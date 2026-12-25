@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -931,6 +931,25 @@
    "members": [
     "robert-de-niro",
     "slayyyter"
+   ]
+  },
+  {
+   "id": "home-alone-christmas-2026",
+   "title": "Home Alone on Christmas Eve",
+   "summary": "ABC's Christmas Eve 2026 airing of Home Alone, after a cast reunion video posted on 22nd Dec, with readers looking up its stars Macaulay Culkin and Catherine O'Hara.",
+   "members": [
+    "home-alone",
+    "macaulay-culkin",
+    "catherine-o-hara"
+   ]
+  },
+  {
+   "id": "cliff-booth-film-2026",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "summary": "The Netflix film, streaming from 23rd Dec 2026, and Elizabeth Debicki, who plays Karen Crosby in it.",
+   "members": [
+    "the-further-mis-adventures-of-cliff-booth",
+    "elizabeth-debicki"
    ]
   }
  ],
@@ -5071,12 +5090,28 @@
     {
      "title": "TV Insider",
      "url": "https://www.tvinsider.com/1306406/clint-eastwood-daughter-alison-rare-health-update-dad-retirement-status/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/alison-eastwood-looks-somber-first-214051680.html"
+    },
+    {
+     "title": "InDaily",
+     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/who-is-alison-eastwood-5592123/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Actress, director and daughter of Clint Eastwood. She posted tributes to her father on 22nd and 23rd Dec."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of her public appearance and thank-you note kept her page up."
     }
    ],
    "charted": [
@@ -5086,6 +5121,13 @@
      "views": 188980,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 39,
+     "views": 63996,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -6364,6 +6406,10 @@
     {
      "date": "2026-12-23",
      "text": "No confirmed trigger; the page keeps charting at a steady level."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Charted again at a steady level, about the same as its baseline, with no event found."
     }
    ],
    "charted": [
@@ -6653,6 +6699,13 @@
      "views": 87800,
      "confidence": "lo",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 29,
+     "views": 79055,
+     "confidence": "lo",
+     "anchor": "a26"
     }
    ]
   },
@@ -7574,26 +7627,6 @@
    ],
    "sources": [
     {
-     "title": "AP via CJME",
-     "url": "https://www.cjme.com/2026/12/21/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
-    },
-    {
-     "title": "Variety Australia",
-     "url": "https://au.variety.com/2026/film/news/avengers-doomsday-global-box-office-opening-second-biggest-43880/"
-    },
-    {
-     "title": "Box Office Pro",
-     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
-    },
-    {
-     "title": "ABC News / Good Morning America",
-     "url": "https://www.goodmorningamerica.com/culture/story/avengers-doomsday-breaks-box-office-records-139078702"
-    },
-    {
-     "title": "ComicBookMovie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-officially-passes-1-billion-at-the-worldwide-box-office-after-6-days-in-theaters-a231658"
-    },
-    {
      "title": "The Walt Disney Company",
      "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/"
     },
@@ -7620,6 +7653,26 @@
     {
      "title": "Laughing Place",
      "url": "https://www.laughingplace.com/disney-entertainment/avengers-doomsday-tour-shanghai/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-breaks-box-office-record-for-biggest-wednesday-but-how-will-it-fare-this-weekend-a231689"
+    },
+    {
+     "title": "SSBCrack",
+     "url": "https://news.ssbcrack.com/avengers-doomsday-reaches-500-million-domestic-in-seven-days-tying-box-office-record/"
+    },
+    {
+     "title": "Comic Basics",
+     "url": "https://www.comicbasics.com/avengers-doomsday-looks-ready-to-smash-another-box-office-record-before-christmas/"
+    },
+    {
+     "title": "Blog Mickey",
+     "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
     }
    ],
    "timeline": [
@@ -7706,6 +7759,10 @@
     {
      "date": "2026-12-23",
      "text": "Views stayed above 500,000 with the film past 1 billion dollars worldwide; the 14th Dec premiere and 18th Dec release remain the cause."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Weekday run continued: Monday $47.2 million and Tuesday $43.5 million, then a record non-opening Wednesday of about $38.8 million on 23rd Dec; domestic total about $494.9 million."
     }
    ],
    "charted": [
@@ -7855,6 +7912,13 @@
      "views": 597796,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 7,
+     "views": 501149,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -7896,10 +7960,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "PCWorld",
-     "url": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html"
-    },
     {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/what-happens-to-marvel-multiverse-after-avengers-doomsday-secret-wars-feige-reset"
@@ -7943,6 +8003,10 @@
     {
      "title": "ComicBookMovie",
      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542"
+    },
+    {
+     "title": "GamesRadar",
+     "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-clarify-when-avengers-secret-wars-films-saying-theyll-make-it-so-quickly-thanks-to-movie-magic/"
     }
    ],
    "timeline": [
@@ -7981,6 +8045,10 @@
     {
      "date": "2026-12-23",
      "text": "Interest followed the Doomsday ending and Marvel’s account changes on 21st Dec; two Talk threads opened on 23rd Dec."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Interest followed the Doomsday ending and the Marvel branding changes of 21st Dec; no dated news was found for 24th Dec."
     }
    ],
    "charted": [
@@ -8046,6 +8114,13 @@
      "views": 104632,
      "confidence": "md",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 27,
+     "views": 83683,
+     "confidence": "md",
+     "anchor": "a24"
     }
    ]
   },
@@ -10018,6 +10093,63 @@
    ]
   },
   {
+   "id": "c-dric-doumb",
+   "title": "Cédric Doumbé",
+   "canonical": "Cédric_Doumbé",
+   "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
+   "type": "Kickboxer and boxer",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "His knockout win over Jake Paul at the Coca-Cola Arena in Dubai on 24th Dec (the finish came about 23:00 to 23:15 UTC), after the fight was announced on 2nd Nov and the build-up from about 19th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "His knockout win over Jake Paul at the Coca-Cola Arena in Dubai on 24th Dec (the finish came about 23:00 to 23:15 UTC), after the fight was announced on 2nd Nov and the build-up from about 19th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Boxing Scene",
+     "url": "https://www.boxingscene.com/articles/cedric-doumbe-finishes-jake-paul-with-one-punch-knockout"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi"
+    },
+    {
+     "title": "Low Kick MMA",
+     "url": "https://www.lowkickmma.com/video-watch-jake-paul-get-knocked-out-by-cedric-doumbe/"
+    },
+    {
+     "title": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/boxing/articles/jake-paul-vs-cedric-doumbe-170001286.html"
+    },
+    {
+     "title": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25528338-jake-paul-vs-cedric-doumbe-set-latest-rules-schedule-location-return-fight-injury"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "French kickboxer who now boxes professionally. He knocked out Jake Paul in the 6th round in Dubai on 24th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 17,
+     "views": 111704,
+     "confidence": "hi",
+     "anchor": "a14"
+    }
+   ]
+  },
+  {
    "id": "caleb-williams",
    "title": "Caleb Williams",
    "canonical": "Caleb_Williams",
@@ -10549,6 +10681,59 @@
      "views": 158702,
      "confidence": "hi",
      "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "catherine-o-hara",
+   "title": "Catherine O'Hara",
+   "canonical": "Catherine_O'Hara",
+   "url": "https://en.wikipedia.org/wiki/Catherine_O'Hara",
+   "type": "Deceased actress",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "Shared with Home Alone and Macaulay Culkin (inference): tributes tied to the ABC Christmas Eve airing of Home Alone (8:30 pm ET, 01:30 UTC on 25th Dec). No new news about her was found for 24th Dec; she died on 30th Jan 2026.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "Shared with Home Alone and Macaulay Culkin (inference): tributes tied to the ABC Christmas Eve airing of Home Alone (8:30 pm ET, 01:30 UTC on 25th Dec). No new news about her was found for 24th Dec; she died on 30th Jan 2026.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CinemaBlend",
+     "url": "https://www.cinemablend.com/movies/emotional-watching-home-alone-after-catherine-oharas-death"
+    },
+    {
+     "title": "The List",
+     "url": "https://www.thelist.com/2105675/stars-weve-sadly-lost-2026/"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/home-alone-christmas-catherine-ohara-john-heard-john-candy-deaths/"
+    },
+    {
+     "title": "Men's Journal via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/disneys-home-alone-already-hit-221555451.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Canadian-American actress who played Kate McCallister in Home Alone; she died on 30th Jan 2026, aged 71. Tributes accompanied the Christmas Eve airing of the film."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 30,
+     "views": 73124,
+     "confidence": "md",
+     "anchor": "a27"
     }
    ]
   },
@@ -12418,12 +12603,36 @@
     {
      "title": "AP via News4JAX",
      "url": "https://www.news4jax.com/entertainment/2026/12/23/a-list-of-notable-films-directed-by-and-starring-clint-eastwood/"
+    },
+    {
+     "title": "Action News Jax (Cox Media Group)",
+     "url": "https://www.actionnewsjax.com/news/trending/remembering-clint-eastwood-tributes-pour/QZD4YWDCZBCVPK74SFUSSJ7DLQ/"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/24/clint-eastwood-flowers-carmel-ranch/"
+    },
+    {
+     "title": "Irish News (PA)",
+     "url": "https://www.irishnews.com/news/uk/clint-eastwoods-daughter-shares-tribute-weeks-after-saying-he-was-doing-good-FHQWRQRRSFM55NAU24NZRX2DKQ/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/clint-eastwood-funeral-memorial-plans-what-happens-next"
+    },
+    {
+     "title": "InDaily",
+     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Actor and director who made Dirty Harry and Unforgiven. He died aged 96 at his home in Carmel, California, on 22nd Dec (US time)."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day on the chart: tributes continued, fans left flowers in Carmel and the private funeral arrangements were reported."
     }
    ],
    "charted": [
@@ -12431,6 +12640,13 @@
      "date": "2026-12-23",
      "rank": 1,
      "views": 4144898,
+     "confidence": "hi",
+     "anchor": "a1"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 2,
+     "views": 892220,
      "confidence": "hi",
      "anchor": "a1"
     }
@@ -12471,12 +12687,28 @@
     {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    },
+    {
+     "title": "Within Nigeria",
+     "url": "https://www.withinnigeria.com/2026/12/23/clint-eastwood-movies-20-best-films-to-watch-and-stream-after-his-death-at-96/?amp=1"
+    },
+    {
+     "title": "Open",
+     "url": "https://open.online/2026/12/23/omaggio-clint-eastwood-film-stasera-tv-streaming-rai-mediaset-sky"
+    },
+    {
+     "title": "Stephane Larue",
+     "url": "https://stephanelarue.com/clint-eastwood-tf1-arte-et-france-tv-diffusent-ses-films-jusquen-janvier/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "List of every film and television role and directing credit of Clint Eastwood. He died on 22nd Dec (US time), and obituaries listed his films."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: television tribute schedules in Italy and France and streaming lists kept readers on his credits."
     }
    ],
    "charted": [
@@ -12486,6 +12718,54 @@
      "views": 643320,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 10,
+     "views": 188140,
+     "confidence": "hi",
+     "anchor": "a7"
+    }
+   ]
+  },
+  {
+   "id": "cloudbuster",
+   "title": "Cloudbuster",
+   "canonical": "Cloudbuster",
+   "url": "https://en.wikipedia.org/wiki/Cloudbuster",
+   "type": "Device",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "Unknown. No news, edit or Talk page trigger was found, and no link to the other unexplained jump (Induced demand) was found.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "Unknown. No news, edit or Talk page trigger was found, and no link to the other unexplained jump (Induced demand) was found.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Karl Hans Welz",
+     "url": "https://karlhanswelz.com/cloudbusting-reich-history/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Device invented by the psychologist Wilhelm Reich, linked to the Kate Bush song Cloudbusting. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 35,
+     "views": 69054,
+     "confidence": "lo",
+     "anchor": "a31"
     }
    ]
   },
@@ -14081,8 +14361,8 @@
    "type": "Deaths list",
    "first_charted": "2026-10-20",
    "cause": {
-    "text": "Clint Eastwood’s death on 22nd Dec, on top of the page’s usual role as the list of the year’s deaths.",
-    "confidence": "hi"
+    "text": "Clint Eastwood's death on 22nd Dec, on top of the page's usual role as the list of the year's deaths. No new death explains 24th Dec.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -14180,17 +14460,15 @@
      "text": "Clint Eastwood’s death on 22nd Dec, on top of the page’s usual role as the list of the year’s deaths.",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Clint Eastwood's death on 22nd Dec, on top of the page's usual role as the list of the year's deaths. No new death explains 24th Dec.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Mcgoo Magazine",
-     "url": "https://www.mcgoo.com.au/celebrity-deaths-today-december-17-2026/"
-    },
-    {
-     "title": "Music Times",
-     "url": "https://www.musictimes.com/articles/113587/20261217/harvey-goldsmith-promoter-who-helped-put-live-aid-stage-dies-80.htm"
-    },
     {
      "title": "USA TODAY via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frankie-valli-dead-92-singer-133109872.html"
@@ -14230,6 +14508,14 @@
     {
      "title": "KTAR News",
      "url": "https://ktar.com/arizona-news/journey-drummer-deen-castronovo-dies"
+    },
+    {
+     "title": "Scripps News",
+     "url": "https://www.scrippsnews.com/obituaries/notable-deaths-of-2026-remembering-the-celebrities-and-influential-figures-we-lost"
+    },
+    {
+     "title": "Legacy.com",
+     "url": "https://www.legacy.com/us/obituaries/local/new-york/new-york-city"
     }
    ],
    "timeline": [
@@ -14420,6 +14706,10 @@
     {
      "date": "2026-12-23",
      "text": "Highest day of the 28 as Clint Eastwood’s death was added to the list; a Talk thread about him was opened at 02:17 UTC."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Views stayed high as tributes to Eastwood continued; no new notable death was found for 23rd or 24th Dec."
     }
    ],
    "charted": [
@@ -14765,6 +15055,13 @@
      "views": 199252,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 13,
+     "views": 149494,
+     "confidence": "md",
+     "anchor": "a10"
     }
    ]
   },
@@ -15369,8 +15666,8 @@
    "type": "Television personality",
    "first_charted": "2026-12-23",
    "cause": {
-    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage recapped his marriages.",
-    "confidence": "hi"
+    "text": "Linked to Eastwood's death on 22nd Dec; the redirect is reached by readers using her former name.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -15378,6 +15675,12 @@
      "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage recapped his marriages.",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Linked to Eastwood's death on 22nd Dec; the redirect is reached by readers using her former name.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -15392,12 +15695,24 @@
     {
      "title": "PopTV",
      "url": "https://poptvculture.com/clint-eastwood-wife-dina-ruiz/"
+    },
+    {
+     "title": "KSBW",
+     "url": "https://www.ksbw.com/article/clint-eastwoods-central-coast-life-included-marriage-to-former-ksbw-anchor/74776546"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-dina-eastwood-now-clint-eastwood-ex-wife-dina-ruiz-fisher"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Former TV news anchor and reality star, Clint Eastwood’s second wife (married 1996, divorced 2014). Coverage of his death on 22nd Dec recapped his marriages."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of his death and marriages continued to send readers through her former name."
     }
    ],
    "charted": [
@@ -15407,6 +15722,13 @@
      "views": 173560,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 41,
+     "views": 63649,
+     "confidence": "md",
+     "anchor": "a37"
     }
    ]
   },
@@ -16446,14 +16768,6 @@
    ],
    "sources": [
     {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy"
-    },
-    {
-     "title": "The Week",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html"
-    },
-    {
      "title": "Slashfilm",
      "url": "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/"
     },
@@ -16492,6 +16806,14 @@
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash"
+    },
+    {
+     "title": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376536.shtml"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
     }
    ],
    "timeline": [
@@ -16558,6 +16880,10 @@
     {
      "date": "2026-12-23",
      "text": "Views stayed above 200,000 as the box-office run and the China premiere story continued; no new trigger on this date."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second week of the run: $10.4 million on 23rd Dec, a six-day domestic total of $109.6 million, and the China release in doubt."
     }
    ],
    "charted": [
@@ -16672,6 +16998,13 @@
      "views": 201305,
      "confidence": "hi",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 12,
+     "views": 166360,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -17484,6 +17817,63 @@
      "views": 48962,
      "confidence": "hi",
      "anchor": "a37"
+    }
+   ]
+  },
+  {
+   "id": "elizabeth-debicki",
+   "title": "Elizabeth Debicki",
+   "canonical": "Elizabeth_Debicki",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+   "type": "Actress",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The Netflix release of The Further Mis-Adventures of Cliff Booth on 23rd Dec, in which she has a leading role as Karen Crosby; interviews and viewer reactions followed.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The Netflix release of The Further Mis-Adventures of Cliff Booth on 23rd Dec, in which she has a leading role as Karen Crosby; interviews and viewer reactions followed.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/david-fincher-new-film-release-date?inapp=true"
+    },
+    {
+     "title": "The Australian Women's Weekly",
+     "url": "https://www.womensweekly.com.au/news/elizabeth-debicki-cliff-booth/"
+    },
+    {
+     "title": "CinemaBlend",
+     "url": "https://www.cinemablend.com/movies/reactions-brad-pitts-new-cliff-booth-movie-are-wild-didnt-expect-one-reference-david-fincher-quentin-tarantino"
+    },
+    {
+     "title": "The AU Review",
+     "url": "https://www.theaureview.com/watch/interview-elizabeth-debicki-cliff-booth/"
+    },
+    {
+     "title": "Netflix Junkie",
+     "url": "https://www.netflixjunkie.com/hollywood-news-one-forty-five-times-elizabeth-debicki-reveals-how-a-hamburger-monologue-nearly-broke-her-on-the-further-mis-adventures-of-cliff-booth/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Australian actress who plays Karen Crosby in The Further Mis-Adventures of Cliff Booth. The Netflix film began streaming on 23rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 19,
+     "views": 98230,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -18912,12 +19302,20 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-ex-frances-fisher-185457839.html"
+    },
+    {
+     "title": "USA Today via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwoods-ex-shares-rare-135338902.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Actress and Clint Eastwood’s former partner, mother of Francesca. She posted a tribute to him on 23rd Dec."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of her tribute and of Eastwood's family kept her page in the news."
     }
    ],
    "charted": [
@@ -18927,6 +19325,13 @@
      "views": 225857,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 25,
+     "views": 89600,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -18961,12 +19366,28 @@
     {
      "title": "HELLO!",
      "url": "https://www.hellomagazine.com/us/942633/clint-eastwood-dies-at-96-as-family-shares-poignant-statement/"
+    },
+    {
+     "title": "Hello!",
+     "url": "https://www.hellomagazine.com/us/942795/clint-eastwood-ex-frances-fisher-moving-tribute-incredibly-personal-picture/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-ex-frances-fisher-185457839.html"
+    },
+    {
+     "title": "InDaily",
+     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Actress and daughter of Clint Eastwood. Her father’s death on 22nd Dec (US time) put his children in the news."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of his eight children and of her mother's tribute continued."
     }
    ],
    "charted": [
@@ -18976,6 +19397,13 @@
      "views": 228492,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 28,
+     "views": 80032,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -22264,6 +22692,59 @@
    ]
   },
   {
+   "id": "home-alone",
+   "title": "Home Alone",
+   "canonical": "Home_Alone",
+   "url": "https://en.wikipedia.org/wiki/Home_Alone",
+   "type": "Film",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The Christmas Eve airing on ABC (8:30 pm ET, 01:30 UTC on 25th Dec) with a cast reunion video posted on 22nd Dec, a seasonal Christmas rewatch effect (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The Christmas Eve airing on ABC (8:30 pm ET, 01:30 UTC on 25th Dec) with a cast reunion video posted on 22nd Dec, a seasonal Christmas rewatch effect (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/home-alone-stars-reunite-christmas-video-1840799"
+    },
+    {
+     "title": "ABC",
+     "url": "https://abc.com/news/cd5e63c8-c463-4a5f-b64b-bcda875c5506/category/1138628"
+    },
+    {
+     "title": "Chip and Co",
+     "url": "https://chipandco.com/mickeys-home-alone-makes-its-abc-primetime-debut-on-christmas-eve-665902"
+    },
+    {
+     "title": "Men's Journal via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/disneys-home-alone-already-hit-221555451.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "1990 Christmas comedy starring Macaulay Culkin. ABC aired it on Christmas Eve (US time), after a cast reunion video posted on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 32,
+     "views": 71005,
+     "confidence": "md",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "house-of-lords",
    "title": "House of Lords",
    "canonical": "House_of_Lords",
@@ -23277,6 +23758,51 @@
    ]
   },
   {
+   "id": "induced-demand",
+   "title": "Induced demand",
+   "canonical": "Induced_demand",
+   "url": "https://en.wikipedia.org/wiki/Induced_demand",
+   "type": "Economics concept",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "Unknown. No news, edit or Talk page trigger was found, and no link to the other unexplained jump (Cloudbuster) was found.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "Unknown. No news, edit or Talk page trigger was found, and no link to the other unexplained jump (Cloudbuster) was found.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-16-can-building-more-roads-make-traffic-worse-heres-the-mathematics-behind-it/"
+    },
+    {
+     "title": "Planetizen",
+     "url": "https://www.planetizen.com/node/138130"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Concept that adding road capacity generates more traffic. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 46,
+     "views": 54803,
+     "confidence": "lo",
+     "anchor": "a42"
+    }
+   ]
+  },
+  {
    "id": "international-men-s-day",
    "title": "International Men's Day",
    "canonical": "International_Men's_Day",
@@ -23322,6 +23848,55 @@
      "views": 118074,
      "confidence": "md",
      "anchor": "a13"
+    }
+   ]
+  },
+  {
+   "id": "international-space-station",
+   "title": "International Space Station",
+   "canonical": "International_Space_Station",
+   "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+   "type": "Space station",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The Christmas Eve spacewalk: NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk worked outside for about 6 hours 20 minutes (about 12:22 to 18:42 UTC) on the failed Loop B cooling pump after its failure on 21st Dec. A stuck coolant connector left the job unfinished, with further spacewalks planned for 26th Dec and possibly 29th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The Christmas Eve spacewalk: NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk worked outside for about 6 hours 20 minutes (about 12:22 to 18:42 UTC) on the failed Loop B cooling pump after its failure on 21st Dec. A stuck coolant connector left the job unfinished, with further spacewalks planned for 26th Dec and possibly 29th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "WRAL (AP)",
+     "url": "https://www.wral.com/news/ap/astronauts-christmas-eve-spacewalk-iss-failure-december-2026/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
+    },
+    {
+     "title": "NBC15",
+     "url": "https://mynbc15.com/news/nation-world/space-station-cooling-failure-sends-astronauts-outside-on-christmas-eve-spacewalk"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Crewed research laboratory in low Earth orbit. Two astronauts did a spacewalk on 24th Dec to repair a failed cooling pump, and did not finish."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 20,
+     "views": 96676,
+     "confidence": "hi",
+     "anchor": "a17"
     }
    ]
   },
@@ -23412,6 +23987,63 @@
      "views": 60015,
      "confidence": "hi",
      "anchor": "a31"
+    }
+   ]
+  },
+  {
+   "id": "it-s-a-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "canonical": "It's_a_Wonderful_Life",
+   "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life",
+   "type": "Film",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The 80th anniversary (New York opening on 20th Dec 1946), the NBC Christmas Eve airing and Fathom theatre showings from 18th to 25th Dec, with the Jimmy Stewart biopic \"Jimmy\" in the news (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The 80th anniversary (New York opening on 20th Dec 1946), the NBC Christmas Eve airing and Fathom theatre showings from 18th to 25th Dec, with the Jimmy Stewart biopic \"Jimmy\" in the news (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fubo",
+     "url": "https://www.fubo.tv/news/entertainment/how-to-watch-its-a-wonderful-life/"
+    },
+    {
+     "title": "Enstarz",
+     "url": "https://www.enstarz.com/articles/247177/20261221/watch-its-wonderful-life-nbc-theaters-christmas.htm"
+    },
+    {
+     "title": "NBC Palm Springs",
+     "url": "https://www.nbcpalmsprings.com/entertainment-report/2026/12/17/its-a-wonderful-life-celebrates-80-years-as-a-holiday-classic"
+    },
+    {
+     "title": "The Daily Signal",
+     "url": "https://dailysignal.com/2026/12/20/its-a-wonderful-life-turns-80/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/9news-air-wonderful-life-christmas-153355029.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "1946 Christmas film starring James Stewart, which turned 80 on 20th Dec. NBC aired it on Christmas Eve from 8 pm ET, and theatres held Fathom showings from 18th to 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 43,
+     "views": 59505,
+     "confidence": "md",
+     "anchor": "a39"
     }
    ]
   },
@@ -28562,6 +29194,63 @@
    ]
   },
   {
+   "id": "jumanji-open-world",
+   "title": "Jumanji: Open World",
+   "canonical": "Jumanji:_Open_World",
+   "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+   "type": "Film",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The release: UK, Germany and France on 23rd Dec and the US on 25th Dec, after reviews and a franchise-low Rotten Tomatoes score of 47% to 51% from about 22nd Dec, with a $60 million to $70 million opening forecast.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The release: UK, Germany and France on 23rd Dec and the US on 25th Dec, after reviews and a franchise-low Rotten Tomatoes score of 47% to 51% from about 22nd Dec, with a $60 million to $70 million opening forecast.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Movie Insider",
+     "url": "https://www.movieinsider.com/m23475/jumanji-open-world/updates"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/jumanji-open-world-first-reviews/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/jumanji-trilogy-story-over-jake-kasdan-hiram-garcia-explained/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/is-jumanji-open-world-the-last-jumanji-movie-release-date-december-25"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Fourth film of the Jumanji series, directed by Jake Kasdan. It opened in the UK, Germany and France on 23rd Dec, ahead of the US release on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 45,
+     "views": 55064,
+     "confidence": "md",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "juror-no-2",
    "title": "Juror No. 2",
    "canonical": "Juror_No._2",
@@ -30012,14 +30701,6 @@
    ],
    "sources": [
     {
-     "title": "Collider",
-     "url": "https://collider.com/the-murder-of-jonbenet-ramsey-streaming-hit-netflix-december-2026/"
-    },
-    {
-     "title": "Tyla",
-     "url": "https://www.tyla.com/real-life/jonbenet-ramsey-ransom-note-patsy-john-787821-20261216"
-    },
-    {
      "title": "ABC News",
      "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
     },
@@ -30058,6 +30739,14 @@
     {
      "title": "SlashFilm",
      "url": "https://www.slashfilm.com/2344821/melissa-mccarthy-true-crime-miniseries-the-murder-of-jonbenet-ramsey-streaming-netflix/"
+    },
+    {
+     "title": "CNY Central",
+     "url": "https://cnycentral.com/news/local/what-jonbenet-ramseys-father-told-criminally-obsessed-about-the-netflix-show"
+    },
+    {
+     "title": "Express Gazette",
+     "url": "https://www.express-gazette.com/us-politics/jonbenet-ramsey-family-says-dna-advances-give-real-hope-killer-will-be-caught-30-years-later-310616"
     }
    ],
    "timeline": [
@@ -30116,6 +30805,10 @@
     {
      "date": "2026-12-23",
      "text": "Stayed on the chart with the Netflix series and anniversary coverage; page protection expired at 22:44 UTC."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Anniversary lead-up: the family's 21st Dec statement and John Ramsey's interview on 22nd and 23rd Dec kept the page in the news, with no new case development."
     }
    ],
    "charted": [
@@ -30216,6 +30909,13 @@
      "views": 91041,
      "confidence": "hi",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 31,
+     "views": 72489,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -30428,14 +31128,6 @@
    ],
    "sources": [
     {
-     "title": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/bollywood/shah-rukh-khans-king-trailer-delayed-after-tech-outage-siddharth-anand-breaks-silence-1.500783571"
-    },
-    {
-     "title": "The Daily Star",
-     "url": "https://www.thedailystar.net/culture/entertainment/news/shah-rukh-khans-king-trailer-released-4361441"
-    },
-    {
      "title": "Filmibeat",
      "url": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-srk-s-film-s-trailer-beats-jawan-pathan-in-9-hours-to-create-this-record-ahead-of-rel-541333.html"
     },
@@ -30462,6 +31154,26 @@
     {
      "title": "Box Office Worldwide",
      "url": "https://boxofficeworldwide.com/movies-latest-news/king-tu-mil-jaaye-arabic-version-burj-khalifa-dubai"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-opening-weekend-advance-shah-rukh-khan-starrer-hits-rs-37-72-crores-sells-11-57-lakh-tickets-before-release/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/king-day-1-box-office-prediction-shah-rukh-khan-eyes-his-third-rs-100-cr-global-opening"
+    },
+    {
+     "title": "Box Office Worldwide",
+     "url": "https://boxofficeworldwide.com/reviews/movie-reviews/king-movie-review-shah-rukh-khan-suhana-khan-siddharth-anand/"
+    },
+    {
+     "title": "India TV News",
+     "url": "https://www.indiatvnews.com/entertainment/movie-review/king-movie-review-rating-shah-rukh-khan-suhana-khan-deepika-padukone-siddharth-anand-1437"
+    },
+    {
+     "title": "Track Tollywood",
+     "url": "https://tracktollywood.com/king-review-shah-rukh-khan"
     }
    ],
    "timeline": [
@@ -30472,6 +31184,10 @@
     {
      "date": "2026-12-16",
      "text": "The trailer was reported to have drawn 71.2 million views in 24 hours, and an Arabic song version was released."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Release day: the film opened in cinemas on 24th Dec, his first release in three years, and the page drew 233 edits and a new protection."
     }
    ],
    "charted": [
@@ -30488,6 +31204,13 @@
      "views": 63332,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 5,
+     "views": 536651,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -30820,12 +31543,24 @@
     {
      "title": "People via AOL",
      "url": "https://www.aol.com/articles/clint-eastwood-8-children-tributes-173719000.html"
+    },
+    {
+     "title": "KSBW",
+     "url": "https://www.ksbw.com/article/clint-eastwoods-children-share-tributes-death/74783771"
+    },
+    {
+     "title": "InDaily",
+     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Jazz bassist, film composer and son of Clint Eastwood. He paid tribute to his father after the death on 22nd Dec (US time)."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of the children's tributes continued."
     }
    ],
    "charted": [
@@ -30835,6 +31570,13 @@
      "views": 203809,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 42,
+     "views": 63168,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -32828,10 +33570,6 @@
    ],
    "sources": [
     {
-     "title": "BlogMickey",
-     "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
-    },
-    {
      "title": "Fiction Horizon",
      "url": "https://fictionhorizon.com/fans-are-overruling-the-critics-on-avengers-doomsday-and-the-rotten-tomatoes-gap-is-huge/"
     },
@@ -32874,6 +33612,10 @@
     {
      "title": "Fiction Horizon",
      "url": "https://fictionhorizon.com/the-mcu-hits-a-historic-box-office-milestone-ahead-of-avengers-doomsday/"
+    },
+    {
+     "title": "SSBCrack",
+     "url": "https://news.ssbcrack.com/avengers-doomsday-reaches-500-million-domestic-in-seven-days-tying-box-office-record/"
     }
    ],
    "timeline": [
@@ -32916,6 +33658,10 @@
     {
      "date": "2026-12-23",
      "text": "Held on the chart as Doomsday passed 1 billion dollars."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Held on the chart as Avengers: Doomsday ranked among the MCU's highest-grossing films, now the 39th MCU film."
     }
    ],
    "charted": [
@@ -32988,6 +33734,13 @@
      "views": 73516,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 40,
+     "views": 63741,
+     "confidence": "md",
+     "anchor": "a36"
     }
    ]
   },
@@ -33301,6 +34054,59 @@
      "views": 75680,
      "confidence": "hi",
      "anchor": "a18"
+    }
+   ]
+  },
+  {
+   "id": "love-actually",
+   "title": "Love Actually",
+   "canonical": "Love_Actually",
+   "url": "https://en.wikipedia.org/wiki/Love_Actually",
+   "type": "Film",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The ITV1 and ITVX Christmas Eve broadcast on 24th Dec (21:35 UTC) plus streaming availability (inference); no cast news or anniversary was found.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The ITV1 and ITVX Christmas Eve broadcast on 24th Dec (21:35 UTC) plus streaming availability (inference); no cast news or anniversary was found.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.co.uk/articles/christmas-eve-tv-2026-celebrity-parlour-games-all-creatures-and-a-ghost-story-for-christmas-lead-festive-line-up/"
+    },
+    {
+     "title": "Parade",
+     "url": "https://parade.com/movies/where-to-watch-love-actually"
+    },
+    {
+     "title": "Heart",
+     "url": "https://www.heart.co.uk/showbiz/richard-curtis-john-travolta-love-actually/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/where-to-watch-love-actually-uk-christmas-2026-netflix-itvx-repeat"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "2003 British Christmas romantic comedy. ITV1 and ITVX showed it at 9:35 pm UK time (21:35 UTC) on 24th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 38,
+     "views": 64022,
+     "confidence": "md",
+     "anchor": "a34"
     }
    ]
   },
@@ -33930,12 +34736,32 @@
     {
      "title": "Variety Australia",
      "url": "https://au.variety.com/2026/film/news/home-alone-reboot-disney-macaulay-culkin-seth-rogen-42789/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/home-alone-stars-reunite-christmas-video-1840799"
+    },
+    {
+     "title": "Scripps News",
+     "url": "https://www.scrippsnews.com/entertainment/more-than-3-decades-later-macaulay-culkin-confirms-home-alone-sequel"
+    },
+    {
+     "title": "NewKerala",
+     "url": "https://www.newkerala.com/news/a/macaulay-culkin-confirms-new-home-alone-sequel-returns-970.htm"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/macaulay-culkin-home-alone-family-201758121.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-05",
      "text": "American actor. No confirmed trigger was found; he spoke at Chris Columbus's Walk of Fame ceremony on 3rd Dec."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Charted again, now with a seasonal explanation: the Home Alone television airing on Christmas Eve and the reunion video, with the sequel news in the background."
     }
    ],
    "charted": [
@@ -33945,6 +34771,13 @@
      "views": 54590,
      "confidence": "lo",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 21,
+     "views": 95526,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
@@ -34275,10 +35108,6 @@
    ],
    "sources": [
     {
-     "title": "The Union Star",
-     "url": "https://www.theunionstar.com/latest-celebrity-news-december-17-2026/"
-    },
-    {
      "title": "The National",
      "url": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/13/review-mariah-carey-brings-christmas-magic-to-abu-dhabis-etihad-arena/"
     },
@@ -34313,6 +35142,18 @@
     {
      "title": "Billboard via Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-want-christmas-no-175733444.html"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/24/mariah-carey-spotted-shopping-with-her-twins-monroe-moroccan-on-christmas-eve-in-aspen-photos/"
+    },
+    {
+     "title": "Hola",
+     "url": "https://www.hola.com/us/celebrities/20261222942550/nick-cannon-baby-mamas-feud-mariah-carey-unbothered/"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.com/articles/nick-cannon-slammed-makes-shocking-182059000.html"
     }
    ],
    "timeline": [
@@ -34331,6 +35172,10 @@
     {
      "date": "2026-12-22",
      "text": "Views eased to 67,438 from 78,038 in the tail of the Christmas chart and Raising the Cannons coverage."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Views held near the December level in the Christmas chart season, with Raising the Cannons coverage and the 24th Dec Aspen photos."
     }
    ],
    "charted": [
@@ -34361,6 +35206,13 @@
      "views": 67438,
      "confidence": "md",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 33,
+     "views": 69669,
+     "confidence": "md",
+     "anchor": "a30"
     }
    ]
   },
@@ -36574,18 +37426,6 @@
    ],
    "sources": [
     {
-     "title": "The Daily Beast",
-     "url": "https://thedailybeast.com/obsessed/raising-the-cannons-nick-cannons-netflix-family-show-is-a-real-life-horror-film"
-    },
-    {
-     "title": "The Blast",
-     "url": "https://theblast.com/901326/nick-cannon-ignoring-texts-hang-out/"
-    },
-    {
-     "title": "Particle",
-     "url": "https://particle.news/story/nick-cannon-says-ego-ended-marriage-as-netflix-docuseries-debuts"
-    },
-    {
      "title": "Bossip",
      "url": "https://bossip.com/4668826/nick-cannon-baby-mama-lanisha-cole-abby-de-la-rosa-raising-the-cannons-reactions/"
     },
@@ -36616,6 +37456,22 @@
     {
      "title": "HOLA!",
      "url": "https://www.hola.com/us/celebrities/20261222942550/nick-cannon-baby-mamas-feud-mariah-carey-unbothered/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/21/nick-cannon-feud-2026/"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/904342/nick-cannon-branded-narcissistic-supernanny-unconventional-family/"
+    },
+    {
+     "title": "XXL",
+     "url": "https://xxlmag.com/nick-cannon-costs-support-12-kids"
+    },
+    {
+     "title": "AOL",
+     "url": "https://www.aol.com/articles/nick-cannon-slammed-makes-shocking-182059000.html"
     }
    ],
    "timeline": [
@@ -36638,6 +37494,10 @@
     {
      "date": "2026-12-23",
      "text": "Stayed on the chart with the Netflix series and family coverage; no new trigger on this date."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Coverage ran on from the 18th Dec Netflix release: on 24th Dec the page was in its tail after the 22nd Dec Aspire podcast remarks and the 23rd Dec spending and backlash stories."
     }
    ],
    "charted": [
@@ -36675,6 +37535,13 @@
      "views": 102733,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 22,
+     "views": 93515,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -38806,12 +39673,28 @@
     {
      "title": "HELLO!",
      "url": "https://www.hellomagazine.com/us/942633/clint-eastwood-dies-at-96-as-family-shares-poignant-statement/"
+    },
+    {
+     "title": "Irish News (PA)",
+     "url": "https://www.irishnews.com/news/uk/clint-eastwoods-daughter-shares-tribute-weeks-after-saying-he-was-doing-good-FHQWRQRRSFM55NAU24NZRX2DKQ/"
+    },
+    {
+     "title": "TMZ",
+     "url": "https://www.tmz.com/2026/12/24/clint-eastwood-flowers-carmel-ranch/"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/who-is-alison-eastwood-5592123/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Article on Clint Eastwood’s marriages, relationships and eight children. Obituaries of him on 22nd and 23rd Dec covered his family."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: family coverage continued, including Maggie Johnson's death in Oct 2026 at 94, his eight children and the private funeral."
     }
    ],
    "charted": [
@@ -38821,6 +39704,13 @@
      "views": 286401,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 18,
+     "views": 100368,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -40828,6 +41718,10 @@
     {
      "title": "FandomWire",
      "url": "https://fandomwire.com/scarlett-johansson-ray-gunn-beats-brad-bird-the-iron-giant-rotten-tomatoes/"
+    },
+    {
+     "title": "Sunshine State Cineplex",
+     "url": "https://sunshinestatecineplex.com/2026/12/23/review-ray-gunn-brad-bird/"
     }
    ],
    "timeline": [
@@ -40850,6 +41744,10 @@
     {
      "date": "2026-12-22",
      "text": "Views fell to 75,879 from 82,501 in a decay from the 20th Dec peak; no new event found."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Views eased from the 20th Dec peak; the film stayed in Netflix coverage with no new event found."
     }
    ],
    "charted": [
@@ -40887,6 +41785,13 @@
      "views": 75879,
      "confidence": "hi",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 36,
+     "views": 66481,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -43726,12 +44631,28 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/celebrity/article/clint-eastwood-didnt-care-about-being-famous-son-scott-said-months-before-his-fathers-death-181021900.html"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/25/scott-eastwood-breaks-silence-on-dad-clint-eastwoods-death-shares-throwback-photo/"
+    },
+    {
+     "title": "Men's Journal",
+     "url": "https://www.mensjournal.com/news/scott-eastwood-breaks-his-silence-after-father-clint-eastwoods-death-with-heartbreaking-post"
+    },
+    {
+     "title": "InDaily",
+     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Actor and son of Clint Eastwood. News of his father’s death on 22nd Dec (US time) sent readers to his page."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of his father's death and his children continued; his own statement came late on Christmas Eve (US time)."
     }
    ],
    "charted": [
@@ -43741,6 +44662,13 @@
      "views": 350912,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 16,
+     "views": 129984,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -44661,6 +45589,59 @@
    ]
   },
   {
+   "id": "signal-for-help",
+   "title": "Signal for Help",
+   "canonical": "Signal_for_Help",
+   "url": "https://en.wikipedia.org/wiki/Signal_for_Help",
+   "type": "Hand signal",
+   "first_charted": "2026-12-24",
+   "cause": {
+    "text": "The sentencing of the man at Reading Crown Court on 23rd Dec (11 years, plus 3 on licence) after a woman used the Signal for Help hand signal in a Slough shop on 10th Jul; the story spread internationally on 24th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-24",
+     "text": "The sentencing of the man at Reading Crown Court on 23rd Dec (11 years, plus 3 on licence) after a woman used the Signal for Help hand signal in a Slough shop on 10th Jul; the story spread internationally on 24th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thames Valley Police",
+     "url": "https://www.thamesvalley.police.uk/news/thames-valley/news/2026/december/w.c.-21-dec/brave-domestic-abuse-victim-uses-hand-signal-to-help-bring-man-to-justice--slough/"
+    },
+    {
+     "title": "LADbible",
+     "url": "https://www.ladbible.com/news/uk-news/woman-uses-international-signal-for-help-abusive-boyfriend-055788-20261224"
+    },
+    {
+     "title": "ProtoThema",
+     "url": "https://en.protothema.gr/2026/12/24/pregnant-woman-rescued-from-abusive-partner-by-hand-signal-she-learnt-on-tiktok/"
+    },
+    {
+     "title": "Express Gazette",
+     "url": "https://www.express-gazette.com/world/man-jailed-for-11-years-after-woman-s-distress-hand-signal-alerted-shopper-in-slough-store-320731"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Hand gesture used to signal domestic abuse. A Slough woman used it 19 times in a shop on 10th Jul, and her abuser was jailed for 11 years on 23rd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-24",
+     "rank": 26,
+     "views": 84891,
+     "confidence": "hi",
+     "anchor": "a23"
+    }
+   ]
+  },
+  {
    "id": "slayyyter",
    "title": "Slayyyter",
    "canonical": "Slayyyter",
@@ -44738,7 +45719,7 @@
    "type": "Actress",
    "first_charted": "2026-12-23",
    "cause": {
-    "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage revisited his relationship with Locke.",
+    "text": "Linked to Eastwood's death on 22nd Dec: coverage of his past relationships and lawsuits with Locke continued on 24th Dec.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -44747,6 +45728,12 @@
      "text": "Linked to Clint Eastwood’s death on 22nd Dec: coverage revisited his relationship with Locke.",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Linked to Eastwood's death on 22nd Dec: coverage of his past relationships and lawsuits with Locke continued on 24th Dec.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -44761,12 +45748,28 @@
     {
      "title": "Just Jared",
      "url": "https://www.justjared.com/2026/12/22/who-were-clint-eastwoods-wives-partners-his-most-recent-girlfriend-passed-away-two-years-before-his-death/"
+    },
+    {
+     "title": "HollywoodLife",
+     "url": "https://hollywoodlife.com/feature/who-was-sondra-locke-clint-eastwood-former-partner-5592162/"
+    },
+    {
+     "title": "Bollywood Shaadis",
+     "url": "https://www.bollywoodshaadis.com/articles/inside-clint-eastwood-affairs-with-married-sondra-locke-roxanne-tunis-his-death-87937"
+    },
+    {
+     "title": "InDaily",
+     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Actress and director who was Clint Eastwood’s partner in the 1970s and 1980s. She died in 2018; coverage of his death revisited their lawsuit."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: coverage of his death kept returning to the relationship and the lawsuits; two Talk threads and 19 editors were active."
     }
    ],
    "charted": [
@@ -44776,6 +45779,13 @@
      "views": 349810,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 14,
+     "views": 144904,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -47657,12 +48667,28 @@
     {
      "title": "What’s on Netflix",
      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ending-explained/"
+    },
+    {
+     "title": "Just Jared",
+     "url": "https://www.justjared.com/2026/12/24/further-mis-adventures-of-cliff-booth-ending-explained/"
+    },
+    {
+     "title": "Geek Vibes Nation",
+     "url": "https://geekvibesnation.com/cliff-booth-ending-explained/"
+    },
+    {
+     "title": "Archyde",
+     "url": "https://www.archyde.com/cliff-booth-lands-77-critics-score-netflix-90-audience/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "Netflix film directed by David Fincher with Brad Pitt. It began streaming on Netflix on 23rd Dec."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day on Netflix, with ending-explainer coverage on 24th Dec and a role for Elizabeth Debicki that sent readers to her page."
     }
    ],
    "charted": [
@@ -47672,6 +48698,13 @@
      "views": 117022,
      "confidence": "hi",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 8,
+     "views": 207045,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -50096,7 +51129,7 @@
    "type": "Film",
    "first_charted": "2026-12-23",
    "cause": {
-    "text": "Linked to Clint Eastwood’s death on 22nd Dec: tributes and streaming guides named the film.",
+    "text": "Linked to Eastwood's death on 22nd Dec: tributes and streaming guides, plus the BBC Two airing at 10:30 pm UK time on 23rd Dec (corrected: the stored cause gave 28th Dec).",
     "confidence": "hi"
    },
    "cause_history": [
@@ -50105,6 +51138,12 @@
      "text": "Linked to Clint Eastwood’s death on 22nd Dec: tributes and streaming guides named the film.",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Linked to Eastwood's death on 22nd Dec: tributes and streaming guides, plus the BBC Two airing at 10:30 pm UK time on 23rd Dec (corrected: the stored cause gave 28th Dec).",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -50119,12 +51158,32 @@
     {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/where-to-watch-clint-eastwood-movies-streaming-netflix-hbo-max-tubi"
+    },
+    {
+     "title": "Yahoo UK Movies",
+     "url": "https://uk.movies.yahoo.com/bbc-confirms-schedule-shake-clint-144800490.html"
+    },
+    {
+     "title": "Yahoo UK Movies",
+     "url": "https://uk.movies.yahoo.com/clint-eastwoods-masterpiece-morgan-freeman-125200881.html"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/bbc-airs-unforgiven-in-tribute-to-clint-eastwood.html"
+    },
+    {
+     "title": "Brit Brief",
+     "url": "https://britbrief.co.uk/entertainment/television/bbc-reshuffles-schedule-for-clint-eastwood-tributes.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-23",
      "text": "1992 western directed by and starring Clint Eastwood, which won Best Picture. BBC will air it on 28th Dec after his death."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Second day: BBC Two's tribute screening on 23rd Dec at 10:30 pm UK time and streaming guides kept the film in the news; the stored 28th Dec airing date is corrected to 23rd Dec."
     }
    ],
    "charted": [
@@ -50134,6 +51193,13 @@
      "views": 108838,
      "confidence": "hi",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 44,
+     "views": 57052,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -51523,6 +52589,18 @@
     {
      "title": "Kalshi News",
      "url": "https://news.kalshi.com/p/werwulf-rotten-tomatoes-odds"
+    },
+    {
+     "title": "ComicBookMovie",
+     "url": "https://comicbookmovie.com/horror/werwulf-reviews-call-robert-eggers-latest-the-darkest-film-of-all-time-rotten-tomatoes-score-revealed-a231678"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/"
+    },
+    {
+     "title": "Box Office Watch",
+     "url": "https://boxofficewatch.com/analysis/week-52"
     }
    ],
    "timeline": [
@@ -51537,6 +52615,10 @@
     {
      "date": "2026-12-23",
      "text": "Review embargo lifted at 15:00 UTC with Rotten Tomatoes at 77 to 83 percent; this revised the stored premiere-reactions cause for this date."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Release eve: Thursday previews on 24th Dec ahead of the wide release on 25th Dec, with opening forecasts of $12 million to $20 million."
     }
    ],
    "charted": [
@@ -51560,6 +52642,13 @@
      "views": 108208,
      "confidence": "hi",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 11,
+     "views": 179375,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -52153,14 +53242,6 @@
    ],
    "sources": [
     {
-     "title": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_722/IP_26_722_EN.pdf"
-    },
-    {
-     "title": "The Star (Malaysia)",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/03/26/pornhub-stripchat-xnxx-xvideos-charged-with-breaching-eu-tech-rules-risk-fines"
-    },
-    {
      "title": "Ground News",
      "url": "https://ground.news/article/brussels-accuses-pornographic-sites-of-allowing-access-to-minors"
     },
@@ -52199,6 +53280,14 @@
     {
      "title": "Tech Policy Press",
      "url": "https://www.techpolicy.press/pornhub-questions-the-eus-push-for-age-verification-in-dsa-risk-reports/"
+    },
+    {
+     "title": "not-ship.com",
+     "url": "https://www.not-ship.com/wikipedi/"
+    },
+    {
+     "title": "ppc.land",
+     "url": "https://ppc.land/wikipedias-most-read-articles-of-2025-reach-2-4-billion-hours/"
     }
    ],
    "timeline": [
@@ -52253,6 +53342,10 @@
     {
      "date": "2026-12-23",
      "text": "Highest day of the 28 with no confirmed trigger; the EU Digital Services Act case is background only."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Charted again with the other XXX-titled pages; views reached 93,317 with no trigger found."
     }
    ],
    "charted": [
@@ -52346,6 +53439,13 @@
      "views": 69598,
      "confidence": "lo",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 23,
+     "views": 93317,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -52598,6 +53698,10 @@
     {
      "date": "2026-12-23",
      "text": "One of several pages with XXX in the title that charted together, with no news trigger found."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Charted alongside the other XXX-titled pages with no trigger; views were the highest of the 28 days at 545,218."
     }
    ],
    "charted": [
@@ -52915,6 +54019,13 @@
      "views": 399988,
      "confidence": "lo",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 4,
+     "views": 545218,
+     "confidence": "lo",
+     "anchor": "a2"
     }
    ]
   },
@@ -53055,6 +54166,10 @@
     {
      "title": "Movie Insider (December 2026 movies)",
      "url": "https://www.movieinsider.com/movies/december/2026"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/vin-diesel-xxx-streaming-paramount-plus-july-2026/"
     }
    ],
    "timeline": [
@@ -53080,6 +54195,10 @@
     },
     {
      "date": "2026-12-23",
+     "text": "Charted again with the other XXX-titled pages; no trigger found."
+    },
+    {
+     "date": "2026-12-24",
      "text": "Charted again with the other XXX-titled pages; no trigger found."
     }
    ],
@@ -53125,6 +54244,13 @@
      "views": 122054,
      "confidence": "lo",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 37,
+     "views": 66332,
+     "confidence": "lo",
+     "anchor": "a33"
     }
    ]
   },
@@ -53393,6 +54519,10 @@
     {
      "title": "TheWrap",
      "url": "https://thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026"
+    },
+    {
+     "title": "IMDb",
+     "url": "https://www.imdb.com/title/tt7039498/news"
     }
    ],
    "timeline": [
@@ -53410,6 +54540,10 @@
     },
     {
      "date": "2026-12-23",
+     "text": "Charted again with the other XXX-titled pages; no news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-24",
      "text": "Charted again with the other XXX-titled pages; no news, edit or Talk page trigger was found."
     }
    ],
@@ -53441,6 +54575,13 @@
      "views": 190545,
      "confidence": "lo",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 9,
+     "views": 190144,
+     "confidence": "lo",
+     "anchor": "a6"
     }
    ]
   },
@@ -53524,6 +54665,10 @@
     {
      "title": "What’s on Netflix",
      "url": "https://www.whats-on-netflix.com/whats-new/new-movies-series-top-10s-netflix-dec-19-2026/"
+    },
+    {
+     "title": "Northeast Times",
+     "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
     }
    ],
    "timeline": [
@@ -53534,6 +54679,10 @@
     {
      "date": "2026-12-23",
      "text": "Second day on the chart, again alongside other XXX-titled pages; no trigger found."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Third day on the chart alongside the other XXX-titled pages; no trigger found."
     }
    ],
    "charted": [
@@ -53550,6 +54699,13 @@
      "views": 188332,
      "confidence": "lo",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 15,
+     "views": 130950,
+     "confidence": "lo",
+     "anchor": "a12"
     }
    ]
   },
@@ -53632,6 +54788,10 @@
     {
      "title": "Food Processing",
      "url": "https://www.foodprocessing.com.au/content/the-food-plant/news/science-behind-the-beer-lab-upgrade-at-xxxx-brewery-658135284"
+    },
+    {
+     "title": "not-ship.com",
+     "url": "https://www.not-ship.com/wikipedi/"
     }
    ],
    "timeline": [
@@ -53670,6 +54830,10 @@
     {
      "date": "2026-12-23",
      "text": "Continued on the chart with no confirmed trigger; a social series launched on 14th Dec is a weak possible link."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Fourth day at a high level with no brand news; views reached 91,161."
     }
    ],
    "charted": [
@@ -53735,6 +54899,13 @@
      "views": 132875,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-24",
+     "rank": 24,
+     "views": 91161,
+     "confidence": "lo",
+     "anchor": "a21"
     }
    ]
   },
