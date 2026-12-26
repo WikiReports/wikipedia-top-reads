@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -951,12 +951,53 @@
     "the-further-mis-adventures-of-cliff-booth",
     "elizabeth-debicki"
    ]
+  },
+  {
+   "id": "harry-potter-hbo-2026",
+   "title": "Harry Potter (HBO series)",
+   "summary": "HBO's Harry Potter series, whose first two episodes were released on 25th Dec 2026, and its cast.",
+   "members": [
+    "harry-potter-tv-series",
+    "bel-powley",
+    "arabella-stanton",
+    "john-lithgow",
+    "janet-mcteer"
+   ]
+  },
+  {
+   "id": "paul-doumbe-2026",
+   "title": "Jake Paul v Cédric Doumbé",
+   "summary": "Cédric Doumbé's sixth-round knockout of Jake Paul in Dubai on 24th Dec 2026.",
+   "members": [
+    "jake-paul",
+    "c-dric-doumb"
+   ]
+  },
+  {
+   "id": "its-a-wonderful-life-2026",
+   "title": "It's a Wonderful Life at Christmas",
+   "summary": "NBC's Christmas Eve 2026 airing of It's a Wonderful Life in its 80th anniversary year, and its stars James Stewart and Donna Reed.",
+   "members": [
+    "it-s-a-wonderful-life",
+    "james-stewart",
+    "donna-reed"
+   ]
+  },
+  {
+   "id": "christmas-santa-tracker-2026",
+   "title": "Christmas and Santa trackers",
+   "summary": "Christmas Day 2026 and the Santa-tracker coverage around it; the link to the North Pole page is inferred.",
+   "members": [
+    "christmas",
+    "north-pole"
+   ]
   }
  ],
  "aliases": {
   "2026_Milwaukee_Islamic_Dawa_Center_shooting": "2026-milwaukee-mosque-shooting",
   "Killing_of_Jacky_Liang": "killing-of-jacky-jie-cai-liang",
-  "Dina_Ruiz": "dina-eastwood"
+  "Dina_Ruiz": "dina-eastwood",
+  "Cape_Cod_Space_Force_Station": "cape-cod-air-force-station"
  },
  "storylines": [
   {
@@ -3728,6 +3769,96 @@
    ]
   },
   {
+   "id": "a-christmas-story",
+   "title": "A Christmas Story",
+   "canonical": "A_Christmas_Story",
+   "url": "https://en.wikipedia.org/wiki/A_Christmas_Story",
+   "type": "Film",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The annual 24-hour marathon of the film on TBS and TNT across Christmas Day, with the usual Christmas-evening viewing pattern; the link between the broadcast and the views is inferred.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The annual 24-hour marathon of the film on TBS and TNT across Christmas Day, with the usual Christmas-evening viewing pattern; the link between the broadcast and the views is inferred.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Parade",
+     "url": "https://parade.com/tv/a-christmas-story-24-hour-marathon-2026"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "1983 Christmas comedy film. Turner's annual 24-hour marathon ran on TBS and TNT from the evening of 24th Dec to the evening of 25th Dec, covering the whole UTC day."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 24,
+     "views": 108175,
+     "confidence": "md",
+     "anchor": "a21"
+    }
+   ]
+  },
+  {
+   "id": "aakasamlo-oka-tara",
+   "title": "Aakasamlo Oka Tara",
+   "canonical": "Aakasamlo_Oka_Tara",
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "type": "Film",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The Netflix streaming premiere on 25th Dec.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The Netflix streaming premiere on 25th Dec.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/dulquer-salmaans-aakasamlo-oka-tara-to-stream-on-netflix-from-december-25"
+    },
+    {
+     "title": "Esquire India",
+     "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-friday-south-indian-ott-releases-this-week-december-25-2026-6-movies-shows-on-netflix-jiohotstar"
+    },
+    {
+     "title": "Cinesparsh",
+     "url": "https://cinesparsh.com/aakasamlo-oka-tara-ott-release-date/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Telugu romantic drama starring Dulquer Salmaan, released in cinemas on 20th Nov. Netflix confirmed its streaming debut for 25th Dec in five languages."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 38,
+     "views": 86197,
+     "confidence": "md",
+     "anchor": "a35"
+    }
+   ]
+  },
+  {
    "id": "aaron-rodgers",
    "title": "Aaron Rodgers",
    "canonical": "Aaron_Rodgers",
@@ -4353,6 +4484,10 @@
     {
      "title": "The Edge Malaysia",
      "url": "https://theedgemalaysia.com/article/memory-ah-meng"
+    },
+    {
+     "title": "Mandai Wildlife Group",
+     "url": "https://cn.mandai.com/en/discover-mandai/events/stars-of-mandai/ah-meng.html"
     }
    ],
    "timeline": [
@@ -4379,6 +4514,10 @@
     {
      "date": "2026-12-21",
      "text": "No trigger was found; views stayed on a plateau at 66,764."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views jumped back to 106,780 from 10,088 with no trigger found."
     }
    ],
    "charted": [
@@ -4423,6 +4562,13 @@
      "views": 66764,
      "confidence": "lo",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 26,
+     "views": 106780,
+     "confidence": "lo",
+     "anchor": "a23"
     }
    ]
   },
@@ -7226,6 +7372,55 @@
    ]
   },
   {
+   "id": "arabella-stanton",
+   "title": "Arabella Stanton",
+   "canonical": "Arabella_Stanton",
+   "url": "https://en.wikipedia.org/wiki/Arabella_Stanton",
+   "type": "Actress",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which she plays Hermione; earlier bumps match the Watson story and the 16th Dec premiere.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which she plays Hermione; earlier bumps match the Watson story and the 16th Dec premiere.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-plays-hermione-and-ron-hbo-harry-potter-arabella-stanton-alastair-stout"
+    },
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/art-entertainment/hollywood/harry-potter-reboot-early-review-out-fans-expectations-exceeded-young-cast-earns-praise"
+    },
+    {
+     "title": "Bored Panda",
+     "url": "https://www.boredpanda.com/harry-potter-fans-accuse-emma-watson-snubbing-hermione-actress-arabella-stanton/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "British child actress who plays Hermione Granger in HBO's Harry Potter series. The series was released on 25th Dec, her first screen role."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 39,
+     "views": 83967,
+     "confidence": "hi",
+     "anchor": "a36"
+    }
+   ]
+  },
+  {
    "id": "arch-manning",
    "title": "Arch Manning",
    "canonical": "Arch_Manning",
@@ -7590,8 +7785,8 @@
    "type": "Film",
    "first_charted": "2026-11-18",
    "cause": {
-    "text": "The world premiere on 14th Dec and its livestream, on top of the stored release build-up (presale records and the approaching 18th Dec US release). New peak.",
-    "confidence": "hi"
+    "text": "Continuing release-run interest from the 14th Dec premiere and 18th Dec release; the news supports the stored cause and 25th Dec is a decay, not a new rise.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -7623,17 +7818,15 @@
      "text": "The world premiere on 14th Dec and its livestream, on top of the stored release build-up (presale records and the approaching 18th Dec US release). New peak.",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Continuing release-run interest from the 14th Dec premiere and 18th Dec release; the news supports the stored cause and 25th Dec is a decay, not a new rise.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "The Walt Disney Company",
-     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/"
-    },
-    {
-     "title": "Fiction Horizon",
-     "url": "https://fictionhorizon.com/avengers-doomsday-ties-spider-man-brand-new-day-for-the-biggest-monday-in-box-office-history/"
-    },
     {
      "title": "Mental Floss",
      "url": "https://www.mentalfloss.com/entertainment/movies/avengers-movies-ranked-rotten-tomatoes"
@@ -7673,6 +7866,14 @@
     {
      "title": "Blog Mickey",
      "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
+    },
+    {
+     "title": "Box Office Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "title": "Box Office Watch",
+     "url": "https://boxofficewatch.com/analysis/week-52"
     }
    ],
    "timeline": [
@@ -7763,6 +7964,10 @@
     {
      "date": "2026-12-24",
      "text": "Weekday run continued: Monday $47.2 million and Tuesday $43.5 million, then a record non-opening Wednesday of about $38.8 million on 23rd Dec; domestic total about $494.9 million."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fell to 432,678 views, a decay from the 16th Dec peak of 1,499,071; Christmas openers Jumanji: Open World and Werwulf arrived on this date and no new Avengers trigger was found."
     }
    ],
    "charted": [
@@ -7919,6 +8124,13 @@
      "views": 501149,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 6,
+     "views": 432678,
+     "confidence": "md",
+     "anchor": "a3"
     }
    ]
   },
@@ -8504,6 +8716,55 @@
      "views": 89076,
      "confidence": "hi",
      "anchor": "a19"
+    }
+   ]
+  },
+  {
+   "id": "bel-powley",
+   "title": "Bel Powley",
+   "canonical": "Bel_Powley",
+   "url": "https://en.wikipedia.org/wiki/Bel_Powley",
+   "type": "Actress",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which she plays Petunia Dursley; the 22nd Dec pregnancy-loss interview is a secondary contributor.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which she plays Petunia Dursley; the 22nd Dec pregnancy-loss interview is a secondary contributor.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Forbes",
+     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/25/who-plays-aunt-petunia-in-hbos-harry-potter-where-youve-seen-bel-powley-before/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-bel-powley-petunia-dursley-hbo-harry-potter-morning-show"
+    },
+    {
+     "title": "Hello!",
+     "url": "https://www.hellomagazine.com/celebrities/942545/bel-powley-opens-up-about-pregnancy-loss-with-husband-douglas-booth/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "English actress who plays Petunia Dursley in HBO's Harry Potter series, released on 25th Dec. She also made headlines for comments about pregnancy loss on 22nd Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 23,
+     "views": 109227,
+     "confidence": "md",
+     "anchor": "a20"
     }
    ]
   },
@@ -10131,12 +10392,32 @@
     {
      "title": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25528338-jake-paul-vs-cedric-doumbe-set-latest-rules-schedule-location-return-fight-injury"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout"
+    },
+    {
+     "title": "Boxing Insider",
+     "url": "https://www.boxinginsider.com/headlines/cedric-doumbe-knocks-out-jake-paul-in-round-6/"
+    },
+    {
+     "title": "Sports Illustrated",
+     "url": "https://www.si.com/fannation/boxing/cedric-doumbe-knocks-jake-paul-out-cold-in-christmas-eve-showdown"
+    },
+    {
+     "title": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25548807-cedric-doumbe-reacts-jake-paul-ko-win-jokingly-calls-out-anthony-joshua-video"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "French kickboxer who now boxes professionally. He knocked out Jake Paul in the 6th round in Dubai on 24th Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "First full day after the fight: views reached 308,034, the page's peak, as readers followed the knockout and the Joshua call-out."
     }
    ],
    "charted": [
@@ -10146,6 +10427,13 @@
      "views": 111704,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 11,
+     "views": 308034,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -10489,6 +10777,51 @@
    ]
   },
   {
+   "id": "cape-cod-air-force-station",
+   "title": "Cape Cod Air Force Station",
+   "canonical": "Cape_Cod_Air_Force_Station",
+   "url": "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station",
+   "type": "Military base",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Unknown. No news or edit trigger was found.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Unknown. No news or edit trigger was found.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+    },
+    {
+     "title": "Search Engine Journal",
+     "url": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Former name of Cape Cod Space Force Station in Massachusetts, home of a missile-warning radar. The title had almost no views until 25th Dec; no cause was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 33,
+     "views": 90310,
+     "confidence": "lo",
+     "anchor": "a30"
+    }
+   ]
+  },
+  {
    "id": "carlos-tevez",
    "title": "Carlos Tevez",
    "canonical": "Carlos_Tevez",
@@ -10719,12 +11052,24 @@
     {
      "title": "Men's Journal via Yahoo",
      "url": "https://www.yahoo.com/entertainment/movies/articles/disneys-home-alone-already-hit-221555451.html"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/24/home-alone-reunion-video-2026/"
+    },
+    {
+     "title": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/home-alone-stars-reunite-christmas-video-1840799"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "Canadian-American actress who played Kate McCallister in Home Alone; she died on 30th Jan 2026, aged 71. Tributes accompanied the Christmas Eve airing of the film."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views reached 98,557, the highest of the 28 days, at about the same multiple of baseline as Home Alone."
     }
    ],
    "charted": [
@@ -10734,6 +11079,13 @@
      "views": 73124,
      "confidence": "md",
      "anchor": "a27"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 29,
+     "views": 98557,
+     "confidence": "md",
+     "anchor": "a26"
     }
    ]
   },
@@ -11939,6 +12291,51 @@
    ]
   },
   {
+   "id": "christmas",
+   "title": "Christmas",
+   "canonical": "Christmas",
+   "url": "https://en.wikipedia.org/wiki/Christmas",
+   "type": "Holiday",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Christmas Day itself, with the Google Doodle and Santa Tracker as possible secondary traffic sources.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Christmas Day itself, with the Google Doodle and Santa Tracker as possible secondary traffic sources.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html"
+    },
+    {
+     "title": "Search Engine Journal",
+     "url": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Annual Christian holiday celebrated on 25th Dec. Google ran a Christmas Celebration Doodle from 23rd Dec and a Santa Tracker reachable from a \"Christmas\" search."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 25,
+     "views": 107493,
+     "confidence": "md",
+     "anchor": "a22"
+    }
+   ]
+  },
+  {
    "id": "chuba-hubbard",
    "title": "Chuba Hubbard",
    "canonical": "Chuba_Hubbard",
@@ -12589,10 +12986,6 @@
    ],
    "sources": [
     {
-     "title": "Fox News",
-     "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
-    },
-    {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
     },
@@ -12623,6 +13016,22 @@
     {
      "title": "InDaily",
      "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
+    },
+    {
+     "title": "ABC7 News",
+     "url": "https://abc7news.com/post/clint-eastwoods-legacy-lives-carmel-sea-where-he-served-mayor/20191806/"
+    },
+    {
+     "title": "RedState",
+     "url": "https://redstate.com/jenniferoo/2026/12/24/law-enforcement-veterans-communities-and-gun-manufacturers-pay-homage-to-clint-eastwood-n2210823"
+    },
+    {
+     "title": "Stéphane Larue",
+     "url": "https://stephanelarue.com/clint-eastwood-tf1-la-mule-cry-macho-25-decembre/"
+    },
+    {
+     "title": "BritBrief",
+     "url": "https://britbrief.co.uk/entertainment/television/bbc-reshuffles-schedule-for-clint-eastwood-tributes.html"
     }
    ],
    "timeline": [
@@ -12633,6 +13042,10 @@
     {
      "date": "2026-12-24",
      "text": "Second day on the chart: tributes continued, fans left flowers in Carmel and the private funeral arrangements were reported."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Third day on the chart: views fell to 386,300 from 892,220 as coverage turned to tributes and Christmas-period film schedules; no new event was found."
     }
    ],
    "charted": [
@@ -12649,6 +13062,13 @@
      "views": 892220,
      "confidence": "hi",
      "anchor": "a1"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 8,
+     "views": 386300,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -12660,8 +13080,8 @@
    "type": "Filmography",
    "first_charted": "2026-12-23",
    "cause": {
-    "text": "Readers looked up his film credits after the news of his death on 22nd Dec; the AP and Awards Radar lists of his films were published on 23rd Dec.",
-    "confidence": "hi"
+    "text": "Readers looking up his credits after his death on 22nd Dec, sustained by tribute schedules and best-films lists. Supports the stored cause; 25th Dec is a decay from the 23rd Dec peak.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -12669,6 +13089,12 @@
      "text": "Readers looked up his film credits after the news of his death on 22nd Dec; the AP and Awards Radar lists of his films were published on 23rd Dec.",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Readers looking up his credits after his death on 22nd Dec, sustained by tribute schedules and best-films lists. Supports the stored cause; 25th Dec is a decay from the 23rd Dec peak.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -12699,6 +13125,22 @@
     {
      "title": "Stephane Larue",
      "url": "https://stephanelarue.com/clint-eastwood-tf1-arte-et-france-tv-diffusent-ses-films-jusquen-janvier/"
+    },
+    {
+     "title": "Stéphane Larue (23rd Dec)",
+     "url": "https://stephanelarue.com/clint-eastwood-tf1-la-mule-cry-macho-25-decembre/"
+    },
+    {
+     "title": "Stéphane Larue (24th Dec)",
+     "url": "https://stephanelarue.com/clint-eastwood-a-la-tele-voici-les-films-a-voir-soir-par-soir-jusquau-3-janvier/"
+    },
+    {
+     "title": "BritBrief",
+     "url": "https://britbrief.co.uk/entertainment/television/bbc-reshuffles-schedule-for-clint-eastwood-tributes.html"
+    },
+    {
+     "title": "Nieuws.nl",
+     "url": "https://nieuws.nl/entertainment/pathe-brengt-twee-eastwood-films-terug-in-bioscoop-als-eerbetoon"
     }
    ],
    "timeline": [
@@ -12709,6 +13151,10 @@
     {
      "date": "2026-12-24",
      "text": "Second day: television tribute schedules in Italy and France and streaming lists kept readers on his credits."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Third day on the chart: views fell to 96,354 from 188,140 as coverage turned to Christmas-period tribute schedules."
     }
    ],
    "charted": [
@@ -12725,6 +13171,13 @@
      "views": 188140,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 30,
+     "views": 96354,
+     "confidence": "md",
+     "anchor": "a27"
     }
    ]
   },
@@ -14710,6 +15163,10 @@
     {
      "date": "2026-12-24",
      "text": "Views stayed high as tributes to Eastwood continued; no new notable death was found for 23rd or 24th Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fell to 147,522 views, about the baseline; no new notable death was found."
     }
    ],
    "charted": [
@@ -15062,6 +15519,13 @@
      "views": 149494,
      "confidence": "md",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 15,
+     "views": 147522,
+     "confidence": "md",
+     "anchor": "a12"
     }
    ]
   },
@@ -16327,6 +16791,55 @@
    ]
   },
   {
+   "id": "donna-reed",
+   "title": "Donna Reed",
+   "canonical": "Donna_Reed",
+   "url": "https://en.wikipedia.org/wiki/Donna_Reed",
+   "type": "Deceased actress",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Spillover from It's a Wonderful Life (NBC airing on 24th Dec US time, 80th anniversary).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Spillover from It's a Wonderful Life (NBC airing on 24th Dec US time, 80th anniversary).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Movieguide",
+     "url": "https://www.movieguide.org/news-articles/10-reasons-why-its-a-wonderful-life-is-the-best-movie-of-all-time.html"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/23/best-christmas-movies/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "American actress who played Mary Bailey in It's a Wonderful Life. Her page followed the film's NBC Christmas Eve airing and 80th anniversary."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 41,
+     "views": 81661,
+     "confidence": "md",
+     "anchor": "a38"
+    }
+   ]
+  },
+  {
    "id": "donnie-iris",
    "title": "Donnie Iris",
    "canonical": "Donnie_Iris",
@@ -16731,8 +17244,8 @@
    "type": "Film",
    "first_charted": "2026-12-03",
    "cause": {
-    "text": "Release week: first openings abroad on 16th Dec, including South Korea, head to head with Avengers: Doomsday, ahead of the 18th Dec US release (inference)",
-    "confidence": "hi"
+    "text": "Continuing release-run interest, alongside Avengers: Doomsday; 25th Dec is a decay. Supports the stored cause.",
+    "confidence": "md"
    },
    "cause_history": [
     {
@@ -16764,13 +17277,15 @@
      "text": "Release week: first openings abroad on 16th Dec, including South Korea, head to head with Avengers: Doomsday, ahead of the 18th Dec US release (inference)",
      "confidence": "hi",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Continuing release-run interest, alongside Avengers: Doomsday; 25th Dec is a decay. Supports the stored cause.",
+     "confidence": "md",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Slashfilm",
-     "url": "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/"
-    },
     {
      "title": "Bastille Post",
      "url": "https://www.bastillepost.com/global/article/6474950-doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences"
@@ -16814,6 +17329,10 @@
     {
      "title": "Box Office Pro",
      "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    },
+    {
+     "title": "Box Office Watch",
+     "url": "https://boxofficewatch.com/analysis/week-52"
     }
    ],
    "timeline": [
@@ -16884,6 +17403,10 @@
     {
      "date": "2026-12-24",
      "text": "Second week of the run: $10.4 million on 23rd Dec, a six-day domestic total of $109.6 million, and the China release in doubt."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Third week of the run: views fell to 143,608 from 166,360, a decay from the 19th Dec peak of 329,988."
     }
    ],
    "charted": [
@@ -17005,6 +17528,13 @@
      "views": 166360,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 18,
+     "views": 143608,
+     "confidence": "md",
+     "anchor": "a15"
     }
    ]
   },
@@ -17859,12 +18389,24 @@
     {
      "title": "Netflix Junkie",
      "url": "https://www.netflixjunkie.com/hollywood-news-one-forty-five-times-elizabeth-debicki-reveals-how-a-hamburger-monologue-nearly-broke-her-on-the-further-mis-adventures-of-cliff-booth/"
+    },
+    {
+     "title": "El-Balad",
+     "url": "https://el-balad.com/17078594"
+    },
+    {
+     "title": "Ynet",
+     "url": "https://www.ynetnews.com/culture/article/b1yz11iqzqg"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "Australian actress who plays Karen Crosby in The Further Mis-Adventures of Cliff Booth. The Netflix film began streaming on 23rd Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views fell to 83,599 from the 24th Dec peak of 98,230; no new Debicki story was found."
     }
    ],
    "charted": [
@@ -17874,6 +18416,13 @@
      "views": 98230,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 40,
+     "views": 83599,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -20056,7 +20605,7 @@
    "type": "Deceased singer",
    "first_charted": "2026-12-12",
    "cause": {
-    "text": "The BBC Two evening of programmes on 12th Dec and the concert film released in North America on 11th Dec",
+    "text": "Revised: the stored 12th Dec cause (BBC Two programmes and the concert film) explains the earlier peak, but 25th Dec is the 10th anniversary of his death plus the usual Christmas Day plays of \"Last Christmas\" and the Christmas number one race.",
     "confidence": "md"
    },
    "cause_history": [
@@ -20065,6 +20614,12 @@
      "text": "The BBC Two evening of programmes on 12th Dec and the concert film released in North America on 11th Dec",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Revised: the stored 12th Dec cause (BBC Two programmes and the concert film) explains the earlier peak, but 25th Dec is the 10th anniversary of his death plus the usual Christmas Day plays of \"Last Christmas\" and the Christmas number one race.",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -20079,12 +20634,32 @@
     {
      "title": "The Queer Review",
      "url": "https://thequeerreview.com/2026/12/11/film-review-george-michael-the-faith-tour/"
+    },
+    {
+     "title": "Magic Radio",
+     "url": "https://www.hellorayo.co.uk/magic/entertainment/music/george-michael-death-10-years"
+    },
+    {
+     "title": "The National",
+     "url": "https://thenationalnews.com/opinion/comment/2026/12/18/christmas-music-wham-george-michael-prince-david-bowie"
+    },
+    {
+     "title": "Official Charts",
+     "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-elton-john-cmat-new-peak-2026/"
+    },
+    {
+     "title": "news.de (dpa)",
+     "url": "https://www.news.de/promis/860293144/britische-poplegende-vor-zehn-jahren-starb-george-michael-promi-news-der-dpa-aktuell-zu-leuten-musik-und-pop/1/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-12",
      "text": "British pop singer who died in 2016. BBC Two ran an evening of Wham! and George Michael programmes on 12th Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Tenth anniversary of his death on Christmas Day 2016: views reached 160,512, the highest of the 28 days, a new rise with its own trigger."
     }
    ],
    "charted": [
@@ -20094,6 +20669,13 @@
      "views": 65434,
      "confidence": "md",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 13,
+     "views": 160512,
+     "confidence": "md",
+     "anchor": "a10"
     }
    ]
   },
@@ -22365,6 +22947,59 @@
    ]
   },
   {
+   "id": "harry-potter-tv-series",
+   "title": "Harry Potter (TV series)",
+   "canonical": "Harry_Potter_(TV_series)",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "type": "TV series",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The release of the first two episodes at 08:00 UTC on 25th Dec, with the review embargo lifting the same morning and boycott calls over J. K. Rowling in the background.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The release of the first two episodes at 08:00 UTC on 25th Dec, with the review embargo lifting the same morning and boycott calls over J. K. Rowling in the background.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episode-release-schedule/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/25/harry-potter-reviews-hbo-series-branded-a-pointless-cash-grab-as-critics-split/"
+    },
+    {
+     "title": "World of Reel",
+     "url": "https://www.worldofreel.com/blog/2026/12/25/harry-potter-reviews-hbo-reboot-hits-83-on-rotten-tomatoes-71-on-metacritic"
+    },
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/art-entertainment/hollywood/harry-potter-reboot-early-review-out-fans-expectations-exceeded-young-cast-earns-praise"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "HBO television adaptation of Harry Potter and the Philosopher's Stone. Its first two episodes were released on 25th Dec at 08:00 UTC, and reviews were mixed to positive."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 5,
+     "views": 446017,
+     "confidence": "hi",
+     "anchor": "a2"
+    }
+   ]
+  },
+  {
    "id": "harry-shum-jr",
    "title": "Harry Shum Jr.",
    "canonical": "Harry_Shum_Jr.",
@@ -22726,12 +23361,28 @@
     {
      "title": "Men's Journal via Yahoo",
      "url": "https://www.yahoo.com/entertainment/movies/articles/disneys-home-alone-already-hit-221555451.html"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/24/home-alone-reunion-video-2026/"
+    },
+    {
+     "title": "Open magazine",
+     "url": "https://openthemagazine.com/entertainment/hollywood-keeps-making-christmas-movies-why-are-we-still-watching-home-alone"
+    },
+    {
+     "title": "Programming Insider",
+     "url": "https://programminginsider.com/the-94th-annual-hollywood-christmas-parade-airs-on-the-cw/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "1990 Christmas comedy starring Macaulay Culkin. ABC aired it on Christmas Eve (US time), after a cast reunion video posted on 22nd Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views reached 101,667, the highest of the 28 days: the ABC airing fell on the evening of 24th Dec US time (about 01:30 to 02:36 UTC on 25th Dec) and Christmas Day rewatching followed."
     }
    ],
    "charted": [
@@ -22741,6 +23392,13 @@
      "views": 71005,
      "confidence": "md",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 28,
+     "views": 101667,
+     "confidence": "md",
+     "anchor": "a25"
     }
    ]
   },
@@ -24029,12 +24687,32 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/movies/articles/9news-air-wonderful-life-christmas-153355029.html"
+    },
+    {
+     "title": "UPI via Breitbart",
+     "url": "https://www.breitbart.com/news/what-to-watch-this-christmas-holiday-tv-specials-parades-football/"
+    },
+    {
+     "title": "Red Reactions",
+     "url": "https://redreactions.com/articles/its-a-wonderful-life-80th-anniversary-theater-dates-4k/"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418"
+    },
+    {
+     "title": "Movieguide",
+     "url": "https://www.movieguide.org/news-articles/10-reasons-why-its-a-wonderful-life-is-the-best-movie-of-all-time.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "1946 Christmas film starring James Stewart, which turned 80 on 20th Dec. NBC aired it on Christmas Eve from 8 pm ET, and theatres held Fathom showings from 18th to 25th Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views reached 146,777, the highest of the 28 days: the NBC Christmas Eve airing fell on the evening of 24th Dec US time (01:00 to 04:00 UTC on 25th Dec)."
     }
    ],
    "charted": [
@@ -24044,6 +24722,13 @@
      "views": 59505,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 16,
+     "views": 146777,
+     "confidence": "md",
+     "anchor": "a13"
     }
    ]
   },
@@ -24988,6 +25673,59 @@
    ]
   },
   {
+   "id": "jake-paul",
+   "title": "Jake Paul",
+   "canonical": "Jake_Paul",
+   "url": "https://en.wikipedia.org/wiki/Jake_Paul",
+   "type": "Boxer and YouTuber",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "His knockout loss to Cédric Doumbé on the night of 24th Dec, then the retirement-pledge, KSI-fight and health storylines on 25th Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "His knockout loss to Cédric Doumbé on the night of 24th Dec, then the retirement-pledge, KSI-fight and health storylines on 25th Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout"
+    },
+    {
+     "title": "Heavy",
+     "url": "https://heavy.com/sports/ufc/jake-paul-issues-statement-cedric-doumbe/"
+    },
+    {
+     "title": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25548806-jake-paul-accepts-ksis-fight-challenge-boxers-scuffle-video-after-cedric-doumbes-ko-win"
+    },
+    {
+     "title": "Boxing Insider",
+     "url": "https://www.boxinginsider.com/headlines/cedric-doumbe-knocks-out-jake-paul-in-round-6/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "American boxer and YouTuber. He was knocked out by Cédric Doumbé in Dubai on 24th Dec, then posted a statement saying he had CT scans and accepted a fight with KSI."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 14,
+     "views": 152434,
+     "confidence": "hi",
+     "anchor": "a11"
+    }
+   ]
+  },
+  {
    "id": "jalen-kitna",
    "title": "Jalen Kitna",
    "canonical": "Jalen_Kitna",
@@ -25400,6 +26138,55 @@
    ]
   },
   {
+   "id": "james-stewart",
+   "title": "James Stewart",
+   "canonical": "James_Stewart",
+   "url": "https://en.wikipedia.org/wiki/James_Stewart",
+   "type": "Actor",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Spillover from the It's a Wonderful Life broadcast and 80th anniversary (inference).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Spillover from the It's a Wonderful Life broadcast and 80th anniversary (inference).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Movieguide",
+     "url": "https://www.movieguide.org/news-articles/10-reasons-why-its-a-wonderful-life-is-the-best-movie-of-all-time.html"
+    },
+    {
+     "title": "Fubo",
+     "url": "https://www.fubo.tv/news/entertainment/how-to-watch-its-a-wonderful-life/"
+    },
+    {
+     "title": "UPI via Breitbart",
+     "url": "https://www.breitbart.com/news/what-to-watch-this-christmas-holiday-tv-specials-parades-football/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "American actor who played George Bailey in It's a Wonderful Life. His page followed the film's NBC Christmas Eve airing and its 80th anniversary."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 27,
+     "views": 103407,
+     "confidence": "md",
+     "anchor": "a24"
+    }
+   ]
+  },
+  {
    "id": "james-talarico",
    "title": "James Talarico",
    "canonical": "James_Talarico",
@@ -25760,6 +26547,55 @@
      "views": 46044,
      "confidence": "hi",
      "anchor": "a34"
+    }
+   ]
+  },
+  {
+   "id": "janet-mcteer",
+   "title": "Janet McTeer",
+   "canonical": "Janet_McTeer",
+   "url": "https://en.wikipedia.org/wiki/Janet_McTeer",
+   "type": "Actress",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The launch of HBO's Harry Potter series on 25th Dec, in which she plays McGonagall.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The launch of HBO's Harry Potter series on 25th Dec, in which she plays McGonagall.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TVLine",
+     "url": "https://www.tvline.com/2339114/minerva-mcgonagall-harry-potter-hbo-series-actress-janet-mcteer"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episode-release-schedule/"
+    },
+    {
+     "title": "harrypotter.com",
+     "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "English actress who plays Minerva McGonagall in HBO's Harry Potter series, released on 25th Dec. Pre-launch interviews mentioned Maggie Smith's costume."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 42,
+     "views": 81383,
+     "confidence": "md",
+     "anchor": "a39"
     }
    ]
   },
@@ -27842,6 +28678,59 @@
    ]
   },
   {
+   "id": "john-lithgow",
+   "title": "John Lithgow",
+   "canonical": "John_Lithgow",
+   "url": "https://en.wikipedia.org/wiki/John_Lithgow",
+   "type": "Actor",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "The launch of HBO's Harry Potter series on 25th Dec, in which he plays Dumbledore.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "The launch of HBO's Harry Potter series on 25th Dec, in which he plays Dumbledore.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episode-release-schedule/"
+    },
+    {
+     "title": "SlashFilm",
+     "url": "https://www.slashfilm.com/2354429/albus-dumbledore-harry-potter-hbo-tv-series-actor-john-lithgow/"
+    },
+    {
+     "title": "AOL (Parade)",
+     "url": "https://www.aol.com/articles/john-lithgow-stands-firm-commitment-175854000.html"
+    },
+    {
+     "title": "NME",
+     "url": "https://nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "American actor who plays Albus Dumbledore in HBO's Harry Potter series, released on 25th Dec. He had also spoken about the Rowling controversy before launch."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 37,
+     "views": 86261,
+     "confidence": "hi",
+     "anchor": "a34"
+    }
+   ]
+  },
+  {
    "id": "john-madden",
    "title": "John Madden",
    "canonical": "John_Madden",
@@ -29201,8 +30090,8 @@
    "type": "Film",
    "first_charted": "2026-12-24",
    "cause": {
-    "text": "The release: UK, Germany and France on 23rd Dec and the US on 25th Dec, after reviews and a franchise-low Rotten Tomatoes score of 47% to 51% from about 22nd Dec, with a $60 million to $70 million opening forecast.",
-    "confidence": "md"
+    "text": "The US release on 25th Dec, after UK and other openings from 23rd Dec, $5.6 million in Thursday previews and mixed reviews. Supports the stored cause.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -29210,6 +30099,12 @@
      "text": "The release: UK, Germany and France on 23rd Dec and the US on 25th Dec, after reviews and a franchise-low Rotten Tomatoes score of 47% to 51% from about 22nd Dec, with a $60 million to $70 million opening forecast.",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "The US release on 25th Dec, after UK and other openings from 23rd Dec, $5.6 million in Thursday previews and mixed reviews. Supports the stored cause.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -29232,12 +30127,28 @@
     {
      "title": "Nacionale",
      "url": "https://www.nacionale.com/en/articles/is-jumanji-open-world-the-last-jumanji-movie-release-date-december-25"
+    },
+    {
+     "title": "Box Office Watch",
+     "url": "https://boxofficewatch.com/analysis/week-52"
+    },
+    {
+     "title": "Screen Daily",
+     "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-jumanji-angry-birds-challenge-dunesday-at-christmas/5223676.article"
+    },
+    {
+     "title": "Comic Basics",
+     "url": "https://www.comicbasics.com/jumanji-open-world-wins-over-audiences-with-a-strong-grade-while-critics-stay-split/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "Fourth film of the Jumanji series, directed by Jake Kasdan. It opened in the UK, Germany and France on 23rd Dec, ahead of the US release on 25th Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "US release day: views reached 87,079, the highest of the 28 days."
     }
    ],
    "charted": [
@@ -29247,6 +30158,13 @@
      "views": 55064,
      "confidence": "md",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 36,
+     "views": 87079,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -30344,6 +31262,55 @@
    ]
   },
   {
+   "id": "kh-101",
+   "title": "Kh-101",
+   "canonical": "Kh-101",
+   "url": "https://en.wikipedia.org/wiki/Kh-101",
+   "type": "Cruise missile",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Finland's 25th Dec announcement that the object shot down on 23rd Dec was likely a Russian Kh-101 cruise missile.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Finland's 25th Dec announcement that the object shot down on 23rd Dec was likely a Russian Kh-101 cruise missile.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/25/finland-says-downed-object-was-likely-a-russian-kh-101-cruise-missile/"
+    },
+    {
+     "title": "Kyiv Independent",
+     "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/was-russian-cruise-missile-aimed-at-finland-kh-101-haapajarvi-depot"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Russian air-launched cruise missile. On 25th Dec Finland's president said an object shot down on 23rd Dec was highly likely a Kh-101 carrying explosives."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 44,
+     "views": 79169,
+     "confidence": "hi",
+     "anchor": "a41"
+    }
+   ]
+  },
+  {
    "id": "killing-of-alex-pretti",
    "title": "Killing of Alex Pretti",
    "canonical": "Killing_of_Alex_Pretti",
@@ -31128,30 +32095,6 @@
    ],
    "sources": [
     {
-     "title": "Filmibeat",
-     "url": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-srk-s-film-s-trailer-beats-jawan-pathan-in-9-hours-to-create-this-record-ahead-of-rel-541333.html"
-    },
-    {
-     "title": "Bollywood Hungama",
-     "url": "https://www.bollywoodhungama.com/news/features/king-trailer-out-karan-johar-declares-shah-rukh-khan-starrer-beyond-blockbuster-ram-gopal-varma-calls-it-avengers-ka-baap/"
-    },
-    {
-     "title": "Deccan Herald",
-     "url": "https://www.deccanherald.com/entertainment/ram-gopal-varma-hails-srks-king-as-bollywoods-ram-baan-against-raavan-like-south-blockbusters-4255989"
-    },
-    {
-     "title": "Ada Derana",
-     "url": "https://adaderana.lk/news/253492"
-    },
-    {
-     "title": "Filmibeat",
-     "url": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-views-shah-rukh-khans-films-trailer-beats-dhurandhar-2-creates-3-records-541409.html"
-    },
-    {
-     "title": "Bollywood Hungama",
-     "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-to-meet-fans-at-dubai-mall-for-king-promotions-burj-khalifa-to-feature-films-arabic-song-reports/"
-    },
-    {
      "title": "Box Office Worldwide",
      "url": "https://boxofficeworldwide.com/movies-latest-news/king-tu-mil-jaaye-arabic-version-burj-khalifa-dubai"
     },
@@ -31174,6 +32117,30 @@
     {
      "title": "Track Tollywood",
      "url": "https://tracktollywood.com/king-review-shah-rukh-khan"
+    },
+    {
+     "title": "Koimoi",
+     "url": "https://www.koimoi.com/box-office/king-box-office-day-1-early-trends-suhana-khan-hits-2nd-best-female-debut-of-bollywood-shah-rukh-khans-3rd-best-opener/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/king-day-1-early-estimates-shah-rukh-khan-scores-his-3rd-biggest-opening"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-2-advance-booking-surges-shah-rukh-khan-starrer-nears-rs-20-crores-for-christmas-day-sells-6-05-lakh-tickets/"
+    },
+    {
+     "title": "Deccan Herald",
+     "url": "https://www.deccanherald.com/entertainment/king-fdfs-king-sized-blockbuster-or-patience-testing-shah-rukh-khan-starrer-draws-mixed-fan-reactions-4265999"
+    },
+    {
+     "title": "The Quint",
+     "url": "https://www.thequint.com/entertainment/movie-reviews/king-review-shah-rukh-khan-deepika-suhana"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/king-box-office-day-1-shah-rukh-khans-film-off-to-faster-start-than-dhurandhar-1.500794876"
     }
    ],
    "timeline": [
@@ -31188,6 +32155,10 @@
     {
      "date": "2026-12-24",
      "text": "Release day: the film opened in cinemas on 24th Dec, his first release in three years, and the page drew 233 edits and a new protection."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Christmas Day, the film's second day in cinemas: the page reached its highest views of the 28 days (617,898) after strong Christmas Day bookings."
     }
    ],
    "charted": [
@@ -31211,6 +32182,13 @@
      "views": 536651,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 2,
+     "views": 617898,
+     "confidence": "hi",
+     "anchor": "a1"
     }
    ]
   },
@@ -32388,6 +33366,55 @@
      "views": 124632,
      "confidence": "hi",
      "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "lewis-cope",
+   "title": "Lewis Cope",
+   "canonical": "Lewis_Cope",
+   "url": "https://en.wikipedia.org/wiki/Lewis_Cope",
+   "type": "Actor and dancer",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "His win in the Strictly Come Dancing Christmas special, broadcast on BBC One on the evening of 25th Dec. He has no role in the Harry Potter series.",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "His win in the Strictly Come Dancing Christmas special, broadcast on BBC One on the evening of 25th Dec. He has no role in the Harry Potter series.",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo News UK (PA)",
+     "url": "https://uk.news.yahoo.com/winner-strictly-come-dancing-christmas-184000922.html"
+    },
+    {
+     "title": "TVGuide.co.uk",
+     "url": "https://www.tvguide.co.uk/articles/strictly-come-dancing-christmas-special-2026-winner-revealed-after-two-perfect-40s/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/22/neil-jones-strictly-christmas-2026/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "English actor and former Strictly Come Dancing contestant. He and Lethabo Monametsi won the 2026 Strictly Christmas special on 25th Dec with a perfect 40."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 45,
+     "views": 78008,
+     "confidence": "md",
+     "anchor": "a42"
     }
    ]
   },
@@ -34752,6 +35779,14 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/movies/articles/macaulay-culkin-home-alone-family-201758121.html"
+    },
+    {
+     "title": "Yahoo (People)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/macaulay-culkin-reveals-yearly-christmas-030000628.html"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/24/home-alone-reunion-video-2026/"
     }
    ],
    "timeline": [
@@ -34762,6 +35797,10 @@
     {
      "date": "2026-12-24",
      "text": "Charted again, now with a seasonal explanation: the Home Alone television airing on Christmas Eve and the reunion video, with the sequel news in the background."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views rose to 145,412, the highest of the 28 days, in step with Home Alone itself; no event specific to him on that date was found."
     }
    ],
    "charted": [
@@ -34778,6 +35817,13 @@
      "views": 95526,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 17,
+     "views": 145412,
+     "confidence": "lo",
+     "anchor": "a14"
     }
    ]
   },
@@ -37289,6 +38335,55 @@
    ]
   },
   {
+   "id": "national-payments-corporation-of-india",
+   "title": "National Payments Corporation of India",
+   "canonical": "National_Payments_Corporation_of_India",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+   "type": "Payments company",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Unknown. Candidate stories are weak; the rise since about 14th Dec and the jump on 25th Dec may be non-news traffic, not verified.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Unknown. Candidate stories are weak; the rise since about 14th Dec and the jump on 25th Dec may be non-news traffic, not verified.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "MediaNama",
+     "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred/"
+    },
+    {
+     "title": "Outlook Money",
+     "url": "https://www.outlookmoney.com/banking/2026-year-ender-upi-changes-new-rules-transaction-limits-payment-updates"
+    },
+    {
+     "title": "College Simplified",
+     "url": "https://www.collegesimplified.in/blogs/npci-in-2026-why-millions-of-indians-searched-for-upi-rules-and-updates-this-year"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Indian body that runs the UPI payments system. No dated event explains its rise since mid-Dec; UPI merchant-fee news on 24th Dec is a weak candidate."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 22,
+     "views": 117177,
+     "confidence": "lo",
+     "anchor": "a19"
+    }
+   ]
+  },
+  {
    "id": "nayirah-testimony",
    "title": "Nayirah testimony",
    "canonical": "Nayirah_testimony",
@@ -38214,6 +39309,55 @@
      "views": 59441,
      "confidence": "hi",
      "anchor": "a40"
+    }
+   ]
+  },
+  {
+   "id": "north-pole",
+   "title": "North Pole",
+   "canonical": "North_Pole",
+   "url": "https://en.wikipedia.org/wiki/North_Pole",
+   "type": "Geographic point",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Santa-tracker coverage on Christmas Eve and Christmas Day (inference).",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Santa-tracker coverage on Christmas Eve and Christmas Day (inference).",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+    },
+    {
+     "title": "Search Engine Journal",
+     "url": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634"
+    },
+    {
+     "title": "WCAX (AP)",
+     "url": "https://www.wcax.com/2026/12/21/where-world-is-santa-claus-heres-how-track-him-christmas-eve/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Northern point of Earth's axis. Santa-tracking coverage by NORAD and Google, which frame Santa as leaving the North Pole on Christmas Eve, is the best fit for its views."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 32,
+     "views": 92415,
+     "confidence": "lo",
+     "anchor": "a29"
     }
    ]
   },
@@ -44193,6 +45337,47 @@
    ]
   },
   {
+   "id": "saturday-night-special",
+   "title": "Saturday night special",
+   "canonical": "Saturday_night_special",
+   "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
+   "type": "Handgun term",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Unknown. No news, edit or Talk page trigger was found; views were about 150 a day until 24th Dec (18,492) and then 345,976.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Unknown. No news, edit or Talk page trigger was found; views were about 150 a day until 24th Dec (18,492) and then 345,976.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Duke Center for Firearms Law",
+     "url": "https://firearmslaw.duke.edu/2021/08/the-continuing-relevance-of-the-saturday-night-special"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Term for a cheap, small handgun. No news, edit or Talk page trigger was found for its jump from about 150 views a day to 345,976."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 9,
+     "views": 345976,
+     "confidence": "lo",
+     "anchor": "a6"
+    }
+   ]
+  },
+  {
    "id": "saturn-devouring-his-son",
    "title": "Saturn Devouring His Son",
    "canonical": "Saturn_Devouring_His_Son",
@@ -45623,12 +46808,28 @@
     {
      "title": "Express Gazette",
      "url": "https://www.express-gazette.com/world/man-jailed-for-11-years-after-woman-s-distress-hand-signal-alerted-shopper-in-slough-store-320731"
+    },
+    {
+     "title": "Crown Prosecution Service",
+     "url": "https://www.cps.gov.uk/node/30838"
+    },
+    {
+     "title": "Ta Nea",
+     "url": "https://tanea.gr/2026/12/24/world/vretania-egkyos-ekane-19-fores-to-sima-voitheias-mesa-se-katastima-i-xeironomia-sto-tiktok-pou-tis-esose-ti-zoi"
+    },
+    {
+     "title": "BBN Times",
+     "url": "https://www.bbntimes.com/society/man-jailed-after-abuse-victim-signalled-stranger-how-a-hand-gesture-saved-her-life"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-24",
      "text": "Hand gesture used to signal domestic abuse. A Slough woman used it 19 times in a shop on 10th Jul, and her abuser was jailed for 11 years on 23rd Dec."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views stayed at a plateau of 90,023, slightly above 24th Dec, as international coverage continued."
     }
    ],
    "charted": [
@@ -45638,6 +46839,13 @@
      "views": 84891,
      "confidence": "hi",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 34,
+     "views": 90023,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -48159,6 +49367,51 @@
    ]
   },
   {
+   "id": "that-s-not-me-the-beach-boys-song",
+   "title": "That's Not Me (The Beach Boys song)",
+   "canonical": "That's_Not_Me_(The_Beach_Boys_song)",
+   "url": "https://en.wikipedia.org/wiki/That's_Not_Me_(The_Beach_Boys_song)",
+   "type": "Song",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Unknown. No news, edit or Talk page trigger was found.",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Unknown. No news, edit or Talk page trigger was found.",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar Player",
+     "url": "https://www.guitarplayer.com/guitarists/al-jardine-is-taking-a-break-following-mike-loves-death-its-hard-to-imagine-that-hes-not-here-anymore"
+    },
+    {
+     "title": "Newswav (The Independent)",
+     "url": "https://newswav.com/article/beach-boys-star-al-jardine-announces-next-steps-after-death-of-mike-love-A2612_AGgBtA"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Song from the Beach Boys album Pet Sounds (1966). No news, edit or Talk page trigger was found for its jump from about 35 views a day to 124,102."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 19,
+     "views": 124102,
+     "confidence": "lo",
+     "anchor": "a16"
+    }
+   ]
+  },
+  {
    "id": "the-body-tv-series",
    "title": "The Body (TV series)",
    "canonical": "The_Body_(TV_series)",
@@ -48679,6 +49932,14 @@
     {
      "title": "Archyde",
      "url": "https://www.archyde.com/cliff-booth-lands-77-critics-score-netflix-90-audience/"
+    },
+    {
+     "title": "BritBrief",
+     "url": "https://britbrief.co.uk/entertainment/streaming/cliff-booths-fate-in-netflix-spin-off-sparks-debate.html"
+    },
+    {
+     "title": "TV Insider",
+     "url": "https://www.tvinsider.com/1306346/the-further-mis-adventures-of-cliff-booth-ending-explained/"
     }
    ],
    "timeline": [
@@ -48689,6 +49950,10 @@
     {
      "date": "2026-12-24",
      "text": "Second day on Netflix, with ending-explainer coverage on 24th Dec and a role for Elizabeth Debicki that sent readers to her page."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fell to 177,509 views from the 24th Dec peak of 207,045; ending explainers and reactions continued and nothing new was found."
     }
    ],
    "charted": [
@@ -48705,6 +49970,13 @@
      "views": 207045,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 12,
+     "views": 177509,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -51658,6 +52930,59 @@
    ]
   },
   {
+   "id": "vera-ellen",
+   "title": "Vera-Ellen",
+   "canonical": "Vera-Ellen",
+   "url": "https://en.wikipedia.org/wiki/Vera-Ellen",
+   "type": "Deceased actress",
+   "first_charted": "2026-12-25",
+   "cause": {
+    "text": "Seasonal viewing of White Christmas (cinema, streaming, possibly AMC).",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-25",
+     "text": "Seasonal viewing of White Christmas (cinema, streaming, possibly AMC).",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Den of Geek",
+     "url": "https://www.denofgeek.com/tv/christmas-movies-tv-specials-full-2026-schedule/"
+    },
+    {
+     "title": "Mickey Visit",
+     "url": "https://mickeyvisit.com/christmas-movies-holiday-specials-december-15-2026/"
+    },
+    {
+     "title": "TCM",
+     "url": "https://www.tcm.com/articles/now-playing-newsletter/60410/christmas-marathon"
+    },
+    {
+     "title": "PJ Media",
+     "url": "https://pjmedia.com/catherinesalgado/2026/12/11/christmas-classics-from-the-golden-age-of-hollywood-n4960299"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "American dancer and actress who starred in White Christmas (1954). Seasonal viewing of the film, in cinemas and on streaming, is the likely driver."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-25",
+     "rank": 43,
+     "views": 81327,
+     "confidence": "lo",
+     "anchor": "a40"
+    }
+   ]
+  },
+  {
    "id": "verity-film",
    "title": "Verity (film)",
    "canonical": "Verity_(film)",
@@ -52555,18 +53880,6 @@
    ],
    "sources": [
     {
-     "title": "Gizmodo",
-     "url": "https://gizmodo.com/is-werwulf-as-amazing-as-we-all-hope-it-will-be-2000851025"
-    },
-    {
-     "title": "World of Reel",
-     "url": "https://www.worldofreel.com/blog/2026/12/10/werwulf-first-reactions-robert-eggers-has-made-the-sickest-most-depraved-movie-of-his-career-critics-rattled"
-    },
-    {
-     "title": "FandomWire",
-     "url": "https://fandomwire.com/werwulf-first-reactions-robert-eggers/"
-    },
-    {
      "title": "People via Yahoo",
      "url": "https://www.yahoo.com/entertainment/movies/articles/aaron-taylor-johnson-lily-rose-185835027.html"
     },
@@ -52601,6 +53914,18 @@
     {
      "title": "Box Office Watch",
      "url": "https://boxofficewatch.com/analysis/week-52"
+    },
+    {
+     "title": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/"
+    },
+    {
+     "title": "Inquisitr",
+     "url": "https://www.inquisitr.com/avengers-doomsday-christmas-eve-box-office/"
+    },
+    {
+     "title": "Comic Basics",
+     "url": "https://www.comicbasics.com/werwulf-draws-a-divisive-cinemascore-after-robert-eggers-christmas-gamble/"
     }
    ],
    "timeline": [
@@ -52619,6 +53944,10 @@
     {
      "date": "2026-12-24",
      "text": "Release eve: Thursday previews on 24th Dec ahead of the wide release on 25th Dec, with opening forecasts of $12 million to $20 million."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Wide release in North America on Christmas Day: views reached 333,235, the highest of the 28 days."
     }
    ],
    "charted": [
@@ -52649,6 +53978,13 @@
      "views": 179375,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 10,
+     "views": 333235,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -53346,6 +54682,10 @@
     {
      "date": "2026-12-24",
      "text": "Charted again with the other XXX-titled pages; views reached 93,317 with no trigger found."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Views stayed level at 93,195; no trigger found."
     }
    ],
    "charted": [
@@ -53446,6 +54786,13 @@
      "views": 93317,
      "confidence": "lo",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 31,
+     "views": 93195,
+     "confidence": "lo",
+     "anchor": "a28"
     }
    ]
   },
@@ -53702,6 +55049,10 @@
     {
      "date": "2026-12-24",
      "text": "Charted alongside the other XXX-titled pages with no trigger; views were the highest of the 28 days at 545,218."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fell to 387,504 views from the 24th Dec peak of 545,218; one of the XXX-titled pages that charted together with no trigger found."
     }
    ],
    "charted": [
@@ -54026,6 +55377,13 @@
      "views": 545218,
      "confidence": "lo",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 7,
+     "views": 387504,
+     "confidence": "lo",
+     "anchor": "a4"
     }
    ]
   },
@@ -54523,6 +55881,18 @@
     {
      "title": "IMDb",
      "url": "https://www.imdb.com/title/tt7039498/news"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/whats-new/new-movies-series-top-10s-netflix-dec-19-2026/"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-december-2026-5-best-movies-and-shows-to-stream-plus-full-release-list"
+    },
+    {
+     "title": "Northeast Times",
+     "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
     }
    ],
    "timeline": [
@@ -54545,6 +55915,10 @@
     {
      "date": "2026-12-24",
      "text": "Charted again with the other XXX-titled pages; no news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fell to 121,266 views from 190,144; charted again with the other XXX-titled pages and no trigger was found."
     }
    ],
    "charted": [
@@ -54582,6 +55956,13 @@
      "views": 190144,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 21,
+     "views": 121266,
+     "confidence": "lo",
+     "anchor": "a18"
     }
    ]
   },
@@ -54669,6 +56050,10 @@
     {
      "title": "Northeast Times",
      "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
+    },
+    {
+     "title": "Tom's Guide",
+     "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-december-2026-5-best-movies-and-shows-to-stream-plus-full-release-list"
     }
    ],
    "timeline": [
@@ -54683,6 +56068,10 @@
     {
      "date": "2026-12-24",
      "text": "Third day on the chart alongside the other XXX-titled pages; no trigger found."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fourth day on the chart: views fell to 121,567 from the 23rd Dec peak of 188,332; no trigger found."
     }
    ],
    "charted": [
@@ -54706,6 +56095,13 @@
      "views": 130950,
      "confidence": "lo",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 20,
+     "views": 121567,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -54834,6 +56230,10 @@
     {
      "date": "2026-12-24",
      "text": "Fourth day at a high level with no brand news; views reached 91,161."
+    },
+    {
+     "date": "2026-12-25",
+     "text": "Fell to 88,242 views from the 23rd Dec peak of 132,875; no trigger found."
     }
    ],
    "charted": [
@@ -54906,6 +56306,13 @@
      "views": 91161,
      "confidence": "lo",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-25",
+     "rank": 35,
+     "views": 88242,
+     "confidence": "lo",
+     "anchor": "a32"
     }
    ]
   },
