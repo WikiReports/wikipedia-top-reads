@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -955,13 +955,19 @@
   {
    "id": "harry-potter-hbo-2026",
    "title": "Harry Potter (HBO series)",
-   "summary": "HBO's Harry Potter series, whose first two episodes were released on 25th Dec 2026, and its cast.",
+   "summary": "HBO's Harry Potter series, whose first two episodes were released on 25th Dec 2026, its cast and the books' author, J. K. Rowling.",
    "members": [
     "harry-potter-tv-series",
     "bel-powley",
     "arabella-stanton",
     "john-lithgow",
-    "janet-mcteer"
+    "janet-mcteer",
+    "dominic-mclaughlin",
+    "nick-frost",
+    "paapa-essiedu",
+    "lox-pratt",
+    "daniel-rigby",
+    "j-k-rowling"
    ]
   },
   {
@@ -990,6 +996,25 @@
    "members": [
     "christmas",
     "north-pole"
+   ]
+  },
+  {
+   "id": "werwulf-2026",
+   "title": "Werwulf",
+   "summary": "Robert Eggers's film Werwulf, released in North America on 25th Dec 2026, and its director.",
+   "members": [
+    "werwulf",
+    "robert-eggers"
+   ]
+  },
+  {
+   "id": "christmas-season-pages-2026",
+   "title": "Christmas-season pages 2026",
+   "summary": "Seasonal pages that charted together on 26th Dec 2026: Boxing Day, It's a Wonderful Life and Home Alone star Macaulay Culkin.",
+   "members": [
+    "boxing-day",
+    "it-s-a-wonderful-life",
+    "macaulay-culkin"
    ]
   }
  ],
@@ -1534,6 +1559,51 @@
      "views": 59141,
      "confidence": "hi",
      "anchor": "a35"
+    }
+   ]
+  },
+  {
+   "id": "2026-chandigarh-municipal-corporation-election",
+   "title": "2026 Chandigarh Municipal Corporation election",
+   "canonical": "2026_Chandigarh_Municipal_Corporation_election",
+   "url": "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+   "type": "Election",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The vote count and results on 26th Dec, after polling on 23rd Dec.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The vote count and results on 26th Dec, after polling on 23rd Dec.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nation Press",
+     "url": "https://www.nationpress.com/national/bjp-wins-17-of-35-chandigarh-wards-aap-gets-2"
+    },
+    {
+     "title": "Daily Voice of Asia",
+     "url": "https://www.dailyvoa.com/world/bjp-sad-alliance-wins-chandigarh-civic-polls-amid-tight-contests"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "Civic election in the Indian city of Chandigarh, held on 23rd Dec. Votes were counted on 26th Dec, and the BJP won 17 of the 35 wards."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 41,
+     "views": 77265,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -3846,6 +3916,10 @@
     {
      "date": "2026-12-25",
      "text": "Telugu romantic drama starring Dulquer Salmaan, released in cinemas on 20th Nov. Netflix confirmed its streaming debut for 25th Dec in five languages."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "The day after its scheduled Netflix debut, the page reached its highest views of the 28 days (139,537)."
     }
    ],
    "charted": [
@@ -3855,6 +3929,13 @@
      "views": 86197,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 15,
+     "views": 139537,
+     "confidence": "md",
+     "anchor": "a12"
     }
    ]
   },
@@ -4518,6 +4599,10 @@
     {
      "date": "2026-12-25",
      "text": "Views jumped back to 106,780 from 10,088 with no trigger found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Rose to 121,993 views from 106,780 on 25th Dec; no trigger was found, and a zoo session with her namesake granddaughter was only a timing overlap."
     }
    ],
    "charted": [
@@ -4569,6 +4654,13 @@
      "views": 106780,
      "confidence": "lo",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 20,
+     "views": 121993,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -6340,10 +6432,6 @@
    ],
    "sources": [
     {
-     "title": "Hachette Book Group",
-     "url": "https://www.hachettebookgroup.com/titles/ansel-adams/ansel-adams-2027-wall-calendar/9780316602778/?lens=ansel-adams"
-    },
-    {
      "title": "The Ansel Adams Gallery",
      "url": "https://www.anseladams.com/pages/ansel-adams-timeline"
     },
@@ -6386,6 +6474,10 @@
     {
      "title": "All About Photo",
      "url": "https://www.all-about-photo.com/photography-exhibition/43/ansel-adams-in-our-time"
+    },
+    {
+     "title": "Parity AI",
+     "url": "https://parityai.pro/data/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -6556,6 +6648,10 @@
     {
      "date": "2026-12-24",
      "text": "Charted again at a steady level, about the same as its baseline, with no event found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views about doubled to 95,834 from 46,001 on 25th Dec, near the usual level; no trigger was found, though one analysis of earlier 2026 data treated the page as suspected automated traffic."
     }
    ],
    "charted": [
@@ -6852,6 +6948,13 @@
      "views": 79055,
      "confidence": "lo",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 30,
+     "views": 95834,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
@@ -7402,12 +7505,28 @@
     {
      "title": "Bored Panda",
      "url": "https://www.boredpanda.com/harry-potter-fans-accuse-emma-watson-snubbing-hermione-actress-arabella-stanton/"
+    },
+    {
+     "title": "BBC News via AOL",
+     "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
+    },
+    {
+     "title": "GamesRadar+",
+     "url": "https://gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-critics-1881848"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-25",
      "text": "British child actress who plays Hermione Granger in HBO's Harry Potter series. The series was released on 25th Dec, her first screen role."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "On 26th Dec a BBC report on the opening episode's 2.7 million UK viewers named Stanton as Hermione."
     }
    ],
    "charted": [
@@ -7417,6 +7536,13 @@
      "views": 83967,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 16,
+     "views": 137024,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -7785,8 +7911,8 @@
    "type": "Film",
    "first_charted": "2026-11-18",
    "cause": {
-    "text": "Continuing release-run interest from the 14th Dec premiere and 18th Dec release; the news supports the stored cause and 25th Dec is a decay, not a new rise.",
-    "confidence": "md"
+    "text": "Continuing release-run interest from the 14th Dec premiere and 18th Dec release, with the film leading the Christmas weekend box office.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -7824,21 +7950,15 @@
      "text": "Continuing release-run interest from the 14th Dec premiere and 18th Dec release; the news supports the stored cause and 25th Dec is a decay, not a new rise.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Continuing release-run interest from the 14th Dec premiere and 18th Dec release, with the film leading the Christmas weekend box office.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Mental Floss",
-     "url": "https://www.mentalfloss.com/entertainment/movies/avengers-movies-ranked-rotten-tomatoes"
-    },
-    {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/avengers-doomsday-dune-part-3-box-office-international-presales-record/"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/chris-hemsworth-thanks-10000-fans-after-avengers-doomsday-fan-event-in-shanghai"
-    },
     {
      "title": "The Main Street Mouse",
      "url": "https://themainstreetmouse.com/2026/12/12/avengers-doomsday-presales-record-opening-box-office/"
@@ -7874,6 +7994,18 @@
     {
      "title": "Box Office Watch",
      "url": "https://boxofficewatch.com/analysis/week-52"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
+    },
+    {
+     "title": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/will-lavin/robert-downey-jr-doom-christmas-list-secret-wars"
     }
    ],
    "timeline": [
@@ -7968,6 +8100,10 @@
     {
      "date": "2026-12-25",
      "text": "Fell to 432,678 views, a decay from the 16th Dec peak of 1,499,071; Christmas openers Jumanji: Open World and Werwulf arrived on this date and no new Avengers trigger was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Reported on 26th Dec as leading the Christmas box office, with a second weekend estimated at $122 million."
     }
    ],
    "charted": [
@@ -8131,6 +8267,13 @@
      "views": 432678,
      "confidence": "md",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 7,
+     "views": 438750,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -8142,8 +8285,8 @@
    "type": "Film",
    "first_charted": "2026-12-15",
    "cause": {
-    "text": "Spillover from Doomsday's record opening and ending-explainer coverage, with Secret Wars filming due on 6th Jan 2027 in the background. The stored cause is supported (the Russo comments are revised to 13th to 17th Dec).",
-    "confidence": "md"
+    "text": "Spillover from Doomsday's record opening and ending coverage, plus Robert Downey Jr.'s 25th Dec Instagram list of possible Secret Wars characters.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -8169,17 +8312,15 @@
      "text": "Spillover from Doomsday's record opening and ending-explainer coverage, with Secret Wars filming due on 6th Jan 2027 in the background. The stored cause is supported (the Russo comments are revised to 13th to 17th Dec).",
      "confidence": "md",
      "note": "Cause revised"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Spillover from Doomsday's record opening and ending coverage, plus Robert Downey Jr.'s 25th Dec Instagram list of possible Secret Wars characters.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/what-happens-to-marvel-multiverse-after-avengers-doomsday-secret-wars-feige-reset"
-    },
-    {
-     "title": "ComicBasics",
-     "url": "https://www.comicbasics.com/check-out-the-locations-where-avengers-secret-wars-will-reportedly-film-in-spain/"
-    },
     {
      "title": "Dexerto",
      "url": "https://www.dexerto.com/tv-movies/avengers-directors-wont-change-secret-wars-based-on-fan-reactions-to-doomsday-3436842/"
@@ -8219,6 +8360,14 @@
     {
      "title": "GamesRadar",
      "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-clarify-when-avengers-secret-wars-films-saying-theyll-make-it-so-quickly-thanks-to-movie-magic/"
+    },
+    {
+     "title": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/will-lavin/robert-downey-jr-doom-christmas-list-secret-wars"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/robert-downey-doctor-doom-christmas-list-secret-wars-1840977"
     }
    ],
    "timeline": [
@@ -8261,6 +8410,10 @@
     {
      "date": "2026-12-24",
      "text": "Interest followed the Doomsday ending and the Marvel branding changes of 21st Dec; no dated news was found for 24th Dec."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Speculation continued over the list of more than 75 Marvel names that Robert Downey Jr. posted on 25th Dec."
     }
    ],
    "charted": [
@@ -8333,6 +8486,13 @@
      "views": 83683,
      "confidence": "md",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 43,
+     "views": 70358,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -8727,8 +8887,8 @@
    "type": "Actress",
    "first_charted": "2026-12-25",
    "cause": {
-    "text": "The release of HBO's Harry Potter series on 25th Dec, in which she plays Petunia Dursley; the 22nd Dec pregnancy-loss interview is a secondary contributor.",
-    "confidence": "md"
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which Powley plays Petunia Dursley; the 22nd Dec pregnancy-loss interview is a secondary contributor.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -8736,6 +8896,12 @@
      "text": "The release of HBO's Harry Potter series on 25th Dec, in which she plays Petunia Dursley; the 22nd Dec pregnancy-loss interview is a secondary contributor.",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which Powley plays Petunia Dursley; the 22nd Dec pregnancy-loss interview is a secondary contributor.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -8750,12 +8916,24 @@
     {
      "title": "Hello!",
      "url": "https://www.hellomagazine.com/celebrities/942545/bel-powley-opens-up-about-pregnancy-loss-with-husband-douglas-booth/"
+    },
+    {
+     "title": "PC Games",
+     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-25",
      "text": "English actress who plays Petunia Dursley in HBO's Harry Potter series, released on 25th Dec. She also made headlines for comments about pregnancy loss on 22nd Dec."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "On 26th Dec the first two Harry Potter episodes, with Powley as Petunia Dursley, were in their second day of release; no separate story about Powley was found."
     }
    ],
    "charted": [
@@ -8765,6 +8943,13 @@
      "views": 109227,
      "confidence": "md",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 11,
+     "views": 164862,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -10022,6 +10207,47 @@
      "views": 205548,
      "confidence": "hi",
      "anchor": "a8"
+    }
+   ]
+  },
+  {
+   "id": "boxing-day",
+   "title": "Boxing Day",
+   "canonical": "Boxing_Day",
+   "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+   "type": "Public holiday",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The holiday itself fell on 26th Dec, with a full programme of English football.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The holiday itself fell on 26th Dec, with a full programme of English football.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Football Ground Guide",
+     "url": "https://footballgroundguide.com/news/boxing-day-crowds-2026-around-800000-fans-set-for-english-grounds.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "The holiday on the day after Christmas in the UK and several other countries. On 26th Dec, 55 matches were scheduled in England's top five football divisions."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 13,
+     "views": 159207,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -12986,14 +13212,6 @@
    ],
    "sources": [
     {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
-    },
-    {
-     "title": "HELLO!",
-     "url": "https://www.hellomagazine.com/us/942633/clint-eastwood-dies-at-96-as-family-shares-poignant-statement/"
-    },
-    {
      "title": "AP via News4JAX",
      "url": "https://www.news4jax.com/entertainment/2026/12/23/a-list-of-notable-films-directed-by-and-starring-clint-eastwood/"
     },
@@ -13032,6 +13250,14 @@
     {
      "title": "BritBrief",
      "url": "https://britbrief.co.uk/entertainment/television/bbc-reshuffles-schedule-for-clint-eastwood-tributes.html"
+    },
+    {
+     "title": "The Blast",
+     "url": "https://theblast.com/905335/clint-eastwood-daughter-seen-family-grief/"
+    },
+    {
+     "title": "Scripps News",
+     "url": "https://www.scrippsnews.com/obituaries/notable-deaths-of-2026-remembering-the-celebrities-and-influential-figures-we-lost"
     }
    ],
    "timeline": [
@@ -13046,6 +13272,10 @@
     {
      "date": "2026-12-25",
      "text": "Third day on the chart: views fell to 386,300 from 892,220 as coverage turned to tributes and Christmas-period film schedules; no new event was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Fourth day after the news of his death: views fell to 258,215, and no new event was found."
     }
    ],
    "charted": [
@@ -13069,6 +13299,13 @@
      "views": 386300,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 9,
+     "views": 258215,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -14138,6 +14375,59 @@
    ]
   },
   {
+   "id": "daniel-rigby",
+   "title": "Daniel Rigby",
+   "canonical": "Daniel_Rigby",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Rigby",
+   "type": "Actor",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which Rigby plays Vernon Dursley.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which Rigby plays Vernon Dursley.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Nightly",
+     "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
+    },
+    {
+     "title": "PC Games",
+     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/harry-potter-hbo-series-praised-uk-premiere-1840972"
+    },
+    {
+     "title": "HarryPotter.com",
+     "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "English actor who plays Vernon Dursley in HBO's Harry Potter series. Reviewers praised the Dursleys after the first two episodes were released on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 39,
+     "views": 78440,
+     "confidence": "hi",
+     "anchor": "a36"
+    }
+   ]
+  },
+  {
    "id": "daniela-amodei",
    "title": "Daniela Amodei",
    "canonical": "Daniela_Amodei",
@@ -15167,6 +15457,10 @@
     {
      "date": "2026-12-25",
      "text": "Fell to 147,522 views, about the baseline; no new notable death was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views were 140,747, about the baseline; no new death was identified as a trigger."
     }
    ],
    "charted": [
@@ -15526,6 +15820,13 @@
      "views": 147522,
      "confidence": "md",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 14,
+     "views": 140747,
+     "confidence": "md",
+     "anchor": "a11"
     }
    ]
   },
@@ -16506,6 +16807,63 @@
    ]
   },
   {
+   "id": "dominic-mclaughlin",
+   "title": "Dominic McLaughlin",
+   "canonical": "Dominic_McLaughlin",
+   "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+   "type": "Actor",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which McLaughlin plays the title role. The article itself only went live on 26th Dec, when the draft was moved into article space, which explains why its views rose a day after the co-stars' pages.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which McLaughlin plays the title role. The article itself only went live on 26th Dec, when the draft was moved into article space, which explains why its views rose a day after the co-stars' pages.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GamesRadar+",
+     "url": "https://gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-critics-1881848"
+    },
+    {
+     "title": "BBC News via AOL",
+     "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
+    },
+    {
+     "title": "PC Games",
+     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
+    },
+    {
+     "title": "The Irish News",
+     "url": "https://www.irishnews.com/entertainment/john-lithgow-harry-potters-dominic-mclaughlin-is-finest-child-actor-G2VYTIQGONLV5K5QYEVDUSQROY/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "Child performer who plays the title role in HBO's Harry Potter series. Critics praised the portrayal after two episodes were released on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 21,
+     "views": 118825,
+     "confidence": "hi",
+     "anchor": "a18"
+    }
+   ]
+  },
+  {
    "id": "don-mclean",
    "title": "Don McLean",
    "canonical": "Don_McLean",
@@ -17287,14 +17645,6 @@
    ],
    "sources": [
     {
-     "title": "Bastille Post",
-     "url": "https://www.bastillepost.com/global/article/6474950-doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences"
-    },
-    {
-     "title": "Variety Australia",
-     "url": "https://au.variety.com/2026/film/news/avengers-doomsday-dune-3-record-biggest-weekend-box-office-43877/"
-    },
-    {
      "title": "Box Office Pro",
      "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     },
@@ -17333,6 +17683,14 @@
     {
      "title": "Box Office Watch",
      "url": "https://boxofficewatch.com/analysis/week-52"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
+    },
+    {
+     "title": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
     }
    ],
    "timeline": [
@@ -17407,6 +17765,10 @@
     {
      "date": "2026-12-25",
      "text": "Third week of the run: views fell to 143,608 from 166,360, a decay from the 19th Dec peak of 329,988."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Reported on 26th Dec as heading for a $36.6 million second weekend, down 53%."
     }
    ],
    "charted": [
@@ -17535,6 +17897,13 @@
      "views": 143608,
      "confidence": "md",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 12,
+     "views": 160919,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -18397,6 +18766,14 @@
     {
      "title": "Ynet",
      "url": "https://www.ynetnews.com/culture/article/b1yz11iqzqg"
+    },
+    {
+     "title": "A24 (Argentina)",
+     "url": "https://www.a24.com/trends/brad-pitt-brilla-netflix-las-nuevas-desventuras-cliff-booth-lider-mundial-reproducciones-n1629534/amp"
+    },
+    {
+     "title": "Grazia",
+     "url": "https://graziamagazine.com/articles/elizabeth-debicki-couldnt-believe-david-fincher-asked-her-to-join-his-brad-pitt-film-then-she-saw-the-first-25-minutes/"
     }
    ],
    "timeline": [
@@ -18407,6 +18784,10 @@
     {
      "date": "2026-12-25",
      "text": "Views fell to 83,599 from the 24th Dec peak of 98,230; no new Debicki story was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Her film The Further Mis-Adventures of Cliff Booth was on its fourth day on Netflix."
     }
    ],
    "charted": [
@@ -18423,6 +18804,13 @@
      "views": 83599,
      "confidence": "hi",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 33,
+     "views": 93380,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -20605,8 +20993,8 @@
    "type": "Deceased singer",
    "first_charted": "2026-12-12",
    "cause": {
-    "text": "Revised: the stored 12th Dec cause (BBC Two programmes and the concert film) explains the earlier peak, but 25th Dec is the 10th anniversary of his death plus the usual Christmas Day plays of \"Last Christmas\" and the Christmas number one race.",
-    "confidence": "md"
+    "text": "The 10th anniversary of his death on 25th Dec, plus the usual Christmas plays of \"Last Christmas\" (the latter carried from the stored cause).",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -20620,6 +21008,12 @@
      "text": "Revised: the stored 12th Dec cause (BBC Two programmes and the concert film) explains the earlier peak, but 25th Dec is the 10th anniversary of his death plus the usual Christmas Day plays of \"Last Christmas\" and the Christmas number one race.",
      "confidence": "md",
      "note": "Cause revised"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "The 10th anniversary of his death on 25th Dec, plus the usual Christmas plays of \"Last Christmas\" (the latter carried from the stored cause).",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -20660,6 +21054,10 @@
     {
      "date": "2026-12-25",
      "text": "Tenth anniversary of his death on Christmas Day 2016: views reached 160,512, the highest of the 28 days, a new rise with its own trigger."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views fell to 95,304 the day after the 10th anniversary of his death."
     }
    ],
    "charted": [
@@ -20676,6 +21074,13 @@
      "views": 160512,
      "confidence": "md",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 31,
+     "views": 95304,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -22981,12 +23386,32 @@
     {
      "title": "Outlook India",
      "url": "https://www.outlookindia.com/art-entertainment/hollywood/harry-potter-reboot-early-review-out-fans-expectations-exceeded-young-cast-earns-praise"
+    },
+    {
+     "title": "BBC News via AOL",
+     "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893"
+    },
+    {
+     "title": "GamesRadar+",
+     "url": "https://gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review"
+    },
+    {
+     "title": "PC Games",
+     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-25",
      "text": "HBO television adaptation of Harry Potter and the Philosopher's Stone. Its first two episodes were released on 25th Dec at 08:00 UTC, and reviews were mixed to positive."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "On 26th Dec the BBC reported that the opening episode drew 2.7 million UK viewers on 25th Dec, the first streaming-only show in the Christmas Day top 10."
     }
    ],
    "charted": [
@@ -22994,6 +23419,13 @@
      "date": "2026-12-25",
      "rank": 5,
      "views": 446017,
+     "confidence": "hi",
+     "anchor": "a2"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 4,
+     "views": 534810,
      "confidence": "hi",
      "anchor": "a2"
     }
@@ -24559,6 +24991,51 @@
    ]
   },
   {
+   "id": "irandu-vaanam",
+   "title": "Irandu Vaanam",
+   "canonical": "Irandu_Vaanam",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+   "type": "Film",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The film's cinema release on 25th Dec, followed by strong reviews and higher second-day takings.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The film's cinema release on 25th Dec, followed by strong reviews and higher second-day takings.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/reviews/Irandu_Vaanam_2026_Review-of-Reviews"
+    },
+    {
+     "title": "The Daily Jagran",
+     "url": "https://www.thedailyjagran.com/entertainment/movie-reviews/irandu-vaanam-review-vishnu-vishal-mamitha-baiju-tamil-drama-dubbed-best-film-of-2026-netizens-call-it-must-watch-10341266"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "Tamil romantic fantasy starring Vishnu Vishal and Mamitha Baiju. It opened in cinemas on 25th Dec and took ₹3.05 crore net in India on its first day."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 23,
+     "views": 116525,
+     "confidence": "hi",
+     "anchor": "a20"
+    }
+   ]
+  },
+  {
    "id": "iron-gate-antioch",
    "title": "Iron Gate (Antioch)",
    "canonical": "Iron_Gate_(Antioch)",
@@ -24713,6 +25190,10 @@
     {
      "date": "2026-12-25",
      "text": "Views reached 146,777, the highest of the 28 days: the NBC Christmas Eve airing fell on the evening of 24th Dec US time (01:00 to 04:00 UTC on 25th Dec)."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views fell to 67,581 after the Christmas Day peak; no new event was found."
     }
    ],
    "charted": [
@@ -24729,6 +25210,13 @@
      "views": 146777,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 45,
+     "views": 67581,
+     "confidence": "md",
+     "anchor": "a42"
     }
    ]
   },
@@ -24778,6 +25266,63 @@
      "views": 59502,
      "confidence": "md",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "j-k-rowling",
+   "title": "J. K. Rowling",
+   "canonical": "J._K._Rowling",
+   "url": "https://en.wikipedia.org/wiki/J._K._Rowling",
+   "type": "Author",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The release on 25th Dec of HBO's Harry Potter series, based on Rowling's books, along with coverage of boycott calls over Rowling's views on transgender issues.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The release on 25th Dec of HBO's Harry Potter series, based on Rowling's books, along with coverage of boycott calls over Rowling's views on transgender issues.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Newser",
+     "url": "https://www.newser.com/story/402291/harry-potter-starts-streaming-amid-rowlings-shadow.html"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893"
+    },
+    {
+     "title": "The Irish News",
+     "url": "https://www.irishnews.com/entertainment/jk-rowling-takes-dig-at-book-boycott-after-latest-sales-figures-QDDGE3VM5VJG3HBN4BWSWKYMJI/"
+    },
+    {
+     "title": "The Nightly",
+     "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
+    },
+    {
+     "title": "HarryPotter.com",
+     "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "British author of the Harry Potter books. HBO's new adaptation released its first two episodes on 25th Dec, amid boycott calls over Rowling's views on transgender issues."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 44,
+     "views": 69486,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -26558,8 +27103,8 @@
    "type": "Actress",
    "first_charted": "2026-12-25",
    "cause": {
-    "text": "The launch of HBO's Harry Potter series on 25th Dec, in which she plays McGonagall.",
-    "confidence": "md"
+    "text": "The launch of HBO's Harry Potter series on 25th Dec, in which McTeer plays McGonagall.",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -26567,6 +27112,12 @@
      "text": "The launch of HBO's Harry Potter series on 25th Dec, in which she plays McGonagall.",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "The launch of HBO's Harry Potter series on 25th Dec, in which McTeer plays McGonagall.",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
@@ -26581,12 +27132,24 @@
     {
      "title": "harrypotter.com",
      "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    },
+    {
+     "title": "The Nightly",
+     "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/harry-potter-hbo-series-praised-uk-premiere-1840972"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-25",
      "text": "English actress who plays Minerva McGonagall in HBO's Harry Potter series, released on 25th Dec. Pre-launch interviews mentioned Maggie Smith's costume."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Reviews of the first two Harry Potter episodes, released on 25th Dec, assessed McTeer's McGonagall; no separate 26th Dec event was found."
     }
    ],
    "charted": [
@@ -26596,6 +27159,13 @@
      "views": 81383,
      "confidence": "md",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 24,
+     "views": 114112,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -28712,12 +29282,36 @@
     {
      "title": "NME",
      "url": "https://nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-critics-1881848"
+    },
+    {
+     "title": "GamesRadar+",
+     "url": "https://gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893"
+    },
+    {
+     "title": "BBC News via AOL",
+     "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
+    },
+    {
+     "title": "The Irish News",
+     "url": "https://www.irishnews.com/entertainment/john-lithgow-harry-potters-dominic-mclaughlin-is-finest-child-actor-G2VYTIQGONLV5K5QYEVDUSQROY/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-25",
      "text": "American actor who plays Albus Dumbledore in HBO's Harry Potter series, released on 25th Dec. He had also spoken about the Rowling controversy before launch."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "On 26th Dec a BBC report on the opening episode's 2.7 million UK viewers named Lithgow as Dumbledore."
     }
    ],
    "charted": [
@@ -28727,6 +29321,13 @@
      "views": 86261,
      "confidence": "hi",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 17,
+     "views": 124475,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -30139,6 +30740,14 @@
     {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/jumanji-open-world-wins-over-audiences-with-a-strong-grade-while-critics-stay-split/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
+    },
+    {
+     "title": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
     }
    ],
    "timeline": [
@@ -30149,6 +30758,10 @@
     {
      "date": "2026-12-25",
      "text": "US release day: views reached 87,079, the highest of the 28 days."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Reported on 26th Dec as setting a Christmas Day opening record of $25.8 million."
     }
    ],
    "charted": [
@@ -30165,6 +30778,13 @@
      "views": 87079,
      "confidence": "hi",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 27,
+     "views": 102155,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -31668,10 +32288,6 @@
    ],
    "sources": [
     {
-     "title": "ABC News",
-     "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
-    },
-    {
      "title": "The National",
      "url": "https://www.thenationalnews.com/magazine/2026/12/08/the-murder-of-jonbenet-ramsey-netflix/"
     },
@@ -31714,6 +32330,10 @@
     {
      "title": "Express Gazette",
      "url": "https://www.express-gazette.com/us-politics/jonbenet-ramsey-family-says-dna-advances-give-real-hope-killer-will-be-caught-30-years-later-310616"
+    },
+    {
+     "title": "Fox News",
+     "url": "https://www.foxnews.com/us/michael-ruiz-30-years-after-jonbenet-ramsey-murder-her-father-still-fighting-83.amp"
     }
    ],
    "timeline": [
@@ -31776,6 +32396,10 @@
     {
      "date": "2026-12-24",
      "text": "Anniversary lead-up: the family's 21st Dec statement and John Ramsey's interview on 22nd and 23rd Dec kept the page in the news, with no new case development."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "The 30th anniversary of the killing fell on 26th Dec, and views rose to 81,908; no new case development was found."
     }
    ],
    "charted": [
@@ -31883,6 +32507,13 @@
      "views": 72489,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 38,
+     "views": 81908,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -32082,7 +32713,7 @@
    "type": "Film",
    "first_charted": "2026-12-15",
    "cause": {
-    "text": "The official trailer was released on 15th Dec at 06:45 UTC and drew very large viewing and industry reaction.",
+    "text": "Revised: the cinema release on 24th Dec and its opening box office, with added attention from the dispute over a Durga Puja fight scene. The stored cause (the official trailer of 15th Dec) explains the earlier rise, not this one.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -32091,17 +32722,15 @@
      "text": "The official trailer was released on 15th Dec at 06:45 UTC and drew very large viewing and industry reaction.",
      "confidence": "hi",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Revised: the cinema release on 24th Dec and its opening box office, with added attention from the dispute over a Durga Puja fight scene. The stored cause (the official trailer of 15th Dec) explains the earlier rise, not this one.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "Box Office Worldwide",
-     "url": "https://boxofficeworldwide.com/movies-latest-news/king-tu-mil-jaaye-arabic-version-burj-khalifa-dubai"
-    },
-    {
-     "title": "Bollywood Hungama",
-     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-opening-weekend-advance-shah-rukh-khan-starrer-hits-rs-37-72-crores-sells-11-57-lakh-tickets-before-release/"
-    },
     {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/king-day-1-box-office-prediction-shah-rukh-khan-eyes-his-third-rs-100-cr-global-opening"
@@ -32141,6 +32770,14 @@
     {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/king-box-office-day-1-shah-rukh-khans-film-off-to-faster-start-than-dhurandhar-1.500794876"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_3"
+    },
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/art-entertainment/shah-rukh-khans-durga-puja-fight-scene-in-king-angers-netizens-why-is-it-necessary-to-use-religious-symbols"
     }
    ],
    "timeline": [
@@ -32159,6 +32796,10 @@
     {
      "date": "2026-12-25",
      "text": "Christmas Day, the film's second day in cinemas: the page reached its highest views of the 28 days (617,898) after strong Christmas Day bookings."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Third day in cinemas: Sacnilk's running India estimate stood at ₹21.32 crore net, and a section on the disputed fight scene was added to the article."
     }
    ],
    "charted": [
@@ -32187,6 +32828,13 @@
      "date": "2026-12-25",
      "rank": 2,
      "views": 617898,
+     "confidence": "hi",
+     "anchor": "a1"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 3,
+     "views": 539928,
      "confidence": "hi",
      "anchor": "a1"
     }
@@ -35138,6 +35786,55 @@
    ]
   },
   {
+   "id": "lox-pratt",
+   "title": "Lox Pratt",
+   "canonical": "Lox_Pratt",
+   "url": "https://en.wikipedia.org/wiki/Lox_Pratt",
+   "type": "Actor",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which Pratt plays Draco Malfoy.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which Pratt plays Draco Malfoy.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/harry-potter-hbo-series-praised-uk-premiere-1840972"
+    },
+    {
+     "title": "The Nightly",
+     "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
+    },
+    {
+     "title": "HarryPotter.com",
+     "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "Young actor who plays Draco Malfoy in HBO's Harry Potter series. Its first two episodes were released on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 34,
+     "views": 92744,
+     "confidence": "hi",
+     "anchor": "a31"
+    }
+   ]
+  },
+  {
    "id": "lucia-caminos",
    "title": "Lucia Caminos",
    "canonical": "Lucia_Caminos",
@@ -35801,6 +36498,10 @@
     {
      "date": "2026-12-25",
      "text": "Views rose to 145,412, the highest of the 28 days, in step with Home Alone itself; no event specific to him on that date was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views fell to 88,069 after the Christmas Day peak; no event specific to him was found."
     }
    ],
    "charted": [
@@ -35824,6 +36525,13 @@
      "views": 145412,
      "confidence": "lo",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 37,
+     "views": 88069,
+     "confidence": "lo",
+     "anchor": "a34"
     }
    ]
   },
@@ -38371,6 +39079,10 @@
     {
      "date": "2026-12-25",
      "text": "Indian body that runs the UPI payments system. No dated event explains its rise since mid-Dec; UPI merchant-fee news on 24th Dec is a weak candidate."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views held level at 117,303, with no edits and no dated event found to explain them."
     }
    ],
    "charted": [
@@ -38378,6 +39090,13 @@
      "date": "2026-12-25",
      "rank": 22,
      "views": 117177,
+     "confidence": "lo",
+     "anchor": "a19"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 22,
+     "views": 117303,
      "confidence": "lo",
      "anchor": "a19"
     }
@@ -38593,6 +39312,10 @@
     {
      "date": "2026-12-24",
      "text": "Coverage ran on from the 18th Dec Netflix release: on 24th Dec the page was in its tail after the 22nd Dec Aspire podcast remarks and the 23rd Dec spending and backlash stories."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views held at 76,698 as interest in the Netflix series continued; no new event was found."
     }
    ],
    "charted": [
@@ -38637,6 +39360,70 @@
      "views": 93515,
      "confidence": "hi",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 42,
+     "views": 76698,
+     "confidence": "hi",
+     "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "nick-frost",
+   "title": "Nick Frost",
+   "canonical": "Nick_Frost",
+   "url": "https://en.wikipedia.org/wiki/Nick_Frost",
+   "type": "Actor",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which Frost plays Hagrid.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which Frost plays Hagrid.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Nightly",
+     "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/harry-potter-hbo-series-praised-uk-premiere-1840972"
+    },
+    {
+     "title": "International Business Times Australia",
+     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893"
+    },
+    {
+     "title": "PC Games",
+     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
+    },
+    {
+     "title": "HarryPotter.com",
+     "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "English actor and comedian who plays Hagrid in HBO's Harry Potter series. Its first two episodes were released on 25th Dec, drawing mixed views of the role."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 25,
+     "views": 112525,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -39893,6 +40680,59 @@
      "views": 95665,
      "confidence": "hi",
      "anchor": "a18"
+    }
+   ]
+  },
+  {
+   "id": "paapa-essiedu",
+   "title": "Paapa Essiedu",
+   "canonical": "Paapa_Essiedu",
+   "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu",
+   "type": "Actor",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The release of HBO's Harry Potter series on 25th Dec, in which Essiedu plays Snape, with critics discussing the debated casting.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The release of HBO's Harry Potter series on 25th Dec, in which Essiedu plays Snape, with critics discussing the debated casting.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITC.ua",
+     "url": "https://itc.ua/ua/novini/krytyky-vynesly-verdykt-temnoshkiromu-snejpu-paapa-essiedu/"
+    },
+    {
+     "title": "The Nightly",
+     "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/harry-potter-hbo-series-praised-uk-premiere-1840972"
+    },
+    {
+     "title": "HarryPotter.com",
+     "url": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "British actor who plays Severus Snape in HBO's Harry Potter series. Critics praised the portrayal after the first two episodes were released on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 26,
+     "views": 111913,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -43898,6 +44738,55 @@
    ]
   },
   {
+   "id": "robert-eggers",
+   "title": "Robert Eggers",
+   "canonical": "Robert_Eggers",
+   "url": "https://en.wikipedia.org/wiki/Robert_Eggers",
+   "type": "Film director",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The 25th Dec release of his film Werwulf, with interviews about its ending published the same day.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The 25th Dec release of his film Werwulf, with interviews about its ending published the same day.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TIME (republished by DNYUZ)",
+     "url": "https://dnyuz.com/2026/12/25/robert-eggers-on-werwulfs-ending-and-why-the-film-was-always-going-to-be-incredibly-bleak-and-merciless/"
+    },
+    {
+     "title": "Bloody Disgusting",
+     "url": "https://bloody-disgusting.com/movie/3978803/werwulf-interview-robert-eggers-explained-ending-spoilers/"
+    },
+    {
+     "title": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "Director of The Witch and Nosferatu. His horror film Werwulf opened on 25th Dec, and he discussed its bleak ending in interviews that day."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 40,
+     "views": 77914,
+     "confidence": "hi",
+     "anchor": "a37"
+    }
+   ]
+  },
+  {
    "id": "robert-pattinson",
    "title": "Robert Pattinson",
    "canonical": "Robert_Pattinson",
@@ -45359,12 +46248,24 @@
     {
      "title": "Duke Center for Firearms Law",
      "url": "https://firearmslaw.duke.edu/2021/08/the-continuing-relevance-of-the-saturday-night-special"
+    },
+    {
+     "title": "GunMag Warehouse (The Mag Life)",
+     "url": "https://gunmagwarehouse.com/blog/the-saturday-night-special-restrospective-part-1/"
+    },
+    {
+     "title": "Louder",
+     "url": "https://www.loudersound.com/features/saturday-night-special-by-lynyrd-skynyrd"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-25",
      "text": "Term for a cheap, small handgun. No news, edit or Talk page trigger was found for its jump from about 150 views a day to 345,976."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Fell to 90,461 views from 345,976 on 25th Dec; no trigger was found."
     }
    ],
    "charted": [
@@ -45374,6 +46275,13 @@
      "views": 345976,
      "confidence": "lo",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 35,
+     "views": 90461,
+     "confidence": "lo",
+     "anchor": "a32"
     }
    ]
   },
@@ -49940,6 +50848,18 @@
     {
      "title": "TV Insider",
      "url": "https://www.tvinsider.com/1306346/the-further-mis-adventures-of-cliff-booth-ending-explained/"
+    },
+    {
+     "title": "Serienjunkies",
+     "url": "https://www.serienjunkies.de/news/serien/streaming-charts-brad-pitt-ueberrollt-netflix-ueber-nacht-94654052.html"
+    },
+    {
+     "title": "A24 (Argentina)",
+     "url": "https://www.a24.com/trends/brad-pitt-brilla-netflix-las-nuevas-desventuras-cliff-booth-lider-mundial-reproducciones-n1629534/amp"
+    },
+    {
+     "title": "Grazia",
+     "url": "https://graziamagazine.com/articles/elizabeth-debicki-couldnt-believe-david-fincher-asked-her-to-join-his-brad-pitt-film-then-she-saw-the-first-25-minutes/"
     }
    ],
    "timeline": [
@@ -49954,6 +50874,10 @@
     {
      "date": "2026-12-25",
      "text": "Fell to 177,509 views from the 24th Dec peak of 207,045; ending explainers and reactions continued and nothing new was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Fourth day on Netflix, after reports on 25th Dec that it was number one in 38 countries."
     }
    ],
    "charted": [
@@ -49977,6 +50901,13 @@
      "views": 177509,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 10,
+     "views": 186628,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -52870,6 +53801,51 @@
    ]
   },
   {
+   "id": "uss-hershel-woody-williams",
+   "title": "USS Hershel \"Woody\" Williams",
+   "canonical": "USS_Hershel_\"Woody\"_Williams",
+   "url": "https://en.wikipedia.org/wiki/USS_Hershel_%22Woody%22_Williams",
+   "type": "Navy ship",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "The ship was filmed off Cuba's north coast on 24th Dec with military helicopters on deck, and the sighting was widely reported on 25th and 26th Dec amid US-Cuba tension.",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "The ship was filmed off Cuba's north coast on 24th Dec with military helicopters on deck, and the sighting was widely reported on 25th and 26th Dec amid US-Cuba tension.",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Aviationist",
+     "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/why-is-uss-hershel-woody-williams-off-cuba-warship-cruise-ship-video"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "A US Navy expeditionary sea base. Cruise passengers filmed it about 12 km off Cuba on 24th Dec with helicopters on deck; officials did not explain why."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 28,
+     "views": 101469,
+     "confidence": "hi",
+     "anchor": "a25"
+    }
+   ]
+  },
+  {
    "id": "vanessa-kirby",
    "title": "Vanessa Kirby",
    "canonical": "Vanessa_Kirby",
@@ -53861,7 +54837,7 @@
    "type": "Film",
    "first_charted": "2026-12-10",
    "cause": {
-    "text": "The review embargo lifting on 23rd Dec at 10:00 ET (15:00 UTC). This revised the stored cause (premiere reactions on 10th to 11th Dec), which explains the earlier peak but not this date.",
+    "text": "Revised: the North American release on 25th Dec and discussion of its bleak ending; the stored cause (review embargo lifting on 23rd Dec) explains the earlier rise but not the 26th Dec peak.",
     "confidence": "hi"
    },
    "cause_history": [
@@ -53876,25 +54852,15 @@
      "text": "The review embargo lifting on 23rd Dec at 10:00 ET (15:00 UTC). This revised the stored cause (premiere reactions on 10th to 11th Dec), which explains the earlier peak but not this date.",
      "confidence": "hi",
      "note": "Cause revised"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Revised: the North American release on 25th Dec and discussion of its bleak ending; the stored cause (review embargo lifting on 23rd Dec) explains the earlier rise but not the 26th Dec peak.",
+     "confidence": "hi",
+     "note": "Cause revised"
     }
    ],
    "sources": [
-    {
-     "title": "People via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/aaron-taylor-johnson-lily-rose-185835027.html"
-    },
-    {
-     "title": "Dread Central",
-     "url": "https://www.dreadcentral.com/interviews/600213/heres-why-robert-eggers-is-hiding-the-big-werwulf-reveal/"
-    },
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/timlammers/2026/12/23/werwulf-impresses-most-critics-in-rotten-tomatoes-reviews/"
-    },
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/werwulf-reviews-is-it-good-rotten-tomatoes-robert-eggers"
-    },
     {
      "title": "ComingSoon",
      "url": "https://www.comingsoon.net/movies/news/2251462-aaron-taylor-johnson-lily-rose-depp-werwulf-rotten-tomatoes"
@@ -53926,6 +54892,22 @@
     {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/werwulf-draws-a-divisive-cinemascore-after-robert-eggers-christmas-gamble/"
+    },
+    {
+     "title": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
+    },
+    {
+     "title": "Slate",
+     "url": "https://slate.com/culture/2026/12/werwulf-werewolf-movie-ending-robert-eggers-aaron-taylor-johnson.html"
+    },
+    {
+     "title": "TIME (republished by DNYUZ)",
+     "url": "https://dnyuz.com/2026/12/25/robert-eggers-on-werwulfs-ending-and-why-the-film-was-always-going-to-be-incredibly-bleak-and-merciless/"
+    },
+    {
+     "title": "Bloody Disgusting",
+     "url": "https://bloody-disgusting.com/movie/3978803/werwulf-interview-robert-eggers-explained-ending-spoilers/"
     }
    ],
    "timeline": [
@@ -53948,6 +54930,10 @@
     {
      "date": "2026-12-25",
      "text": "Wide release in North America on Christmas Day: views reached 333,235, the highest of the 28 days."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "On its second day in North American cinemas, after a $9.2 million opening and debate over its bleak ending."
     }
    ],
    "charted": [
@@ -53985,6 +54971,13 @@
      "views": 333235,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 8,
+     "views": 423713,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -54686,6 +55679,10 @@
     {
      "date": "2026-12-25",
      "text": "Views stayed level at 93,195; no trigger found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views stayed level at 93,905, against 93,195 on 25th Dec; no trigger was found."
     }
    ],
    "charted": [
@@ -54793,6 +55790,13 @@
      "views": 93195,
      "confidence": "lo",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 32,
+     "views": 93905,
+     "confidence": "lo",
+     "anchor": "a29"
     }
    ]
   },
@@ -54816,10 +55820,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Domain Incite",
-     "url": "https://domainincite.com/30552-godaddys-xxx-contract-renewed"
-    },
     {
      "title": "not-ship",
      "url": "https://www.not-ship.com/wikipedi/"
@@ -54863,6 +55863,10 @@
     {
      "title": "Domain Name Wire",
      "url": "https://domainnamewire.com/tag/xxx/"
+    },
+    {
+     "title": "DataHub datasets (GitHub)",
+     "url": "https://github.com/datasets/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -55053,6 +56057,10 @@
     {
      "date": "2026-12-25",
      "text": "Fell to 387,504 views from the 24th Dec peak of 545,218; one of the XXX-titled pages that charted together with no trigger found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Rose to 449,336 views from 387,504 on 25th Dec; no trigger was found, though analyses of earlier 2026 data flagged the page for suspected automated traffic."
     }
    ],
    "charted": [
@@ -55384,6 +56392,13 @@
      "views": 387504,
      "confidence": "lo",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 6,
+     "views": 449336,
+     "confidence": "lo",
+     "anchor": "a3"
     }
    ]
   },
@@ -55893,6 +56908,10 @@
     {
      "title": "Northeast Times",
      "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
+    },
+    {
+     "title": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=38813395"
     }
    ],
    "timeline": [
@@ -55919,6 +56938,10 @@
     {
      "date": "2026-12-25",
      "text": "Fell to 121,266 views from 190,144; charted again with the other XXX-titled pages and no trigger was found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Little changed at 124,297 views, against 121,266 on 25th Dec; no film or streaming trigger was found."
     }
    ],
    "charted": [
@@ -55963,6 +56986,13 @@
      "views": 121266,
      "confidence": "lo",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 18,
+     "views": 124297,
+     "confidence": "lo",
+     "anchor": "a15"
     }
    ]
   },
@@ -56023,7 +57053,7 @@
    "type": "Film",
    "first_charted": "2026-12-22",
    "cause": {
-    "text": "Unknown. Same pattern as the other pages with an XXX title that rose on the same day; no news, edit or Talk page trigger.",
+    "text": "Unknown. Same pattern as the other pages with an XXX title that rose together; no news, edit or Talk page trigger.",
     "confidence": "lo"
    },
    "cause_history": [
@@ -56032,6 +57062,12 @@
      "text": "Unknown. Same pattern as the other pages with an XXX title that rose on the same day; no news, edit or Talk page trigger.",
      "confidence": "lo",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Unknown. Same pattern as the other pages with an XXX title that rose together; no news, edit or Talk page trigger.",
+     "confidence": "lo",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -56072,6 +57108,10 @@
     {
      "date": "2026-12-25",
      "text": "Fourth day on the chart: views fell to 121,567 from the 23rd Dec peak of 188,332; no trigger found."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Fell to 97,808 views from 121,567 on 25th Dec; no film or streaming trigger was found."
     }
    ],
    "charted": [
@@ -56102,6 +57142,13 @@
      "views": 121567,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 29,
+     "views": 97808,
+     "confidence": "lo",
+     "anchor": "a26"
     }
    ]
   },
@@ -56378,10 +57425,6 @@
    ],
    "sources": [
     {
-     "title": "Quiver Quantitative",
-     "url": "https://www.quiverquant.com/news/BLOCK+%28%24XYZ%29+Releases+Q3+2026+Earnings%2C+Stock+Rises"
-    },
-    {
      "title": "ABTdomain",
      "url": "https://abtdomain.com/newly-registered-domains/2026-11/2026-11-08-all-tlds/"
     },
@@ -56424,6 +57467,10 @@
     {
      "title": "CircleID",
      "url": "https://circleid.com/posts/global-domain-activity-trends-seen-in-q3-2026"
+    },
+    {
+     "title": "Parity AI",
+     "url": "https://parityai.pro/data/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -56474,6 +57521,10 @@
     {
      "date": "2026-12-22",
      "text": "No trigger was found; views were 51,337, up from 37,865 and below the 16th Dec peak."
+    },
+    {
+     "date": "2026-12-26",
+     "text": "Views about doubled to 88,506 from 44,532 on 25th Dec; no trigger was found, though one analysis of earlier 2026 data treated the page as suspected automated traffic."
     }
    ],
    "charted": [
@@ -56560,6 +57611,13 @@
      "views": 51337,
      "confidence": "lo",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-26",
+     "rank": 36,
+     "views": 88506,
+     "confidence": "lo",
+     "anchor": "a33"
     }
    ]
   },
@@ -57269,6 +58327,51 @@
      "views": 76133,
      "confidence": "hi",
      "anchor": "a25"
+    }
+   ]
+  },
+  {
+   "id": "zakk-wylde",
+   "title": "Zakk Wylde",
+   "canonical": "Zakk_Wylde",
+   "url": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+   "type": "Guitarist",
+   "first_charted": "2026-12-26",
+   "cause": {
+    "text": "His scheduled national anthem performance before the televised Rams at Seahawks NFL game, at 01:09 UTC on 26th Dec (inference from the schedule and the timing of the rise).",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-26",
+     "text": "His scheduled national anthem performance before the televised Rams at Seahawks NFL game, at 01:09 UTC on 26th Dec (inference from the schedule and the timing of the rise).",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Metal Injection",
+     "url": "https://metalinjection.net/news/zakk-wylde-nfl-christmas-day-game"
+    },
+    {
+     "title": "The Metalverse",
+     "url": "https://www.themetalverse.net/zakk-wylde-national-anthem-nfl-christmas/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "text": "The Black Label Society leader and former Ozzy Osbourne guitarist. He was scheduled to play the US anthem before the Rams at Seahawks NFL game on 25th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-26",
+     "rank": 19,
+     "views": 123245,
+     "confidence": "md",
+     "anchor": "a16"
     }
    ]
   },
