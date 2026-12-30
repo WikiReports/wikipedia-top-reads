@@ -42,6 +42,16 @@ def save(d):
     open(DATA, 'a').write('\n')
 
 
+def unique_id(d, c):
+    # ".xxx" and "XXX" both slug to "xxx": never hand out an id another article already has
+    base = slug(c) or 'page'
+    used = {s['id'] for s in d['storylines']}
+    sid, n = base, 2
+    while sid in used:
+        sid, n = '%s-%d' % (base, n), n + 1
+    return sid
+
+
 def find(d, c):
     c = d['aliases'].get(c, None) or c
     for s in d['storylines']:
@@ -114,6 +124,12 @@ def cmd_check(path):
                     missing = [o for o in seen if o not in inpage and find(d, o)['charted'] and find(d, o)['charted'][-1]['date'] >= (pdate(date) - datetime.timedelta(days=3)).isoformat()]
                     if missing and a['tag'] == 'cont':
                         warn.append('RELATED STORYLINE NOT IN TOP 20 (check its rank): %s linked to %s' % (', '.join(missing), a['name']))
+    ids = {}
+    for s in d['storylines']:
+        ids.setdefault(s['id'], []).append(s['canonical'])
+    for sid, cs in ids.items():
+        if len(cs) > 1:
+            warn.append('SHARED STORYLINE ID: "%s" is used by %s; give each its own id in data/storylines.json' % (sid, ', '.join(cs)))
     names = {a['canonical'] for a in arts}
     for s in d['storylines']:
         last = s['charted'][-1]['date'] if s['charted'] else None
@@ -133,7 +149,7 @@ def cmd_update(path):
     for a in arts:
         s = find(d, a['canonical'])
         if not s:
-            s = {'id': slug(a['canonical']), 'title': a['name'], 'canonical': a['canonical'], 'url': a['url'], 'type': a['typ'],
+            s = {'id': unique_id(d, a['canonical']), 'title': a['name'], 'canonical': a['canonical'], 'url': a['url'], 'type': a['typ'],
                  'first_charted': date, 'cause': {'text': a['cause'], 'confidence': a['conf']}, 'cause_history': [], 'sources': [],
                  'timeline': [], 'charted': []}
             s['cause_history'].append({'date': date, 'text': a['cause'], 'confidence': a['conf'], 'note': 'First stated'})

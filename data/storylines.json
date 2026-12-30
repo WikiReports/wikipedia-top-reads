@@ -59070,100 +59070,6 @@
    ]
   },
   {
-   "id": "xxx",
-   "title": "XXX",
-   "canonical": "XXX",
-   "url": "https://en.wikipedia.org/wiki/XXX",
-   "type": "Disambiguation page",
-   "first_charted": "2026-12-11",
-   "cause": {
-    "text": "Unknown: no release, announcement, news, edit or Talk page trigger was found",
-    "confidence": "lo"
-   },
-   "cause_history": [
-    {
-     "date": "2026-12-11",
-     "text": "Unknown: no release, announcement, news, edit or Talk page trigger was found",
-     "confidence": "lo",
-     "note": "First stated"
-    }
-   ],
-   "sources": [
-    {
-     "title": "TV Guide",
-     "url": "https://www.tvguide.com/news/new-netflix-shows-and-movies-december-2026/"
-    },
-    {
-     "title": "Gaming.net",
-     "url": "https://www.gaming.net/the-game-awards-2026-winners-premieres-announcements/"
-    },
-    {
-     "title": "Northeast Times",
-     "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
-    },
-    {
-     "title": "HotNewHipHop",
-     "url": "https://www.hotnewhiphop.com/1018039-hip-hop-albums-songs-december-11-2026"
-    },
-    {
-     "title": "Official Charts",
-     "url": "https://www.officialcharts.com/chart-news/new-music-friday-songs-singles-albums-11-december-2026/"
-    },
-    {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/xander-cage-4th-movie-vin-diesel-cast-story/"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-11",
-     "text": "Disambiguation page listing films, music and other topics called XXX. No news, edit or Talk page trigger was found."
-    },
-    {
-     "date": "2026-12-12",
-     "text": "Views rose again; no release, news, edit or Talk page trigger was found."
-    },
-    {
-     "date": "2026-12-13",
-     "text": "No new development was found."
-    },
-    {
-     "date": "2026-12-14",
-     "text": "Views 54,384, down 40% from the 13th Dec peak of 90,320; no event found."
-    }
-   ],
-   "charted": [
-    {
-     "date": "2026-12-11",
-     "rank": 43,
-     "views": 55907,
-     "confidence": "lo",
-     "anchor": "a40"
-    },
-    {
-     "date": "2026-12-12",
-     "rank": 30,
-     "views": 63935,
-     "confidence": "lo",
-     "anchor": "a27"
-    },
-    {
-     "date": "2026-12-13",
-     "rank": 22,
-     "views": 90320,
-     "confidence": "lo",
-     "anchor": "a19"
-    },
-    {
-     "date": "2026-12-14",
-     "rank": 32,
-     "views": 54384,
-     "confidence": "lo",
-     "anchor": "a28"
-    }
-   ]
-  },
-  {
    "id": "xxx-2002-film",
    "title": "XXX (2002 film)",
    "canonical": "XXX_(2002_film)",
@@ -59291,6 +59197,100 @@
      "views": 66332,
      "confidence": "lo",
      "anchor": "a33"
+    }
+   ]
+  },
+  {
+   "id": "xxx-disambiguation",
+   "title": "XXX",
+   "canonical": "XXX",
+   "url": "https://en.wikipedia.org/wiki/XXX",
+   "type": "Disambiguation page",
+   "first_charted": "2026-12-11",
+   "cause": {
+    "text": "Unknown: no release, announcement, news, edit or Talk page trigger was found",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-11",
+     "text": "Unknown: no release, announcement, news, edit or Talk page trigger was found",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TV Guide",
+     "url": "https://www.tvguide.com/news/new-netflix-shows-and-movies-december-2026/"
+    },
+    {
+     "title": "Gaming.net",
+     "url": "https://www.gaming.net/the-game-awards-2026-winners-premieres-announcements/"
+    },
+    {
+     "title": "Northeast Times",
+     "url": "https://northeasttimes.com/2026/07/23/the-fourth-xxx-film-remains-stalled-after-years-of-delays/"
+    },
+    {
+     "title": "HotNewHipHop",
+     "url": "https://www.hotnewhiphop.com/1018039-hip-hop-albums-songs-december-11-2026"
+    },
+    {
+     "title": "Official Charts",
+     "url": "https://www.officialcharts.com/chart-news/new-music-friday-songs-singles-albums-11-december-2026/"
+    },
+    {
+     "title": "Screen Rant",
+     "url": "https://screenrant.com/xander-cage-4th-movie-vin-diesel-cast-story/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Disambiguation page listing films, music and other topics called XXX. No news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Views rose again; no release, news, edit or Talk page trigger was found."
+    },
+    {
+     "date": "2026-12-13",
+     "text": "No new development was found."
+    },
+    {
+     "date": "2026-12-14",
+     "text": "Views 54,384, down 40% from the 13th Dec peak of 90,320; no event found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-11",
+     "rank": 43,
+     "views": 55907,
+     "confidence": "lo",
+     "anchor": "a40"
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 30,
+     "views": 63935,
+     "confidence": "lo",
+     "anchor": "a27"
+    },
+    {
+     "date": "2026-12-13",
+     "rank": 22,
+     "views": 90320,
+     "confidence": "lo",
+     "anchor": "a19"
+    },
+    {
+     "date": "2026-12-14",
+     "rank": 32,
+     "views": 54384,
+     "confidence": "lo",
+     "anchor": "a28"
     }
    ]
   },
