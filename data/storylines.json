@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -1028,7 +1028,8 @@
     "fidel-castro",
     "ra-l-castro",
     "marco-rubio",
-    "bay-of-pigs-invasion"
+    "bay-of-pigs-invasion",
+    "che-guevara"
    ]
   },
   {
@@ -2743,12 +2744,32 @@
     {
      "title": "Antigua News",
      "url": "https://antigua.news/on-live/us-strikes-cuba-havana-live-updates"
+    },
+    {
+     "title": "PhotoNews Pakistan",
+     "url": "https://photonews.com.pk/un-security-council-us-strikes-cuba-pakistan/"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    },
+    {
+     "title": "elDiario.es",
+     "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "US air strike on the port of Havana. Jets hit a military site and shipyard on 28th Dec; Trump cited a drone threat, which Cuba denied."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "At the UN Security Council on 29th Dec the US defended the strike, while Guterres, Russia, China and France criticised it; no vote was held."
     }
    ],
    "charted": [
@@ -2758,6 +2779,13 @@
      "views": 239004,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 12,
+     "views": 159204,
+     "confidence": "hi",
+     "anchor": "a9"
     }
    ]
   },
@@ -3545,10 +3573,6 @@
    ],
    "sources": [
     {
-     "title": "Oddschecker",
-     "url": "https://www.oddschecker.com/insight/darts/20261220-world-darts-championship-2027-odds-draw-second-round-schedule"
-    },
-    {
      "title": "Sporting Life",
      "url": "https://www.sportinglife.com/darts/news/i-am-archie-archie-self/236071"
     },
@@ -3591,6 +3615,10 @@
     {
      "title": "Sky Sports (third-round report)",
      "url": "https://skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round"
+    },
+    {
+     "title": "BBC Sport (via AOL)",
+     "url": "https://www.aol.com/articles/bunting-sends-barney-packing-chisnall-170400000.html"
     }
    ],
    "timeline": [
@@ -3649,6 +3677,10 @@
     {
      "date": "2026-12-28",
      "text": "In round three on 28th Dec 2026 Daryl Gurney beat Gian van Veen 4-3 and Luke Humphries beat Ritchie Edhouse 4-0."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 Rob Cross beat Beau Greaves 4-2, Luke Littler beat Cor Dekker 4-1 and Michael van Gerwen lost 4-2 to Ryan Joyce."
     }
    ],
    "charted": [
@@ -3749,6 +3781,13 @@
      "views": 124201,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 18,
+     "views": 133870,
+     "confidence": "hi",
+     "anchor": "a15"
     }
    ]
   },
@@ -4053,6 +4092,10 @@
     {
      "date": "2026-12-28",
      "text": "28th Dec 2026 was the film's fourth day on Netflix, with no separate news event found."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "29th Dec 2026 was the film's fifth day on Netflix, with no separate news event found."
     }
    ],
    "charted": [
@@ -4083,6 +4126,13 @@
      "views": 138456,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 19,
+     "views": 118864,
+     "confidence": "hi",
+     "anchor": "a16"
     }
    ]
   },
@@ -6826,6 +6876,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 views were near the usual level at 87,747, with no event identified."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 views were 88,396, near the usual level, with no event identified."
     }
    ],
    "charted": [
@@ -7143,6 +7197,13 @@
      "views": 87747,
      "confidence": "lo",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 24,
+     "views": 88396,
+     "confidence": "lo",
+     "anchor": "a21"
     }
    ]
   },
@@ -7683,14 +7744,6 @@
    ],
    "sources": [
     {
-     "title": "Bored Panda",
-     "url": "https://www.boredpanda.com/harry-potter-fans-accuse-emma-watson-snubbing-hermione-actress-arabella-stanton/"
-    },
-    {
-     "title": "BBC News via AOL",
-     "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
-    },
-    {
      "title": "GamesRadar+",
      "url": "https://gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review"
     },
@@ -7729,6 +7782,14 @@
     {
      "title": "Wizarding Press",
      "url": "https://wizardingpress.com/harry-potter-hbo-young-cast-bbc-newsround-interview/"
+    },
+    {
+     "title": "Wizarding Press",
+     "url": "https://wizardingpress.com/harry-potter-hbo-hermione-arabella-stanton/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/tv/article/meet-hbos-new-harry-potter-cast-and-see-how-they-compare-to-the-original-stars-164452865.html"
     }
    ],
    "timeline": [
@@ -7747,6 +7808,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 HBO announced a record 46.8 million viewers for the first episode of the series in which Stanton plays Hermione."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 Wizarding Press published a round-up of Stanton's Hermione interviews, four days after the series was released."
     }
    ],
    "charted": [
@@ -7777,6 +7842,13 @@
      "views": 80704,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 37,
+     "views": 60902,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -8194,14 +8266,6 @@
    ],
    "sources": [
     {
-     "title": "Comic Basics",
-     "url": "https://www.comicbasics.com/avengers-doomsday-looks-ready-to-smash-another-box-office-record-before-christmas/"
-    },
-    {
-     "title": "Blog Mickey",
-     "url": "https://blogmickey.com/2026/12/disney-touts-record-shattering-mcu-numbers-as-doomsday-arrives/"
-    },
-    {
      "title": "Box Office Pro",
      "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
     },
@@ -8240,6 +8304,14 @@
     {
      "title": "Cineplay",
      "url": "https://www.cineplay.co.kr/en-us/articles/31536"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Dexerto",
+     "url": "https://www.dexerto.com/tv-movies/russo-brothers-confirm-secret-wars-will-reveal-more-of-doctor-dooms-backstory-3439564/"
     }
    ],
    "timeline": [
@@ -8346,6 +8418,10 @@
     {
      "date": "2026-12-28",
      "text": "Avengers: Doomsday was reported as the Christmas weekend leader, with an estimated $118 million and $1.54 billion worldwide."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Avengers: Doomsday was in its second week of release on 29th Dec, after a Christmas weekend estimated at $118 million."
     }
    ],
    "charted": [
@@ -8530,6 +8606,13 @@
      "views": 378763,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 5,
+     "views": 332375,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -8578,14 +8661,6 @@
    ],
    "sources": [
     {
-     "title": "Syfy Wire",
-     "url": "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars"
-    },
-    {
-     "title": "9to5Mac Marvel (9to5marvel)",
-     "url": "https://www.9to5marvel.com/joe-russo-avengers-doomsday-controversy-premeditated-secret-wars/"
-    },
-    {
      "title": "Kotaku",
      "url": "https://kotaku.com/avengers-doomsday-secret-wars-russo-changes-rewrites-reshoots-2001010033"
     },
@@ -8624,6 +8699,14 @@
     {
      "title": "JoBlo",
      "url": "https://www.joblo.com/weekend-box-office-avengers-doomsday-jumanji-werwulf/"
+    },
+    {
+     "title": "Dexerto",
+     "url": "https://www.dexerto.com/tv-movies/russo-brothers-confirm-secret-wars-will-reveal-more-of-doctor-dooms-backstory-3439564/"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
     }
    ],
    "timeline": [
@@ -8674,6 +8757,10 @@
     {
      "date": "2026-12-27",
      "text": "Interest carried over from Avengers: Doomsday, which passed $1.5 billion worldwide in estimates reported on 27th Dec."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Interest carried over from Avengers: Doomsday, after a 28th Dec report that the sequel will explain more of Doctor Doom's backstory."
     }
    ],
    "charted": [
@@ -8760,6 +8847,13 @@
      "views": 71077,
      "confidence": "hi",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 43,
+     "views": 55791,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -9105,12 +9199,24 @@
     {
      "title": "The Daily Pioneer",
      "url": "https://dailypioneer.com/world/us-cuba-live-trump-says-cuba-is-ready-to-talk-after-us-strike-on-havana"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "Failed 1961 landing by CIA-backed Cuban exiles. Reports called the 28th Dec US strike on Havana the most direct US attack on Cuba since then."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "AP coverage on 29th Dec called the US strike on Havana the most significant known US military action against Cuba since the 1961 invasion."
     }
    ],
    "charted": [
@@ -9120,6 +9226,13 @@
      "views": 90445,
      "confidence": "hi",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 46,
+     "views": 54509,
+     "confidence": "hi",
+     "anchor": "a42"
     }
    ]
   },
@@ -9235,6 +9348,10 @@
     {
      "title": "Sky Sports (third-round report)",
      "url": "https://skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round"
+    },
+    {
+     "title": "BBC Sport (via AOL)",
+     "url": "https://www.aol.com/articles/bunting-sends-barney-packing-chisnall-170400000.html"
     }
    ],
    "timeline": [
@@ -9253,6 +9370,10 @@
     {
      "date": "2026-12-28",
      "text": "Coverage continued on 28th Dec 2026 of Beau Greaves's win over Jack Drayton, with a last-16 match against Rob Cross set for 29th Dec."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Beau Greaves's record run at the World Darts Championship ended on 29th Dec 2026 with a 4-2 last-16 defeat by Rob Cross."
     }
    ],
    "charted": [
@@ -9283,6 +9404,13 @@
      "views": 70139,
      "confidence": "hi",
      "anchor": "a38"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 31,
+     "views": 72354,
+     "confidence": "hi",
+     "anchor": "a27"
     }
    ]
   },
@@ -9312,14 +9440,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/25/who-plays-aunt-petunia-in-hbos-harry-potter-where-youve-seen-bel-powley-before/"
-    },
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/who-is-bel-powley-petunia-dursley-hbo-harry-potter-morning-show"
-    },
     {
      "title": "Hello!",
      "url": "https://www.hellomagazine.com/celebrities/942545/bel-powley-opens-up-about-pregnancy-loss-with-husband-douglas-booth/"
@@ -9359,6 +9479,14 @@
     {
      "title": "Complex",
      "url": "https://www.complex.com/pop-culture/a/will-lavin/harry-potter-hbo-series-premiere-ratings-record"
+    },
+    {
+     "title": "Excelsior",
+     "url": "https://www.excelsior.com.mx/espectaculos/quien-es-bel-powley-nueva-tia-petunia-que-enamorando-fans"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/tv/article/meet-hbos-new-harry-potter-cast-and-see-how-they-compare-to-the-original-stars-164452865.html"
     }
    ],
    "timeline": [
@@ -9377,6 +9505,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 Powley shared behind-the-scenes Harry Potter photos with Daniel Rigby on Instagram, as reported by the Daily Mail."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 readers were still looking up HBO's Aunt Petunia, four days after the series was released; no new Powley story was found."
     }
    ],
    "charted": [
@@ -9407,6 +9539,13 @@
      "views": 89321,
      "confidence": "hi",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 39,
+     "views": 58525,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -12341,6 +12480,51 @@
    ]
   },
   {
+   "id": "che-guevara",
+   "title": "Che Guevara",
+   "canonical": "Che_Guevara",
+   "url": "https://en.wikipedia.org/wiki/Che_Guevara",
+   "type": "Revolutionary",
+   "first_charted": "2026-12-29",
+   "cause": {
+    "text": "Likely background reading on the Cuban Revolution after the US strike on Havana on 28th Dec 2026; Guevara's image appeared at protests against it",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-29",
+     "text": "Likely background reading on the Cuban Revolution after the US strike on Havana on 28th Dec 2026; Guevara's image appeared at protests against it",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Canadian Press via Yahoo News",
+     "url": "https://ca.news.yahoo.com/photos-show-scenes-havana-miami-124009378.html"
+    },
+    {
+     "title": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/29/panic-protests-and-jubilation-dispatches-from-the-aftermath-of-us-strikes-on-cuba/248809"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "Argentine-born leader of the Cuban Revolution. Guevara's portrait was carried at a protest in Istanbul on 28th Dec against the US strike on Havana."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-29",
+     "rank": 35,
+     "views": 62556,
+     "confidence": "md",
+     "anchor": "a31"
+    }
+   ]
+  },
+  {
    "id": "chef-damu",
    "title": "Chef Damu",
    "canonical": "Chef_Damu",
@@ -13714,10 +13898,6 @@
    ],
    "sources": [
     {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/clint-eastwood-funeral-memorial-plans-what-happens-next"
-    },
-    {
      "title": "InDaily",
      "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
     },
@@ -13760,6 +13940,10 @@
     {
      "title": "Netflix Junkie",
      "url": "https://www.netflixjunkie.com/hollywood-news-is-there-a-clint-eastwood-documentary-in-2026-where-to-watch-specials-celebrating-the-hollywood-legend/"
+    },
+    {
+     "title": "Paramount Press Express (CBS)",
+     "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/cbs-presents-remembering-clint-eastwood-an-entertainment-tonight-special/releases/"
     }
    ],
    "timeline": [
@@ -13786,6 +13970,10 @@
     {
      "date": "2026-12-28",
      "text": "CBS scheduled a one-hour Clint Eastwood tribute for the evening of 28th Dec 2026 (US time), six days after his death at 96."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "A CBS tribute to Clint Eastwood was scheduled for 01:00 UTC on 29th Dec, a week after his death at 96."
     }
    ],
    "charted": [
@@ -13830,6 +14018,13 @@
      "views": 158181,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 11,
+     "views": 164781,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -14475,12 +14670,32 @@
     {
      "title": "ABC News (Australia)",
      "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    },
+    {
+     "title": "elDiario.es",
+     "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
+    },
+    {
+     "title": "PhotoNews Pakistan",
+     "url": "https://photonews.com.pk/un-security-council-us-strikes-cuba-pakistan/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "Caribbean island state governed by its Communist Party. US jets struck the port of Havana on 28th Dec, and Cuba said it was cutting diplomatic ties."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "The UN Security Council held an emergency meeting on 29th Dec about the US strike on Havana and ended without a vote; Cuba said its forces were on full alert."
     }
    ],
    "charted": [
@@ -14490,6 +14705,13 @@
      "views": 288592,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 10,
+     "views": 177047,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -15866,14 +16088,6 @@
    ],
    "sources": [
     {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
-    },
-    {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/"
-    },
-    {
      "title": "HollywoodLife",
      "url": "https://hollywoodlife.com/feature/clint-eastwood-cause-of-death-updates-5591944/"
     },
@@ -15912,6 +16126,14 @@
     {
      "title": "The American Bazaar",
      "url": "https://americanbazaaronline.com/2026/12/28/denosh-bennett-boots-southerland-die-christmas-day-2026-495555/"
+    },
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/tv-shows/news/star-trek-the-twilight-zone-actress-eve-brenner-dies-at-age-101/"
+    },
+    {
+     "title": "WikiPop",
+     "url": "https://wikipop.sowin.io/year/2026/"
     }
    ],
    "timeline": [
@@ -16122,6 +16344,10 @@
     {
      "date": "2026-12-28",
      "text": "Australian footballer Jarman Impey, 31, died on 28th Dec 2026 and was linked from the 2026 deaths list."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 the body of Australian footballer Jarman Impey, 31, was found after a boat capsized on 28th Dec; views of the list stayed at their usual level."
     }
    ],
    "charted": [
@@ -16502,6 +16728,13 @@
      "views": 147146,
      "confidence": "md",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 16,
+     "views": 145929,
+     "confidence": "md",
+     "anchor": "a13"
     }
    ]
   },
@@ -17502,10 +17735,6 @@
    ],
    "sources": [
     {
-     "title": "International Business Times Australia",
-     "url": "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-critics-1881848"
-    },
-    {
      "title": "BBC News via AOL",
      "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
     },
@@ -17548,6 +17777,10 @@
     {
      "title": "Wizarding Press",
      "url": "https://wizardingpress.com/harry-potter-hbo-young-cast-bbc-newsround-interview/"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/tv/article/meet-hbos-new-harry-potter-cast-and-see-how-they-compare-to-the-original-stars-164452865.html"
     }
    ],
    "timeline": [
@@ -17562,6 +17795,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 HBO announced a record 46.8 million viewers for the first episode of the series in which McLaughlin plays Harry Potter."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 McLaughlin's article was protected against disruptive editing, four days after the release of the series in which McLaughlin plays Harry Potter."
     }
    ],
    "charted": [
@@ -17585,6 +17822,13 @@
      "views": 99237,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 27,
+     "views": 75679,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -18338,8 +18582,8 @@
    "type": "Film",
    "first_charted": "2026-12-03",
    "cause": {
-    "text": "Continuing release-run interest, alongside Avengers: Doomsday; 25th Dec is a decay. Supports the stored cause.",
-    "confidence": "md"
+    "text": "Continuing release-run interest after the 18th Dec US release, alongside Avengers: Doomsday",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -18377,13 +18621,15 @@
      "text": "Continuing release-run interest, alongside Avengers: Doomsday; 25th Dec is a decay. Supports the stored cause.",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Continuing release-run interest after the 18th Dec US release, alongside Avengers: Doomsday",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/avengers-doomsday-dune-part-3-box-office-international-presales-record/"
-    },
     {
      "title": "/Film",
      "url": "https://slashfilm.com/2342286/dune-part-three-rotten-tomatoes-score-lowest-series/"
@@ -18427,6 +18673,10 @@
     {
      "title": "Cineplay",
      "url": "https://www.cineplay.co.kr/en-us/articles/31536"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
     }
    ],
    "timeline": [
@@ -18513,6 +18763,10 @@
     {
      "date": "2026-12-28",
      "text": "Dune: Part Three was reported third for the Christmas weekend with an estimated $39.3 million and $348.8 million worldwide."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Dune: Part Three was in its second week of release on 29th Dec, after an estimated $39.3 million second weekend."
     }
    ],
    "charted": [
@@ -18662,6 +18916,13 @@
      "views": 162465,
      "confidence": "md",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 17,
+     "views": 138308,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -19498,18 +19759,6 @@
    ],
    "sources": [
     {
-     "title": "The Australian Women's Weekly",
-     "url": "https://www.womensweekly.com.au/news/elizabeth-debicki-cliff-booth/"
-    },
-    {
-     "title": "CinemaBlend",
-     "url": "https://www.cinemablend.com/movies/reactions-brad-pitts-new-cliff-booth-movie-are-wild-didnt-expect-one-reference-david-fincher-quentin-tarantino"
-    },
-    {
-     "title": "The AU Review",
-     "url": "https://www.theaureview.com/watch/interview-elizabeth-debicki-cliff-booth/"
-    },
-    {
      "title": "Netflix Junkie",
      "url": "https://www.netflixjunkie.com/hollywood-news-one-forty-five-times-elizabeth-debicki-reveals-how-a-hamburger-monologue-nearly-broke-her-on-the-further-mis-adventures-of-cliff-booth/"
     },
@@ -19544,6 +19793,18 @@
     {
      "title": "FlixPatrol",
      "url": "https://flixpatrol.com/top10/netflix/"
+    },
+    {
+     "title": "Infobae",
+     "url": "https://infobae.com/entretenimiento/2026/12/27/elizabeth-debicki-revelo-por-que-le-puso-nerviosa-abofetear-a-brad-pitt-en-su-nueva-pelicula-de-netflix"
+    },
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/top-10-december-21-2026"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/"
     }
    ],
    "timeline": [
@@ -19566,6 +19827,10 @@
     {
      "date": "2026-12-28",
      "text": "Elizabeth Debicki's film The Further Mis-Adventures of Cliff Booth led FlixPatrol's worldwide Netflix film chart; no separate story about the actress was found."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 Netflix put Debicki's film Cliff Booth first on its English-language film chart with 20.9 million views."
     }
    ],
    "charted": [
@@ -19603,6 +19868,13 @@
      "views": 83371,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 33,
+     "views": 66474,
+     "confidence": "hi",
+     "anchor": "a29"
     }
    ]
   },
@@ -19717,10 +19989,6 @@
    ],
    "sources": [
     {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/industry-news/awards/critics-choice-documentary-awards-winners-2026/"
-    },
-    {
      "title": "LiveNOW from Fox",
      "url": "https://www.livenowfox.com/news/trump-signs-63-pardons-commutations-heres-who-got-them"
     },
@@ -19763,6 +20031,10 @@
     {
      "title": "AwardsWatch",
      "url": "https://awardswatch.com/2026-san-francisco-bay-area-film-critics-circle-awards-sfbafcc-you-can-see-everything-the-debut-top-winners-list/"
+    },
+    {
+     "title": "ABC News via AOL",
+     "url": "https://www.aol.co.uk/articles/lawyers-elizabeth-holmes-head-court-004515000.html"
     }
    ],
    "timeline": [
@@ -19909,6 +20181,10 @@
     {
      "date": "2026-12-18",
      "text": "views rose to 61,919 after the 17th Dec motion to vacate her conviction; the stored cause is revised"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "A judge held a conference on Holmes's motion to vacate her conviction, made no decision and set another for 9th Feb 2027."
     }
    ],
    "charted": [
@@ -20177,6 +20453,13 @@
      "views": 61919,
      "confidence": "hi",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 32,
+     "views": 67791,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -20545,6 +20828,51 @@
    ]
   },
   {
+   "id": "eve-brenner",
+   "title": "Eve Brenner",
+   "canonical": "Eve_Brenner",
+   "url": "https://en.wikipedia.org/wiki/Eve_Brenner",
+   "type": "Actress",
+   "first_charted": "2026-12-29",
+   "cause": {
+    "text": "News coverage from 28th Dec of her death on 13th Dec at age 101",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-29",
+     "text": "News coverage from 28th Dec of her death on 13th Dec at age 101",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ComicBook.com",
+     "url": "https://comicbook.com/tv-shows/news/star-trek-the-twilight-zone-actress-eve-brenner-dies-at-age-101/"
+    },
+    {
+     "title": "EntertainmentNow",
+     "url": "https://entertainmentnow.com/star-trek/eve-brenner-actress-passes-tributes-missed/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "She voiced the Mouse Queen in The Great Mouse Detective and appeared in two Star Trek series. Her death on 13th Dec at 101 was widely reported on 28th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-29",
+     "rank": 22,
+     "views": 94081,
+     "confidence": "hi",
+     "anchor": "a19"
+    }
+   ]
+  },
+  {
    "id": "execution-by-firing-squad",
    "title": "Execution by firing squad",
    "canonical": "Execution_by_firing_squad",
@@ -20675,7 +21003,7 @@
    "type": "Politician",
    "first_charted": "2026-12-28",
    "cause": {
-    "text": "Background reading after the US strike on Havana on 28th Dec 2026: reports compared it with the 1961 Bay of Pigs invasion, which tried to overthrow Castro",
+    "text": "Background reading after the US strike on Havana on 28th Dec 2026: news histories went back to Castro's 1959 revolution and the 1961 invasion, and protesters carried Castro's portrait",
     "confidence": "md"
    },
    "cause_history": [
@@ -20684,6 +21012,12 @@
      "text": "Background reading after the US strike on Havana on 28th Dec 2026: reports compared it with the 1961 Bay of Pigs invasion, which tried to overthrow Castro",
      "confidence": "md",
      "note": "First stated"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Background reading after the US strike on Havana on 28th Dec 2026: news histories went back to Castro's 1959 revolution and the 1961 invasion, and protesters carried Castro's portrait",
+     "confidence": "md",
+     "note": "Cause revised"
     }
    ],
    "sources": [
@@ -20702,12 +21036,32 @@
     {
      "title": "The Daily Pioneer",
      "url": "https://dailypioneer.com/world/us-cuba-live-trump-says-cuba-is-ready-to-talk-after-us-strike-on-havana"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions"
+    },
+    {
+     "title": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/29/panic-protests-and-jubilation-dispatches-from-the-aftermath-of-us-strikes-on-cuba/248809"
+    },
+    {
+     "title": "The Canadian Press via Yahoo News",
+     "url": "https://ca.news.yahoo.com/photos-show-scenes-havana-miami-124009378.html"
+    },
+    {
+     "title": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/29/aseguran-que-raul-castro-ordeno-a-su-familia-que-lo-mate-si-estados-unidos-invade-cuba-para-evitar-su-captura/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "Led Cuba's 1959 revolution and ruled for decades; died in 2016. Reports on the US strike on Havana on 28th Dec recalled the 1961 bid to oust Castro."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "No separate event on 29th Dec; coverage of the US strike on Havana retold Castro's revolution and showed Castro's portrait at protests."
     }
    ],
    "charted": [
@@ -20717,6 +21071,13 @@
      "views": 121038,
      "confidence": "md",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 15,
+     "views": 147983,
+     "confidence": "md",
+     "anchor": "a12"
     }
    ]
   },
@@ -24311,18 +24672,6 @@
    ],
    "sources": [
     {
-     "title": "GamesRadar+",
-     "url": "https://gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review"
-    },
-    {
-     "title": "PC Games",
-     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
-    },
-    {
-     "title": "Decider via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-philosopher-stone-airing-193000553.html"
-    },
-    {
      "title": "Tyla",
      "url": "https://www.tyla.com/entertainment/tv-and-film/jk-rowling-harry-potter-series-reaction-499427-20261227"
     },
@@ -24357,6 +24706,18 @@
     {
      "title": "Daily Voice of Asia",
      "url": "https://www.dailyvoa.com/entertainment/new-harry-potter-cast-steps-into-hogwarts-as-series-premieres"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/tv/article/meet-hbos-new-harry-potter-cast-and-see-how-they-compare-to-the-original-stars-164452865.html"
+    },
+    {
+     "title": "Excelsior",
+     "url": "https://www.excelsior.com.mx/espectaculos/quien-es-bel-powley-nueva-tia-petunia-que-enamorando-fans"
+    },
+    {
+     "title": "Wizarding Press",
+     "url": "https://wizardingpress.com/harry-potter-hbo-hermione-arabella-stanton/"
     }
    ],
    "timeline": [
@@ -24375,6 +24736,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 HBO announced that the first episode drew 46.8 million viewers worldwide in three days, its biggest series premiere."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 the series was between episodes, four days after its two-part release and five days before episode 3 on 3rd Jan 2027."
     }
    ],
    "charted": [
@@ -24405,6 +24770,13 @@
      "views": 280379,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 9,
+     "views": 205443,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -26002,6 +26374,14 @@
     {
      "title": "TrackTollywood",
      "url": "https://tracktollywood.com/box-office-collection/irandu-vaanam/"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-29-december-tuesday-collections-rise-to-rs-44-63-crores-king-leads-irandu-vaanam-jumps-15-while-eetha-grows-18/"
+    },
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/entertainment/box-office-battle-king-vs-irandu-vaanam/story"
     }
    ],
    "timeline": [
@@ -26016,6 +26396,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026, Irandu Vaanam had its best day in cinemas so far, with ₹11.42 crore gross in India on its first Monday."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Irandu Vaanam had its best day in cinemas so far on 29th Dec 2026, with ₹12.91 crore gross in India."
     }
    ],
    "charted": [
@@ -26039,6 +26423,13 @@
      "views": 150517,
      "confidence": "hi",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 13,
+     "views": 157633,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -28249,12 +28640,20 @@
     {
      "title": "ESPN (AAP)",
      "url": "https://www.espn.com/afl/story/_/id/50905398/jarman-impey-dead-hawthorn-afl"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "Hawthorn defender and 2026 All-Australian in the AFL. He died aged 31 after a boat capsized on the Murray River on 28th Dec."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Police searching the Murray River found a body on 29th Dec 2026, and fans left flowers at Impey's club, Hawthorn."
     }
    ],
    "charted": [
@@ -28264,6 +28663,13 @@
      "views": 146666,
      "confidence": "hi",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 14,
+     "views": 156184,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -31867,10 +32273,6 @@
    ],
    "sources": [
     {
-     "title": "Box Office Pro",
-     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
-    },
-    {
      "title": "Screen Rant",
      "url": "https://screenrant.com/jumanji-trilogy-story-over-jake-kasdan-hiram-garcia-explained/"
     },
@@ -31913,6 +32315,10 @@
     {
      "title": "Cineplay",
      "url": "https://www.cineplay.co.kr/en-us/articles/31536"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
     }
    ],
    "timeline": [
@@ -31935,6 +32341,10 @@
     {
      "date": "2026-12-28",
      "text": "Jumanji: Open World was reported second for the Christmas weekend, with an estimated $56 million opening and $114 million worldwide."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Jumanji: Open World was on its fifth day in US cinemas on 29th Dec, after an estimated $56 million opening weekend."
     }
    ],
    "charted": [
@@ -31972,6 +32382,13 @@
      "views": 83088,
      "confidence": "hi",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 30,
+     "views": 72490,
+     "confidence": "hi",
+     "anchor": "a26"
     }
    ]
   },
@@ -33114,6 +33531,47 @@
    ]
   },
   {
+   "id": "kendra-scott",
+   "title": "Kendra Scott",
+   "canonical": "Kendra_Scott",
+   "url": "https://en.wikipedia.org/wiki/Kendra_Scott",
+   "type": "Businesswoman",
+   "first_charted": "2026-12-29",
+   "cause": {
+    "text": "Her separation from country singer Zac Brown, reported on 28th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-29",
+     "text": "Her separation from country singer Zac Brown, reported on 28th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Whiskey Riff",
+     "url": "https://www.whiskeyriff.com/2026/12/28/zac-brown-kendra-scott-separate-just-7-months-after-getting-married/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "Jewellery designer and founder of the brand that bears her name. Her separation from singer Zac Brown, seven months after their wedding, was reported on 28th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-29",
+     "rank": 36,
+     "views": 62110,
+     "confidence": "hi",
+     "anchor": "a32"
+    }
+   ]
+  },
+  {
    "id": "kh-101",
    "title": "Kh-101",
    "canonical": "Kh-101",
@@ -33520,10 +33978,6 @@
    ],
    "sources": [
     {
-     "title": "City of Boulder",
-     "url": "https://bouldercolorado.gov/jonbenet-ramsey-homicide"
-    },
-    {
      "title": "Oxygen",
      "url": "https://www.oxygen.com/crime-news/jonbenet-ramseys-family-speaks-on-30th-anniversary-of-her-murder"
     },
@@ -33566,6 +34020,10 @@
     {
      "title": "OK! Magazine via AOL",
      "url": "https://www.aol.com/articles/jonben-t-ramseys-family-releases-155027000.html"
+    },
+    {
+     "title": "NewsNation",
+     "url": "https://www.newsnationnow.com/crime/jonbenet-ramsey-new-dna-cold-case/amp/"
     }
    ],
    "timeline": [
@@ -33640,6 +34098,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 anniversary coverage continued with unseen family photos of JonBenét Ramsey, and no case breakthrough was reported."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 views eased to 73,181 after the 30th anniversary on 26th Dec, with no new case development found."
     }
    ],
    "charted": [
@@ -33768,6 +34230,13 @@
      "views": 88714,
      "confidence": "hi",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 29,
+     "views": 73181,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -33986,14 +34455,6 @@
    ],
    "sources": [
     {
-     "title": "Track Tollywood",
-     "url": "https://tracktollywood.com/king-review-shah-rukh-khan"
-    },
-    {
-     "title": "Koimoi",
-     "url": "https://www.koimoi.com/box-office/king-box-office-day-1-early-trends-suhana-khan-hits-2nd-best-female-debut-of-bollywood-shah-rukh-khans-3rd-best-opener/"
-    },
-    {
      "title": "Sacnilk",
      "url": "https://www.sacnilk.com/news/king-day-1-early-estimates-shah-rukh-khan-scores-his-3rd-biggest-opening"
     },
@@ -34032,6 +34493,14 @@
     {
      "title": "Filmibeat",
      "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-box-office-collection-day-5-srks-film-solid-monday-despite-61pc-dip-inches-close-to-225cr-542583.html"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-29-december-tuesday-collections-rise-to-rs-44-63-crores-king-leads-irandu-vaanam-jumps-15-while-eetha-grows-18/"
+    },
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/entertainment/box-office-battle-king-vs-irandu-vaanam/story"
     }
    ],
    "timeline": [
@@ -34062,6 +34531,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026, King took ₹15.35 crore net in India on its first Monday, and a second legal notice was sent over its disputed fight scene."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "King led the Indian box office on 29th Dec 2026, its first Tuesday, with ₹13.89 crore, down about 6% from Monday."
     }
    ],
    "charted": [
@@ -34113,6 +34586,13 @@
      "views": 372736,
      "confidence": "hi",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 7,
+     "views": 310490,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -35502,6 +35982,18 @@
     {
      "title": "Just Jared",
      "url": "https://www.justjared.com/2026/12/28/lily-collins-reveals-what-it-was-like-filming-a-hot-lap-with-f1-driver-sergio-perez-for-emily-in-paris/"
+    },
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/top-10-december-21-2026"
+    },
+    {
+     "title": "Variety (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/emily-paris-ratings-final-season-201510495.html"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/"
     }
    ],
    "timeline": [
@@ -35512,6 +36004,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 outlets covered Collins's explanation that a stunt double, not a mannequin, appeared in a viral Emily in Paris scene."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 Netflix reported 12.7 million views for the final season of Emily in Paris, first on its English-language TV chart."
     }
    ],
    "charted": [
@@ -35528,6 +36024,13 @@
      "views": 64578,
      "confidence": "hi",
      "anchor": "a42"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 44,
+     "views": 55456,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -38273,12 +38776,28 @@
     {
      "title": "The New Voice of Ukraine",
      "url": "https://english.nv.ua/nation/u-s-strikes-on-cuba-a-history-of-tensions-from-the-bay-of-pigs-to-trump-s-attacks-on-havana-50671451.html"
+    },
+    {
+     "title": "CubaNet",
+     "url": "https://www.cubanet.org/rubio-hablo-con-el-cangrejo-despues-del-ataque-en-la-habana-segun-the-new-york-times/"
+    },
+    {
+     "title": "elDiario.es",
+     "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "US Secretary of State, of Cuban descent. Trump said on 28th Dec that Rubio was in contact with Cuban leaders after the Havana strike, which Cuba denied."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "The New York Times reported on 29th Dec that Rubio had spoken with Raúl Castro's grandson after the strike; Cuba had denied any contact."
     }
    ],
    "charted": [
@@ -38288,6 +38807,13 @@
      "views": 116300,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 26,
+     "views": 76402,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -39313,6 +39839,51 @@
    ]
   },
   {
+   "id": "mazzy-star",
+   "title": "Mazzy Star",
+   "canonical": "Mazzy_Star",
+   "url": "https://en.wikipedia.org/wiki/Mazzy_Star",
+   "type": "Band",
+   "first_charted": "2026-12-29",
+   "cause": {
+    "text": "The death on 27th Dec of founding member Suki Ewers, announced by the band on 28th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-29",
+     "text": "The death on 27th Dec of founding member Suki Ewers, announced by the band on 28th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Consequence",
+     "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/"
+    },
+    {
+     "title": "USA TODAY via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/suki-ewers-founding-member-fade-134150156.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "California dream pop group known for Fade Into You. Founding member Suki Ewers died on 27th Dec aged 66, and the band announced it on 28th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-29",
+     "rank": 28,
+     "views": 73737,
+     "confidence": "hi",
+     "anchor": "a24"
+    }
+   ]
+  },
+  {
    "id": "mel-brooks",
    "title": "Mel Brooks",
    "canonical": "Mel_Brooks",
@@ -39741,12 +40312,32 @@
     {
      "title": "Buenos Aires Herald",
      "url": "https://buenosairesherald.com/world/latin-america/us-hits-cuba-for-first-time-in-65-years-what-happens-now"
+    },
+    {
+     "title": "AP via KSAT",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    },
+    {
+     "title": "elDiario.es",
+     "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
+    },
+    {
+     "title": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/29/panic-protests-and-jubilation-dispatches-from-the-aftermath-of-us-strikes-on-cuba/248809"
+    },
+    {
+     "title": "CubaNet",
+     "url": "https://www.cubanet.org/rubio-hablo-con-el-cangrejo-despues-del-ataque-en-la-habana-segun-the-new-york-times/"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "President of Cuba and Communist Party leader. Called the US strike on Havana on 28th Dec unjustified and said one person was injured."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Putin called Díaz-Canel on 29th Dec to express solidarity after the US strike on Havana."
     }
    ],
    "charted": [
@@ -39756,6 +40347,13 @@
      "views": 136104,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 23,
+     "views": 89447,
+     "confidence": "hi",
+     "anchor": "a20"
     }
    ]
   },
@@ -40592,6 +41190,18 @@
     {
      "title": "College Simplified",
      "url": "https://www.collegesimplified.in/blogs/npci-in-2026-why-millions-of-indians-searched-for-upi-rules-and-updates-this-year"
+    },
+    {
+     "title": "The Federal",
+     "url": "https://thefederal.com/category/business/cyber-attack-indian-banks-11-banks-in-14-days-heres-what-happened-267860"
+    },
+    {
+     "title": "Open Magazine",
+     "url": "https://openthemagazine.com/business/explained-axis-bank-reports-cyberattack-why-are-indian-banks-shutting-down-digital-banking-services"
+    },
+    {
+     "title": "Business Today",
+     "url": "https://www.businesstoday.in/personal-finance/story/npci-likely-to-delay-upi-market-share-cap-to-2027-heres-what-phonepe-and-google-pay-users-should-know-576351-2026-12-30"
     }
    ],
    "timeline": [
@@ -40602,6 +41212,10 @@
     {
      "date": "2026-12-26",
      "text": "Views held level at 117,303, with no edits and no dated event found to explain them."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Views jumped to 324,263 on 29th Dec 2026 with no confirmed cause, hours after an SBI payments outage and amid a run of cyber incidents at Indian banks."
     }
    ],
    "charted": [
@@ -40618,6 +41232,13 @@
      "views": 117303,
      "confidence": "lo",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 6,
+     "views": 324263,
+     "confidence": "lo",
+     "anchor": "a3"
     }
    ]
   },
@@ -42261,10 +42882,6 @@
    ],
    "sources": [
     {
-     "title": "ITC.ua",
-     "url": "https://itc.ua/ua/novini/krytyky-vynesly-verdykt-temnoshkiromu-snejpu-paapa-essiedu/"
-    },
-    {
      "title": "The Nightly",
      "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292"
     },
@@ -42307,6 +42924,10 @@
     {
      "title": "Complex",
      "url": "https://www.complex.com/pop-culture/a/will-lavin/harry-potter-hbo-series-premiere-ratings-record"
+    },
+    {
+     "title": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/tv/article/meet-hbos-new-harry-potter-cast-and-see-how-they-compare-to-the-original-stars-164452865.html"
     }
    ],
    "timeline": [
@@ -42321,6 +42942,10 @@
     {
      "date": "2026-12-28",
      "text": "A Forbes review updated on 28th Dec 2026 praised the menace of Essiedu's Snape but was undecided on the casting."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 readers were still looking up HBO's new Snape, four days after the series was released; no separate story was confirmed."
     }
    ],
    "charted": [
@@ -42344,6 +42969,13 @@
      "views": 73070,
      "confidence": "hi",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 45,
+     "views": 54996,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -44576,12 +45208,32 @@
     {
      "title": "The Daily Pioneer",
      "url": "https://dailypioneer.com/world/us-cuba-live-trump-says-cuba-is-ready-to-talk-after-us-strike-on-havana"
+    },
+    {
+     "title": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/29/aseguran-que-raul-castro-ordeno-a-su-familia-que-lo-mate-si-estados-unidos-invade-cuba-para-evitar-su-captura/"
+    },
+    {
+     "title": "CubaNet",
+     "url": "https://www.cubanet.org/rubio-hablo-con-el-cangrejo-despues-del-ataque-en-la-habana-segun-the-new-york-times/"
+    },
+    {
+     "title": "elDiario.es",
+     "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-28",
      "text": "Former president of Cuba and brother of Fidel. Cuba said on 28th Dec that Castro was still in the country after the US strike on Havana."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "The New York Times reported on 29th Dec that Rubio had spoken with Castro's grandson after the US strike on Havana."
     }
    ],
    "charted": [
@@ -44591,6 +45243,13 @@
      "views": 96979,
      "confidence": "hi",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 21,
+     "views": 103489,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -46516,6 +47175,14 @@
     {
      "title": "Boxoffice Pro",
      "url": "https://www.boxofficepro.com/weekend-box-office-doomsday-delivers-a-very-green-christmas/"
+    },
+    {
+     "title": "Dread Central",
+     "url": "https://dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
     }
    ],
    "timeline": [
@@ -46530,6 +47197,10 @@
     {
      "date": "2026-12-28",
      "text": "Replies from Terrifier figures to Robert Eggers' criticism of that series were reported, after Werwulf's estimated $20 million opening."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Robert Eggers' page stayed busy on 29th Dec, four days after Werwulf opened and amid replies to his Terrifier remarks."
     }
    ],
    "charted": [
@@ -46553,6 +47224,13 @@
      "views": 66035,
      "confidence": "hi",
      "anchor": "a41"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 38,
+     "views": 59671,
+     "confidence": "hi",
+     "anchor": "a34"
     }
    ]
   },
@@ -52654,18 +53332,6 @@
    ],
    "sources": [
     {
-     "title": "Just Jared",
-     "url": "https://www.justjared.com/2026/12/24/further-mis-adventures-of-cliff-booth-ending-explained/"
-    },
-    {
-     "title": "Geek Vibes Nation",
-     "url": "https://geekvibesnation.com/cliff-booth-ending-explained/"
-    },
-    {
-     "title": "Archyde",
-     "url": "https://www.archyde.com/cliff-booth-lands-77-critics-score-netflix-90-audience/"
-    },
-    {
      "title": "BritBrief",
      "url": "https://britbrief.co.uk/entertainment/streaming/cliff-booths-fate-in-netflix-spin-off-sparks-debate.html"
     },
@@ -52700,6 +53366,18 @@
     {
      "title": "ComingSoon.net (Yahoo Entertainment)",
      "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/margot-robbie-movie-beats-benedict-123500637.html"
+    },
+    {
+     "title": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/"
+    },
+    {
+     "title": "Variety (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/emily-paris-ratings-final-season-201510495.html"
+    },
+    {
+     "title": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/top-10-december-21-2026"
     }
    ],
    "timeline": [
@@ -52726,6 +53404,10 @@
     {
      "date": "2026-12-28",
      "text": "The Further Mis-Adventures of Cliff Booth ranked first among Netflix films worldwide on FlixPatrol and led in 32 countries."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 Netflix reported 20.9 million views for the film's first five days, first on its English-language film chart."
     }
    ],
    "charted": [
@@ -52770,6 +53452,13 @@
      "views": 150658,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 20,
+     "views": 116880,
+     "confidence": "hi",
+     "anchor": "a17"
     }
    ]
   },
@@ -53099,8 +53788,8 @@
    "type": "Film",
    "first_charted": "2026-11-17",
    "cause": {
-    "text": "Run-up to the 20th Nov opening was the stored cause; on 4th Dec continuing interest from the theatrical run (inference)",
-    "confidence": "md"
+    "text": "Revised: its US digital release on 28th to 29th Dec, which made the film available to buy or rent at home",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -53120,21 +53809,15 @@
      "text": "Run-up to the 20th Nov opening was the stored cause; on 4th Dec continuing interest from the theatrical run (inference)",
      "confidence": "md",
      "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Revised: its US digital release on 28th to 29th Dec, which made the film available to buy or rent at home",
+     "confidence": "hi",
+     "note": "Confidence changed"
     }
    ],
    "sources": [
-    {
-     "title": "Forbes via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/hunger-games-sunrise-reaping-dominates-215727440.html"
-    },
-    {
-     "title": "The Main Street Mouse",
-     "url": "https://themainstreetmouse.com/2026/11/30/thanksgiving-box-office-2026-sunrise-on-the-reaping-hexed/"
-    },
-    {
-     "title": "Variety via Yahoo",
-     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/thanksgiving-box-office-hunger-games-163526026.html"
-    },
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/movie/hunger-games-the-sunrise-on-the-reaping-(2026)"
@@ -53170,6 +53853,18 @@
     {
      "title": "The Tab",
      "url": "https://thetab.com/filmshrine/2026/12/02/sunrise-on-the-reaping-has-a-reported-digital-release-date-so-when-is-it-actually-coming/"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/hunger-games-sunrise-reaping-digital-release-deleted-scenes-1841437"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/the-hunger-games-sunrise-on-the-reaping-digital-streaming-release-date/"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
     }
    ],
    "timeline": [
@@ -53208,6 +53903,10 @@
     {
      "date": "2026-12-05",
      "text": "Views rose from the 4th Dec level on a Saturday; no new event was found"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "The Hunger Games: Sunrise on the Reaping became available to buy or rent at home in the US on 28th to 29th Dec."
     }
    ],
    "charted": [
@@ -53273,6 +53972,13 @@
      "views": 58502,
      "confidence": "md",
      "anchor": "a35"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 40,
+     "views": 58512,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -56724,14 +57430,6 @@
    ],
    "sources": [
     {
-     "title": "Boxoffice Pro",
-     "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/"
-    },
-    {
-     "title": "Inquisitr",
-     "url": "https://www.inquisitr.com/avengers-doomsday-christmas-eve-box-office/"
-    },
-    {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/werwulf-draws-a-divisive-cinemascore-after-robert-eggers-christmas-gamble/"
     },
@@ -56770,6 +57468,14 @@
     {
      "title": "Boxoffice Pro",
      "url": "https://www.boxofficepro.com/weekend-box-office-doomsday-delivers-a-very-green-christmas/"
+    },
+    {
+     "title": "Rotten Tomatoes",
+     "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Dread Central",
+     "url": "https://dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response"
     }
    ],
    "timeline": [
@@ -56804,6 +57510,10 @@
     {
      "date": "2026-12-28",
      "text": "Werwulf's $20 million opening and the Terrifier dispute were reported, and its Wikipedia article was protected until 31st Dec."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Werwulf was on its fifth day in North American cinemas on 29th Dec, after an estimated $20 million opening."
     }
    ],
    "charted": [
@@ -56862,6 +57572,13 @@
      "views": 241953,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 8,
+     "views": 205728,
+     "confidence": "hi",
+     "anchor": "a5"
     }
    ]
   },
@@ -57455,10 +58172,6 @@
    ],
    "sources": [
     {
-     "title": "GlyphSignal",
-     "url": "https://glyphsignal.com/article/XNXX"
-    },
-    {
      "title": "Euronews",
      "url": "https://www.euronews.com/2026/03/26/several-porn-sites-fail-to-protect-minors-on-their-platforms-eu-commission-says"
     },
@@ -57501,6 +58214,10 @@
     {
      "title": "WikiPop",
      "url": "https://wikipop.sowin.io/year/2026/"
+    },
+    {
+     "title": "Next",
+     "url": "https://next.ink/brief-article/bruxelles-pourrait-sanctionner-quatre-geants-du-porno-pour-avoir-mal-protege-les-mineurs/"
     }
    ],
    "timeline": [
@@ -57575,6 +58292,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 views fell to 77,418 after four days near 93,000, with no trigger found."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 views fell to 55,919 from 77,418 on 28th Dec, with no legal or other news trigger found."
     }
    ],
    "charted": [
@@ -57703,6 +58424,13 @@
      "views": 77418,
      "confidence": "lo",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 41,
+     "views": 55919,
+     "confidence": "lo",
+     "anchor": "a37"
     }
    ]
   },
@@ -57975,6 +58703,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 views fell to 422,558 from 525,713 with no trigger found; automated traffic is suspected but not confirmed."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 views were 433,802 against 422,558 on 28th Dec; no news or domain-industry trigger was found, and automated traffic is suspected but not confirmed."
     }
    ],
    "charted": [
@@ -58325,6 +59057,13 @@
      "date": "2026-12-28",
      "rank": 4,
      "views": 422558,
+     "confidence": "lo",
+     "anchor": "a1"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 4,
+     "views": 433802,
      "confidence": "lo",
      "anchor": "a1"
     }
@@ -58882,6 +59621,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 CBR reported the film will join Paramount+ on 1st Jan 2027, while views fell to 80,187; the earlier rise is unexplained."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 views fell to 65,851 from 80,187 on 28th Dec, with no trigger found for the earlier rise."
     }
    ],
    "charted": [
@@ -58947,6 +59690,13 @@
      "views": 80187,
      "confidence": "lo",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 34,
+     "views": 65851,
+     "confidence": "lo",
+     "anchor": "a30"
     }
    ]
   },
@@ -59409,10 +60159,6 @@
    ],
    "sources": [
     {
-     "title": "ABTdomain",
-     "url": "https://abtdomain.com/newly-registered-domains/2026-11/2026-11-08-all-tlds/"
-    },
-    {
      "title": "WhoisFreaks",
      "url": "https://whoisfreaks.com/resources/domain-analytic/monthly-insights-radar-newly-registered-domain-analytics-for-november-2026"
     },
@@ -59455,6 +60201,10 @@
     {
      "title": "Parity AI",
      "url": "https://parityai.pro/data/wikipedia-most-read-2026"
+    },
+    {
+     "title": "WikiPop",
+     "url": "https://wikipop.sowin.io/year/2026/"
     }
    ],
    "timeline": [
@@ -59509,6 +60259,10 @@
     {
      "date": "2026-12-26",
      "text": "Views about doubled to 88,506 from 44,532 on 25th Dec; no trigger was found, though one analysis of earlier 2026 data treated the page as suspected automated traffic."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "On 29th Dec 2026 views rose to 55,907 from 33,647 on 28th Dec; no news or domain-industry trigger was found, and automated traffic is suspected but not confirmed."
     }
    ],
    "charted": [
@@ -59602,6 +60356,13 @@
      "views": 88506,
      "confidence": "lo",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-29",
+     "rank": 42,
+     "views": 55907,
+     "confidence": "lo",
+     "anchor": "a38"
     }
    ]
   },
