@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -472,7 +472,8 @@
    "members": [
     "the-hunger-games-sunrise-on-the-reaping",
     "sunrise-on-the-reaping",
-    "joseph-zada"
+    "joseph-zada",
+    "mckenna-grace"
    ]
   },
   {
@@ -1001,10 +1002,11 @@
   {
    "id": "werwulf-2026",
    "title": "Werwulf",
-   "summary": "Robert Eggers's film Werwulf, released in North America on 25th Dec 2026, and its director.",
+   "summary": "Robert Eggers's film Werwulf, released in North America on 25th Dec 2026, its director and its lead actor, Aaron Taylor-Johnson.",
    "members": [
     "werwulf",
-    "robert-eggers"
+    "robert-eggers",
+    "aaron-taylor-johnson"
    ]
   },
   {
@@ -1040,6 +1042,24 @@
     "paul-anka",
     "david-foster",
     "barbara-mandrell"
+   ]
+  },
+  {
+   "id": "philomena-lee-death",
+   "title": "Death of Philomena Lee",
+   "summary": "Philomena Lee's death on 29th Dec 2026, and her son Michael A. Hess, whose story was retold in the reports.",
+   "members": [
+    "philomena-lee",
+    "michael-a-hess"
+   ]
+  },
+  {
+   "id": "suki-ewers-death",
+   "title": "Death of Suki Ewers",
+   "summary": "Mazzy Star founding member Suki Ewers died on 27th Dec 2026; readers looked up the band and its singer, Hope Sandoval.",
+   "members": [
+    "mazzy-star",
+    "hope-sandoval"
    ]
   }
  ],
@@ -2718,14 +2738,6 @@
    ],
    "sources": [
     {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-    },
-    {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
     },
@@ -2760,6 +2772,18 @@
     {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "title": "Proceso",
+     "url": "https://www.proceso.com.mx/internacional/2026/12/30/rubio-hablo-con-nieto-de-raul-castro-tras-ataque-386436.html"
+    },
+    {
+     "title": "ABC7 Los Angeles",
+     "url": "https://abc7.com/live-updates/us-launches-strike-cuba-trump-says-targeted-cuban-drones-missiles-havana/20201529/"
     }
    ],
    "timeline": [
@@ -2770,6 +2794,10 @@
     {
      "date": "2026-12-29",
      "text": "At the UN Security Council on 29th Dec the US defended the strike, while Guterres, Russia, China and France criticised it; no vote was held."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Reports on 30th Dec 2026 covered Trump's statement that Rubio had delivered US terms to Cuba, and Trump's formal notice of the strike to Congress."
     }
    ],
    "charted": [
@@ -2786,6 +2814,13 @@
      "views": 159204,
      "confidence": "hi",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 24,
+     "views": 75862,
+     "confidence": "hi",
+     "anchor": "a20"
     }
    ]
   },
@@ -3573,10 +3608,6 @@
    ],
    "sources": [
     {
-     "title": "Sporting Life",
-     "url": "https://www.sportinglife.com/darts/news/i-am-archie-archie-self/236071"
-    },
-    {
      "title": "Sky Sports",
      "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
     },
@@ -3619,6 +3650,10 @@
     {
      "title": "BBC Sport (via AOL)",
      "url": "https://www.aol.com/articles/bunting-sends-barney-packing-chisnall-170400000.html"
+    },
+    {
+     "title": "The 42",
+     "url": "https://www.the42.ie/luke-humphries-darts-results-7271759-Dec2026/"
     }
    ],
    "timeline": [
@@ -3681,6 +3716,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 Rob Cross beat Beau Greaves 4-2, Luke Littler beat Cor Dekker 4-1 and Michael van Gerwen lost 4-2 to Ryan Joyce."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 Luke Humphries beat Jermaine Wattimena 4-1, Gary Anderson beat Daryl Gurney 4-0 and Ross Smith beat Stephen Bunting 4-2 to reach the quarter-finals."
     }
    ],
    "charted": [
@@ -3788,6 +3827,13 @@
      "views": 133870,
      "confidence": "hi",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 13,
+     "views": 137087,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -4096,6 +4142,10 @@
     {
      "date": "2026-12-29",
      "text": "29th Dec 2026 was the film's fifth day on Netflix, with no separate news event found."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "30th Dec 2026 was the film's sixth day on Netflix, with no separate news event found."
     }
    ],
    "charted": [
@@ -4131,6 +4181,13 @@
      "date": "2026-12-29",
      "rank": 19,
      "views": 118864,
+     "confidence": "hi",
+     "anchor": "a16"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 19,
+     "views": 90792,
      "confidence": "hi",
      "anchor": "a16"
     }
@@ -4182,6 +4239,55 @@
      "views": 65183,
      "confidence": "hi",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "aaron-taylor-johnson",
+   "title": "Aaron Taylor-Johnson",
+   "canonical": "Aaron_Taylor-Johnson",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson",
+   "type": "Actor",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "The 25th Dec US release of Werwulf, in which he plays the lead, with interviews about his preparation and transformation scenes published on 30th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "The 25th Dec US release of Werwulf, in which he plays the lead, with interviews about his preparation and transformation scenes published on 30th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/30/werwulf-aaron-taylor-johnson-naked-scenes/"
+    },
+    {
+     "title": "BANG Showbiz (via Yahoo Movies Canada)",
+     "url": "https://ca.movies.yahoo.com/aaron-taylor-johnson-studied-real-160000892.html"
+    },
+    {
+     "title": "Dread Central",
+     "url": "https://www.dreadcentral.com/box-office/602381/werwulf-theater-walkouts-robert-eggers/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "English actor who plays the cursed man in Robert Eggers' Werwulf. Interviews on 30th Dec covered his wolf sanctuary visit and six weeks of silence to prepare."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 46,
+     "views": 48130,
+     "confidence": "hi",
+     "anchor": "a42"
     }
    ]
   },
@@ -5174,6 +5280,51 @@
      "views": 87200,
      "confidence": "hi",
      "anchor": "a14"
+    }
+   ]
+  },
+  {
+   "id": "alexandr-wang",
+   "title": "Alexandr Wang",
+   "canonical": "Alexandr_Wang",
+   "url": "https://en.wikipedia.org/wiki/Alexandr_Wang",
+   "type": "Tech executive",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "The New York Times published a leaked recording on 29th Dec of Wang using a slur and calling humans stupid, and Wang's apology was widely reported on 30th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "The New York Times published a leaked recording on 29th Dec of Wang using a slur and calling humans stupid, and Wang's apology was widely reported on 30th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Business Journal (AP)",
+     "url": "https://thebusinessjournal.com/meta-ai-chief-alexandr-wang-apology-slur/"
+    },
+    {
+     "title": "The Next Web",
+     "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Meta's chief AI officer and Scale AI co-founder. A leaked recording published on 29th Dec had Wang using a slur and calling humans stupid, and Wang apologised."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 16,
+     "views": 109188,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -6880,6 +7031,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 views were 88,396, near the usual level, with no event identified."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 views were 88,984, near the usual level, with no event identified."
     }
    ],
    "charted": [
@@ -7204,6 +7359,13 @@
      "views": 88396,
      "confidence": "lo",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 20,
+     "views": 88984,
+     "confidence": "lo",
+     "anchor": "a17"
     }
    ]
   },
@@ -8266,14 +8428,6 @@
    ],
    "sources": [
     {
-     "title": "Box Office Pro",
-     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
-    },
-    {
-     "title": "Box Office Watch",
-     "url": "https://boxofficewatch.com/analysis/week-52"
-    },
-    {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
     },
@@ -8312,6 +8466,14 @@
     {
      "title": "Dexerto",
      "url": "https://www.dexerto.com/tv-movies/russo-brothers-confirm-secret-wars-will-reveal-more-of-doctor-dooms-backstory-3439564/"
+    },
+    {
+     "title": "Deadline via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-1-6b-ww-third-171707877.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
     }
    ],
    "timeline": [
@@ -8422,6 +8584,10 @@
     {
      "date": "2026-12-29",
      "text": "Avengers: Doomsday was in its second week of release on 29th Dec, after a Christmas weekend estimated at $118 million."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Avengers: Doomsday was reported on 30th Dec at $1.63 billion worldwide, the third-highest total among 2026 releases."
     }
    ],
    "charted": [
@@ -8613,6 +8779,13 @@
      "views": 332375,
      "confidence": "hi",
      "anchor": "a2"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 5,
+     "views": 314008,
+     "confidence": "hi",
+     "anchor": "a2"
     }
    ]
   },
@@ -8661,14 +8834,6 @@
    ],
    "sources": [
     {
-     "title": "Kotaku",
-     "url": "https://kotaku.com/avengers-doomsday-secret-wars-russo-changes-rewrites-reshoots-2001010033"
-    },
-    {
-     "title": "Epicstream",
-     "url": "https://epicstream.com/article/avengers-doomsday-sets-up-a-difficult-question-for-secret-wars-russo-brothers-tease"
-    },
-    {
      "title": "The Walt Disney Company",
      "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
     },
@@ -8707,6 +8872,14 @@
     {
      "title": "Rotten Tomatoes",
      "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Deadline via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-1-6b-ww-third-171707877.html"
+    },
+    {
+     "title": "Collider",
+     "url": "https://collider.com/avengers-secret-wars-filming-location-clint-eastwood-the-good-the-bad-the-ugly/"
     }
    ],
    "timeline": [
@@ -8761,6 +8934,10 @@
     {
      "date": "2026-12-29",
      "text": "Interest carried over from Avengers: Doomsday, after a 28th Dec report that the sequel will explain more of Doctor Doom's backstory."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Interest carried over from Avengers: Doomsday on 30th Dec, with filming of Avengers: Secret Wars due to begin in January."
     }
    ],
    "charted": [
@@ -8854,6 +9031,13 @@
      "views": 55791,
      "confidence": "hi",
      "anchor": "a39"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 41,
+     "views": 52217,
+     "confidence": "hi",
+     "anchor": "a37"
     }
    ]
   },
@@ -13898,10 +14082,6 @@
    ],
    "sources": [
     {
-     "title": "InDaily",
-     "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/clint-eastwood-cause-of-death"
-    },
-    {
      "title": "ABC7 News",
      "url": "https://abc7news.com/post/clint-eastwoods-legacy-lives-carmel-sea-where-he-served-mayor/20191806/"
     },
@@ -13944,6 +14124,10 @@
     {
      "title": "Paramount Press Express (CBS)",
      "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/cbs-presents-remembering-clint-eastwood-an-entertainment-tonight-special/releases/"
+    },
+    {
+     "title": "Around Prague",
+     "url": "https://aroundprague.cz/en/news/us/where-will-clint-eastwoods-ashes-be-kept-what-his-death-certificate-shows"
     }
    ],
    "timeline": [
@@ -13974,6 +14158,10 @@
     {
      "date": "2026-12-29",
      "text": "A CBS tribute to Clint Eastwood was scheduled for 01:00 UTC on 29th Dec, a week after his death at 96."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 readers were still coming to the page eight days after Clint Eastwood's death at 96, with his funeral being kept private."
     }
    ],
    "charted": [
@@ -14025,6 +14213,13 @@
      "views": 164781,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 15,
+     "views": 114666,
+     "confidence": "hi",
+     "anchor": "a12"
     }
    ]
   },
@@ -14686,6 +14881,18 @@
     {
      "title": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+     "title": "Proceso",
+     "url": "https://www.proceso.com.mx/internacional/2026/12/30/rubio-hablo-con-nieto-de-raul-castro-tras-ataque-386436.html"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "title": "ABC7 Los Angeles",
+     "url": "https://abc7.com/live-updates/us-launches-strike-cuba-trump-says-targeted-cuban-drones-missiles-havana/20201529/"
     }
    ],
    "timeline": [
@@ -14696,6 +14903,10 @@
     {
      "date": "2026-12-29",
      "text": "The UN Security Council held an emergency meeting on 29th Dec about the US strike on Havana and ended without a vote; Cuba said its forces were on full alert."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 Pope Leo XIV called for dialogue between the US and Cuba, and the US embassy's advice to consider leaving the island was reported."
     }
    ],
    "charted": [
@@ -14712,6 +14923,13 @@
      "views": 177047,
      "confidence": "hi",
      "anchor": "a7"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 21,
+     "views": 86180,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -16088,18 +16306,6 @@
    ],
    "sources": [
     {
-     "title": "HollywoodLife",
-     "url": "https://hollywoodlife.com/feature/clint-eastwood-cause-of-death-updates-5591944/"
-    },
-    {
-     "title": "Associated Press via WCAX",
-     "url": "https://www.wcax.com/2026/12/13/lee-majors-star-six-million-dollar-man-fall-guy-dies-87-reports-say/?outputType=amp"
-    },
-    {
-     "title": "KTAR News",
-     "url": "https://ktar.com/arizona-news/journey-drummer-deen-castronovo-dies"
-    },
-    {
      "title": "Scripps News",
      "url": "https://www.scrippsnews.com/obituaries/notable-deaths-of-2026-remembering-the-celebrities-and-influential-figures-we-lost"
     },
@@ -16134,6 +16340,18 @@
     {
      "title": "WikiPop",
      "url": "https://wikipop.sowin.io/year/2026/"
+    },
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
+    },
+    {
+     "title": "The Rio Times",
+     "url": "https://www.riotimesonline.com/santos-goalkeeper-diogenes-found-dead-buzios-boat-crash/"
+    },
+    {
+     "title": "ABC News (AP)",
+     "url": "https://abcnews.com/Entertainment/wireStory/philomena-lee-irish-mother-inspired-oscar-nominated-film-139262100"
     }
    ],
    "timeline": [
@@ -16348,6 +16566,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 the body of Australian footballer Jarman Impey, 31, was found after a boat capsized on 28th Dec; views of the list stayed at their usual level."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Santos goalkeeper Diógenes, 25, was confirmed dead on 30th Dec 2026 after a boat accident; views of the deaths list stayed at their usual level."
     }
    ],
    "charted": [
@@ -16735,6 +16957,13 @@
      "views": 145929,
      "confidence": "md",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 12,
+     "views": 144943,
+     "confidence": "md",
+     "anchor": "a9"
     }
    ]
   },
@@ -17133,6 +17362,51 @@
      "views": 55407,
      "confidence": "lo",
      "anchor": "a39"
+    }
+   ]
+  },
+  {
+   "id": "di-genes-footballer-born-2001",
+   "title": "Diógenes (footballer, born 2001)",
+   "canonical": "Diógenes_(footballer,_born_2001)",
+   "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer,_born_2001%29",
+   "type": "Footballer",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "The Santos goalkeeper's death in a boat accident off Búzios, Brazil, on 29th Dec 2026, confirmed when the body was found on 30th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "The Santos goalkeeper's death in a boat accident off Búzios, Brazil, on 29th Dec 2026, confirmed when the body was found on 30th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
+    },
+    {
+     "title": "The Rio Times",
+     "url": "https://www.riotimesonline.com/santos-goalkeeper-diogenes-found-dead-buzios-boat-crash/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Goalkeeper for the Brazilian club Santos, aged 25. Diógenes was found dead on 30th Dec after a boat accident off Búzios on 29th Dec that also killed three others."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 9,
+     "views": 156615,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -17735,14 +18009,6 @@
    ],
    "sources": [
     {
-     "title": "BBC News via AOL",
-     "url": "https://www.aol.co.uk/articles/harry-potter-hbo-show-streamed-163456000.html"
-    },
-    {
-     "title": "PC Games",
-     "url": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-series-1563289/"
-    },
-    {
      "title": "The Irish News",
      "url": "https://www.irishnews.com/entertainment/john-lithgow-harry-potters-dominic-mclaughlin-is-finest-child-actor-G2VYTIQGONLV5K5QYEVDUSQROY/"
     },
@@ -17781,6 +18047,14 @@
     {
      "title": "Yahoo Entertainment",
      "url": "https://www.yahoo.com/entertainment/tv/article/meet-hbos-new-harry-potter-cast-and-see-how-they-compare-to-the-original-stars-164452865.html"
+    },
+    {
+     "title": "Vía País",
+     "url": "https://viapais.com.ar/streaming/harrypotter-dominicmclaughlin-hbo-serie-actor-seriehbo_0_bqiwee2hW4.html"
+    },
+    {
+     "title": "Saudi Gazette (agencies)",
+     "url": "https://saudigazette.com.sa/article/667302/world/harry-potter-series-hits-record-468m-global-viewers"
     }
    ],
    "timeline": [
@@ -17799,6 +18073,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 McLaughlin's article was protected against disruptive editing, four days after the release of the series in which McLaughlin plays Harry Potter."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 no new story about McLaughlin was found, five days after the release of the series in which McLaughlin plays Harry Potter."
     }
    ],
    "charted": [
@@ -17829,6 +18107,13 @@
      "views": 75679,
      "confidence": "hi",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 39,
+     "views": 54483,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -18300,6 +18585,51 @@
    ]
   },
   {
+   "id": "draymond-green",
+   "title": "Draymond Green",
+   "canonical": "Draymond_Green",
+   "url": "https://en.wikipedia.org/wiki/Draymond_Green",
+   "type": "Basketball player",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "A reported deal on 29th Dec to trade Green from the Warriors to the Wizards for Anthony Davis, with debate on 30th Dec over where Green would play next",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "A reported deal on 29th Dec to trade Green from the Warriors to the Wizards for Anthony Davis, with debate on 30th Dec over where Green would play next",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors"
+    },
+    {
+     "title": "CBS Sports",
+     "url": "https://cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Four-time NBA champion with the Golden State Warriors. Reports on 29th Dec said the Warriors had agreed to trade Green to Washington for Anthony Davis."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 33,
+     "views": 61140,
+     "confidence": "hi",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "druski",
    "title": "Druski",
    "canonical": "Druski",
@@ -18631,14 +18961,6 @@
    ],
    "sources": [
     {
-     "title": "/Film",
-     "url": "https://slashfilm.com/2342286/dune-part-three-rotten-tomatoes-score-lowest-series/"
-    },
-    {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash"
-    },
-    {
      "title": "Global Times",
      "url": "https://www.globaltimes.cn/page/202612/1376536.shtml"
     },
@@ -18677,6 +18999,14 @@
     {
      "title": "Rotten Tomatoes",
      "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Deadline via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-1-6b-ww-third-171707877.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
     }
    ],
    "timeline": [
@@ -18767,6 +19097,10 @@
     {
      "date": "2026-12-29",
      "text": "Dune: Part Three was in its second week of release on 29th Dec, after an estimated $39.3 million second weekend."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Dune: Part Three was reported on 30th Dec to have passed $400 million worldwide, ahead of Dune: Part Two at the same point."
     }
    ],
    "charted": [
@@ -18923,6 +19257,13 @@
      "views": 138308,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 14,
+     "views": 135431,
+     "confidence": "hi",
+     "anchor": "a11"
     }
    ]
   },
@@ -19759,10 +20100,6 @@
    ],
    "sources": [
     {
-     "title": "Netflix Junkie",
-     "url": "https://www.netflixjunkie.com/hollywood-news-one-forty-five-times-elizabeth-debicki-reveals-how-a-hamburger-monologue-nearly-broke-her-on-the-further-mis-adventures-of-cliff-booth/"
-    },
-    {
      "title": "El-Balad",
      "url": "https://el-balad.com/17078594"
     },
@@ -19805,6 +20142,10 @@
     {
      "title": "What's on Netflix",
      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/"
     }
    ],
    "timeline": [
@@ -19831,6 +20172,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 Netflix put Debicki's film Cliff Booth first on its English-language film chart with 20.9 million views."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 Debicki's film Cliff Booth was in its second week on Netflix; no separate story about the actress was found."
     }
    ],
    "charted": [
@@ -19875,6 +20220,13 @@
      "views": 66474,
      "confidence": "hi",
      "anchor": "a29"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 35,
+     "views": 57870,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -19989,10 +20341,6 @@
    ],
    "sources": [
     {
-     "title": "LiveNOW from Fox",
-     "url": "https://www.livenowfox.com/news/trump-signs-63-pardons-commutations-heres-who-got-them"
-    },
-    {
      "title": "Fast Company",
      "url": "https://fastcompany.com/91654220/golden-globe-nominations-christopher-nolans-odyssey-lead"
     },
@@ -20035,6 +20383,10 @@
     {
      "title": "ABC News via AOL",
      "url": "https://www.aol.co.uk/articles/lawyers-elizabeth-holmes-head-court-004515000.html"
+    },
+    {
+     "title": "The Washington Times (Associated Press)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/elizabeth-holmes-new-court-fight-rests-repackaged-failed-arguments/"
     }
    ],
    "timeline": [
@@ -20185,6 +20537,10 @@
     {
      "date": "2026-12-29",
      "text": "A judge held a conference on Holmes's motion to vacate her conviction, made no decision and set another for 9th Feb 2027."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Coverage on 30th Dec 2026 followed the 29th Dec court conference on Holmes's motion to vacate her conviction, which ended without a ruling."
     }
    ],
    "charted": [
@@ -20460,6 +20816,13 @@
      "views": 67791,
      "confidence": "hi",
      "anchor": "a28"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 28,
+     "views": 64333,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -21052,6 +21415,14 @@
     {
      "title": "Infobae",
      "url": "https://www.infobae.com/america/america-latina/2026/12/29/aseguran-que-raul-castro-ordeno-a-su-familia-que-lo-mate-si-estados-unidos-invade-cuba-para-evitar-su-captura/"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "title": "Proceso",
+     "url": "https://www.proceso.com.mx/internacional/2026/12/30/rubio-hablo-con-nieto-de-raul-castro-tras-ataque-386436.html"
     }
    ],
    "timeline": [
@@ -21062,6 +21433,10 @@
     {
      "date": "2026-12-29",
      "text": "No separate event on 29th Dec; coverage of the US strike on Havana retold Castro's revolution and showed Castro's portrait at protests."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "No separate event was confirmed for 30th Dec 2026; reading continued after the US strike on Havana, as reports covered US contact with the Castro family."
     }
    ],
    "charted": [
@@ -21078,6 +21453,13 @@
      "views": 147983,
      "confidence": "md",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 18,
+     "views": 96051,
+     "confidence": "md",
+     "anchor": "a15"
     }
    ]
   },
@@ -22135,6 +22517,51 @@
      "views": 64081,
      "confidence": "hi",
      "anchor": "a34"
+    }
+   ]
+  },
+  {
+   "id": "gene-wilder",
+   "title": "Gene Wilder",
+   "canonical": "Gene_Wilder",
+   "url": "https://en.wikipedia.org/wiki/Gene_Wilder",
+   "type": "Actor",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "The PBS American Masters documentary Wilder premiered at 9 pm Eastern Time on 29th Dec, which was 02:00 UTC on 30th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "The PBS American Masters documentary Wilder premiered at 9 pm Eastern Time on 29th Dec, which was 02:00 UTC on 30th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yahoo (Men's Journal)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/gene-wilder-family-just-revealed-011444125.html"
+    },
+    {
+     "title": "KPBS",
+     "url": "https://www.kpbs.org/news/2026/12/10/american-masters-wilder"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Star of Willy Wonka & the Chocolate Factory and Young Frankenstein, who died in 2016. PBS premiered the documentary Wilder on the evening of 29th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 40,
+     "views": 54332,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -24672,14 +25099,6 @@
    ],
    "sources": [
     {
-     "title": "Tyla",
-     "url": "https://www.tyla.com/entertainment/tv-and-film/jk-rowling-harry-potter-series-reaction-499427-20261227"
-    },
-    {
-     "title": "Collider",
-     "url": "https://collider.com/hbo-harry-potter-series-streaming-success-uk-december-2026/"
-    },
-    {
      "title": "Forbes",
      "url": "https://www.forbes.com/sites/monicamercuri/2026/12/26/harry-potter-tv-series-vs-movie-the-18-biggest-changes-in-hbos-first-two-episodes/"
     },
@@ -24718,6 +25137,14 @@
     {
      "title": "Wizarding Press",
      "url": "https://wizardingpress.com/harry-potter-hbo-hermione-arabella-stanton/"
+    },
+    {
+     "title": "Saudi Gazette (agencies)",
+     "url": "https://saudigazette.com.sa/article/667302/world/harry-potter-series-hits-record-468m-global-viewers"
+    },
+    {
+     "title": "Vía País",
+     "url": "https://viapais.com.ar/streaming/harrypotter-dominicmclaughlin-hbo-serie-actor-seriehbo_0_bqiwee2hW4.html"
     }
    ],
    "timeline": [
@@ -24740,6 +25167,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 the series was between episodes, four days after its two-part release and five days before episode 3 on 3rd Jan 2027."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 the series was between episodes, after HBO's record 46.8 million premiere audience and before episode 3 on 3rd Jan 2027."
     }
    ],
    "charted": [
@@ -24777,6 +25208,13 @@
      "views": 205443,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 10,
+     "views": 155740,
+     "confidence": "hi",
+     "anchor": "a7"
     }
    ]
   },
@@ -25180,6 +25618,51 @@
      "views": 101667,
      "confidence": "md",
      "anchor": "a25"
+    }
+   ]
+  },
+  {
+   "id": "hope-sandoval",
+   "title": "Hope Sandoval",
+   "canonical": "Hope_Sandoval",
+   "url": "https://en.wikipedia.org/wiki/Hope_Sandoval",
+   "type": "Singer",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "The death on 27th Dec of Mazzy Star bandmate Suki Ewers, which left Sandoval described as the last surviving member of the original lineup",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "The death on 27th Dec of Mazzy Star bandmate Suki Ewers, which left Sandoval described as the last surviving member of the original lineup",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-hope-sandoval-mazzy-star-singer-last-original-member-suki-ewers"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Mazzy Star vocalist who sang Fade Into You. Bandmate Suki Ewers died on 27th Dec, leaving Sandoval the last survivor of the original lineup."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 45,
+     "views": 48562,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -26382,6 +26865,14 @@
     {
      "title": "NewsBytes",
      "url": "https://www.newsbytesapp.com/news/entertainment/box-office-battle-king-vs-irandu-vaanam/story"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_7"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-30-december-wednesday-collections-fall-10-to-rs-40-23-crores-king-leads-while-irandu-vaanam-crosses-rs-10-crores/"
     }
    ],
    "timeline": [
@@ -26400,6 +26891,10 @@
     {
      "date": "2026-12-29",
      "text": "Irandu Vaanam had its best day in cinemas so far on 29th Dec 2026, with ₹12.91 crore gross in India."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Irandu Vaanam had its best day in cinemas so far on 30th Dec 2026, with ₹12.80 crore net in India by Sacnilk's count."
     }
    ],
    "charted": [
@@ -26430,6 +26925,13 @@
      "views": 157633,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 11,
+     "views": 146739,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -32273,14 +32775,6 @@
    ],
    "sources": [
     {
-     "title": "Screen Rant",
-     "url": "https://screenrant.com/jumanji-trilogy-story-over-jake-kasdan-hiram-garcia-explained/"
-    },
-    {
-     "title": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/is-jumanji-open-world-the-last-jumanji-movie-release-date-december-25"
-    },
-    {
      "title": "Box Office Watch",
      "url": "https://boxofficewatch.com/analysis/week-52"
     },
@@ -32319,6 +32813,14 @@
     {
      "title": "Rotten Tomatoes",
      "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Deadline via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-1-6b-ww-third-171707877.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
     }
    ],
    "timeline": [
@@ -32345,6 +32847,10 @@
     {
      "date": "2026-12-29",
      "text": "Jumanji: Open World was on its fifth day in US cinemas on 29th Dec, after an estimated $56 million opening weekend."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Jumanji: Open World was reported on 30th Dec at $74.5 million in North America after five days, second to Avengers: Doomsday."
     }
    ],
    "charted": [
@@ -32389,6 +32895,13 @@
      "views": 72490,
      "confidence": "hi",
      "anchor": "a26"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 25,
+     "views": 65723,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -33978,10 +34491,6 @@
    ],
    "sources": [
     {
-     "title": "Oxygen",
-     "url": "https://www.oxygen.com/crime-news/jonbenet-ramseys-family-speaks-on-30th-anniversary-of-her-murder"
-    },
-    {
      "title": "What’s on Netflix",
      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
     },
@@ -34024,6 +34533,10 @@
     {
      "title": "NewsNation",
      "url": "https://www.newsnationnow.com/crime/jonbenet-ramsey-new-dna-cold-case/amp/"
+    },
+    {
+     "title": "ABC7 Los Angeles (ABC News)",
+     "url": "https://abc7.com/story/jonbent-ramseys-family-30-years-murder-fight/20184741/"
     }
    ],
    "timeline": [
@@ -34102,6 +34615,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 views eased to 73,181 after the 30th anniversary on 26th Dec, with no new case development found."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 interest eased further after the 30th anniversary on 26th Dec, with no new case development found."
     }
    ],
    "charted": [
@@ -34237,6 +34754,13 @@
      "views": 73181,
      "confidence": "hi",
      "anchor": "a25"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 26,
+     "views": 64567,
+     "confidence": "hi",
+     "anchor": "a22"
     }
    ]
   },
@@ -34455,14 +34979,6 @@
    ],
    "sources": [
     {
-     "title": "Sacnilk",
-     "url": "https://www.sacnilk.com/news/king-day-1-early-estimates-shah-rukh-khan-scores-his-3rd-biggest-opening"
-    },
-    {
-     "title": "Bollywood Hungama",
-     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-2-advance-booking-surges-shah-rukh-khan-starrer-nears-rs-20-crores-for-christmas-day-sells-6-05-lakh-tickets/"
-    },
-    {
      "title": "Deccan Herald",
      "url": "https://www.deccanherald.com/entertainment/king-fdfs-king-sized-blockbuster-or-patience-testing-shah-rukh-khan-starrer-draws-mixed-fan-reactions-4265999"
     },
@@ -34501,6 +35017,14 @@
     {
      "title": "NewsBytes",
      "url": "https://www.newsbytesapp.com/news/entertainment/box-office-battle-king-vs-irandu-vaanam/story"
+    },
+    {
+     "title": "Bollywood Hungama",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-30-december-wednesday-collections-fall-10-to-rs-40-23-crores-king-leads-while-irandu-vaanam-crosses-rs-10-crores/"
+    },
+    {
+     "title": "India.com",
+     "url": "https://india.com/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-starrer-crosses-rs-200-crore-milestone-despite-weekday-drop-check-earnings-8558382"
     }
    ],
    "timeline": [
@@ -34535,6 +35059,10 @@
     {
      "date": "2026-12-29",
      "text": "King led the Indian box office on 29th Dec 2026, its first Tuesday, with ₹13.89 crore, down about 6% from Monday."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "King took ₹11.75 crore net in India on 30th Dec 2026, its seventh day, bringing its first week to ₹210.45 crore net."
     }
    ],
    "charted": [
@@ -34593,6 +35121,13 @@
      "views": 310490,
      "confidence": "hi",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 6,
+     "views": 270276,
+     "confidence": "hi",
+     "anchor": "a3"
     }
    ]
   },
@@ -35994,6 +36529,14 @@
     {
      "title": "What's on Netflix",
      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/29/emily-in-paris-mannequin-lily-collins/"
     }
    ],
    "timeline": [
@@ -36008,6 +36551,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 Netflix reported 12.7 million views for the final season of Emily in Paris, first on its English-language TV chart."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 no new story about Collins was found, six days after the final season of Emily in Paris was released."
     }
    ],
    "charted": [
@@ -36031,6 +36578,13 @@
      "views": 55456,
      "confidence": "hi",
      "anchor": "a40"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 42,
+     "views": 51523,
+     "confidence": "hi",
+     "anchor": "a38"
     }
    ]
   },
@@ -37092,14 +37646,6 @@
    ],
    "sources": [
     {
-     "title": "Disney",
-     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-marvel-numbers/"
-    },
-    {
-     "title": "Disney",
-     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
-    },
-    {
      "title": "AP via CJME",
      "url": "https://www.cjme.com/2026/12/21/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/"
     },
@@ -37138,6 +37684,14 @@
     {
      "title": "JoBlo",
      "url": "https://www.joblo.com/weekend-box-office-avengers-doomsday-jumanji-werwulf/"
+    },
+    {
+     "title": "Deadline via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-1-6b-ww-third-171707877.html"
+    },
+    {
+     "title": "Parade via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/spider-man-brand-day-extended-025425739.html"
     }
    ],
    "timeline": [
@@ -37188,6 +37742,10 @@
     {
      "date": "2026-12-27",
      "text": "Avengers: Doomsday was reported on 27th Dec as the fifth highest-grossing film on the list."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Avengers: Doomsday was reported on 30th Dec as the fifth highest-grossing film on the list, at $1.63 billion worldwide."
     }
    ],
    "charted": [
@@ -37274,6 +37832,13 @@
      "views": 60728,
      "confidence": "md",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 44,
+     "views": 49219,
+     "confidence": "md",
+     "anchor": "a40"
     }
    ]
   },
@@ -39865,12 +40430,24 @@
     {
      "title": "USA TODAY via Yahoo",
      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/suki-ewers-founding-member-fade-134150156.html"
+    },
+    {
+     "title": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-is-hope-sandoval-mazzy-star-singer-last-original-member-suki-ewers"
+    },
+    {
+     "title": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-29",
      "text": "California dream pop group known for Fade Into You. Founding member Suki Ewers died on 27th Dec aged 66, and the band announced it on 28th Dec."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Coverage of founding member Suki Ewers's death on 27th Dec continued on 30th Dec 2026, including a report by ABC News in Australia."
     }
    ],
    "charted": [
@@ -39880,6 +40457,62 @@
      "views": 73737,
      "confidence": "hi",
      "anchor": "a24"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 32,
+     "views": 61199,
+     "confidence": "hi",
+     "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "mckenna-grace",
+   "title": "Mckenna Grace",
+   "canonical": "Mckenna_Grace",
+   "url": "https://en.wikipedia.org/wiki/Mckenna_Grace",
+   "type": "Actor",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "Reports on 30th Dec that Grace's X and Letterboxd accounts had disappeared, amid online criticism and debate over deleted scenes from The Hunger Games: Sunrise on the Reaping",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "Reports on 30th Dec that Grace's X and Letterboxd accounts had disappeared, amid online criticism and debate over deleted scenes from The Hunger Games: Sunrise on the Reaping",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/the-hunger-games-mckenna-grace-missing-platforms-backlash/"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/mckenna-grace-accounts-inaccessible-hunger-games-criticism-1842034"
+    },
+    {
+     "title": "Capital FM",
+     "url": "https://www.capitalfm.com/news/tv-film/hunger-games-sunrise-on-the-reaping-deleted-scenes-streaming/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "American actor who plays Maysilee in the latest Hunger Games film. On 30th Dec outlets reported that Grace's X and Letterboxd accounts had disappeared."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 43,
+     "views": 49587,
+     "confidence": "hi",
+     "anchor": "a39"
     }
    ]
   },
@@ -39978,6 +40611,51 @@
      "views": 58948,
      "confidence": "hi",
      "anchor": "a32"
+    }
+   ]
+  },
+  {
+   "id": "michael-a-hess",
+   "title": "Michael A. Hess",
+   "canonical": "Michael_A._Hess",
+   "url": "https://en.wikipedia.org/wiki/Michael_A._Hess",
+   "type": "Lawyer",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "The death of his mother, Philomena Lee, on 29th Dec 2026 was widely reported on 30th Dec, and the reports retold his story",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "The death of his mother, Philomena Lee, on 29th Dec 2026 was widely reported on 30th Dec, and the reports retold his story",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News (AP)",
+     "url": "https://abcnews.com/Entertainment/wireStory/philomena-lee-irish-mother-inspired-oscar-nominated-film-139262100"
+    },
+    {
+     "title": "The Irish Times",
+     "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/mother-and-baby-home-survivor-philomena-lee-dies-aged-93/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Republican Party lawyer, adopted from Ireland as a child, whose mother's search inspired the film Philomena. His mother, Philomena Lee, died on 29th Dec, aged 93."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 29,
+     "views": 63356,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -41202,6 +41880,10 @@
     {
      "title": "Business Today",
      "url": "https://www.businesstoday.in/personal-finance/story/npci-likely-to-delay-upi-market-share-cap-to-2027-heres-what-phonepe-and-google-pay-users-should-know-576351-2026-12-30"
+    },
+    {
+     "title": "Gizbot",
+     "url": "https://www.gizbot.com/news/upi-30-percent-market-share-cap-deadline-phonepe-google-pay-npci-130293.html"
     }
    ],
    "timeline": [
@@ -41216,6 +41898,10 @@
     {
      "date": "2026-12-29",
      "text": "Views jumped to 324,263 on 29th Dec 2026 with no confirmed cause, hours after an SBI payments outage and amid a run of cyber incidents at Indian banks."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Views stood at 236,507 on 30th Dec 2026 with no confirmed cause; reports that NPCI may delay its UPI app market share cap are a weak candidate."
     }
    ],
    "charted": [
@@ -41239,6 +41925,13 @@
      "views": 324263,
      "confidence": "lo",
      "anchor": "a3"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 7,
+     "views": 236507,
+     "confidence": "lo",
+     "anchor": "a4"
     }
    ]
   },
@@ -44280,6 +44973,51 @@
    ]
   },
   {
+   "id": "philomena-lee",
+   "title": "Philomena Lee",
+   "canonical": "Philomena_Lee",
+   "url": "https://en.wikipedia.org/wiki/Philomena_Lee",
+   "type": "Campaigner",
+   "first_charted": "2026-12-30",
+   "cause": {
+    "text": "Her death on 29th Dec 2026, aged 93, was widely reported on 30th Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-30",
+     "text": "Her death on 29th Dec 2026, aged 93, was widely reported on 30th Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ABC News (AP)",
+     "url": "https://abcnews.com/Entertainment/wireStory/philomena-lee-irish-mother-inspired-oscar-nominated-film-139262100"
+    },
+    {
+     "title": "The Irish Times",
+     "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/mother-and-baby-home-survivor-philomena-lee-dies-aged-93/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-30",
+     "text": "Irish adoption rights campaigner whose search for her son inspired the 2013 film Philomena. She died in St Albans on 29th Dec, aged 93."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-30",
+     "rank": 30,
+     "views": 63296,
+     "confidence": "hi",
+     "anchor": "a26"
+    }
+   ]
+  },
+  {
    "id": "phoebe-bridgers",
    "title": "Phoebe Bridgers",
    "canonical": "Phoebe_Bridgers",
@@ -45224,6 +45962,14 @@
     {
      "title": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions"
+    },
+    {
+     "title": "Proceso",
+     "url": "https://www.proceso.com.mx/internacional/2026/12/30/rubio-hablo-con-nieto-de-raul-castro-tras-ataque-386436.html"
+    },
+    {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
     }
    ],
    "timeline": [
@@ -45234,6 +45980,10 @@
     {
      "date": "2026-12-29",
      "text": "The New York Times reported on 29th Dec that Rubio had spoken with Castro's grandson after the US strike on Havana."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Reports on 30th Dec 2026 covered a phone call between US Secretary of State Marco Rubio and Castro's grandson after the US strike on Havana."
     }
    ],
    "charted": [
@@ -45250,6 +46000,13 @@
      "views": 103489,
      "confidence": "hi",
      "anchor": "a18"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 37,
+     "views": 56991,
+     "confidence": "hi",
+     "anchor": "a33"
     }
    ]
   },
@@ -47145,10 +47902,6 @@
    ],
    "sources": [
     {
-     "title": "TIME (republished by DNYUZ)",
-     "url": "https://dnyuz.com/2026/12/25/robert-eggers-on-werwulfs-ending-and-why-the-film-was-always-going-to-be-incredibly-bleak-and-merciless/"
-    },
-    {
      "title": "Bloody Disgusting",
      "url": "https://bloody-disgusting.com/movie/3978803/werwulf-interview-robert-eggers-explained-ending-spoilers/"
     },
@@ -47183,6 +47936,18 @@
     {
      "title": "Rotten Tomatoes",
      "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Dread Central",
+     "url": "https://www.dreadcentral.com/box-office/602381/werwulf-theater-walkouts-robert-eggers/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/30/werwulf-aaron-taylor-johnson-naked-scenes/"
+    },
+    {
+     "title": "BANG Showbiz (via Yahoo Movies Canada)",
+     "url": "https://ca.movies.yahoo.com/aaron-taylor-johnson-studied-real-160000892.html"
     }
    ],
    "timeline": [
@@ -47201,6 +47966,10 @@
     {
      "date": "2026-12-29",
      "text": "Robert Eggers' page stayed busy on 29th Dec, four days after Werwulf opened and amid replies to his Terrifier remarks."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Coverage of Robert Eggers' Werwulf continued on 30th Dec 2026, after reports of walkouts and debate over his Terrifier remarks."
     }
    ],
    "charted": [
@@ -47229,6 +47998,13 @@
      "date": "2026-12-29",
      "rank": 38,
      "views": 59671,
+     "confidence": "hi",
+     "anchor": "a34"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 38,
+     "views": 56913,
      "confidence": "hi",
      "anchor": "a34"
     }
@@ -50512,8 +51288,8 @@
    "type": "Film",
    "first_charted": "2026-12-03",
    "cause": {
-    "text": "Revised: Avengers: Doomsday answering this film's post-credits question, on top of the stored extended re-release, now in the background (inference).",
-    "confidence": "md"
+    "text": "Revised: the extended edition's arrival on Netflix in the US on 29th Dec, which replaces the stored link to Avengers: Doomsday as the main cause because views rose on the release day and peaked on the next",
+    "confidence": "hi"
    },
    "cause_history": [
     {
@@ -50526,6 +51302,12 @@
      "date": "2026-12-20",
      "text": "Revised: Avengers: Doomsday answering this film's post-credits question, on top of the stored extended re-release, now in the background (inference).",
      "confidence": "md",
+     "note": "Confidence changed"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Revised: the extended edition's arrival on Netflix in the US on 29th Dec, which replaces the stored link to Avengers: Doomsday as the main cause because views rose on the release day and peaked on the next",
+     "confidence": "hi",
      "note": "Confidence changed"
     }
    ],
@@ -50569,6 +51351,14 @@
     {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    },
+    {
+     "title": "Parade via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/spider-man-brand-day-extended-025425739.html"
+    },
+    {
+     "title": "CBR",
+     "url": "https://www.cbr.com/spider-man-brand-new-day-marvel-officially-streaming-on-netflix/"
     }
    ],
    "timeline": [
@@ -50579,6 +51369,10 @@
     {
      "date": "2026-12-20",
      "text": "Doomsday's opening weekend sent readers back to this film."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Readers looked up Spider-Man: Brand New Day on 30th Dec, the day after its extended edition arrived on Netflix in the US."
     }
    ],
    "charted": [
@@ -50595,6 +51389,13 @@
      "views": 56433,
      "confidence": "md",
      "anchor": "a33"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 22,
+     "views": 79950,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -53332,10 +54133,6 @@
    ],
    "sources": [
     {
-     "title": "BritBrief",
-     "url": "https://britbrief.co.uk/entertainment/streaming/cliff-booths-fate-in-netflix-spin-off-sparks-debate.html"
-    },
-    {
      "title": "TV Insider",
      "url": "https://www.tvinsider.com/1306346/the-further-mis-adventures-of-cliff-booth-ending-explained/"
     },
@@ -53378,6 +54175,10 @@
     {
      "title": "Netflix Tudum",
      "url": "https://www.netflix.com/tudum/articles/top-10-december-21-2026"
+    },
+    {
+     "title": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/"
     }
    ],
    "timeline": [
@@ -53408,6 +54209,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 Netflix reported 20.9 million views for the film's first five days, first on its English-language film chart."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 the film was in its second week on Netflix, after 20.9 million views put it first on the English-language film chart."
     }
    ],
    "charted": [
@@ -53459,6 +54264,13 @@
      "views": 116880,
      "confidence": "hi",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 17,
+     "views": 101866,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -53819,22 +54631,6 @@
    ],
    "sources": [
     {
-     "title": "The Numbers",
-     "url": "https://www.the-numbers.com/movie/hunger-games-the-sunrise-on-the-reaping-(2026)"
-    },
-    {
-     "title": "ABC News 4",
-     "url": "https://abcnews4.com/news/entertainment/a-resurgent-hunger-games-goes-big-at-the-box-office-despite-competition-of-gta-vi"
-    },
-    {
-     "title": "Flickering Myth",
-     "url": "https://www.flickeringmyth.com/?p=2005485"
-    },
-    {
-     "title": "HNGN",
-     "url": "https://www.hngn.com/articles/274007/20261201/hunger-games-prequel-rules-thanksgiving-disneys-hexed-stumbles.htm"
-    },
-    {
      "title": "Screen Daily",
      "url": "https://www.screendaily.com/news/sunrise-on-the-reaping-fires-up-hunger-games-franchise-on-120m-at-us-box-office/5222667.article"
     },
@@ -53865,6 +54661,22 @@
     {
      "title": "Rotten Tomatoes",
      "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
+    },
+    {
+     "title": "Capital FM",
+     "url": "https://www.capitalfm.com/news/tv-film/hunger-games-sunrise-on-the-reaping-deleted-scenes-streaming/"
+    },
+    {
+     "title": "FandomWire",
+     "url": "https://fandomwire.com/the-hunger-games-mckenna-grace-missing-platforms-backlash/"
+    },
+    {
+     "title": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/mckenna-grace-accounts-inaccessible-hunger-games-criticism-1842034"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
     }
    ],
    "timeline": [
@@ -53907,6 +54719,10 @@
     {
      "date": "2026-12-29",
      "text": "The Hunger Games: Sunrise on the Reaping became available to buy or rent at home in the US on 28th to 29th Dec."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Debate continued on 30th Dec over deleted scenes in the digital release of The Hunger Games: Sunrise on the Reaping."
     }
    ],
    "charted": [
@@ -53979,6 +54795,13 @@
      "views": 58512,
      "confidence": "hi",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 34,
+     "views": 58037,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -57430,18 +58253,6 @@
    ],
    "sources": [
     {
-     "title": "Comic Basics",
-     "url": "https://www.comicbasics.com/werwulf-draws-a-divisive-cinemascore-after-robert-eggers-christmas-gamble/"
-    },
-    {
-     "title": "Asianet Newsable (ANI)",
-     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
-    },
-    {
-     "title": "Slate",
-     "url": "https://slate.com/culture/2026/12/werwulf-werewolf-movie-ending-robert-eggers-aaron-taylor-johnson.html"
-    },
-    {
      "title": "TIME (republished by DNYUZ)",
      "url": "https://dnyuz.com/2026/12/25/robert-eggers-on-werwulfs-ending-and-why-the-film-was-always-going-to-be-incredibly-bleak-and-merciless/"
     },
@@ -57476,6 +58287,18 @@
     {
      "title": "Dread Central",
      "url": "https://dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/30/werwulf-aaron-taylor-johnson-naked-scenes/"
+    },
+    {
+     "title": "Dread Central",
+     "url": "https://www.dreadcentral.com/box-office/602381/werwulf-theater-walkouts-robert-eggers/"
+    },
+    {
+     "title": "BANG Showbiz (via Yahoo Movies Canada)",
+     "url": "https://ca.movies.yahoo.com/aaron-taylor-johnson-studied-real-160000892.html"
     }
    ],
    "timeline": [
@@ -57514,6 +58337,10 @@
     {
      "date": "2026-12-29",
      "text": "Werwulf was on its fifth day in North American cinemas on 29th Dec, after an estimated $20 million opening."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Interviews with lead actor Aaron Taylor-Johnson were published on 30th Dec, after reports of viewers walking out of Werwulf and before its UK release on 1st Jan."
     }
    ],
    "charted": [
@@ -57577,6 +58404,13 @@
      "date": "2026-12-29",
      "rank": 8,
      "views": 205728,
+     "confidence": "hi",
+     "anchor": "a5"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 8,
+     "views": 208736,
      "confidence": "hi",
      "anchor": "a5"
     }
@@ -58296,6 +59130,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 views fell to 55,919 from 77,418 on 28th Dec, with no legal or other news trigger found."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 views rose to 62,223 from 55,919 on 29th Dec, with no trigger found."
     }
    ],
    "charted": [
@@ -58431,6 +59269,13 @@
      "views": 55919,
      "confidence": "lo",
      "anchor": "a37"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 31,
+     "views": 62223,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
@@ -58707,6 +59552,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 views were 433,802 against 422,558 on 28th Dec; no news or domain-industry trigger was found, and automated traffic is suspected but not confirmed."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 views rose to 729,424, the highest of the 28 days, with no trigger found; automated traffic is suspected but not confirmed."
     }
    ],
    "charted": [
@@ -59064,6 +59913,13 @@
      "date": "2026-12-29",
      "rank": 4,
      "views": 433802,
+     "confidence": "lo",
+     "anchor": "a1"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 2,
+     "views": 729424,
      "confidence": "lo",
      "anchor": "a1"
     }
@@ -59625,6 +60481,10 @@
     {
      "date": "2026-12-29",
      "text": "On 29th Dec 2026 views fell to 65,851 from 80,187 on 28th Dec, with no trigger found for the earlier rise."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 views were almost level at 64,487, with no trigger found for the rise that began on 22nd Dec."
     }
    ],
    "charted": [
@@ -59697,6 +60557,13 @@
      "views": 65851,
      "confidence": "lo",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 27,
+     "views": 64487,
+     "confidence": "lo",
+     "anchor": "a23"
     }
    ]
   },
@@ -59802,6 +60669,10 @@
     {
      "title": "CBR",
      "url": "https://www.cbr.com/vin-diesel-xxx-return-of-xander-cage-action-paramount-plus-january-2027/"
+    },
+    {
+     "title": "WikiPop",
+     "url": "https://wikipop.sowin.io/year/2026/"
     }
    ],
    "timeline": [
@@ -59832,6 +60703,10 @@
     {
      "date": "2026-12-28",
      "text": "On 28th Dec 2026 views fell to 70,991 from 130,230, with no film or streaming trigger found."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "On 30th Dec 2026 views rose slightly to 57,539 from 52,144 on 29th Dec, with no trigger found."
     }
    ],
    "charted": [
@@ -59883,6 +60758,13 @@
      "views": 70991,
      "confidence": "lo",
      "anchor": "a36"
+    },
+    {
+     "date": "2026-12-30",
+     "rank": 36,
+     "views": 57539,
+     "confidence": "lo",
+     "anchor": "a32"
     }
    ]
   },
