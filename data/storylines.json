@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "groups": [
   {
    "id": "holmes-documentary",
@@ -594,7 +594,8 @@
     "secret-wars",
     "vanessa-kirby",
     "tony-stark-marvel-cinematic-universe",
-    "list-of-highest-grossing-films"
+    "list-of-highest-grossing-films",
+    "paul-rudd"
    ]
   },
   {
@@ -1060,6 +1061,38 @@
    "members": [
     "mazzy-star",
     "hope-sandoval"
+   ]
+  },
+  {
+   "id": "new-years-eve-2026",
+   "title": "New Year's Eve 2026",
+   "summary": "New Year's Eve on 31st Dec 2026 and the start of 2027, with the song and the grape-eating custom tied to midnight.",
+   "members": [
+    "new-year-s-eve",
+    "auld-lang-syne",
+    "twelve-grapes",
+    "2027"
+   ]
+  },
+  {
+   "id": "uk-new-years-eve-tv-2026",
+   "title": "BBC New Year's Eve TV 2026",
+   "summary": "People and groups billed on BBC One and BBC Two programmes on 31st Dec 2026; the link between the broadcasts and the reading is inferred.",
+   "members": [
+    "linford-christie",
+    "steps-pop-group",
+    "sharleen-spiteri",
+    "paul-heaton",
+    "andrew-scott-actor"
+   ]
+  },
+  {
+   "id": "fiesta-bowl-utah-miami-2026",
+   "title": "Utah v Miami, Fiesta Bowl",
+   "summary": "Utah's 35-18 win over Miami in the Fiesta Bowl playoff quarterfinal on 30th Dec 2026 (US time), its quarterback and its head coach.",
+   "members": [
+    "devon-dampier",
+    "morgan-scalley"
    ]
   }
  ],
@@ -2798,6 +2831,10 @@
     {
      "date": "2026-12-30",
      "text": "Reports on 30th Dec 2026 covered Trump's statement that Rubio had delivered US terms to Cuba, and Trump's formal notice of the strike to Congress."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 Southwest cancelled its Havana flights through 4th Jan, and foreign medical students continued to leave Cuba."
     }
    ],
    "charted": [
@@ -2821,6 +2858,13 @@
      "views": 75862,
      "confidence": "hi",
      "anchor": "a20"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 34,
+     "views": 53284,
+     "confidence": "hi",
+     "anchor": "a30"
     }
    ]
   },
@@ -3535,6 +3579,51 @@
    ]
   },
   {
+   "id": "2027",
+   "title": "2027",
+   "canonical": "2027",
+   "url": "https://en.wikipedia.org/wiki/2027",
+   "type": "Year",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "The year 2027 began in the first time zones on 31st Dec 2026 (UTC), on New Year's Eve",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "The year 2027 began in the first time zones on 31st Dec 2026 (UTC), on New Year's Eve",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+    },
+    {
+     "title": "LiveNOW from FOX",
+     "url": "https://www.livenowfox.com/news/new-years-2027-live"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Wikipedia's page for the year 2027 and its scheduled events. Auckland and Sydney were the first major cities to welcome the new year on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 46,
+     "views": 48317,
+     "confidence": "hi",
+     "anchor": "a42"
+    }
+   ]
+  },
+  {
    "id": "2027-fifa-women-s-world-cup",
    "title": "2027 FIFA Women's World Cup",
    "canonical": "2027_FIFA_Women's_World_Cup",
@@ -3608,10 +3697,6 @@
    ],
    "sources": [
     {
-     "title": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
-    },
-    {
      "title": "Sporting Life",
      "url": "https://www.sportinglife.com/darts/news/darts-results-archie-self-produces-stunning-finish-to-reach-the-third-round-of-the-pdc-world-championship/236183"
     },
@@ -3654,6 +3739,10 @@
     {
      "title": "The 42",
      "url": "https://www.the42.ie/luke-humphries-darts-results-7271759-Dec2026/"
+    },
+    {
+     "title": "The Independent (via Newswav)",
+     "url": "https://newswav.com/article/world-darts-championship-2027-results-and-schedule-as-luke-littler-bids-to-A2612_1PAjek"
     }
    ],
    "timeline": [
@@ -3720,6 +3809,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 Luke Humphries beat Jermaine Wattimena 4-1, Gary Anderson beat Daryl Gurney 4-0 and Ross Smith beat Stephen Bunting 4-2 to reach the quarter-finals."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "No matches were listed for 31st Dec 2026, between the end of the fourth round on 30th Dec and the quarter-finals on 1st Jan 2027."
     }
    ],
    "charted": [
@@ -3834,6 +3927,13 @@
      "views": 137087,
      "confidence": "hi",
      "anchor": "a10"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 32,
+     "views": 54417,
+     "confidence": "hi",
+     "anchor": "a28"
     }
    ]
   },
@@ -4120,6 +4220,10 @@
     {
      "title": "Filmibeat",
      "url": "https://www.filmibeat.com/telugu/news/2026/aakasamlo-oka-tara-now-streaming-on-ott-where-watch-dulquer-salmaan-satvika-veeravalli-film-online-542303.html"
+    },
+    {
+     "title": "MediaNews4U",
+     "url": "https://www.medianews4u.com/aakasamlo-oka-tara-draws-12-82-million-netflix-viewers-84-of-them-under-35-chrome-dm-cott/"
     }
    ],
    "timeline": [
@@ -4146,6 +4250,10 @@
     {
      "date": "2026-12-30",
      "text": "30th Dec 2026 was the film's sixth day on Netflix, with no separate news event found."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "31st Dec 2026 was the film's seventh day on Netflix, with no separate news event found."
     }
    ],
    "charted": [
@@ -4190,6 +4298,13 @@
      "views": 90792,
      "confidence": "hi",
      "anchor": "a16"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 23,
+     "views": 70217,
+     "confidence": "hi",
+     "anchor": "a19"
     }
    ]
   },
@@ -5310,12 +5425,20 @@
     {
      "title": "The Next Web",
      "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
+    },
+    {
+     "title": "Kalkine",
+     "url": "https://kalkine.com.au/news/artificial-intelligence/meta-nasdaqmeta-ai-chief-alexandr-wang-says-sorry-as-private-humans-are-so-stupid-talk-surfaces"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-30",
      "text": "Meta's chief AI officer and Scale AI co-founder. A leaked recording published on 29th Dec had Wang using a slur and calling humans stupid, and Wang apologised."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "No new development was found on 31st Dec 2026 after Wang's 29th Dec apology for remarks in a leaked recording."
     }
    ],
    "charted": [
@@ -5325,6 +5448,13 @@
      "views": 109188,
      "confidence": "hi",
      "anchor": "a13"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 45,
+     "views": 48641,
+     "confidence": "hi",
+     "anchor": "a41"
     }
    ]
   },
@@ -5477,6 +5607,51 @@
      "views": 146373,
      "confidence": "hi",
      "anchor": "a12"
+    }
+   ]
+  },
+  {
+   "id": "alias-rukmini",
+   "title": "Alias Rukmini",
+   "canonical": "Alias_Rukmini",
+   "url": "https://en.wikipedia.org/wiki/Alias_Rukmini",
+   "type": "Film",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "The film's Netflix streaming premiere, scheduled for 31st Dec 2026, 27 days after its cinema release",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "The film's Netflix streaming premiere, scheduled for 31st Dec 2026, 27 days after its cinema release",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/entertainment/alias-rukmini-s-ott-debut-details/story"
+    },
+    {
+     "title": "Filmibeat",
+     "url": "https://www.filmibeat.com/telugu/news/2026/alias-rukmini-ott-release-date-platform-when-where-to-watch-nithiin-aafiya-sayed-film-online-542723.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Telugu romantic comedy starring Nithiin as a secret writer of adult fiction. Its Netflix premiere was set for 31st Dec, 27 days after its cinema release."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 39,
+     "views": 50827,
+     "confidence": "hi",
+     "anchor": "a35"
     }
    ]
   },
@@ -6193,6 +6368,59 @@
      "views": 97435,
      "confidence": "hi",
      "anchor": "a15"
+    }
+   ]
+  },
+  {
+   "id": "andrew-scott-actor",
+   "title": "Andrew Scott (actor)",
+   "canonical": "Andrew_Scott_(actor)",
+   "url": "https://en.wikipedia.org/wiki/Andrew_Scott_%28actor%29",
+   "type": "Actor",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Andrew Scott billed as a guest on The Graham Norton New Year's Eve Show on BBC One at 22:30 on 31st Dec",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Andrew Scott billed as a guest on The Graham Norton New Year's Eve Show on BBC One at 22:30 on 31st Dec",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Memorable TV",
+     "url": "https://www.memorabletv.com/news/steps-blue-share-bbc-ones-big-nye-party-graham/"
+    },
+    {
+     "title": "TV Guide UK",
+     "url": "https://www.tvguide.co.uk/articles/new-years-eve-tv-2026-graham-norton-jools-annual-hootenanny-and-the-big-nye-party-lead-the-countdown/"
+    },
+    {
+     "title": "TV Guide Listings",
+     "url": "https://tv-guide-listings.co.uk/christmas-tv-guide/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/30/new-year-honours-2027-celebrities/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Irish stage and screen actor. He was billed as a guest on BBC One's Graham Norton New Year's Eve Show on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 42,
+     "views": 49856,
+     "confidence": "md",
+     "anchor": "a38"
     }
    ]
   },
@@ -7035,6 +7263,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 views were 88,984, near the usual level, with no event identified."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 views were 77,493, near the usual level, with no event identified."
     }
    ],
    "charted": [
@@ -7366,6 +7598,13 @@
      "views": 88984,
      "confidence": "lo",
      "anchor": "a17"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 19,
+     "views": 77493,
+     "confidence": "lo",
+     "anchor": "a16"
     }
    ]
   },
@@ -8331,6 +8570,51 @@
    ]
   },
   {
+   "id": "auld-lang-syne",
+   "title": "Auld Lang Syne",
+   "canonical": "Auld_Lang_Syne",
+   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+   "type": "Song",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "New Year's Eve fell on 31st Dec 2026, when the song is traditionally sung at midnight",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "New Year's Eve fell on 31st Dec 2026, when the song is traditionally sung at midnight",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Geographic",
+     "url": "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition"
+    },
+    {
+     "title": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "A Scottish song with words by Robert Burns, traditionally sung at midnight on New Year's Eve. New Year's Eve celebrations took place worldwide on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 21,
+     "views": 73504,
+     "confidence": "hi",
+     "anchor": "a17"
+    }
+   ]
+  },
+  {
    "id": "avatar-seven-havens",
    "title": "Avatar: Seven Havens",
    "canonical": "Avatar:_Seven_Havens",
@@ -8428,14 +8712,6 @@
    ],
    "sources": [
     {
-     "title": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
-    },
-    {
-     "title": "Asianet Newsable (ANI)",
-     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
-    },
-    {
      "title": "Complex",
      "url": "https://www.complex.com/pop-culture/a/will-lavin/robert-downey-jr-doom-christmas-list-secret-wars"
     },
@@ -8474,6 +8750,14 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/30"
+    },
+    {
+     "title": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
     }
    ],
    "timeline": [
@@ -8588,6 +8872,10 @@
     {
      "date": "2026-12-30",
      "text": "Avengers: Doomsday was reported on 30th Dec at $1.63 billion worldwide, the third-highest total among 2026 releases."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Avengers: Doomsday entered 31st Dec with $700.6 million in North America and was forecast to lead the New Year weekend."
     }
    ],
    "charted": [
@@ -8784,6 +9072,13 @@
      "date": "2026-12-30",
      "rank": 5,
      "views": 314008,
+     "confidence": "hi",
+     "anchor": "a2"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 5,
+     "views": 274387,
      "confidence": "hi",
      "anchor": "a2"
     }
@@ -14082,14 +14377,6 @@
    ],
    "sources": [
     {
-     "title": "ABC7 News",
-     "url": "https://abc7news.com/post/clint-eastwoods-legacy-lives-carmel-sea-where-he-served-mayor/20191806/"
-    },
-    {
-     "title": "RedState",
-     "url": "https://redstate.com/jenniferoo/2026/12/24/law-enforcement-veterans-communities-and-gun-manufacturers-pay-homage-to-clint-eastwood-n2210823"
-    },
-    {
      "title": "Stéphane Larue",
      "url": "https://stephanelarue.com/clint-eastwood-tf1-la-mule-cry-macho-25-decembre/"
     },
@@ -14128,6 +14415,14 @@
     {
      "title": "Around Prague",
      "url": "https://aroundprague.cz/en/news/us/where-will-clint-eastwoods-ashes-be-kept-what-his-death-certificate-shows"
+    },
+    {
+     "title": "Fox 32 Chicago",
+     "url": "https://www.fox32chicago.com/news/celebrity-deaths-2026-list"
+    },
+    {
+     "title": "ABC7 Los Angeles",
+     "url": "https://abc7.com/post/famous-people-died-2025/18669120/"
     }
    ],
    "timeline": [
@@ -14162,6 +14457,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 readers were still coming to the page eight days after Clint Eastwood's death at 96, with his funeral being kept private."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 reports citing his death certificate said Clint Eastwood's ashes would be kept in Carmel, California."
     }
    ],
    "charted": [
@@ -14220,6 +14519,13 @@
      "views": 114666,
      "confidence": "hi",
      "anchor": "a12"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 17,
+     "views": 87156,
+     "confidence": "hi",
+     "anchor": "a14"
     }
    ]
   },
@@ -16306,18 +16612,6 @@
    ],
    "sources": [
     {
-     "title": "Scripps News",
-     "url": "https://www.scrippsnews.com/obituaries/notable-deaths-of-2026-remembering-the-celebrities-and-influential-figures-we-lost"
-    },
-    {
-     "title": "Legacy.com",
-     "url": "https://www.legacy.com/us/obituaries/local/new-york/new-york-city"
-    },
-    {
-     "title": "TMZ",
-     "url": "https://www.tmz.com/categories/celebrity-death/"
-    },
-    {
      "title": "TMZ",
      "url": "https://www.tmz.com/2026/12/27/clint-eastwood-daughter-morgan-pays-tribute-to-late-dad/"
     },
@@ -16352,6 +16646,18 @@
     {
      "title": "ABC News (AP)",
      "url": "https://abcnews.com/Entertainment/wireStory/philomena-lee-irish-mother-inspired-oscar-nominated-film-139262100"
+    },
+    {
+     "title": "Fox 32 Chicago",
+     "url": "https://www.fox32chicago.com/news/celebrity-deaths-2026-list"
+    },
+    {
+     "title": "ABC7 Los Angeles",
+     "url": "https://abc7.com/post/famous-people-died-2025/18669120/"
+    },
+    {
+     "title": "Parity AI",
+     "url": "https://parityai.pro/data/wikipedia-most-read-2026"
     }
    ],
    "timeline": [
@@ -16570,6 +16876,10 @@
     {
      "date": "2026-12-30",
      "text": "Santos goalkeeper Diógenes, 25, was confirmed dead on 30th Dec 2026 after a boat accident; views of the deaths list stayed at their usual level."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 views stayed near the usual level; film producer Sidney Kimmel, who died on 29th Dec at 98, was among the latest reported deaths."
     }
    ],
    "charted": [
@@ -16964,6 +17274,13 @@
      "views": 144943,
      "confidence": "md",
      "anchor": "a9"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 8,
+     "views": 154974,
+     "confidence": "md",
+     "anchor": "a5"
     }
    ]
   },
@@ -17366,6 +17683,51 @@
    ]
   },
   {
+   "id": "devon-dampier",
+   "title": "Devon Dampier",
+   "canonical": "Devon_Dampier",
+   "url": "https://en.wikipedia.org/wiki/Devon_Dampier",
+   "type": "College football player",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Dampier accounted for three touchdowns in Utah's 35-18 Fiesta Bowl playoff win over Miami on 30th Dec local time, played on 31st Dec in UTC",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Dampier accounted for three touchdowns in Utah's 35-18 Fiesta Bowl playoff win over Miami on 30th Dec local time, played on 31st Dec in UTC",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/30/live-coverage-utah-football-fiesta-bowl-miami/"
+    },
+    {
+     "title": "College Football Playoff",
+     "url": "https://collegefootballplayoff.com/sports/2026/12/31/QF-fiesta-recap"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Utah's quarterback. He accounted for three touchdowns as Utah beat Miami 35-18 in the Fiesta Bowl, a playoff quarterfinal, on the night of 30th Dec US time."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 26,
+     "views": 61695,
+     "confidence": "hi",
+     "anchor": "a22"
+    }
+   ]
+  },
+  {
    "id": "di-genes-footballer-born-2001",
    "title": "Diógenes (footballer, born 2001)",
    "canonical": "Diógenes_(footballer,_born_2001)",
@@ -17392,12 +17754,20 @@
     {
      "title": "The Rio Times",
      "url": "https://www.riotimesonline.com/santos-goalkeeper-diogenes-found-dead-buzios-boat-crash/"
+    },
+    {
+     "title": "Lance!",
+     "url": "https://www.lance.com.br/santos/velorio-de-diogenes-e-familiares-muda-de-data-e-local-apos-atraso-na-liberacao-dos-corpos.html"
     }
    ],
    "timeline": [
     {
      "date": "2026-12-30",
      "text": "Goalkeeper for the Brazilian club Santos, aged 25. Diógenes was found dead on 30th Dec after a boat accident off Búzios on 29th Dec that also killed three others."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "The wake for Diógenes planned for 31st Dec 2026 at Santos's stadium was postponed to January because of delays in releasing the bodies."
     }
    ],
    "charted": [
@@ -17407,6 +17777,13 @@
      "views": 156615,
      "confidence": "hi",
      "anchor": "a6"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 29,
+     "views": 56657,
+     "confidence": "hi",
+     "anchor": "a25"
     }
    ]
   },
@@ -18961,18 +19338,6 @@
    ],
    "sources": [
     {
-     "title": "Global Times",
-     "url": "https://www.globaltimes.cn/page/202612/1376536.shtml"
-    },
-    {
-     "title": "Box Office Pro",
-     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
-    },
-    {
-     "title": "Box Office Watch",
-     "url": "https://boxofficewatch.com/analysis/week-52"
-    },
-    {
      "title": "TheWrap",
      "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/"
     },
@@ -19007,6 +19372,18 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row"
+    },
+    {
+     "title": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/30"
     }
    ],
    "timeline": [
@@ -19101,6 +19478,10 @@
     {
      "date": "2026-12-30",
      "text": "Dune: Part Three was reported on 30th Dec to have passed $400 million worldwide, ahead of Dune: Part Two at the same point."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Dune: Part Three was scheduled to open in mainland China on 31st Dec after a dispute over a costume inspired by the Dalai Lama's robe."
     }
    ],
    "charted": [
@@ -19264,6 +19645,13 @@
      "views": 135431,
      "confidence": "hi",
      "anchor": "a11"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 11,
+     "views": 115905,
+     "confidence": "hi",
+     "anchor": "a8"
     }
    ]
   },
@@ -20176,6 +20564,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 Debicki's film Cliff Booth was in its second week on Netflix; no separate story about the actress was found."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 Debicki's film Cliff Booth was first on FlixPatrol's worldwide Netflix film chart."
     }
    ],
    "charted": [
@@ -20227,6 +20619,13 @@
      "views": 57870,
      "confidence": "hi",
      "anchor": "a31"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 40,
+     "views": 50803,
+     "confidence": "hi",
+     "anchor": "a36"
     }
    ]
   },
@@ -21423,6 +21822,10 @@
     {
      "title": "Proceso",
      "url": "https://www.proceso.com.mx/internacional/2026/12/30/rubio-hablo-con-nieto-de-raul-castro-tras-ataque-386436.html"
+    },
+    {
+     "title": "Antigua News",
+     "url": "https://antigua.news/on-live/us-strikes-cuba-havana-live-updates"
     }
    ],
    "timeline": [
@@ -21437,6 +21840,10 @@
     {
      "date": "2026-12-30",
      "text": "No separate event was confirmed for 30th Dec 2026; reading continued after the US strike on Havana, as reports covered US contact with the Castro family."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "No separate event about Castro was confirmed for 31st Dec 2026; the page was still being read after the US strike on Havana on 28th Dec."
     }
    ],
    "charted": [
@@ -21460,6 +21867,13 @@
      "views": 96051,
      "confidence": "md",
      "anchor": "a15"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 43,
+     "views": 49642,
+     "confidence": "md",
+     "anchor": "a39"
     }
    ]
   },
@@ -25099,10 +25513,6 @@
    ],
    "sources": [
     {
-     "title": "Forbes",
-     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/26/harry-potter-tv-series-vs-movie-the-18-biggest-changes-in-hbos-first-two-episodes/"
-    },
-    {
      "title": "HarryPotterTVSeries.com",
      "url": "https://harrypottertvseries.com/news/harry-potter-hbo-viewership-records-to-beat/"
     },
@@ -25145,6 +25555,10 @@
     {
      "title": "Vía País",
      "url": "https://viapais.com.ar/streaming/harrypotter-dominicmclaughlin-hbo-serie-actor-seriehbo_0_bqiwee2hW4.html"
+    },
+    {
+     "title": "Archyde",
+     "url": "https://www.archyde.com/harry-potter-episode-3-release-date-expect-january-3/"
     }
    ],
    "timeline": [
@@ -25171,6 +25585,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 the series was between episodes, after HBO's record 46.8 million premiere audience and before episode 3 on 3rd Jan 2027."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec the Harry Potter series was between its 25th Dec two-episode premiere and episode 3, scheduled for 3rd Jan."
     }
    ],
    "charted": [
@@ -25213,6 +25631,13 @@
      "date": "2026-12-30",
      "rank": 10,
      "views": 155740,
+     "confidence": "hi",
+     "anchor": "a7"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 10,
+     "views": 125013,
      "confidence": "hi",
      "anchor": "a7"
     }
@@ -26873,6 +27298,10 @@
     {
      "title": "Bollywood Hungama",
      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-30-december-wednesday-collections-fall-10-to-rs-40-23-crores-king-leads-while-irandu-vaanam-crosses-rs-10-crores/"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/avengers-doomsday-and-king-lead-decembers-1500-crore-gross-box-office-haul-as-eetha-and-irandu-vaanam-strike-gold"
     }
    ],
    "timeline": [
@@ -26895,6 +27324,10 @@
     {
      "date": "2026-12-30",
      "text": "Irandu Vaanam had its best day in cinemas so far on 30th Dec 2026, with ₹12.80 crore net in India by Sacnilk's count."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Irandu Vaanam took ₹13.50 crore net in India on 31st Dec 2026, its seventh day, bringing its worldwide gross to ₹91.50 crore by Sacnilk's count."
     }
    ],
    "charted": [
@@ -26932,6 +27365,13 @@
      "views": 146739,
      "confidence": "hi",
      "anchor": "a8"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 9,
+     "views": 147504,
+     "confidence": "hi",
+     "anchor": "a6"
     }
    ]
   },
@@ -28528,6 +28968,51 @@
      "date": "2026-12-16",
      "rank": 29,
      "views": 54212,
+     "confidence": "hi",
+     "anchor": "a26"
+    }
+   ]
+  },
+  {
+   "id": "james-pearce-jr",
+   "title": "James Pearce Jr.",
+   "canonical": "James_Pearce_Jr.",
+   "url": "https://en.wikipedia.org/wiki/James_Pearce_Jr.",
+   "type": "NFL player",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Reports on 31st Dec that the Atlanta Falcons planned to release Pearce after a reported fight with teammate Za'Darius Smith",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Reports on 31st Dec that the Atlanta Falcons planned to release Pearce after a reported fight with teammate Za'Darius Smith",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/"
+    },
+    {
+     "title": "Sports Illustrated (On SI)",
+     "url": "https://www.si.com/nfl/falcons/onsi/falcons-faced-with-more-uncertainty-surrounding-james-pearce-jr"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Pass rusher drafted in the first round in 2025. On 31st Dec the Atlanta Falcons were reported to be planning his release after an alleged fight with a teammate."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 30,
+     "views": 56488,
      "confidence": "hi",
      "anchor": "a26"
     }
@@ -32775,14 +33260,6 @@
    ],
    "sources": [
     {
-     "title": "Box Office Watch",
-     "url": "https://boxofficewatch.com/analysis/week-52"
-    },
-    {
-     "title": "Screen Daily",
-     "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-jumanji-angry-birds-challenge-dunesday-at-christmas/5223676.article"
-    },
-    {
      "title": "Comic Basics",
      "url": "https://www.comicbasics.com/jumanji-open-world-wins-over-audiences-with-a-strong-grade-while-critics-stay-split/"
     },
@@ -32821,6 +33298,14 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/30"
+    },
+    {
+     "title": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
     }
    ],
    "timeline": [
@@ -32851,6 +33336,10 @@
     {
      "date": "2026-12-30",
      "text": "Jumanji: Open World was reported on 30th Dec at $74.5 million in North America after five days, second to Avengers: Doomsday."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Jumanji: Open World entered 31st Dec second at the North American box office, with $83.2 million after six days."
     }
    ],
    "charted": [
@@ -32902,6 +33391,13 @@
      "views": 65723,
      "confidence": "hi",
      "anchor": "a21"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 22,
+     "views": 70691,
+     "confidence": "hi",
+     "anchor": "a18"
     }
    ]
   },
@@ -34491,10 +34987,6 @@
    ],
    "sources": [
     {
-     "title": "What’s on Netflix",
-     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
-    },
-    {
      "title": "City of Boulder",
      "url": "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
     },
@@ -34537,6 +35029,10 @@
     {
      "title": "ABC7 Los Angeles (ABC News)",
      "url": "https://abc7.com/story/jonbent-ramseys-family-30-years-murder-fight/20184741/"
+    },
+    {
+     "title": "City of Boulder",
+     "url": "https://bouldercolorado.gov/jonbenet-ramsey-homicide"
     }
    ],
    "timeline": [
@@ -34619,6 +35115,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 interest eased further after the 30th anniversary on 26th Dec, with no new case development found."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 interest eased further after the 30th anniversary on 26th Dec, with no new case development found."
     }
    ],
    "charted": [
@@ -34761,6 +35261,13 @@
      "views": 64567,
      "confidence": "hi",
      "anchor": "a22"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 35,
+     "views": 53271,
+     "confidence": "hi",
+     "anchor": "a31"
     }
    ]
   },
@@ -34979,14 +35486,6 @@
    ],
    "sources": [
     {
-     "title": "Deccan Herald",
-     "url": "https://www.deccanherald.com/entertainment/king-fdfs-king-sized-blockbuster-or-patience-testing-shah-rukh-khan-starrer-draws-mixed-fan-reactions-4265999"
-    },
-    {
-     "title": "The Quint",
-     "url": "https://www.thequint.com/entertainment/movie-reviews/king-review-shah-rukh-khan-deepika-suhana"
-    },
-    {
      "title": "Gulf News",
      "url": "https://gulfnews.com/entertainment/king-box-office-day-1-shah-rukh-khans-film-off-to-faster-start-than-dhurandhar-1.500794876"
     },
@@ -35025,6 +35524,14 @@
     {
      "title": "India.com",
      "url": "https://india.com/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-starrer-crosses-rs-200-crore-milestone-despite-weekday-drop-check-earnings-8558382"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/quicknews/King_2026_Eighth_Day_Advance_Booking_Report"
+    },
+    {
+     "title": "Sacnilk",
+     "url": "https://www.sacnilk.com/news/avengers-doomsday-and-king-lead-decembers-1500-crore-gross-box-office-haul-as-eetha-and-irandu-vaanam-strike-gold"
     }
    ],
    "timeline": [
@@ -35063,6 +35570,10 @@
     {
      "date": "2026-12-30",
      "text": "King took ₹11.75 crore net in India on 30th Dec 2026, its seventh day, bringing its first week to ₹210.45 crore net."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026, its eighth day in cinemas, King was reported by Sacnilk to have passed ₹400 crore gross worldwide."
     }
    ],
    "charted": [
@@ -35126,6 +35637,13 @@
      "date": "2026-12-30",
      "rank": 6,
      "views": 270276,
+     "confidence": "hi",
+     "anchor": "a3"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 6,
+     "views": 220669,
      "confidence": "hi",
      "anchor": "a3"
     }
@@ -36690,6 +37208,55 @@
      "views": 44449,
      "confidence": "md",
      "anchor": "a42"
+    }
+   ]
+  },
+  {
+   "id": "linford-christie",
+   "title": "Linford Christie",
+   "canonical": "Linford_Christie",
+   "url": "https://en.wikipedia.org/wiki/Linford_Christie",
+   "type": "Sprinter",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Probably the BBC One broadcast of Celebrity Escape to the Country featuring Linford Christie at 18:30 on 31st Dec",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Probably the BBC One broadcast of Celebrity Escape to the Country featuring Linford Christie at 18:30 on 31st Dec",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TV Guide Listings",
+     "url": "https://tv-guide-listings.co.uk/christmas-tv-guide/"
+    },
+    {
+     "title": "TV Guide UK",
+     "url": "https://www.tvguide.co.uk/articles/new-years-eve-tv-2026-graham-norton-jools-annual-hootenanny-and-the-big-nye-party-lead-the-countdown/"
+    },
+    {
+     "title": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "British former sprinter. He was listed as the guest on BBC One's Celebrity Escape to the Country on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 18,
+     "views": 84460,
+     "confidence": "md",
+     "anchor": "a15"
     }
    ]
   },
@@ -40007,6 +40574,51 @@
    ]
   },
   {
+   "id": "mary-bell",
+   "title": "Mary Bell",
+   "canonical": "Mary_Bell",
+   "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+   "type": "Convicted killer",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Reports on 31st Dec that Mary Bell had died aged 69, after the Probation Service told a victim's family",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Reports on 31st Dec that Mary Bell had died aged 69, after the Probation Service told a victim's family",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITV News",
+     "url": "https://www.itv.com/news/2027-12-31/child-killer-mary-bell-has-died-victims-family-told"
+    },
+    {
+     "title": "The Telegraph via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/child-killer-mary-bell-dies-232357738.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "English woman convicted at 11 of the manslaughter of two young boys in Newcastle in 1968. Reports on 31st Dec said she had died, aged 69."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 12,
+     "views": 98033,
+     "confidence": "hi",
+     "anchor": "a9"
+    }
+   ]
+  },
+  {
    "id": "mary-peltola",
    "title": "Mary Peltola",
    "canonical": "Mary_Peltola",
@@ -41650,6 +42262,51 @@
    ]
   },
   {
+   "id": "morgan-scalley",
+   "title": "Morgan Scalley",
+   "canonical": "Morgan_Scalley",
+   "url": "https://en.wikipedia.org/wiki/Morgan_Scalley",
+   "type": "Football coach",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Scalley coached Utah to a 35-18 Fiesta Bowl playoff win over Miami on 30th Dec local time, played on 31st Dec in UTC",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Scalley coached Utah to a 35-18 Fiesta Bowl playoff win over Miami on 30th Dec local time, played on 31st Dec in UTC",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/30/live-coverage-utah-football-fiesta-bowl-miami/"
+    },
+    {
+     "title": "College Football Playoff",
+     "url": "https://collegefootballplayoff.com/sports/2026/12/31/QF-fiesta-recap"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Head coach of Utah's college football team. Utah beat Miami 35-18 in the Fiesta Bowl playoff quarterfinal on 30th Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 33,
+     "views": 54153,
+     "confidence": "hi",
+     "anchor": "a29"
+    }
+   ]
+  },
+  {
    "id": "mr-irrelevant-film",
    "title": "Mr. Irrelevant (film)",
    "canonical": "Mr._Irrelevant_(film)",
@@ -41902,6 +42559,10 @@
     {
      "date": "2026-12-30",
      "text": "Views stood at 236,507 on 30th Dec 2026 with no confirmed cause; reports that NPCI may delay its UPI app market share cap are a weak candidate."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "No confirmed cause was found for 31st Dec 2026, the date of NPCI's deadline for its UPI app market share cap; an extension had been reported as likely."
     }
    ],
    "charted": [
@@ -41932,6 +42593,13 @@
      "views": 236507,
      "confidence": "lo",
      "anchor": "a4"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 14,
+     "views": 89898,
+     "confidence": "lo",
+     "anchor": "a11"
     }
    ]
   },
@@ -42043,6 +42711,51 @@
      "views": 73362,
      "confidence": "hi",
      "anchor": "a28"
+    }
+   ]
+  },
+  {
+   "id": "new-year-s-eve",
+   "title": "New Year's Eve",
+   "canonical": "New_Year's_Eve",
+   "url": "https://en.wikipedia.org/wiki/New_Year%27s_Eve",
+   "type": "Holiday",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "The article's subject fell on 31st Dec 2026, with celebrations and live coverage worldwide",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "The article's subject fell on 31st Dec 2026, with celebrations and live coverage worldwide",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+    },
+    {
+     "title": "LiveNOW from FOX",
+     "url": "https://www.livenowfox.com/news/new-years-2027-live"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "The last day of the Gregorian calendar year. On 31st Dec, Sydney marked it with what was described as its biggest harbour fireworks display, under heavy security."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 13,
+     "views": 92074,
+     "confidence": "hi",
+     "anchor": "a10"
     }
    ]
   },
@@ -44408,6 +45121,59 @@
    ]
   },
   {
+   "id": "paul-heaton",
+   "title": "Paul Heaton",
+   "canonical": "Paul_Heaton",
+   "url": "https://en.wikipedia.org/wiki/Paul_Heaton",
+   "type": "Singer",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Paul Heaton billed as a performer on Jools' Annual Hootenanny on BBC Two at 23:30 on 31st Dec",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Paul Heaton billed as a performer on Jools' Annual Hootenanny on BBC Two at 23:30 on 31st Dec",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Little Schmidt Productions",
+     "url": "https://littleschmidtproductions.com/jools-holland-hootenanny/"
+    },
+    {
+     "title": "TV Guide UK",
+     "url": "https://www.tvguide.co.uk/articles/new-years-eve-tv-2026-graham-norton-jools-annual-hootenanny-and-the-big-nye-party-lead-the-countdown/"
+    },
+    {
+     "title": "Memorable TV",
+     "url": "https://www.memorabletv.com/news/steps-blue-share-bbc-ones-big-nye-party-graham/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/30/new-year-honours-2027-celebrities/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "English singer, formerly of The Housemartins and The Beautiful South. He was billed on Jools' Annual Hootenanny on BBC Two on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 41,
+     "views": 49958,
+     "confidence": "md",
+     "anchor": "a37"
+    }
+   ]
+  },
+  {
    "id": "paul-martin",
    "title": "Paul Martin",
    "canonical": "Paul_Martin",
@@ -44506,6 +45272,47 @@
      "views": 47990,
      "confidence": "hi",
      "anchor": "a38"
+    }
+   ]
+  },
+  {
+   "id": "paul-rudd",
+   "title": "Paul Rudd",
+   "canonical": "Paul_Rudd",
+   "url": "https://en.wikipedia.org/wiki/Paul_Rudd",
+   "type": "Actor",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Unknown: no news, edit or Talk page trigger was found for 31st Dec; Rudd's role in Avengers: Doomsday is background and does not explain the one-day jump",
+    "confidence": "lo"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Unknown: no news, edit or Talk page trigger was found for 31st Dec; Rudd's role in Avengers: Doomsday is background and does not explain the one-day jump",
+     "confidence": "lo",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kansas City Star via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/paul-rudd-had-most-adorable-173154687.html"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "American actor who plays Ant-Man in the Marvel films, including Avengers: Doomsday. No news, edit or Talk page trigger was found."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 38,
+     "views": 50942,
+     "confidence": "lo",
+     "anchor": "a34"
     }
    ]
   },
@@ -44872,6 +45679,51 @@
      "date": "2026-12-02",
      "rank": 15,
      "views": 141885,
+     "confidence": "hi",
+     "anchor": "a12"
+    }
+   ]
+  },
+  {
+   "id": "peter-walker-actor",
+   "title": "Peter Walker (actor)",
+   "canonical": "Peter_Walker_(actor)",
+   "url": "https://en.wikipedia.org/wiki/Peter_Walker_%28actor%29",
+   "type": "Deceased actor",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "News of Peter Walker's death at 99, which occurred on 12th Dec and was widely reported on 30th and 31st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "News of Peter Walker's death at 99, which occurred on 12th Dec and was widely reported on 30th and 31st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "DoYouRemember",
+     "url": "https://doyouremember.com/258353/peter-walker-marlboro-man-dies"
+    },
+    {
+     "title": "The Eastern Herald",
+     "url": "https://easternherald.com/2026/12/31/peter-walker-marlboro-man-actor-dies-at-99/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "American stage and TV actor, one of the early Marlboro Men. News spread on 30th and 31st Dec that he had died on 12th Dec, aged 99."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 15,
+     "views": 88159,
      "confidence": "hi",
      "anchor": "a12"
     }
@@ -47902,14 +48754,6 @@
    ],
    "sources": [
     {
-     "title": "Bloody Disgusting",
-     "url": "https://bloody-disgusting.com/movie/3978803/werwulf-interview-robert-eggers-explained-ending-spoilers/"
-    },
-    {
-     "title": "Asianet Newsable (ANI)",
-     "url": "https://newsable.asianetnews.com/entertainment/jumanji-open-world-sets-christmas-opening-record-at-box-office-articleshow-ht5l7a0"
-    },
-    {
      "title": "Associated Press (ClickOnDetroit)",
      "url": "https://www.clickondetroit.com/business/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/"
     },
@@ -47948,6 +48792,14 @@
     {
      "title": "BANG Showbiz (via Yahoo Movies Canada)",
      "url": "https://ca.movies.yahoo.com/aaron-taylor-johnson-studied-real-160000892.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/Werwulf-%282026%29"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/30"
     }
    ],
    "timeline": [
@@ -47970,6 +48822,10 @@
     {
      "date": "2026-12-30",
      "text": "Coverage of Robert Eggers' Werwulf continued on 30th Dec 2026, after reports of walkouts and debate over his Terrifier remarks."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Robert Eggers' film Werwulf was scheduled to open in Mexico on 31st Dec, one day before its UK release."
     }
    ],
    "charted": [
@@ -48007,6 +48863,13 @@
      "views": 56913,
      "confidence": "hi",
      "anchor": "a34"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 44,
+     "views": 49052,
+     "confidence": "hi",
+     "anchor": "a40"
     }
    ]
   },
@@ -50857,6 +51720,59 @@
    ]
   },
   {
+   "id": "sharleen-spiteri",
+   "title": "Sharleen Spiteri",
+   "canonical": "Sharleen_Spiteri",
+   "url": "https://en.wikipedia.org/wiki/Sharleen_Spiteri",
+   "type": "Singer",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Texas, fronted by Sharleen Spiteri, billed on Jools' Annual Hootenanny on BBC Two at 23:30 on 31st Dec",
+    "confidence": "md"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Texas, fronted by Sharleen Spiteri, billed on Jools' Annual Hootenanny on BBC Two at 23:30 on 31st Dec",
+     "confidence": "md",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Little Schmidt Productions",
+     "url": "https://littleschmidtproductions.com/jools-holland-hootenanny/"
+    },
+    {
+     "title": "TV Guide UK",
+     "url": "https://www.tvguide.co.uk/articles/new-years-eve-tv-2026-graham-norton-jools-annual-hootenanny-and-the-big-nye-party-lead-the-countdown/"
+    },
+    {
+     "title": "Memorable TV",
+     "url": "https://www.memorabletv.com/news/steps-blue-share-bbc-ones-big-nye-party-graham/"
+    },
+    {
+     "title": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/30/new-year-honours-2027-celebrities/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "Lead singer of the Glasgow band Texas. The band was billed on Jools' Annual Hootenanny on BBC Two on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 37,
+     "views": 51444,
+     "confidence": "md",
+     "anchor": "a33"
+    }
+   ]
+  },
+  {
    "id": "sheikh-hasina",
    "title": "Sheikh Hasina",
    "canonical": "Sheikh_Hasina",
@@ -51313,10 +52229,6 @@
    ],
    "sources": [
     {
-     "title": "Kotaku",
-     "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649"
-    },
-    {
      "title": "ComingSoon",
      "url": "https://www.comingsoon.net/movies/news/2236004-spider-man-brand-new-day-post-credits-doctor-strange-avengers-doomsday-return"
     },
@@ -51359,6 +52271,10 @@
     {
      "title": "CBR",
      "url": "https://www.cbr.com/spider-man-brand-new-day-marvel-officially-streaming-on-netflix/"
+    },
+    {
+     "title": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648131/spider-man-brand-new-day-extended-cut-begins-streaming-on-netflix"
     }
    ],
    "timeline": [
@@ -51373,6 +52289,10 @@
     {
      "date": "2026-12-30",
      "text": "Readers looked up Spider-Man: Brand New Day on 30th Dec, the day after its extended edition arrived on Netflix in the US."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec readers were still looking up Spider-Man: Brand New Day, two days after its extended cut reached Netflix."
     }
    ],
    "charted": [
@@ -51396,6 +52316,13 @@
      "views": 79950,
      "confidence": "hi",
      "anchor": "a19"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 25,
+     "views": 69110,
+     "confidence": "hi",
+     "anchor": "a21"
     }
    ]
   },
@@ -51978,6 +52905,55 @@
      "views": 64007,
      "confidence": "hi",
      "anchor": "a25"
+    }
+   ]
+  },
+  {
+   "id": "steps-pop-group",
+   "title": "Steps (pop group)",
+   "canonical": "Steps_(pop_group)",
+   "url": "https://en.wikipedia.org/wiki/Steps_%28pop_group%29",
+   "type": "Pop group",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "Steps co-headlining BBC One's The Big NYE Party with Steps and Blue, scheduled for 23:30 on 31st Dec",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "Steps co-headlining BBC One's The Big NYE Party with Steps and Blue, scheduled for 23:30 on 31st Dec",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Memorable TV",
+     "url": "https://www.memorabletv.com/news/steps-blue-share-bbc-ones-big-nye-party-graham/"
+    },
+    {
+     "title": "TV Guide UK",
+     "url": "https://www.tvguide.co.uk/articles/new-years-eve-tv-2026-graham-norton-jools-annual-hootenanny-and-the-big-nye-party-lead-the-countdown/"
+    },
+    {
+     "title": "TV Guide Listings",
+     "url": "https://tv-guide-listings.co.uk/christmas-tv-guide/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "British pop group known for Tragedy. They were billed with Blue as headliners of BBC One's New Year's Eve party on 31st Dec."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 27,
+     "views": 60509,
+     "confidence": "hi",
+     "anchor": "a23"
     }
    ]
   },
@@ -54213,6 +55189,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 the film was in its second week on Netflix, after 20.9 million views put it first on the English-language film chart."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 the film was first on FlixPatrol's worldwide Netflix film chart."
     }
    ],
    "charted": [
@@ -54271,6 +55251,13 @@
      "views": 101866,
      "confidence": "hi",
      "anchor": "a14"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 16,
+     "views": 87836,
+     "confidence": "hi",
+     "anchor": "a13"
     }
    ]
   },
@@ -54631,10 +55618,6 @@
    ],
    "sources": [
     {
-     "title": "Screen Daily",
-     "url": "https://www.screendaily.com/news/sunrise-on-the-reaping-fires-up-hunger-games-franchise-on-120m-at-us-box-office/5222667.article"
-    },
-    {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)"
     },
@@ -54677,6 +55660,10 @@
     {
      "title": "The Numbers",
      "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/29"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/30"
     }
    ],
    "timeline": [
@@ -54723,6 +55710,10 @@
     {
      "date": "2026-12-30",
      "text": "Debate continued on 30th Dec over deleted scenes in the digital release of The Hunger Games: Sunrise on the Reaping."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec The Hunger Games: Sunrise on the Reaping was newly available at home, with its deleted scenes prompting calls for an extended cut."
     }
    ],
    "charted": [
@@ -54802,6 +55793,13 @@
      "views": 58037,
      "confidence": "hi",
      "anchor": "a30"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 36,
+     "views": 52148,
+     "confidence": "hi",
+     "anchor": "a32"
     }
    ]
   },
@@ -56228,6 +57226,55 @@
      "views": 192363,
      "confidence": "lo",
      "anchor": "a4"
+    }
+   ]
+  },
+  {
+   "id": "twelve-grapes",
+   "title": "Twelve Grapes",
+   "canonical": "Twelve_Grapes",
+   "url": "https://en.wikipedia.org/wiki/Twelve_Grapes",
+   "type": "Tradition",
+   "first_charted": "2026-12-31",
+   "cause": {
+    "text": "The custom takes place at midnight on New Year's Eve, and a TikTok version of eating the grapes under a table was in the news in late December",
+    "confidence": "hi"
+   },
+   "cause_history": [
+    {
+     "date": "2026-12-31",
+     "text": "The custom takes place at midnight on New Year's Eve, and a TikTok version of eating the grapes under a table was in the news in late December",
+     "confidence": "hi",
+     "note": "First stated"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fast Company",
+     "url": "https://fastcompany.com/91661440/people-are-buying-grapes-for-new-years-eve-for-a-surprisingly-specific-reason"
+    },
+    {
+     "title": "Grazia",
+     "url": "https://graziamagazine.com/us/articles/why-some-people-eat-12-grapes-under-the-table-at-midnight-on-new-years-eve-and-where-the-tradition-really-comes-from-25497/"
+    },
+    {
+     "title": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "A Spanish custom of eating 12 grapes at midnight on New Year's Eve. On 29th Dec, Fast Company reported that TikTok users were eating them under a table."
+    }
+   ],
+   "charted": [
+    {
+     "date": "2026-12-31",
+     "rank": 28,
+     "views": 56750,
+     "confidence": "hi",
+     "anchor": "a24"
     }
    ]
   },
@@ -58253,18 +59300,6 @@
    ],
    "sources": [
     {
-     "title": "TIME (republished by DNYUZ)",
-     "url": "https://dnyuz.com/2026/12/25/robert-eggers-on-werwulfs-ending-and-why-the-film-was-always-going-to-be-incredibly-bleak-and-merciless/"
-    },
-    {
-     "title": "Bloody Disgusting",
-     "url": "https://bloody-disgusting.com/movie/3978803/werwulf-interview-robert-eggers-explained-ending-spoilers/"
-    },
-    {
-     "title": "Associated Press (ClickOnDetroit)",
-     "url": "https://www.clickondetroit.com/business/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/"
-    },
-    {
      "title": "JoBlo",
      "url": "https://www.joblo.com/weekend-box-office-avengers-doomsday-jumanji-werwulf/"
     },
@@ -58299,6 +59334,18 @@
     {
      "title": "BANG Showbiz (via Yahoo Movies Canada)",
      "url": "https://ca.movies.yahoo.com/aaron-taylor-johnson-studied-real-160000892.html"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/movie/Werwulf-%282026%29"
+    },
+    {
+     "title": "The Numbers",
+     "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/30"
+    },
+    {
+     "title": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
     }
    ],
    "timeline": [
@@ -58341,6 +59388,10 @@
     {
      "date": "2026-12-30",
      "text": "Interviews with lead actor Aaron Taylor-Johnson were published on 30th Dec, after reports of viewers walking out of Werwulf and before its UK release on 1st Jan."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Werwulf was scheduled to open in Mexico on 31st Dec, one day before its UK release, with $29.3 million taken in North America by 30th Dec."
     }
    ],
    "charted": [
@@ -58413,6 +59464,13 @@
      "views": 208736,
      "confidence": "hi",
      "anchor": "a5"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 7,
+     "views": 184047,
+     "confidence": "hi",
+     "anchor": "a4"
     }
    ]
   },
@@ -59556,6 +60614,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 views rose to 729,424, the highest of the 28 days, with no trigger found; automated traffic is suspected but not confirmed."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 views fell to 416,303 from 729,424 on 30th Dec, with no trigger found; automated traffic is suspected but not confirmed."
     }
    ],
    "charted": [
@@ -59920,6 +60982,13 @@
      "date": "2026-12-30",
      "rank": 2,
      "views": 729424,
+     "confidence": "lo",
+     "anchor": "a1"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 4,
+     "views": 416303,
      "confidence": "lo",
      "anchor": "a1"
     }
@@ -60393,10 +61462,6 @@
    ],
    "sources": [
     {
-     "title": "We Got This Covered",
-     "url": "https://wegotthiscovered.com/movies/forgotten-vin-diesel-movie-finding-life-netflix/"
-    },
-    {
      "title": "JustWatch",
      "url": "https://www.justwatch.com/us/movie/xxx-return-of-xander-cage"
     },
@@ -60439,6 +61504,10 @@
     {
      "title": "WikiPop",
      "url": "https://wikipop.sowin.io/year/2026/"
+    },
+    {
+     "title": "CBR via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/vin-diesels-346m-action-sequel-030022411.html"
     }
    ],
    "timeline": [
@@ -60485,6 +61554,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 views were almost level at 64,487, with no trigger found for the rise that began on 22nd Dec."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 views were about level at 69,535, one day before the film was due on Paramount+; no trigger was confirmed."
     }
    ],
    "charted": [
@@ -60564,6 +61637,13 @@
      "views": 64487,
      "confidence": "lo",
      "anchor": "a23"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 24,
+     "views": 69535,
+     "confidence": "lo",
+     "anchor": "a20"
     }
    ]
   },
@@ -60673,6 +61753,10 @@
     {
      "title": "WikiPop",
      "url": "https://wikipop.sowin.io/year/2026/"
+    },
+    {
+     "title": "CBR via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/vin-diesels-346m-action-sequel-030022411.html"
     }
    ],
    "timeline": [
@@ -60707,6 +61791,10 @@
     {
      "date": "2026-12-30",
      "text": "On 30th Dec 2026 views rose slightly to 57,539 from 52,144 on 29th Dec, with no trigger found."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On 31st Dec 2026 views eased to 54,911 from 57,539, with no trigger found."
     }
    ],
    "charted": [
@@ -60765,6 +61853,13 @@
      "views": 57539,
      "confidence": "lo",
      "anchor": "a32"
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 31,
+     "views": 54911,
+     "confidence": "lo",
+     "anchor": "a27"
     }
    ]
   },
